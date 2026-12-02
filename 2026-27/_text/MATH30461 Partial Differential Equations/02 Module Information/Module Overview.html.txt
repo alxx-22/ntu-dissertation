@@ -1,0 +1,17 @@
+Module Overview
+Module Overview
+Module Aims
+This module provides an introduction to a selection of advanced topics in applied mathematics, extending ideas introduced in years 1 and 2. The aim of this module is to broaden and extend your knowledge, understanding and skills in the reformulation and solution of equations which are relevant to the modelling of physical phenomena. Topics covered include partial differential equations (PDEs), and the fundamentals of mathematical modelling.
+Partial differential equations are an important topic in both pure and applied mathematics. This topic builds on the Ordinary Differential Equation (ODE) material covered in the Year 2 module "Differential Equations", to extend these ideas to the PDE case in which the quantity modelled depends upon more than one independent variable.
+Delivery Mode
+In both semesters, there will be one lecture and one seminar a week. Lecture material will be placed on the NOW page in advance of each lecture, so that you can download copies and annotate them in the lecture if you wish to. The seminars are an opportunity for you to ask questions and solve problems under the supervision of a module tutor.
+Module Content
+Linear PDEs: Separable solutions to Laplace’s equation in 2D and the heat equation with non-trivial boundary conditions and sources; coordinate transformation.
+Introduction to first order nonlinear PDEs: Derivation of nonlinear PDE models of physical phenomena (mathematical modelling); characteristic methods and classification; shocks.
+Finite-difference method for PDEs: stability, method of lines, von Neumann stability analysis, upwinding.
+Assessment
+Semester 1: Coursework assignment worth 50% of module mark.
+Semester 2: Exam in the May/June exam period, worth 50% of module mark.
+The Coursework Assignment will cover learning outcomes MLO1, MLO3,  MLO4, MLO5, MLO6, MLO7, MLO9.
+The Exam will cover learning outcomes MLO1, MLO2, MLO5, MLO7, MLO8.
+Go to top

@@ -1,0 +1,12 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Differential Equations\nExample sheet 9: Shocks\n1. Consider Burger’s equation\nut + uux = 0\non the interval x ∈ [0, 2π], with initial data\nu(x, 0) = f (x) = sin(x).\n(a) Use characteristic methods to ﬁnd an implicit expression for the solution to this\nequation.\n(b) Find the time and location of the ﬁrst shock to occur in this system, and sketch\nthe characteristic projections.\n(c) Sketch the initial wave proﬁle on the interval [0, 2π] and illustrate how this wave\nproﬁle evolves as t increases.\n2. Explain why shocks cannot occur for Burger’s equation with initial data\nu(x, 0) = x3.\nSketch the initial wave proﬁle and illustrate how this evolves as t → ∞.\n3. Solve Burger’s equation subject to the following initial data:\n x0\n3 0\u003cx\u003c1\n 1 x\u003c2\n3 − 2x 2 x\u003c3\n x3\nu(x, 0) = 1\n3 − x\n\n\n0\n(a) In how many places would you expect the wave to break?\n(b) Which of these happens ﬁrst? Determine the time and position of breakage.\n4. Consider the two sets of initial data for Burger’s equation u(x, 0) = f1(x) and u(x, 0) =\nf2(x), where f1 and f2 are deﬁned:\n3 x0 1 x\u003c2\n 0\u003cx\u003c1  2 x\u003c3\nf1(x) = 3 − 2x x1 f2(x) = 3 − x x3\n1 0\n(a) Determine the time and location of the shocks associated with f1 and f2.\n(b) Use the Rankine–Hugoniot condition to construct discontinuous solutions in each\ncase.\n(c) Use this information to determine when and where (if ever) the two shocks as-\nsociated with the initial data in question 3 collide.",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Differential Equations\n5. Consider Burger’s equation with initial condition\n1 x0\n 0\u003cx\u003c1\nu(x, 0) = 1 − x x1\n0\n(a) Sketch the characteristic projections. When does the solution break?\n(b) Obtain an implicit expression for u before breaking.\n(c) Employing the Rankine–Hugoniot condition, determine an appropriate discon-\ntinuous solution and hence obtain u after breaking.",
+        "src":  "text"
+    }
+]

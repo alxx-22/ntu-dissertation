@@ -1,0 +1,67 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 13\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L13\nIntroduction to inhomogeneous ODEs (Ctd)\nFurther examples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Inhomogeneous ODEs (ctd)\nRecall from last week that the system\ndx\n= Ax + f (t) : x(0) = x0​\ndt ​\nHas solution",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Consider the first integral\nt\n∫ eA(t−τ)f (τ )dτ\n​\n0\nMaking the change of variable s = t − τ so that ds = −dτ gives",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Linear Systems L13\nIntroduction to inhomogeneous ODEs (Ctd)\nFurther examples",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Example 13.1\nThe matrix\n−2 1 1\nA = 0 0 −2 = HJ H−1​​​​​\n−4 2 0",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Solution\nRecall that",
+        "src":  "image"
+    },
+    {
+        "page":  8,
+        "text":  "Noting that eAt0 = 0\nAnd",
+        "src":  "image"
+    },
+    {
+        "page":  9,
+        "text":  "We integrate component-wise so that\nt 1 − τ − e−2τ τ − τ2 + e1 −2τ t\n2​\n∫ 2 − 2τ − e−2τ dτ = 2​\n2τ − τ + e 2 1 −2τ\n​ ​ ​ ​ ​ 2​ ​ ​ ​ ​\n0 1 − e−2τ τ + + 1 e−2τ\n2\n​ 0\n​ t2 ​\n2​\nt − + 1 (e−2t − 1)\n2​\n= 2​ t − t2 + 1 (e−2t − 1)​\n2​ ​\nt + 1 (e−2t − 1)\n2​\nThus",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Actually we could have solved this problem slightly differently",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Example 13.2\nSolve Example 13.1 using the method over slide\nSolution\nRecall that\n−2 0 0 1 −1 0 2 −1 0\n​J= 0 0 1​​​ ​ H = 1 −2 0​​​​ ​ H−1 = 1 −1 0​​​​ ​\n0 00 101 −2 1 1",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Now t e−2τ 0 0 − 1 e−2τ 0 0 t\nSo that 2\n​\n​∫ 0 1 τ dτ =​​​​​​ 0 ​ τ​ τ2 ​ ​ ​\n2​\n0 0 01\n​\n0 0τ\n0",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Lecture 13 Review\nIn this lecture we covered\nsystems of inhomogeneous ODEs (Ctd)\nfurther examples\nAfter this lecture you should\nbe confident in solving systems of inhomogeneous systems",
+        "src":  "text"
+    }
+]

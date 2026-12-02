@@ -1,0 +1,7 @@
+5 Classification of states
+This week we will cover:
+Communicating States
+Equivalence Relation
+Classification of States
+Types of States
+Go to top

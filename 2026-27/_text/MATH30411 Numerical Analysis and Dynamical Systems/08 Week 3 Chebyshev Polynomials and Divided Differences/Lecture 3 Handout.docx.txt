@@ -1,0 +1,36 @@
+Numerical Analysis & Dynamical Systems
+Lecture 3 Handout
+The Lecture 3 video recording goes through the same example and provides most of the answers. However, make sure you go through this for yourself, check that you get the right answers when using Divided Differences, and do the extra task at the end.
+Let’s consider an example of using the method of divided differences for the following Table of data.
+xi
+yi = f(xi)
+0
+1
+0.05
+1.0513
+0.1
+1.1052
+0.15
+1.1618
+We have four data points, so we’ll fit a cubic polynomial (n = 3) by completing the Table of divided differences and finding P3(x).
+x
+f(x)
+First DDs
+Second DDs
+Third DDs
+x0 = 0
+y0 = f(x0) = 1.0000
+f[x0, x1] = 
+(1.0513 - 1) / (0.05 - 0) = 1.026
+x1 = 0.05
+y1 = 1.0513
+f[x0, x1, x2] = ?
+f[x0, x1, x2, x3] = ?
+x2 = 0.1
+y2 = 1.1052
+x3 = 0.15
+y3 = 1.1618
+.
+Find and fill in the other five missing values in the yellow shaded cells. Now – using the values (in red) from the top diagonal of the Table of DDs – we can calculate P3(x), as follows:
+Find and write P3(x) in the form Ax3 + Bx2 + Cx + D. (You can check the answer in MATLAB using c = lipdata([0 0.05 0.1 0.15],[1 1.0513 1.1052 1.1618]). Remember that lipdata is one of my MATLAB routines, so you may need to Set Path.) Now let’s use this cubic polynomial, P3(x), to estimate the value of f(0.12). We have that f(0.12) is approximated by P3(0.12), so calculate this latter value.
+Extra task: finally, check that the usual formula for the Lagrange interpolating polynomial (P3(x) = y0 L0(x) + y1 L1(x) + y2 L2(x) + y3 L3(x)) gives the same answer. Remember that however we calculate it, there is only one cubic through these four data points! That is, the LIP is unique.

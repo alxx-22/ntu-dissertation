@@ -1,0 +1,60 @@
+Student Representatives 
+Your Course Representative is a good person to contact if you feel that talking to a member of the teaching team or the Module Leader has not helped to resolve an issue, or if you have a genuine complaint about some aspect of a module or your course. At the time of writing, your Course Representatives are:
+Name
+Course
+Username
+Year
+Representing
+Favour Ochonma
+Computer Science & Maths
+N1502018
+1
+UG Maths Cluster
+Oskar Wallace
+Computer Science & Maths
+N1391711
+1
+UG Maths Cluster
+Youcef Benkouiten
+Financial Maths
+N1443529
+1
+UG Maths Cluster
+Jamie Fisher
+Sport Science & Maths
+N1374974
+1
+UG Maths Cluster
+Toby Adetona
+Maths
+N1442123
+2
+UG Maths Cluster
+Jack Adams
+Maths
+N1301025
+3
+UG Maths Cluster
+Falaq Hamid
+Maths with Data Science
+N1212110
+3
+UG Maths Cluster
+Edward Truman
+MMath
+N1180146
+4
+UG/PG Maths Cluster
+Reps will represent the whole cluster of courses, not just the course they are on so that no courses are omitted. Unless you already know one of the representatives, email is probably the best way of making contact.
+General course-related issues or personal problems can be discussed with your Course Leader or Course Manager. Speak to whomever you are most comfortable talking to.
+Course Leaders 
+MMath Mathematics, BSc Mathematics, BSc Mathematics with Statistics
+Martin Nelson. Email: martin.nelson@ntu.ac.uk.
+BSc Financial Mathematics, BSc Sport Science and Mathematics
+Zuzana Hucki. Email: zuzana.hucki@ntu.ac.uk.
+BSc Mathematics with Data Science, BSc Computer Science and Mathematics, BSc Mathematics and Physics
+James Hind. Email: james.hind@ntu.ac.uk.
+MRes Mathematical Sciences
+Golnaz Shahtahmassebi. Email: golnaz.shahtahmassebi@ntu.ac.uk.
+Courses Manager
+Tim Hetherington. Email: timothy.hetherington@ntu.ac.uk.

@@ -1,0 +1,12 @@
+Introduction to Probability
+In this section we will cover:
+Introduction to Probability
+Union, intersection and complement sets
+Probability Axioms
+Conditional Probability
+Law of Total Probability
+Discrete Random variables
+Discrete Probability Distributions
+Expected Value and Variance of a Discrete Random Variable
+We will cover these topics during lectures 1 and 2. Please ensure you study Chapter 1: Introduction to Probability ( pages 1 to 22) of your lecture notes.
+Go to top

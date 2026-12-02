@@ -1,0 +1,52 @@
+                      Numerical Analysis & Dynamical Systems
+
+                                        Lecture 4 Handout
+
+Integration on other ranges
+
+Consider the task of approximating the following integral:
+
+                                                      4
+
+                                                   ‚à´ Ì†µÌ±íÌ†µÌ±°/2Ì†µÌ±ëÌ†µÌ±°
+
+                                                    1
+
+We can convert the range Ì†µÌ±° ‚àà [1,4] into the range Ì†µÌ±• ‚àà [0,1] by using the following formula:
+
+                                        Ì†µÌ±•  =  Ì†µÌ±°  ‚àí  1  =  (Ì†µÌ±°  ‚àí  1)‚ÅÑ3
+                                               4   ‚àí  1
+
+(See Pg21B for a similar example.)
+
+So  Ì†µÌ±ëÌ†µÌ±• =                                  Ì†µÌ±ëÌ†µÌ±° =                                 and Ì†µÌ±° =
+    Ì†µÌ±ëÌ†µÌ±°
+
+The integral becomes
+
+            ‚à´01                                Ì†µÌ±ëÌ†µÌ±• = Ì†µÌøë √ó ‚à´01                             Ì†µÌ±ëÌ†µÌ±•
+
+For an integral on the range 0 to 1, Simpson‚Äôs 3/8ths rule tells us that
+
+                      1                     1                 1            2
+
+                      ‚à´   Ì†µÌ±ì(Ì†µÌ±•)  Ì†µÌ±ëÌ†µÌ±•  ‚âà   8 [Ì†µÌ±ì(0)  +  3Ì†µÌ±ì  (3)  +  3Ì†µÌ±ì  (3)  +  Ì†µÌ±ì(1)]
+
+                       0
+
+                                                      =1√ó
+
+                                                          8
+
+                                                        =             =
+                                                                          ]14 =
+So our approximation is
+
+                                          3√ó
+
+The true integral is
+
+                                   ‚à´14 Ì†µÌ±íÌ†µÌ±°/2Ì†µÌ±ëÌ†µÌ±° = [
+
+So the error is given by
+

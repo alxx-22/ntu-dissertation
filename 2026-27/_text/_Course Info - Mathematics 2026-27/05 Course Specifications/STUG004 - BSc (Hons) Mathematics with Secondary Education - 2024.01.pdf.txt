@@ -1,0 +1,430 @@
+                                     Course Information
+
+                                     2024.01, Proposed
+
+Summary Information                  BSc (Hons) Mathematics with Secondary Education
+                                     STUG004
+  Course title                       School of Social Sciences
+  Course code                        Nottingham Institute of Education
+  School
+  Department                         BSC-Bachelor of Science
+                                     FHEQ Level 6
+Details                              360
+                                     01-Sep-2024
+  Final award designation
+  Final award level                  Cat3: Courses jointly leading to a NTU & PSRB award, accreditation or some other form of
+  Total Credit Points (CP)           recognition
+  Date effective from                Undergraduate
+  Date effective to (if applicable)  N/A
+  Course category
+
+  Course type
+  Course type subcategory
+
+Available awards                     Award title                                      Associated award level
+Award type                           CertHE Mathematics                               FHEQ Level 4
+Interim exit                         DipHE Mathematics                                FHEQ Level 5
+Interim exit                         BSc Mathematics with Secondary Education         FHEQ Level 6
+Interim exit                         BSc (Hons) Mathematics with Secondary Education  FHEQ Level 6
+Final award
+
+Collaborative Partnership            No
+
+Reporting codes and groups
+Type         Level 1                  Level 2        Level 3               Weighting
+
+CAH / HECoS  (CAH09-01) mathematical  (CAH09-01-01)  (100403) mathematics  100
+             sciences                 mathematics
+Course Structure                                                                                                        CORE
+                                                                                                                        CORE
+ Course Structure - 360 credit points                                                                                   CORE
+    Stage One - 120 credit points
+
+     Students study 120 credit points
+
+       Core Modules - 120 credit points
+
+        Students study 120 credit points of core modules
+
+       [MODULE] MATH10481 Mathematical Methods Approved 2022.01 - 20 credit points
+       [MODULE] MATH10501 Introduction to Numerical Methods Approved 2022.01 - 20 credit points
+       [MODULE] MATH10491 Data Analysis Approved 2024.01 - 20 credit points
+       [MODULE] MATH10271 Introduction to Abstract Algebra Approved 2022.01 - 20 credit points
+       [MODULE] MATH10511 Investigations in Analysis Approved 2024.01 - 20 credit points
+       [MODULE] MATH10521 Vector Algebra & Calculus Approved 2022.01 - 20 credit points
+       [MODULE] STUG10001 Intensive Training and Practice 1 Proposed 2024.01 - No credit points
+    Stage Two - 120 credit points
+
+     Students study 120 credit points
+
+       Core Modules - 120 credit points
+
+        Students study 120 credit points of core modules
+
+       [MODULE] STUG20004 Learning Mathematics: Pedagogy, Progression and Practice Proposed 2024.01 - 20 credit points
+       [MODULE] MATH20452 Differential Equations and Modelling Approved 2022.01 - 20 credit points
+       [MODULE] MATH20441 Numerical Methods for Ordinary Differential Equations Approved 2022.01 - 20 credit points
+       [MODULE] MATH20461 Probability & Statistical Inference Approved 2023.01 - 20 credit points
+       [MODULE] MATH20301 Linear Algebra and its Applications Approved 2022.01 - 20 credit points
+       [MODULE] MATH20471 Advanced Calculus Approved 2022.01 - 20 credit points
+       [MODULE] STUG20006 Intensive Training and Practice 2 Proposed 2024.01 - No credit points
+    Stage Three - 120 credit points
+
+     Students study 120 credit points
+
+       Core Modules - 120 credit points
+
+        Students study 120 credit points of core modules
+
+       [MODULE] STPG36002 Learning to teach a subject 1 - RQF Level 6 Approved 2023.01 - 20 credit points
+       [MODULE] STPG36000 Learning to be a teacher - RQF Level 6 Approved 2024.01 - 60 credit points
+       [MODULE] STPG36001 Learning to teach - RQF Level 6 Approved 2024.01 - 20 credit points
+       [MODULE] STPG36003 Learning to teach a subject 2 - RQF Level 6 Approved 2023.01 - 20 credit points
+       [MODULE] STPG36005 Professional Practice Approved 2024.01 - No credit points
+Offerings
+
+Offering               STUG004
+Offering code          Full-Time
+Delivery mode          September
+Cohort start month     Clifton campus
+Main site of delivery  Active
+Status                 STUG004-September-Clifton campus-Full-Time
+Name                   142
+Duration (weeks)       Full-Time
+Attendance type        English
+Language of study
+Offering notes
+Aims and Outcomes                  This three-year BSc (Hons) Mathematics with Secondary Education course has been
+                                   designed by NTU to build on both its successful Mathematics BSc degree and its
+  What are the broad course aims?  experience of training excellent teachers of Mathematics. It represents a collaboration
+                                   between the Mathematics department of the School of Science and Technology (SST)
+                                   and Nottingham Institute of Education (NIE), a department within the School of Social
+                                   Sciences (SSS). It will help you to become a specialist teacher who is able to contribute
+                                   to the secondary school curriculum by helping young people to become mathematically
+                                   competent, confident and functional. On successful completion of the course, you will
+                                   gain an honours degree. If you have met all of the required Teachers’ Standards you will
+                                   also be recommended for the award of Qualified Teacher Status (QTS) as recognised by
+                                   the Department for Education (DfE).
+
+                                   The course will provide you with extensive knowledge of the teaching profession,
+                                   including relevant professional knowledge and skills and informed respect for the
+                                   associated principles, values and ethics. You will gain first-hand pedagogical experience
+                                   through our partnership arrangements with local schools and colleges, and benefit from
+                                   direct mentorship by practising professionals. These arrangements will allow you to put
+                                   theory into practice and develop the skills required in the modern classroom.
+
+                                   The first year of the course focuses completely on Mathematics and is delivered by the
+                                   subject team in the School of Science and Technology. Studying Mathematics will
+                                   develop your own personal subject knowledge and understanding to the level expected
+                                   after two years of university study. As well as learning mathematical techniques, you will
+                                   also develop problem solving and mathematical modelling skills and gain an insight into
+                                   the application of Mathematics to real-world problems. You will work individually and
+                                   with others and in so doing will develop the skills of independent study, communication
+                                   and team working.
+
+                                   During the second year, your study of Mathematics Education will run alongside your
+                                   study of Mathematics. The Education module (Learning Mathematics: Pedagogy,
+                                   Progression and Practice) will give you a deeper understanding of how mathematics is
+                                   learned. You will experience mathematics in an educational environment through the
+                                   placement element of the module, and will begin to develop and reflect upon teaching
+                                   strategies and learners’ needs. Reflection on your own experience as a learner of
+                                   Mathematics will enable you to understand the experiences of children in schools. The
+                                   strength of your subject knowledge will enable you to teach Mathematics with
+                                   confidence throughout the range of ages and attainment levels found in schools.
+
+                                   In the third year, the focus shifts strongly to Education, with emphasis on professional
+                                   training. You will complete four taught modules: three of these are designed around
+                                   learning and teaching in Mathematics, with one of these modules relating to your school
+                                   based practice; the other is concerned with the wider aspects of teaching in general.
+
+                                   Therefore the principal aims of the course, which align to NIE’s Vision of a Teacher, are
+                                   that on completion, you will:
+
+                                   have a broad-based knowledge of degree level Mathematics at Levels 4 and 5, including
+                                   the understanding and proper application of mathematical and statistical techniques;
+                                   have developed independent skills of enquiry through written assessment, engaging in
+                                   reflection and research in areas of personal and professional interest;
+                                   have developed a holistic and positive view of learners aged 11-16 including all the
+                                   contexts and experiences which influence their learning and development (educational
+                                   contexts, health, society, community and family), and a strong understanding of inclusion
+                                   inclusive practices in schools;
+                                   be a confident and effective newly qualified 11-16 secondary school mathematics
+                                   teacher with appropriate subject knowledge, critical insight, professional skills and
+                                   values: a reflective practitioner who can link theory and practice, in order to support
+                                   learners’ learning and development needs during the secondary years, appropriately
+                                   prepared for movement into leadership roles within teams across the secondary
+                                   education sector as your career develops;
+
+What is the Unique Selling Point (USP) of this course?
+Course Learning Outcomes
+
+Code         CLO1
+Description  Demonstrate appropriate competence in Mathematics (M, B)
+
+Code         CLO2
+Description
+             Question and critique theories of teaching, learning and assessment in the light of professional experience and
+             practice in mathematics (B)
+
+Code         CLO3
+Description
+             Demonstrate a sound knowledge of the mathematics curriculum and the ability to implement innovative and
+             forward-thinking teaching and learning strategies (B)
+
+Code         CLO4
+Description
+             Develop a critical awareness of how learners learn Mathematics and the factors in which enable learning to take
+             place, to inform the development of your teaching practice (B)
+
+Code         CLO5
+Description
+             Critically evaluate the statutory frameworks, local & national policies and international educational perspectives
+             which inform how teachers work (B)
+
+Code         CLO6
+Description
+             Demonstrate a knowledge of how reflection informs development/teaching practice and the importance of your own
+             critical voice (B)
+
+Code         CLO7
+Description  Effectively communicate mathematics concepts to a range of different audiences (M, B)
+Code
+Description  CLO8
+             Plan, teach, assess the learning of mathematics effectively and evaluate your experience in order to maximise the
+             potential of the learning environment (B)
+
+Code         CLO9
+Description
+             Deploy effective transferable skills appropriate to a range of contexts including: verbal and written communication,
+             classroom leadership and collaboration with a diversity of professional colleagues (B)
+Code         CLO10
+Description  Undertake investigation of planning, delivery and assessment of mathematics, which have significance to your
+Code         developing role and the progress of pupils (B)
+Description
+Code         CLO11
+Description  Develop personal and professional values, using them to inform and shape an inclusive, thoughtful and collegial
+             practice (B)
+
+             CLO12
+             Demonstrate a creative and constructively critical approach towards planning, delivery and assessment in
+             mathematics, being prepared to adapt your practice to accommodate new principles and understanding (B)
+
+Benchmark mapping (where applicable)  M refers to the QAA benchmarks for Mathematics, Statistics and Operational Research.
+                                      B refers to the QAA benchmarks for Education Studies.
+Assessment                                 You are required to achieve all course learning outcomes, which are assessed through
+                                           the learning outcomes of individual modules. A variety of summative assessment
+  What is the course assessment and        strategies are used to ensure that you can demonstrate the range of desired outcomes.
+  feedback strategy?                       There will be formal examinations in Mathematics but for the Education modules,
+                                           assessment is by written assignment, presentation and portfolio. Recommendation for
+                                           the award of QTS is subject to successful completion of a period of Professional Practice
+                                           which is assessed against the Teachers’ Standards published by the DfE.
+
+                                           Modules with a mathematical focus are assessed via a range of assessment strategies
+                                           including coursework and exams. Coursework assessments can take many forms. You
+                                           may be given a practical task to complete, which you then write up in a report: you may
+                                           also have to demonstrate what you have done or give a presentation on what you have
+                                           achieved. Some coursework assessments will involve working together in small groups.
+                                           Coursework can, in some cases, also include the use of tests. The range of assessment
+                                           methods aims to give students a variety of ways in which to demonstrate achievement
+                                           as well as encouraging the development of the communication skills valued by
+                                           employers.
+
+                                           Modules with an educational focus will be assessed through assignments, presentations
+                                           and a portfolio. You will be asked to write about and evidence your developing
+                                           understanding of Secondary Mathematics and the ways in which the learning of
+                                           Mathematics can be assessed and facilitated. During the third year, you will also be
+                                           assessed on your knowledge and understanding of current issues and professional
+                                           expectations in today’s secondary schools.
+
+                                           The assessment of practical teaching is based on your performance while on placement.
+                                           You will receive regular feedback from your school mentor and visiting university tutors,
+                                           and are also encouraged to self-assess regularly in relation to the Teachers’ Standards.
+                                           This is formalised through a series of summative reports written by school colleagues at
+                                           specific points during your placements. These reports will help you to map your
+                                           development and they will provide you with any necessary targets to help you in action
+                                           planning for your next phase.
+
+                                           Recommendation to the DfE for the award of QTS is based on your successfully meeting
+                                           all of the Teachers’ Standards and any other DfE requirements, in addition to fulfilling the
+                                           University’s academic requirements.
+
+                                           To obtain an honours degree you must pass all of the course modules. Final degree
+                                           classification will be based on your performance in the level 5 and level 6 modules. The
+                                           contribution of different modules is weighted in relation to their credit tariffs.
+
+                                           Students who only pass 60 credits of their final year modules, including one of the
+                                           ‘Learning to teach a subject’ modules, will be eligible for the following fall-back award:
+
+                                           · BSc Mathematics with Education
+
+                                           If you do not meet the entry requirements for Year 3, or decide that you no longer wish to
+                                           seek QTS, it may be possible to transfer to the BSc (Hons) Mathematics course to
+                                           complete your degree. This must be done prior to the commencement of Year 3.
+
+                                           If you pass the academic requirements of the course but do not meet the Teachers’
+                                           Standards and are therefore ineligible for QTS, you may still gain an honours degree: the
+                                           title of this award is BSc (Hons) Mathematics with Education, however, you will not be
+                                           awarded QTS
+
+Assessment regulations that apply to this  Bachelors and Integrated Master’s Common Assessment Regulations
+course                                     No
+
+Any special dispensations from the
+Common Assessment Regulations?
+Classification weighting      20% Stage 2 and 80% Stage 3
+
+Benchmarking and Accreditation
+
+Relevant external benchmarks  QAA SBS UG - Mathematics, Statistics and Operational Research (2019) - Annex to
+                              Mathematics, statistics and operational research to cover integrated master's degrees
+                              (2009), QAA SBS UG - Education Studies (2019)
+
+Accreditation
+
+PSRB Name          Department for Education
+                   Accredited by the Department for Education (DfE) for the purpose of delivering initial teacher training programmes
+Type of            to achieve Qualified Teacher Status (QTS) or Early Years Teacher Status (EYTS).
+Accreditation
+(Use arrows to     01-Sep-2022
+scroll through
+values)
+
+Accreditation
+start date
+
+Accreditation end
+date (if
+applicable)
+
+Any variations     Yes
+required to the    ITE CAR variation applies. One element on one Module is assessed on a Pass/Fail basis.
+assessment
+regulations for
+the purpose of
+this
+accreditation?
+
+Details of
+variations to
+assessment
+regulations
+
+Additional         Accreditation valid until next inspection.
+accreditation
+information
+Teaching and Learning strategy
+
+What are the main learning and teaching     (Mandatory) Active collaborative learning, (Mandatory) Learning through research,
+approaches?                                 (Mandatory) Online or Blended learning, Enquiry-based learning, Experiential learning,
+                                            Guest speaker, Lecture, One-to-one tutoring, Peer learning, Place based learning,
+How will the course ensure success for all  Portfolio, Practical, Problem-based learning, Professional practice, Reflection, Self study,
+students?                                   Seminar, Small group tutoring, Step-by-step instruction, Workshop
+
+                                            Throughout the course, learning and teaching strategies are varied and module-specific.
+                                            For some modules it is efficient and appropriate to deliver a body of knowledge through
+                                            lectures; in others it is important that you discover and construct knowledge for yourself.
+                                            In all modules, personalisation of the course and independent student learning is
+                                            encouraged through:
+
+                                            mathematical investigation (both student- and tutor-directed);
+                                            opportunities to apply and develop the knowledge taught;
+                                            interaction with other students through work in small groups;
+                                            presentation of ideas and findings to peers and tutors;
+                                            placement experiences (in Years 2 and 3);
+                                            directed independent learning and project work;
+                                            the use of electronic resources (e.g. NOW—see below);
+                                            workshop sessions.
+
+                                            The University provides an online platform to support teaching and learning known as
+                                            the NTU Online Workspace (NOW), which is our Virtual Learning Environment. All
+                                            modules are represented on NOW: we use it to provide you with learning material and
+                                            news associated with the module or the course. NOW is not only a useful way of
+                                            providing information, data files and demonstrations: you will also use it for working
+                                            collaboratively and sharing ideas and resources. During the third year, NOW will be used
+                                            to provide materials, references and resources to support your teaching. In addition, we
+                                            support you in the use of discussion forums and other interactive and collaborative tools.
+                                            Not only is the use of these and essential part of the course, but it also prepares you for
+                                            using them when teaching in schools.
+
+                                            The teaching and learning activities used will encourage deep understanding and (in
+                                            Years 2 and 3) will model approaches used in engaging secondary mathematics
+                                            lessons, so that you experience the teaching techniques you will employ during your
+                                            school experience. You will be encouraged to reflect upon your own learning
+                                            experiences and bring these reflections to the development of your teaching practice.
+                                            The activities will foster collaborative and inclusive learning and allow you to
+                                            demonstrate success against the module and course learning outcomes.
+
+                                            In the third year, which aligns with the Postgraduate Secondary Initial Teacher Education
+                                            (ITE) Course, a variety of methods are used to provide coherence and a sense of
+                                            belonging during a year when you will be working with trainees from other disciplines
+                                            and when placements form an exciting but challenging element of the course. The
+                                            sharing of ideas through structured discussion groups, peer evaluation of work, micro-
+                                            teaching and group-led workshops ensure that your experience is supportive, inclusive
+                                            and collaborative.
+
+                                            During the third year, you will find that the delivery of material is informed and supported
+                                            by strategies to encourage consolidation and application of knowledge and the need to
+                                            address different learning styles. All education tutors are experienced secondary
+                                            practitioners with Qualified Teacher Status.
+
+                                            Course teams routinely signpost and refer students to the Student Support Services and
+                                            liaise closely with the support team in respect of the needs of individual students to
+                                            ensure full access to the full range of teaching and learning opportunities.
+What are the opportunities for             We place a high value on the provision of experiential learning opportunities for students
+work-like/work-based experiences on the    and there are various compulsory and voluntary opportunities for work like experience
+course?                                    and placements in all 3 years of the course. However, the compulsory 2nd and 3rd year
+                                           placements take place in schools and colleges drawn from the Institute’s extensive
+                                           partnership network. Supported by teacher mentors and NIE tutors, your learning will be
+                                           work-based and hands-on. During placements, you will be visited by your university
+                                           Professional Tutors and Maths Tutors to provide continuity and additional support.
+
+Does the course include a placement?       Yes
+
+Length of placement                        Year 1 = 5 days in a secondary school
+
+What is the approach to personal tutoring  Year 2 = 10 days (60 hours) in a secondary school or college
+on the course?
+                                           Year 3 = approx 39 weeks (dependent on school academic year calendar) in a
+What are students' possible future         secondary school or collage
+careers/employment opportunities?
+                                           The Personal Academic Tutor (PAT) tutorial system is designed to provide personalised
+                                           support for learning for each student. You are provided with a personal tutor who is
+                                           allocated meeting time to provide support and guidance in areas of academic study, as
+                                           well as being able to signpost you to additional support services as required. In Years 1
+                                           and 2, you will receive PAT support from both SST and NIE in equal measure; in Year 3
+                                           this responsibility is borne exclusively by NIE.
+
+                                           Successful completion of this course will result in the award of your degree and in your
+                                           recommendation for QTS, enabling you to commence a career in teaching as a qualified
+                                           teacher.
+
+Strategic Plan theme(s)                        Brief details of how the theme is addressed in the course
+Theme
+Active collaborative learning
+Flexibility of learning & teaching
+Internationalisation
+Research-based learning
+Sustainability
+Synoptic assessment
+
+Does this course include an Erasmus or     No
+
+international exchange opportunity?
+
+Admissions and Progression
+
+Entry Codes  Code                              Applies to all Offerings  Offerings
+Type
+UCAS  G105                                       Yes
+
+Are there any additional course costs?         Standard travel costs to placements. The university will finance the cost of DBS checks
+                                               which are an entry requirement onto the course
+
+Are there any course-specific recognition of No
+prior learning (RPL) procedures or
+requirements?
+
+NTIC Progression Agreement(s) (if applicable)
+
+Foundation degree progression relationship(s) (where applicable)
+

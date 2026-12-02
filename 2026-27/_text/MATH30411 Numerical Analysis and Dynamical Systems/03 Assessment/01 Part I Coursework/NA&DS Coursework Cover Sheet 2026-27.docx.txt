@@ -1,0 +1,130 @@
+School of Science and Technology
+COURSEWORK ASSESSMENT SPECIFICATION 
+Details of Module and Team
+What Learning Outcomes are assessed?
+What are my deadlines and how much does this assessment contribute to my module grade?
+What am I required to do in the assessment?
+What are my assessment criteria? (What do I have to achieve for each grade?)
+Can I get formative feedback before submitting? If so, how?
+What extra support could I look for myself?
+Is there feedback from other work that would be useful?
+How should I use GenAI with this assignment?
+How and when do I submit this assessment?
+How and when will I get summative feedback?
+What skills might this work evidence to employers?
+Module Code
+MATH30411
+Module Title
+Numerical Analysis and Dynamical Systems
+Module Leader
+Dr. Christian Beardah
+Module Team
+Dr. Christian Beardah; Dr. Martin Nelson
+Coursework Title
+Coursework Assignment
+Module Learning Outcomes assessed
+The Coursework Assignment will assess numerical methods and their application, and will assess module learning outcomes 1, 3, 4 and 6-9.
+Apprentice Learner KSBs evidenced
+Not applicable
+Contribution to module (include contribution to element if appropriate)
+100% of Coursework element (50% of module) 
+Date work set
+October / November 2026
+Deadline for submissions
+2.30 pm on Monday 1st February 2027
+Method of submission
+Dropbox
+Deadline for feedback
+2.30 pm on Monday 22nd February 2027
+Method of feedback
+Marked scripts and generic feedback, if useful
+Previous coursework that may support this submission.
+None
+Late submissions and Considerations of Personal Circumstances
+Work handed in up to five working days late will be given a maximum grade of Low Third whilst work that arrives more than five working days will be given a grade of Zero. 
+Please note, if you are repeating the work and are capped in your grade, then you will receive a Zero grade if the work is submitted after the initial deadline.
+Work will only be accepted beyond the five working day deadline if you have asked for an extension in consideration of your personal circumstances.
+That means something has occurred, beyond your control, that has impacted your ability to complete the work. 
+Details of the process of requesting extensions and what is considered valid reasons to request can be found here in the Students’ Handbook
+Breaches of Academic Integrity
+To ensure that you are not accused of any breaches of Academic Integrity, look at the NOW page Plagiarism and Academic Integrity at NTU for guidance.
+The University views plagiarism and collusion as serious academic irregularities and there are a number of different penalties which may be applied to such offences. Section 17C of the Quality Handbook outlines the penalties and states that plagiarism includes:
+“presenting someone else’s ideas as your own [including text, graphs, diagrams, videos, etc.] in a substantial proportion of your work, with or without consent, by incorporating it into an assessment without full acknowledgement, including:
+self-plagiarism: reproducing or representing work for assessment without proper attribution and attempting to gain credit for this work where credit has already been received;
+paraphrasing: rephrasing a source’s ideas without proper attribution;
+mosaic plagiarism/patchworking: weaving phrases and text from several sources into your own work; and/or adjusting sentences without quotation marks or attribution;
+source-based plagiarism: providing inaccurate or incomplete information about sources such that they cannot be found;
+computer code plagiarism: copying or adapting source code without permission from and attribution to the original creator;”
+ The explanation of Collusion includes: 
+“working with other students on an assessment meant for individual submission;
+sharing your work with other students enabling them to plagiarise your ideas.”
+Please note that submitting portions of work already assessed for the same learning outcomes is self-plagiarism and is a serious breach of academic integrity.
+Penalties for breaches of academic integrity range from capped or zero grades for elements of modules, to dismissal from the course and termination of studies.
+AI-powered language models
+At NTU, we use Microsoft Copilot. This is included within the institutional Microsoft Subscription.  
+To ensure you are using Copilot within the safety of the NTU ecosystem, please only access it via your   NTU login and password
+By logging into Microsoft Copilot using your NTU login and password your use of the tool will be more secure than that if you were using other GenAI tools.
+At its heart, Copilot is a chatbot that can assist you with an almost endless range of tasks. If you are new to Copilot, or Generative AI chatbots in general, Microsoft’s three introductory videos are a suitable place to start:
+• Meet Microsoft Copilot
+• What you can do with Copilot
+• Start using Copilot
+We use Copilot over ChatGPT etc as NTU has a data security agreement with Microsoft, which ensures enhanced protection when working within the NTU digital ecosystem. 
+You may see instances of Copilot integrated directly into Microsoft apps such as Word, PowerPoint, Outlook and Excel. NTU’s licence does not currently provide this level of integration. For now, we only have access to the stand-alone Copilot app.
+Other GenAI Tools
+Other GenAI tools may be suitable for general purposes, but you must not upload NTU documentation or any other forms of intellectual property to these platforms. 
+This is essential to keeping everyone’s data and resources secure.
+General Guidelines to using AI responsibly: It is important to note when using any AI platform that they generate the most common responses to questions, not necessarily the correct ones. They also fabricate evidence.
+Transparency: Always be transparent about your use of AI. If in doubt, seek clarification from the author of this assessment and reference use appropriately.
+Academic Integrity: AI tools can support your learning, but they must not replace your own critical thinking and analysis. Never use GenAI to produce your submission for you.
+Ethical Use: Follow ethical guidelines when using AI, avoiding plagiarism and misrepresentation of AI-generated content as your own. 
+Limitations: Never trust an output from GenAI without checking it first. They are poor at summarising resources correctly so you would need to check anyway. 
+The material they produce is not your own words. Assessments require you to answer questions giving your own view and in your own words. AI-generated output does not provide this and by presenting such material as your own words you are violating the Academic Integrity policy, a matter that NTU takes very seriously.
+The Traffic Light System is a simple framework used at NTU to clarify when and how you can use generative AI in assessments. It categorises Gen AI use into three levels: Green, Amber, and Red. In this assignment:
+Green: We encourage the use of GenAI to aid with the assessment in the following ways. Please remember to reference use in the assignment and reflect on its impact when completing the acknowledgment form.
+Assistance with layout, presentation, spelling and grammar if word-processed answers are produced, e.g. Question 4. Reference and Usage Form needed.
+Amber: GenAI can be used to conduct the following tasks, but you must reference appropriately and detail your use in the acknowledgement form.
+Research, where appropriate, e.g. Question 2(b).
+Generate MATLAB code. [Warning: there is no need to produce extensive original MATLAB codes for this assignment. All the MATLAB work required can be achieved using the codes provided, or by adapting these to solve your problems.]
+Red: You must not use GenAI to
+Complete your work entirely without critical input from yourself.
+It is important to note that if you do use GenAI for any other aspects of the assessment not listed as amber or green or red you must check with the author of the assessment that it is appropriate to do so.
+In this assignment: please retain any prompts used in the use of MS Copilot, in addition to any text supplied to the system, output received and final version submitted to show correct use of the technology in the case of suspected breaches of Academic Integrity. 
+Acknowledging use of GenAI
+You must also acknowledge if and how you have used GenAI by completing the Student AI Usage Declaration Form (see the Assessment folder) and then submit it with your work to the same Dropbox as the assignment. There is no penalty to your grade for not submitting the completed form, but if there is a question about inappropriate use of GenAI then lack of completion will be considered as evidence in any investigation. A completed from could also help when describing your skills in GenAI to a prospective employer.
+Referencing use of GenAI in the assignment
+Where GenAI use is permitted, please follow the guide at the below link to correctly reference the use of GenAI as part of your assignment as you would any reference or resource.
+Referencing of GenAI. Then click on Quick start to Harvard referencing and look at the bottom of the list.
+I. Assessment Requirements
+The deadline for submitting this work - as a single PDF file - to the module Dropbox is 14:30 on Monday 1st February 2027. Use the following filename convention for your PDF file: NADS_N0xxxxxx.pdf, where N0xxxxxx is your University username. Coursework questions (based only upon the first half of the module) will be made available as the first Term progresses. [In addition, you may choose to submit an AI Usage Declaration Form.]
+The coursework assignment has a module weighting of 50% and forms an element of assessment in its own right. In the questions (see the NA&DS_Cwk_2026-27 document in the Assessment folder on NOW), r is your random number, which can also be found in the Assessment folder of the module Learning Room on NOW. Please ensure that the value of your random number is prominently displayed at the top of your submitted coursework.
+See the separate NA&DS_Cwk_2026-27 document in the Assessment folder of the module Learning Room on NOW for details of the five coursework questions.
+II. Assessment Criteria
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+Extra comments:
+See the separate NA&DS_Cwk_2026-27 document in the Assessment folder of the module Learning Room on NOW for details of the numerical marking scheme for this assignment. To see how this relates to your awarded coursework grade, see the MATH30411 GBA Coursework document in the Assessment folder on NOW.
+See also the Coursework Help 2026-27 document in the Assessment folder on NOW.
+III. Feedback Opportunities
+Formative (Whilst you’re working on the coursework)
+Ask in your seminar class!
+Summative (After you’ve submitted the coursework)
+You will receive individual comments on your graded script.
+More general comments will be made available to the whole class, if this is felt to be useful.
+You are welcome to discuss your graded work with me.
+IV. Referencing Styles
+General Reference guidance 
+Referencing in the style of Harvard 
+A guide to planning your time is here and a range of study skills can be found here
+Remember to use Outlook or physical calendars to block out time between lectures and labs to work on this coursework.
+V. Moderation
+The Moderation Process
+All assessments are subject to a two-stage moderation process. Firstly, any details related to the assessment (e.g. clarity of information and the assessment criteria) are considered by an independent person (usually a member of the module team). Secondly, the grades awarded are considered by the module team to check for consistency and fairness across the cohort for the piece of work submitted.
+VI. Aspects for Professional Development 
+Many of the skills used in this coursework assignment (problem solving; IT; report writing) are useful transferable skills for employment applications. 

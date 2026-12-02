@@ -1,0 +1,17 @@
+Numerical Analysis & Dynamical Systems
+Lecture 8 Handout
+Let’s consider the nonlinear second order ODE given by 
+together with the boundary conditions y(1) = 0 and y(3) = 0. 
+Find the system of three nonlinear equations which results when the finite difference method with n = 4 is applied to this problem. You do not have to solve this system.
+We have n = 4, a = 1 and b = 3, so first find the value of h = (b-a)/n. 
+We’re solving the problem on the x range between a and b, so dividing this range into n = 4 equal strips we have x0 = a = 1 and xn = x4 = b =3. What are x1, x2 and x3? 
+Replace the first and second derivatives in the differential equation above by the appropriate central difference formulae, and y by yi. 
+Take everything over to the left hand side (so you have zero on the right hand side).
+You have n-1 = 3 unknowns y1, y2 and y3, so let i = 1, 2, 3 to give the three nonlinear equations given in the answer below. As part of this, you’ll need to consider what y0 and y4 are. (Look at the boundary conditions: y0 corresponds to an x value of x0 and y4 corresponds to an x value of x4.) 
+Note that the equations given in the answers below have been multiplied through by 4h2 in order to make them easier.
+Although you are not asked to do this, the second equation given in the answer could be made even easier by multiplying out the squared term before finding the partial derivatives and applying Newton’s method. Remember: make the equations as easy as possible before finding the partial derivatives and applying Newton’s method.
+[Answers: h = ½; x1 = 1.5, x2 = 2 and x3 = 2.5; y0 = y4 = 0; the three equations, when simplified by multiplying through by 4h2, are
+4(y2 − 2y1) + 6 y1 y22 = 0 when i = 1; 
+4(y3 − 2y2 + y1) + 6 y2 (y3 − y1)2 = 0 when i = 2 and 
+4(y2 − 2y3) + 6 y3 y22 = 0 when i = 3.
+A full solution appears in the Week 8 folder on NOW.]

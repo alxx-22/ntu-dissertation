@@ -1,0 +1,37 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs\nExample 3.9: Solve the PDE below using characteristic methods.\n∂u ∂u = 1, u(x, 0) = x.\n∂x ∂y",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs\nExample 3.10: Solve the Eikonal equation,\n∂u 2 ∂u 2\n∂x + ∂y = 1,\nsubject to the boundary condition\nu(0, y) = y .\n4",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n3.3 Characteristics for Fully Nonlinear PDEs",
+        "src":  "text"
+    }
+]

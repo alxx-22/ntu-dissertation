@@ -1,0 +1,74 @@
+                                 Linear Systems Problem Sheet 7
+                                       Inhomogeneous Systems
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1. If A =        1/2  1/4     ,  ﬁnd  the  J.C.F.  of  A,  use  this  to  compute   Ar ,    and  ﬁnd    the  solution  of  the
+                 −1   3/2
+
+    system
+
+                                                       xk+1 = Axk + f ,
+
+    where f = 3 −1 T and x0 = 0 1 T .
+
+              1 2    1  0                                        P r,
+2.  if  P  =     0   2  1,  diagonalise  P,   then   determine          and  use  it  to  solve  the  system
+              2    0  1  2
+
+                                                       xk+1 = P xk + q,
+
+   where q = 0 0 1 T and x0 = 1 0 0 T .
+
+            1 1 0
+3. If J = 0 1 1, write down Jr and use it to solve
+
+              001
+
+                                                       xk+1 = J xk + b,
+
+    for which b = 0 0 1 T given that x0 = 1 1 0 T .
+    HINT: You may ﬁnd the following formulae useful:
+
+                                 n        n(n + 1)              n                (n − 1)n(n + 1)
+
+                                      r=   2           and         r(r − 1) =               3      .
+
+                                 r=0                        r=0
+
+4. Determine the solution to the diﬀerence equation
+
+                                                                          1 n−1
+                                                    xn+1 = xn + n 2
+
+    given that x0 = 2.
+
+                 n−1             d    n−1
+
+    HINT: rar−1 =                da       ar .
+
+              r=0                     r=0
+
+5. If A = 1 1/2 , compute e−At and use it to solve the system
+              −2 3
+
+                                           dx + Ax = be−t : x(0) = 0 1 T ,
+                                            dt
+    where b is the vector 1 1 T . Comment on the long-term behaviour of the solution.
+6. Solve the system of diﬀerential equations
+
+                                      dy = Jy + ke−x : y(0) = 0 1 1 T ,
+                                      dx
+where k is the vector 0 0 1 T , for each of the cases:
+
+−  1  0     0                               1       0     0    −1 1 0
+    2                                                               0 −1 1 .
+          1                                      2     2
+          3                                            3               0 0 −1
+J= 0  −     0 ,                             0    −        1 ,
+
+0 0 −1                                        0        0  −  2
+                                                             3
+

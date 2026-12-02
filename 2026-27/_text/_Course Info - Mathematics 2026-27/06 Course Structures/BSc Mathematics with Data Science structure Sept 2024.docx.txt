@@ -1,0 +1,59 @@
+BSc (Hons) Mathematics with Data Science FT/SW and FT/SW with Foundation Year MATH048/049/050/051 (7G73/7G74)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Introduction to Programming
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to
+Linear Algebra and Computation
+20
+Data Analysis
+20
+Calculus
+20
+Introduction to Discrete Mathematics and its Applications
+20
+Investigations in Analysis
+20
+Foundations of Pure Mathematics
+20
+Level 
+5
+Linear Algebra and its Applications
+20
+Probability and Statistical Inference
+20
+Mathematical Enterprise
+20
+Cryptography and Computational Complexity
+20
+Foundations in AI and Machine Learning 
+20
+Information & Database Engineering
+20
+Optional Placement Year
+Level
+6
+Optimisation
+20
+Choose one 20cp module from:
+Stochastic Processes†
+Graph Theory and Combinatorics
+Experimental Design and Machine Learning
+Medical Statistics and Financial Modelling
+Project and Professional Skills
+40
+Artificial Intelligence
+20
+Distributed Database Engineering
+20
+†default option (Stochastic Processes)

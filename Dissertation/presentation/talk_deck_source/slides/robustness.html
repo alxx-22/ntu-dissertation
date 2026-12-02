@@ -1,0 +1,22 @@
+<section id="robustness" class="content" data-transition="fade">
+<div class="head">
+<p class="eyebrow">RESULT 3 · ROBUSTNESS</p>
+<h2>How fragile is it?</h2>
+</div>
+<p class="lead">Random failures halve the real network after 11% of stops; theory predicts 29%.</p>
+<div class="row">
+<img src="/_blob/92fda565a18802e042134bf8d43f367c" alt="Line chart of the share of stops still in the main connected network as stops are removed. Targeted removal by degree halves it at 3% and by betweenness at 5%; random failures at 11%; the rewired copy and configuration-model theory both at 29%, with theory collapsing completely at 49%" style="width:960px; height:520px">
+<div class="legend">
+<p class="legtitle">Stops removed before the network halves</p>
+<div class="leg"><hr class="sw sw-orange"><p class="legname">Highest degree first</p><p class="legval">3%</p></div>
+<div class="leg"><hr class="sw sw-aqua"><p class="legname">Highest betweenness first</p><p class="legval">5%</p></div>
+<div class="leg"><hr class="sw sw-blue"><p class="legname">At random (100 runs)</p><p class="legval">11%</p></div>
+<div class="leg"><hr class="sw sw-dotted"><p class="legname">At random, rewired copy</p><p class="legval">29%</p></div>
+<div class="leg"><hr class="sw sw-ink"><p class="legname">Configuration-model theory</p><p class="legval">29%</p></div>
+<p class="note">A copy with the same degrees but random wiring matches the theory, so the gap comes from geography.</p>
+</div>
+</div>
+<div class="pagenum"></div>
+<p class="source">Shaded band: 5–95% of 100 random runs. Betweenness recalculated after each removal.</p>
+<aside>About 80 seconds. How fragile is it? I removed stops and tracked the share still in the main connected network. Removing the highest-degree stops first halves it after only 3% of stops; highest betweenness first, recalculated after each removal, after 5%. Random failures, averaged over 100 runs, halve it after 11%. Configuration-model theory, using exactly Nottingham’s degree distribution, predicts 29%, with total collapse at 49%. To check the theory isn’t simply wrong, I rewired the network at random while keeping every stop’s degree: random failures on that copy halve it at 29%, matching the theory almost exactly. So the theory is right for a randomly wired network, and the gap measures the effect of geography: long chains with few alternative paths make the real network about 2.6 times more fragile.</aside>
+</section>

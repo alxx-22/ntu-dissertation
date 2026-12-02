@@ -1,0 +1,42 @@
+[
+    {
+        "page":  1,
+        "text":  "Page 1\nExample Sheet 8 Solutions Page 1",
+        "src":  "image"
+    },
+    {
+        "page":  2,
+        "text":  "Page 2\nS-e—e—\nav--e_\nas\nExample Sheet S Solutions Page 2",
+        "src":  "ocr"
+    },
+    {
+        "page":  3,
+        "text":  "Page 3\nGor :\nc)\nExample Sheet 8 Solutions Page 3\nces",
+        "src":  "ocr"
+    },
+    {
+        "page":  4,
+        "text":  "Page 4\nExample Sheet 8 Solutions Page 4",
+        "src":  "image"
+    },
+    {
+        "page":  5,
+        "text":  "Page 5\nso\nces\ns\ns\nExample Sheet 8 Solutions Page 5\ns\nas",
+        "src":  "ocr"
+    },
+    {
+        "page":  6,
+        "text":  "Page 6\nExample Sheet 8 Solutions Page 6",
+        "src":  "image"
+    },
+    {
+        "page":  7,
+        "text":  "Page 7\nx.R5—e-.\nces\n-z- ZS\no\n\u0027U Ces -k J\nExample Sheet 8 Solutions Page 7\n2S",
+        "src":  "ocr"
+    },
+    {
+        "page":  8,
+        "text":  "Page 8\nU.-.4.*.s--e—\nExample Sheet 8 Solutions Page 8",
+        "src":  "ocr"
+    }
+]

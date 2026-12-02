@@ -1,0 +1,16 @@
+Numerical Analysis & Dynamical Systems
+Random Numbers 2026-27
+Any students who use the wrong random number for all or part of their coursework assignment risk receiving a zero mark for that part of the work.
+There may be a few cases where pairs of students have the same value of r. Nevertheless, there is no excuse for similar or identical work in these cases!
+BSc Sport Science and Mathematics - purple
+BSc Mathematics
+yellow
+MMath Mathematics
+LINK Excel.Sheet.12 "https://myntuac-my.sharepoint.com/personal/christian_beardah_ntu_ac_uk/Documents/data/xlfiles/courses/2026-27/NA&DS_2026-27.xlsx" "Random numbers!R1C1:R31C2" \a \f 4 \h
+Random numbers!R1C1:R31C2
+Random numbers!R1C1:R31C2
+Microsoft Office Word
+Nottingham Trent University
+Microsoft Word 97-2003 Document
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrMap xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>N

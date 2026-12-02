@@ -1,0 +1,6 @@
+Lecture 3 Overview
+This week we will cover:
+linear algebra background/revision
+Cayley-Hamilton theorem
+minimal polynomial
+Go to top

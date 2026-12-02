@@ -1,0 +1,64 @@
+BSc (Hons) Computer Science & Mathematics FT/SW and FT/SW with Foundation Year MATH007/008/026/027 (GG4C)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Introduction to Programming
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to 
+Linear Algebra and Computation
+20
+Data Analysis
+20
+Calculus
+20
+Foundations of Computer Programming
+20
+Systems Analysis and Design
+20
+Computer Science Programming
+20
+Level 
+5
+Choose one 20cp module from:
+Linear Algebra and its Applications*
+Cryptography and Computational Complexity†
+Probability and Statistical Inference
+20
+Mathematical Enterprise
+20
+Systems Software
+20
+Foundations in AI and Machine Learning
+20
+Software Design and Implementation
+20
+Optional Placement Year
+Level
+6
+Graph Theory and Combinatorics
+20
+Choose one 20cp module from:
+Stochastic Processes
+Optimisation*
+Experimental Design and Machine Learning†
+Project and Professional Skills
+40
+Artificial Intelligence
+20
+Choose one 20cp module from:
+Mobile Platform Applications
+Distributed Database Engineering
+Advanced Software Engineering†
+Service-Centric and Cloud Computing
+Notes on options:
+*Optimisation (level 6) requires Linear Algebra and its Applications (level 5)
+†default options (Cryptography and Computational Complexity (level 5), Experimental Design and Machine Learning (level 6), Advanced Software Engineering (level 6))

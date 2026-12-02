@@ -1,0 +1,19 @@
+Click on each degree title to go to the Course Specification:
+MRes Mathematical Sciences
+MMath (Hons) Mathematics
+MMath (Hons) Mathematics (with Foundation Year)
+BSc (Hons) Mathematics
+BSc (Hons) Mathematics (with Foundation Year)
+BSc (Hons) Financial Mathematics
+BSc (Hons) Financial Mathematics (with Foundation Year)
+BSc (Hons) Mathematics with Statistics
+BSc (Hons) Mathematics with Statistics (with Foundation Year)
+BSc (Hons) Mathematics with Data Science
+BSc (Hons) Mathematics with Data Science (with Foundation Year)
+BSc (Hons) Mathematics and Physics
+BSc (Hons) Mathematics and Physics (with Foundation Year)
+BSc (Hons) Computer Science and Mathematics
+BSc (Hons) Computer Science and Mathematics (with Foundation Year)
+BSc (Hons) Sport Science and Mathematics
+BSc (Hons) Sport Science and Mathematics (with Foundation Year)
+BSc (Hons) Mathematics with Secondary Education.

@@ -1,0 +1,21 @@
+Learning Outcomes
+Knowledge and Understanding
+By the end of this module, you should be able to:
+Demonstrate knowledge and understanding of advanced numerical methods, including the capacity to critically evaluate the properties of such methods and solutions provided by them.
+Demonstrate knowledge and understanding of techniques for the analysis of continuous dynamical systems, including the capacity to apply such techniques to real-world systems and critically evaluate the results obtained.
+Select, implement and evaluate appropriate numerical techniques for a range of problems.
+Analyse mathematical models of real-world phenomena and assess their utility.
+Skills, Qualities and Attributes
+By the end of this module, you should be able to:
+Apply appropriate mathematical techniques to problems, and interpret the results.
+Use professional mathematical software packages to apply appropriate techniques to a range of problems.
+Demonstrate competence in the use of I.T. appropriate for the preparation of mathematical reports.
+Communicate effectively by means of written reports, presenting your arguments and conclusions accurately and clearly.
+Manage your own learning and make use of appropriate texts or other learning resources.
+Lectures: 24 hours.
+Seminar sessions: 24 hours.
+Lectures will be used to introduce concepts and to develop the knowledge and understanding of the subject.
+Seminars will be used to further develop knowledge and understanding and to facilitate the acquisition of fundamental mathematical, computational, I.T. and professional skills.
+Outside of contact hours the module encourages independent learning and directed learning through the use of notes, exercises and seminar sheets. Students will be expected to consolidate taught material by supplementary reading, completing seminar problems and reviewing solutions.
+Lecture material is supported through e-resources. The University Virtual Learning Environment (NOW) is used to post relevant resources and additional module information.
+Go to top

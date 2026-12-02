@@ -1,0 +1,42 @@
+[
+    {
+        "page":  1,
+        "text":  "Page 1\nExample Sheet 5 Solutions Page 1",
+        "src":  "image"
+    },
+    {
+        "page":  2,
+        "text":  "Page 2\nExample Sheet 5 Solutions Page 2",
+        "src":  "image"
+    },
+    {
+        "page":  3,
+        "text":  "Page 3\nExample Sheet 5 Solutions Page 3",
+        "src":  "image"
+    },
+    {
+        "page":  4,
+        "text":  "Page 4\n14\\0\n1-4.0\nCEO\nExample Sheet 5 Solutions Page 4\n00",
+        "src":  "ocr"
+    },
+    {
+        "page":  5,
+        "text":  "Page 5\nLa\nQ sen-\nso\n(A (LA \u0026 sk Qu-•-0) )\nQ k c-osk-.« -k\nc..ÄwQA-?) +\nExample Sheet 5 Solutions Page 5",
+        "src":  "ocr"
+    },
+    {
+        "page":  6,
+        "text":  "Page 6\ncesu\nExample Sheet 5 Solutions Page 6\ncosu-\n—- c.oé,..A",
+        "src":  "ocr"
+    },
+    {
+        "page":  7,
+        "text":  "Page 7\nExample Sheet 5 Solutions Page 7",
+        "src":  "image"
+    },
+    {
+        "page":  8,
+        "text":  "Page 8\nExample Sheet 5 Solutions Page 8",
+        "src":  "image"
+    }
+]

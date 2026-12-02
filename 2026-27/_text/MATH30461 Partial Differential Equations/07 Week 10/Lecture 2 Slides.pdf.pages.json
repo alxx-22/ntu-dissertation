@@ -1,0 +1,102 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\nDr. Martin Nelson\nLecture 2: Solving PDEs through ‘basic’ methods",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\nToday’s lecture\nA brief recap of terminology covered last lecture.\nSolving PDEs through ‘basic’ methods:\nVerifying given solutions.\nExtending ideas from ODEs.\nDirect integration.",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\nRecap from last lecture\nLast time, we discussed how to identify the following properties of\na PDE:\nOrder: highest derivative in each variable.\nLinear or nonlinear: linear if the dependent variable only\nappears in linear expressions.\nHomogeneous or inhomogeneous: homogeneous if every\nterm contains the dependent variable.\nElliptic, parabolic or hyperbolic: depending what\ncombination of second derivatives the PDE includes.",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nFor the remainder of this lecture we will work through examples of\nﬁnding solutions to PDEs using methods that essentially just\nextend ideas from the ODE setting.",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nScenario 1: You are given the PDE and a solution, and you\nsimply need to verify this solution.\nThis is by far the easiest scenario – all you need to do is compute\nthe partial derivatives of the solution and substitute these back\ninto the PDE...",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.1: Verify that the function\nu(x, t) = e−t sin (3x)\nsatisﬁes the PDE 1\n9\nut = uxx .",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nScenario 2: Given a certain functional form of solution (i.e. a\ncertain ‘ansatz’), ﬁnd the solution to the PDE.\nUsually in this case, half of the work has already been done for\nyou, and we simply derive an ODE problem for what remains...",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.2: Assuming a solution of the form\nu(x, t) = f (x) cos (kt), ﬁnd the general solution of the PDE\nutt = uxx + 2kux.",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nScenario 3: Direct integration.\nIntegrate with respect to individual variables in turn, much like the\nODE case.\nOne key diﬀerence is that in the ODE case we add “+C”\n(constant) after each step of integration, but in the PDE case this\nconstant becomes a function of the remaining independent\nvariables...",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.3: Use direct integration to solve the PDE\n∂u = x sin(t),\n∂t\nsubject to the initial condition u = 3x at t = 0.",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.4: Use direct integration to solve the PDE\n∂2u\n= 1,\n∂x∂y\nsubject to the boundary conditions u(0, y) = y and u(x, 0) = 3x.",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nScenario 4: Using substitutions etc to rewrite the problem in a\nform that allows you to apply ODE methods.",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.5: Find the general solution of the PDE\nutx + ut = e2x.\nNote: the PDE is inhomogeneous.\nMethod 1: we could try integrating with respect to t. This would\ngive:\nux + u = te2x + f (x),\nwhich is just an ODE in x.\nHowever, this equation is inhomogeneous and contains an unknown\nfunction of x on the RHS, which would make identifying a\nparticular integral harder.",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nutx + ut = e2x.\nMethod 2: use the substitution v = ut to obtain\nvx + v = e2x,\nwhich is still an inhomogeneous ODE in x, but now with a known\nRHS.\nWe can solve via complementary function (CF) and particular\nintegral (PI) as usual...",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nv = A(t)e−x + 1 e2x.\n3\nNow return to the original variable u, recalling that v = ut:\nut = A(t)e−x + 1 e2x.\n3",
+        "src":  "text"
+    },
+    {
+        "page":  20,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nKey points:\nMany of our PDE methods involve extending ODE methods,\nor reducing the PDE to a relevant set of ODE problems. So,\nyou need to make sure that you are familiar with those\nstandard ODE techniques.\nFor direct integration methods, the arbitrary constant that\nwould appear after each step of integration in an ODE\nproblem is replaced by a function of the other variables.\nSome times one order of integration (e.g. t ﬁrst or x ﬁrst) is\neasier than the other.\nNext lecture:\nSeparation of Variables for Linear PDEs\nSeminar this week:\nExample Sheet 2: Basic PDE Solutions",
+        "src":  "text"
+    }
+]

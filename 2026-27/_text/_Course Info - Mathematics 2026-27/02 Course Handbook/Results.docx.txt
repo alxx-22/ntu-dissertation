@@ -1,0 +1,69 @@
+End of Year Results
+After the Board of Examiners has met (initially in June, and also in September following re-sits) you will be able to access all your results for the year via StudentHub - Home (ntu.ac.uk) under ‘My Course’). Your results will show an overall aggregate grade for the year and the Examination Board decision for the year. You will also be able to follow a link to “view current modules”, which gives a grade for each piece of work and for each module as well as a decision for each module and comments against any failed elements. 
+You should note that before the Board meets, all results are provisional, and grades may go up or down during both the internal and external moderation process. 
+Guidance on results and overall decisions will be posted as a news item near to the time of Exam Boards. If you haven’t passed everything in either June or September, then you may also receive a personal letter from your Course Leader/Course Manager or Subject Administrator soon after the Examination Board has met. This will explain your overall position and provide more detailed information.
+If there is anything in your results that you do not understand you should contact your Course Leader or Course Manager immediately.
+Awards
+When you enrol, you are enrolling on an Honours degree course, for example, BSc (Hons) Financial Mathematics or MMath (Hons) Mathematics. To gain a BSc award you must achieve 360 credit points and to gain an MMath award you must achieve 480 credit points (with 120 credits at Level 7). Honours degrees are classified according to your final aggregate grade point. The boundaries for degree classifications are as in the table near the top of this document. 
+If you have been limited to an Ordinary degree (usually as a result of poor performance, including re-sits, in Year 2) you require a total of 300 credit points to gain your award. Ordinary degrees are not classified and have the “(Hons)” omitted from their title, for example, BSc Financial Mathematics. 
+If you are unable to complete your degree course you may qualify for an award based on the credit points you have achieved. The award of Certificate of Higher Education (CertHE) can be made if you have achieved 120 credit points whilst the award of Diploma of Higher Education (DipHE) can be made if you have achieved 240 credit points.
+HOW YOUR DEGREE CLASSIFICATION IS CALCULATED 
+The grade point scheme is as follows: 
+For Year 2 (Level 5) and Year 3 (Level 6), and Year 4 (Level 7), each element of assessment is given a grade (e.g. 1LOW), which has an associated grade point (e.g. 13). 
+The weighted mean of the grade points for the elements in a module gives your module grade point. 
+The weighted mean of the module grade points gives your end of year result (e.g. 12.8). 
+Your degree classification will be the highest of:
+The weighted mean of your end of year grade points;
+BSc: Year 2 (20%) and Year 3 (80%);
+MMath: Year 3 (50%) and Year 4 (50%);
+The median classification of the modules contributing to your award, where for the BSc your end of Year 2 result acts like a 20-credit module.
+For example (BSc), 
+Level 6 module 1,  40 credits
+Level 6 module 2,  20 credits
+Level 6 module 3,  20 credits
+Level 6 module 4,  20 credits
+Level 6 module 5,  20 credits
+Level 5 arithmetic mean
+Median classification
+Weighted arithmetic mean
+Final degree classification
+Student A
+Low 1st
+Mid 2:1
+High 1st
+Mid 1st
+High 2:2
+Mid 2:1
+1st
+2:1
+1st
+Student B
+High 2:1
+Mid 2:2
+Low 2:1
+Mid 2:2
+Low 2:2
+High 3rd
+2:2
+2:2
+2:2
+Student C
+High 2:1
+Low 2:1
+Mid 2:2
+Mid 2:2
+Low 2:2
+High 2:1
+2:1
+2:1
+2:1
+Student D
+Low 1st
+High 2:1
+High 2:1
+High 2:1
+High 1st
+High 2:1
+2:1
+1st
+1st

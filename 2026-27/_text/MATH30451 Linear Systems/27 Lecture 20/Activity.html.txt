@@ -1,0 +1,14 @@
+Lecture 20 Activities
+Reading
+Work through Section 5.1 in the webbook including exercises
+Read/recap pages 34-37 in the lecture notes.
+Estimated time for this activity: 60 minutes
+Problem Sheet 9
+If necessary, students works through the revision on Laplace and z-transforms sheet before attempting problem sheet 9
+Student sketches solutions of seminar sheet 10 during personal study (1 hour)
+Attend weekly seminar and discuss problem sheet 10 questions/answers (1 hour)
+Laplace and z-transform revision sheet (See here for Laplace and z-transform tables)
+ProblemSheet9.pdf
+Solutions to Problem Sheet 9 will appear here after the seminar.
+Estimated time for this activity: 2 hours
+Go to top

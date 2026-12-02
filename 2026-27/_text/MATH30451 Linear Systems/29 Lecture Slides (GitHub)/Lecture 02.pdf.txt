@@ -1,0 +1,137 @@
+Linear Systems
+
+          Lecture 2
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L2
+Similarity transformations
+
+Recall that if A is a real, symmetric matrix then there exists an invertible matrix
+P such that
+
+                                            A = P DP −1
+P is called a similarity transformation
+
+That is
+Importantly we can use this decompostion to solve systems of linear equations
+such as that discussed in last weeks lecture
+
+For example, we can transform a linear system of ODEs as follows:
+
+    dx    dy
+          = Ax ⟶ = Dy
+    dt ​  dt ​
+
+Or
+To transform from the coupled to the uncoupled system we start by
+introducing a change of variable:
+
+      y = P −1x
+                                                                                                                                                                                                                                                                                                                                                                                      ​
+
+To see why, use the matrix decomposition to rewrite dx/dt = Ax as
+
+dx = P DP −1x or d (P −1x) = DP −1x
+dt ​  dt ​
+To see how this transformation simplifies matters consider the first equations
+for each of the two (coupled and uncoupled) systems
+
+The first x-equation is given by
+
+dx1 ​  =  a x + 11 1 ​            ​  a x + 12 2 ​​ ⋯  +  a x 1n n ​  ​
+ dt ​
+
+Whereas the first y-equation is given by
+Linear Systems L2
+Example 2.1
+
+Solve the differential equation
+
+             dx                  =  Ax  =   −3  1
+             dt ​                          [1​  −3]​ x
+
+Solution
+λ = λ2​ = −4:
+
+      1 1 u(1)                   =  0     ⟹  1 1 u(1)               =  0     ⟹  u  =  α[  −1  ]
+      [1​      1]​  [u(2)  ]        [0]​     [0​  0]​  [u(2)  ]        [0]​                      ​
+                              ​                                  ​                        1         ​
+
+Thus
+Linear Systems L2
+Question: What happens when A is not symmetric?
+
+Consider for example
+
+                      A  =   1   −1  ]
+                            [1​         ​
+                                 3
+
+To diagonalise A we need to compte the matrix of eigenvalues
+The  characteristic  polynomial  of  A  =   1   −1    is  given  by
+                                           [1​  3 ]​
+Let us compute the corresponding eigenspace to λ = 2
+
+To do so, we solve the following eigenvalue-eigenvector problem:
+
+    (A  −  λI2  )  u  =  (A  −  2I2  )  u  =  0
+
+                ​                    ​
+
+or
+Let us come back to that last point
+
+Since the eigenspace is one-dimensional (it is a linear space spanned by a single
+basis vector ([−1​ 1]​ T in our example))
+
+                   {r                [  −1  ]     :  r  ∈  R}
+                                               ​
+                                        1
+
+i.e. it is a line
+The Jordan Normal Form (JNF)
+
+We can however find a matrix P such that
+
+A = P J P −1  with  J  =   2   1
+                          [0​  2]​
+
+The matrix J is the Jordan normal form of the matrix A
+More generally, it can be shown that for any real matrix A ∈ Rn×n one can
+always decompose it as
+
+                                            A = P J P −1
+
+where
+
+           J (λ ) n1 ​1​
+                                                                                                                          ​
+
+       J=  ​                                                                                                                 ​  ⋱  ​                                                                                                                   ​  ​  n1​ + n2​ + ⋯ + nk​ = n
+
+                                                                                                                                      J (λ ) nk ​k​
+                                                                                                                                                                                                                                                    ​
+Example 2.2
+
+Determine the Jordan blocks of the matrices
+
+             200            200              210
+
+             0 2 0,​​​​  ​  ​021​ ​  ​  ​    and 0 2 1​​​​ ​
+
+             002            002              002
+
+Solution
+             Lecture 2 Review
+
+In this lecture we covered
+    similarity transformations for diagonalisable matrices
+    introduction to Jordan Normal Forms (JNFs)
+
+After this lecture you should
+    be able to use the algebraic and geometric multiplicities of a matrix to
+    determine whether or not it is diagonalisable
+    be able to diagonalise a matrix (if possible) given knowledge of its
+

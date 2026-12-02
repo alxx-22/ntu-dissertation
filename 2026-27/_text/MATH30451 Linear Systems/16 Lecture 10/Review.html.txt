@@ -1,0 +1,8 @@
+Lecture 10 Review
+This week we covered:
+Introduction to Markov processes
+examples
+After completing this weeks activities you should:
+Have acquired knowledge of the basic properties of Markov processes
+Be able to use these properties to investigate simple Markov models
+Go to top

@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems Problem Sheet 2\nRevision of linear algebra\nThe unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are\noptional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want\na challenge!\n1. Compute the rank of the following matrices by using Gaussian elimination:\n1 2 0 1 1 0 0  1 −2\nA = 1 −1 1 , B = 1 2 1 5 ,\nC = 0 0 .\n2 11 1213 −2 5\n01\n2. (i) For each of the following matrices:\n1 2 1  1 1 1 1 1 0 0 1 1\nA = 0 2 2 , B = −2 4 2 , C = 0 1 1 , D = 1 0 1 .\n0 0 −1 −1 1 3 001 110\n(a) Find the characteristic polynomial χ(t) and minimal polynomial m(t).\n(b) Compute the eigenvalues and eigenspaces, and use the AM and GM of each eigenvalue\nto determine whether the matrix is diagonalisable.\n(ii) For matrix A from part (i), write down the matrix of eigenvalues P and compute P −1.\nVerify that P −1AP is diagonal.\n3.∗ (i) Prove that similar matrices have the same determinant. (Hint: you may assume that for\nany two matrices A and B, det(AB) = det(A) det(B).) Hence show that similar matrices\nhave the same characteristic polynomial. Explain why this means that similar matrices\nhave the same eigenvalues.\n(ii) Prove that similar matrices have the same minimal polynomial.\n4.∗ Let A be an n × n matrix whose entries are all real. Show that the minimal polynomial of A has\nreal coeﬃcients.",
+        "src":  "text"
+    }
+]

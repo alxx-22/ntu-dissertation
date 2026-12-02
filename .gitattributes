@@ -1,0 +1,11 @@
+# Let Git normalise line endings in text files, but keep downloaded data byte-for-byte.
+* text=auto
+Dissertation/data/raw/** -text
+*.pbf binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.xlsx binary

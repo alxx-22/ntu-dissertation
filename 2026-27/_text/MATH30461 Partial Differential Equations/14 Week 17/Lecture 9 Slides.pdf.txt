@@ -1,0 +1,178 @@
+        Partial Diﬀerential Equations
+
+                      Dr. Martin Nelson
+Lecture 9: Characteristic Methods for Nonlinear PDEs
+Partial Diﬀerential Equations
+
+     Today’s lecture
+           Extend our characteristic methods to fully nonlinear PDEs.
+Partial Diﬀerential Equations
+   3. Characteristic Methods
+
+Reminder: Quasilinear PDEs
+
+So far, we have considered quasilinear PDEs of the form
+
+       A(x,                    y,  u)  ∂u  +   B(x,  y,  u)  ∂u  =  C(x, y,  u).
+                                       ∂x                    ∂y
+
+The equations governing our characteristics problem were:
+
+dx  =  A(x,                    y, u),      dy  =  B(x, y, u),       du  =    C(x, y, u).
+ds                                         ds                       ds
+
+The ODEs for x and y give us the shape of the characteristic
+projections. The ODE for u tells us how u evolves along the
+characteristic.
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+3.3 Characteristics for Fully Nonlinear PDEs
+
+We now extend this method to nonlinear (ﬁrst-order) PDEs of the
+
+form                                                x, y, u, ∂u , ∂u
+                                                             ∂x ∂y
+      F                                                               = 0.
+
+For convenience we will write
+
+                                                 p  =  ∂u    q  =     ∂u
+                                                          ,              .
+                                                       ∂x             ∂y
+
+Our aim here is to ﬁnd ﬁve equations that govern how the ﬁve
+variables x, y, u, p and q evolve along characteristics.
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+                                                 F (x, y, u, p, q) = 0            (1)
+
+Employing the chain rule to diﬀerentiate (1) with respect to x and
+y gives
+
+        ∂F + ∂u ∂F + ∂p ∂F + ∂q ∂F = 0,                                           (2)
+        ∂x ∂x ∂u ∂x ∂p ∂x ∂q
+
+        ∂F  +  ∂u ∂F                                 +  ∂p ∂F  +    ∂q ∂F   = 0.  (3)
+        ∂y     ∂y ∂u                                    ∂y ∂p       ∂y ∂q
+
+Simplifying (2) and (3), noting that
+
+        ∂u  =  p,                                ∂u  =  q,     and   ∂p  =  ∂q ,
+        ∂x                                       ∂y                  ∂y     ∂x
+
+gives:
+
+        ∂F     ∂p                                +  ∂F  ∂p  =    ∂F  −   ∂F   ,   (4)
+        ∂p     ∂x                                   ∂q  ∂y     − ∂x     p ∂u
+
+        ∂F     ∂q                                +  ∂F  ∂q  =    ∂F      ∂F       (5)
+        ∂p     ∂x                                   ∂q  ∂y     − ∂y  − q ∂u .
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+       ∂F  ∂p                                    +     ∂F  ∂p  =    ∂F   −   ∂F    ,
+       ∂p  ∂x                                          ∂q  ∂y     − ∂x      p
+
+                                                                              ∂u
+
+       ∂F  ∂q                                    +     ∂F  ∂q  =    ∂F   −  q  ∂F  .
+       ∂p  ∂x                                          ∂q  ∂y     − ∂y         ∂u
+
+These equations are quasilinear PDEs for p and q, both with
+characteristic projections given by
+
+           dx                                    =     ∂F  ,      dy  =  ∂F    .                (6)
+           ds                                          ∂p         ds     ∂q
+
+Along characteristics, p and q evolve according to
+
+dp  =    ∂F                                      −  p  ∂F  ,      dq  =    ∂F     −   q  ∂F  .  (7)
+ds     − ∂x                                            ∂u         ds     − ∂y            ∂u
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+Finally, on characteristics, we have:
+
+du                                               =   ∂u  dx   +  ∂u  dy  ,
+ds                                                   ∂x  ds      ∂y  ds
+
+which we can rewrite as:
+
+                                                 du  = p∂F    + q∂F ,       (8)
+                                                 ds       ∂p       ∂q
+
+having used the results of (6).
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+Equations (6–8) are known as Charpit’s equations. They are:
+
+       dx                                        =     ∂F  ,    dy  =  ∂F  ,
+       ds                                              ∂p       ds     ∂q
+
+                                                 du    = p∂F    + q∂F ,
+                                                 ds         ∂p       ∂q
+
+dp  =    ∂F                                      −  p  ∂F  ,    dq  =    ∂F   −  q  ∂F  .
+ds     − ∂x                                            ∂u       ds     − ∂y         ∂u
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+We require initial conditions for each of these ﬁve equations.
+
+The initial conditions for x, y and u are usually provided by the
+Cauchy data directly, as usual.
+
+To compute the initial conditions for p and q, we have to work a
+bit harder. We compute these by simultaneously solving:
+
+                                                 F = 0 on s = 0,
+
+(which is the PDE itself), and
+
+du  =                                            p  dx  +  q  dy  on s = 0,
+dτ                                                  dτ        dτ
+
+(which comes from using the chain rule to take a τ –derivative of
+the Cauchy data).
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+Example 3.9: Solve the PDE below using characteristic methods.
+
+∂u ∂u                                            =  1,  u(x, 0) = x.
+∂x ∂y
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+Example 3.10: Solve the Eikonal equation,
+
+                                                 ∂u  2        ∂u     2
+
+                                                 ∂x   +       ∂y       = 1,
+
+subject to the boundary condition
+
+                                                     u(0, y)  =   y  .
+                                                                  4
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+Partial Diﬀerential Equations
+   3.3 Characteristics for Fully Nonlinear PDEs
+
+     Seminar this week:
+           Example Sheet 8 (characteristics for nonlinear PDEs).
+
+     Next lecture:
+           Shocks!
+

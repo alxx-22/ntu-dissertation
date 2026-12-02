@@ -1,0 +1,1516 @@
+   MATH30324: Project & Professional Skills
+
+               Project Options (First Round)– 2025/26
+
+ Quick reference, by supervisor:
+(CB) Dr. Christian Beardah (Page 3)
+(DC) Dr. David Chappell (Page 6)
+ (JC) Dr. Jonathan Crofts (Page 9)
+(AG) Dr. Archontis Giannakidis (Page 11)
+(TH) Dr. Tim Hetherington (Page 15)
+ (JH) Dr. James Hind (Page 17)
+ (ZH) Dr. Zuzana Hucki (Page 19)
+(MN) Dr. Martin Nelson (Page 21)
+ (JR) Dr. Jonathan Rawlinson (Page 28)
+ (GS) Dr. Golnaz Shahtahmassebi (Page 28)
+  (JS) Dr. Jason Smith (Page 31)
+(MT) Dr. Matt Tranter (Page 33)
+(AU) Dr. Ayse Ulgen (Page 37)
+(CW) Dr. Colin Wilmott (Page 41)
+
+                                                  1
+In this document, you will find a list of projects offered by the members of
+the maths team. However, if you would like to offer your own project title,
+please by all means do so! It is necessary in this case for you to identify a
+supervisor ahead of time who will support your project idea.
+When you have made your decision (including whether or not to offer your
+own project title), please access the following online form and submit your
+preferences:
+https://form.jotform.com/251873300415349
+The deadline for submission of your preferences is Friday 29th August
+2025.
+N.B. If you do not submit your choices by the above date, you will be assigned
+a supervisor at random. Please do choose a project in time to avoid this
+scenario!
+
+                                                2
+Project Supervisor: Christian Beardah (CB)
+(christian.beardah@ntu.ac.uk)
+
+(CB1) The Mathematics of Computer Graphics
+
+Short Abstract: Representing a three dimensional object on a two dimen-
+sional screen is essentially a problem of linear algebra which involves matrices
+of no bigger than 4 by 4. This investigation is concerned with the mathe-
+matics behind projections, reflections, rotations, etc. of 2D and 3D objects.
+While the whole investigation can be performed with the aid of mathemat-
+ical software packages, there is plenty of scope for a keen programmer to
+do their own thing. Can be merged with Project CB2 for anyone making
+good progress. (Not available for CSMath students – you’ve done this stuff
+already!)
+
+(CB2) Chaos and Fractals from Simple Iterations
+
+Short Abstract: Simple iterative processes of the form xn+1 = g(xn) (where
+x1 is an arbitrary initial guess) can exhibit very complex and interesting
+behaviour. This project involves the investigation of such behaviour for some
+simple right hand side functions g(x). For example:
+
+     if g(x) = Ax(1 − x), where A is a parameter to be varied, the iterator
+       exhibits all the richness of chaotic behaviour;
+
+     if g(x) = x2 + c, then a straightforward graphical representation of
+       the convergence properties of the sequence x1, x2, x3, . . . for different,
+       complex, values of c leads to the famous Mandelbrot and Julia Sets.
+
+While the whole investigation can be performed with the aid of mathematical
+software packages, there is plenty of scope for a keen programmer to do their
+own thing.
+
+(CB3) Mathematical Applications in Business and Finance
+
+Short Abstract: The techniques of algebra and calculus can be applied to
+many applications in Business and Finance. Various problems could be tack-
+led, depending upon your background and experience; for example: Leontief
+economic models and other economic models featuring the use of differential
+equations; the assignment problem; the simplex method and applications;
+game theory; portfolio management and optimisation; techniques of mod-
+
+                                                3
+elling various types of queuing structure. The latter could include first-in-
+first-out to more complex multi-queuing systems, where, for example, sepa-
+rate queues have to merge or a single queue fans out into several separate
+queues.
+
+(CB5) Producing Statistics Tables using Numerical Integration
+
+Short Abstract: The numbers you see in most statistics tables are calcu-
+lated using numerical integration formulae. Simple examples of such formulae
+are the Trapezium rule and Simpson’s rule. Although these simple formulae
+can be used to get accurate values for statistical tables, and other appli-
+cations, many better formulae exist. In this investigation you will need to
+find out about, and make use of, some interesting techniques of numerical
+integration, including Romberg integration, the Newton formulae and Gaus-
+sian quadrature. While the whole investigation can be performed with the
+aid of mathematical software packages, there is plenty of scope for a keen
+programmer to do their own thing.
+
+(CB6) Mathematical Applications in Physics
+
+Short Abstract: The behaviour of many simple physical systems such as
+the pendulum and the driven pendulum can be modelled by a system of first
+order differential equations. Provided we have three or more such equations
+the system can exhibit chaotic behaviour. This project will take the driven
+pendulum and/or spring as a detailed case study, enabling an investigation of
+the mathematics of chaos. You will encounter phase plane portraits, Poincar´e
+maps, strange attractors and bifurcation diagrams, amongst other weird and
+wonderful ideas and techniques. While the whole investigation can be per-
+formed with the aid of mathematical software packages, there is plenty of
+scope for a keen programmer to do their own thing. Many other examples
+and applications exist.
+
+                                                4
+(CB8) Prime Numbers and Computational Number Theory
+
+Short Abstract: every mathematician knows what prime numbers are,
+but there is a huge array of results, theorems and conjectures about prime
+numbers that you’ve probably never encountered. The aim of this project
+will be to delve much more deeply into the amazing world of prime numbers
+and to discover for yourself some of their weird and wonderful properties. It
+would be particularly interesting to combine this with some MATLAB coding
+to explore what might be called ‘computational number theory’ – in order
+to check and visualise some of the general results. A simple example is to
+check that the sum of the reciprocals of the primes diverges, but very slowly.
+Let P (p) = 1/2 + 1/3 + 1/5 + 1/7 + . . . 1/p, where p is prime. Check that
+P (p) is approximately log(log(p)) and that as p increases, P (p) − log(log(p))
+tends to the Mertens constant, M , which is approximately 0.261. All of the
+above is quite easy to code in MATLAB and illustrate graphically. Try it –
+and if you’re interested, this may be the project for you. There are many,
+many similar results that can be explored and several popular text books on
+prime numbers that can be used for inspiration.
+
+[Basic MATLAB solution: n = 10000; p = primes(n); S = sum(1./p);
+M = S - log(log(p(end))) gives M = 0.263. Try building up from small
+to large values of n and maybe plotting a graph of M against n?]
+
+(CB10) Project X
+
+Short Abstract: Feel free to propose a Project of your own design, based
+upon your own inspiration and interests. In general I’m fairly happy to su-
+pervise Projects loosely based around applying mathematical methods (dif-
+ferential equations, linear algebra), numerical methods and/or MATLAB to
+all kinds of problems. I do quite like things that have a graphical element,
+as you’ll see from some of the titles above. Usually these are very general,
+open-ended problems, rather than a specific problem with ‘an answer’ and
+they often have the scope for the student to produce simple (or more com-
+plex!) code using MATLAB. For example, in 2015-16 I supervised a Project
+on methods of calculating π. I’d also be willing to supervise a Project in-
+troducing one of the two major areas of my research activity over the years:
+‘Differential-Algebraic Equations’ (the subject of my PhD all those years ago)
+and ‘Kernel Density Estimation’. If you’re interested and keen, Google them
+and let’s talk!
+
+                                                5
+Project Supervisor: David Chappell (DC)
+(david.chappell@ntu.ac.uk)
+
+(DC1) The mathematics of tomography
+
+Short Abstract: Tomography is the process of obtaining 3D images from
+a data set describing the image on a series of 2D slices. The main appli-
+cation is in medical imaging with perhaps the most well-known and widely
+used method of tomography being X-ray computed tomography (CT). Other
+common types include MRI scans, ultrasound CT and electrical impedance
+tomography. The project will begin with a summary of common tomog-
+raphy methods including their applications and the mathematical models
+that underlie them. The student will then choose one tomography method
+to study in more depth, including the underlying physics, and the mathe-
+matical and computational techniques employed to produce an image. This
+project topic can support up to 3 students, each focussing on a different
+tomography method.
+
+(DC2) Nottingham’s most famous mathematician
+
+Short Abstract: This project will explore the mathematical legacy of
+George Green, a Nottingham based miller and self-taught mathematician
+who made a number of important contributions in applied mathematics that
+are widely used today. This project will support up to two students work-
+ing on complimentary topics, with one focussing primarily on the historical
+aspects and legacy, and the other focussing on the mathematics and its ap-
+plications. The material will include Green’s functions for ODEs and PDEs,
+Green’s identities in vector calculus and how the two may be combined to
+represent the solutions of PDEs in integral form. The latter forms the basis
+of the boundary integral method, which is a widely used approach in fluid
+dynamics, fracture and contact mechanics and for modelling the radiation
+and scattering of acoustic and electromagnetic waves.
+
+(DC3) Differential equations in finance
+
+Short Abstract: Differential equations are among the most important mod-
+elling and analysis tools in quantitative finance. This project will support
+two students, with one focussing on stochastic differential equations (SDEs)
+as used to model the fluctuations in price of stocks and shares and the other
+student will consider partial differential equations (PDEs), such as the fa-
+mous Black-Scholes equation, for modelling the value of options. In both
+cases, this project will include a mixture of theoretical developments and nu-
+
+                                                6
+merical simulations for which introductory MATLAB codes will be provided.
+No prior knowledge of SDEs or PDEs is necessary.
+
+(DC4) Waves in fluids and structures
+
+Short Abstract: The propagation of waves through complex structures
+and fluids is important for many applications including noise, vibration and
+harshness (NVH) modelling in the transport sector, the modelling of seismic
+waves and the structural integrity of buildings in the event of an earthquake
+and the modelling of underwater sonar (sound waves used for underwater
+navigation). For these problems, the behaviour of the waves at joints or
+connections between different parts of a structure or between different fluids
+is very important. For example, consider a vibration travelling through a
+welded joint connecting different parts of an aircraft, or between the foun-
+dations of a building and the Earth’s surface. This project will study the
+modelling of waves as they travel through homogeneous fluids and structures,
+including their scattering behaviour at joints and connections. Extensions
+to poro-elastic and multi-modal wave models may also be considered. The
+project is based on a partial differential equations (PDEs) description of
+wave motion, including interface and boundary conditions. Hence, a strong
+understanding of calculus and differential equations will be advantageous.
+
+(DC5) The mathematics behind Hidden Figures
+
+Short Abstract: Hidden Figures is a 2016 film (and also book) about the
+role of African American women in the NASA space programme during the
+1960s. The film documents part of the life and career of mathematician
+Katherine Johnson, including the important calculations she did relating to
+modelling rocket launch trajectories and finding the coordinates at which
+a spacecraft in orbit should begin re-entry into the Earth’s atmosphere in
+order to land in a particular location. The mathematics mentioned within
+the film is a mixture of mechanics, geometry and numerical methods. This
+project will combine a study of these mathematical techniques, together with
+their historical context and the important contribution they made towards
+the USA eventually overtaking Russia in the space race.
+
+(DC6) Dynamic interface tracking
+
+Short Abstract: Tracking movements and changes in curves and surfaces
+through time is becoming an increasingly important area of Applied Mathe-
+matics, which is motivated by a vast range of potential applications including
+image processing, microchip fabrication, computational geometry and com-
+
+                                                7
+puter aided design, as well as offering new insights into classical problems
+in fluid and solid mechanics. During the last twenty years a new family
+of numerical methods called level set methods have been pioneered for the
+solution of such problems, and recent developments led to a prestigious Coz-
+zarelli Prize being awarded in this area in 2011. The project will introduce
+mathematical models for the evolution of curves through time based on the
+level set formalism. Initially a simple example of a ‘v’ shaped curve moving
+at constant speed will be considered to motivate the introduction of level set
+methods. In this relatively simple case, an exact solution can also be derived
+using the method of characteristics. The versatility of level set methods for
+different applications often relies on a clever choice of speed function in the
+governing model. The project will move on to consider some suitable choices
+of speed function for applications in computational geometry.
+
+                                                8
+Project Supervisor: Jonathan Crofts (JC)
+
+(Jonathan.crofts@ntu.ac.uk)
+
+(JC1) The mathematics behind Google
+
+Short Abstract: How does Google decide which web sites are important?
+It uses an ingenious algorithm that exploits the structure of the web and
+is resistant to hacking. This project involves a mixture of linear algebra,
+network theory and stochastic processes, all three of which are necessary
+in order to understand the mathematics underlying the most powerful web
+search engine on the planet.
+
+(JC2) Stochastic differential equations and financial mathematics
+
+Short Abstract: This project shall explore the use of stochastic differential
+equations in financial modelling using a mixture of analytic and numerical
+methods. The main aim shall be to consider a particular financial problem,
+namely the pricing of a European call option, by considering a stochastic
+model of asset price that accurately reflects market fluctuations. Such an
+approach will allow the student to draw conclusions regarding the future
+price of the asset and, based on these conclusions, the price of the option, as
+well as other financial derivatives.
+
+(JC3) Dynamical systems in neuroscience
+
+Short Abstract: This project shall explore a number of different computa-
+tional models from neuroscience, e.g. single neuron models such as Hodgkin-
+Huxley, integrate-and-fire and the Izhikevich model, as well as more recent
+neuronal population models such as the Wilson-Cowan model. Using a com-
+bination of phase plane analysis, bifurcation theory and numerical computa-
+tions, we shall explore these models in detail and attempt to interpret any
+results from a biological/neuroscience context.
+
+Capacity: 2 students.
+
+(JC4) Complex brain networks
+
+Short Abstract: Recent advances in neuroscience mean that macro-scale
+network models are available for a range of species. Tract tracing studies
+have resulted in anatomical brain networks in the cat, macaque monkey and
+
+                                                9
+mouse. Whilst in humans, both anatomical and functional brain networks
+have been inferred
+using MRI technologies. This project shall employ the tools of network sci-
+ence to investigate topological properties of these brain architectures, link
+the organisation of anatomical and functional networks (perhaps even con-
+sideringrecent multiplex network models, time permitted), and compare the
+topology of brain networks across species.
+Capacity: 2 students.
+
+                                               10
+Project Supervisor: Archontis Giannakidis (AG)
+(archontis.giannakidis@ntu.ac.uk)
+
+(AG1) Development Of a Shazam-like Music Recognition Algo-
+rithm Utilising Fourier Analysis
+
+Short Abstract: You hear a familiar song at a club or a coffee-shop. You
+listened to this song many times in the past, and the sentimentality of the
+song really touches your heart. You desperately want to hear it tomorrow,
+but you cannot remember its title or artist. Fortunately, in our amazing
+futuristic world, you own a smartphone with music recognition software in-
+stalled, and you are saved.
+
+The aim of this project is to study in depth the Mathematics fundamentals
+(Fourier analysis) of music recognition algorithms used by applications such
+as Shazam. In this project you will go through all the steps in detail which
+go in uniquely identifying an audio sample. You will create audio digital
+fingerprints of recorded samples (20 seconds, no matter if it is intro, verse
+or chorus) by relying on Fourier analysis. The fingerprints will be compact
+signatures that summarise the information about the frequency makeup of
+the recorded samples. You will then try to match each fingerprint with the
+pre-saved fingerprints in a small song database which you will also create.
+This project will involve plenty of signal processing.
+
+(AG2) Real-time Driver Drowsiness Detection with Machine Learn-
+ing
+
+Short Abstract: “1 in 25 adult drivers report that they have fallen asleep
+at the wheel in the past 30 days”. If you have driven before, you have been
+drowsy at the wheel at some point. It is not something we like to admit
+but it is an important problem with serious consequences that needs to be
+addressed. 1 in 4 vehicle accidents are caused by drowsy driving. It has
+been reported that drowsy driving dramatically increases the toll of dead
+and injured involved in road accidents. The scariest part is that drowsy
+driving is not just falling asleep while driving. Drowsy driving can be as
+small as a brief state of unconsciousness (microsleep) when the driver is not
+paying full attention to the road. However, the initial signs of fatigue and
+microsleep can be detected before a critical situation arises.
+
+The aim of this project is to build machine learning algorithms (models)
+that will be able to detect the onset of driver drowsiness. The algorithms
+(for instance, Logistic Regression, Neural Networks, Random Forests etc.)
+
+                                               11
+will rely on features obtained from monitoring the driver’s eye/face. Such
+features are the eye aspect ratio, the eye closure ratio, the mouth aspect
+ratio, as well as other key attributes that can be typical signs of waning
+concentration. The accuracy of the developed will be tested on real data.
+
+Knowledge of (or willingness to learn) Python is essential.
+
+Optional: As part of this project, there will be an up-to-the-individual op-
+portunity to build an Android application (using Rasberry Pi etc.) which
+will implement the models developed by the student. This app will be able
+to trigger an alert when someone is drowsy before it is too late.
+
+(AG3) And Then They All Died – A Song of Ice and Data
+
+Short Abstract: “Game of Thrones” (GoT) is a television series produced
+by HBO as an adaptation of the “Song of Ice and Fire” bestselling novels
+written by George R.R. Martin. GoT has been a pretty big deal ever since
+its debut back in 2011. In fact, it has been 152 times more in demand than
+the average TV show, according to Parrot Analytics. GoT has
+
+also had an undeniable cultural impact. It has produced memes, merch, and
+thousands of articles. Its theme song alone has inspired hundreds of YouTube
+covers.
+
+GoT is about a scramble for power in the fantasy world of Westeros (and
+Essos). At the centre of this struggle is the Iron Throne and, with it, the
+right to rule the seven kingdoms. The show features a famously long list of
+colourful characters, and it has a reputation for killing them off (including
+the prominent ones) when you become attached and least expect it. This is
+why this final year project will attempt to decode GoT by predicting when
+few favourite characters will bite the dust.
+
+You will apply statistical analysis (such as Bayesian Survival Analysis) and
+machine learning methods (such as Artificial Neural Networks) to data in
+order to find features that are common to characters who have already died
+(for a given year, say 2016) and calculate the likelihood that other char-
+acters might die. These features might include house, gender, lovers, and
+whether relatives have died. Data from approximately 2000 characters will
+be analysed. The accuracy of your prediction model will be tested.
+
+Knowledge of (or willingness to learn) Python is essential.
+
+                                               12
+(AG4) Growing Apart: Divorce Prediction using Artificial Neural
+Networks and Decision Trees
+
+Short Abstract: This project aims at predicting whether a divorce will
+happen. To this end, artificial neural networks and decision tree algorithms
+will be employed.
+
+The dataset for this project was collected using the Divorce Predictors Scale
+(DPS) on the basis of Gottman couples therapy. Of the participants, 84
+(49%) were divorced and 86 (51%) were married couples. Participants com-
+pleted the “Personal Information Form” and “Divorce Predictors Scale” using
+either face-to-face interviews or Google Drive.
+
+Another main goal of this project is to determine the most significant at-
+tributes that lead to the divorce. Some of the features to be analysed include
+“I’m not the one who’s wrong about problems at home”, “We don’t have time
+at home as partners”, “Most of our goals are common to my spouse”, “When
+discussing, my spouse usually uses sentences that start with ‘you always’ or
+‘you never’ ”.
+
+These features will then be correlated with the sense of creating a common
+meaning, failed attempts to repair, negative conflict behaviours etc. Family
+counsellors and family therapists could use the results of this project for the
+preparation of a case formulation and intervention plan.
+
+Knowledge of (or willingness to learn) Python is essential.
+
+(AG5) PlayerUnknown’s Battlegrounds: Statistical Analysis of Player
+Behavior and Effects on Number of Wins
+
+Short Abstract: PlayerUnknown’s Battlegrounds (PUBG) is an online
+first-person shooter Battle Royale-style video game that has taken the world
+of gaming by storm since its early access release on 2017. This project will
+analyse the player statistics to find out whether exist correlations between
+player behaviours (such as average walk distance, average ride distance, av-
+erage number of boosts, average number of heals etc.) and the number of
+wins. Once a set of correlating variables has been worked out, these will be
+then combined using machine learning techniques (such as regression trees),
+to determine if there is an optimum combination of said variables that cor-
+relate to higher number of wins. A potential application of this project is to
+create artificial intelligence (AI) algorithms which learn to outplay human
+players.
+
+                                               13
+Knowledge of (or willingness to learn) Python is essential.
+(AG6) Using the Fourier Transform to Tune a Guitar
+Short Abstract:Musical instruments get out of tune (whether one uses them
+or not) and need to be “tuned back” to the correct notes so that musicians
+produce harmonies and not cacophonies. A tuner tries to find out the note,
+i.e. the frequency of what it hears so that we can correct the note. How
+does it do this? This project will employ the classical Fourier Transform to
+analyse sounds produced by a guitar towards building a simple guitar tuner.
+This project will be implemented in MATLAB/Python.
+(AG7) Fake News Detection
+Short Abstract:
+Fake news is spreading like a wildfire. This type of yellow journalism encap-
+sulates pieces of news that may be hoaxes and is generally spread through
+social media and other online media. This is often done to further or im-
+pose certain ideas and is often achieved with political agendas. Such news
+items may contain false and/or exaggerated claims. Many popular social
+media platforms like Facebook and Twitter already have fake news detection
+algorithms running behind the scenes on posts and feeds. In this project,
+you will understand the theory and mathematics of such supervised machine
+learning classification algorithms. You also implement models for fake news
+detection.
+This project will be implemented in Python.
+
+                                               14
+Project Supervisor: Tim Hetherington (TH)
+(timothy.hetherington@ntu.ac.uk)
+
+(TH1–2) Cryptography
+
+Short Abstract: Cryptography is an area of mathematics that has been
+around for centuries. Throughout history people have wanted to be able to
+send secret messages without the fear of the message falling into the wrong
+hands. The most famous example is probably the Enigma code, which was
+used by the Nazis during World War II. In the computer age, cryptography
+has become a vital part of our society with many applications including credit
+cards, electronic commerce and cryptocurrencies, not to mention national
+security. Much of the theory underlying modern cryptography is from the
+area of pure mathematics called Number Theory; in particular, the theory of
+prime numbers.
+
+This broad area will support 4 students, where there is some degree of flexi-
+bility in the precise details of each project:
+
+(TH1) Cryptography through the ages (e.g. shift ciphers, affine ciphers,
+       Vigen`ere square, Hill cipher, Playfair cipher, ADFGX, Enigma, key
+       exchange, DES, RSA, ElGamal, quantum cryptography);
+
+(TH2) Cryptography of the Modern Era (e.g. key exchange, DES, AES,
+       RSA, discrete logarithms, hash functions, digital signatures, elliptic
+       curves, lattice methods).
+
+(TH3–8) Graph Theory
+
+Short Abstract: The Four Colour Theorem is one of the most famous the-
+orems in mathematics. It states that any map can be coloured using at most
+four colours so that countries that share a border receive different colours.
+This problem was first posed in 1852, but was not proven until 1977, and
+even then it relied heavily on the use of computers. Whilst this might seem
+like a purely recreational problem, it has applications in scheduling problems
+such as timetabling, and in telecommunications. In fact, although graph
+theory is an abstract branch of mathematics it has many and varied appli-
+cations. Other examples include printed circuit board design and testing,
+and both the file structure on a computer and links between webpages can
+be represented by graphs. Many algorithms have been developed in graph
+theory, including for finding shortest paths, longest paths, spanning trees,
+matchings, and optimal flows.
+
+                                               15
+This broad area will support 6 students, where there is some degree of flexi-
+bility in the precise details of each project:
+(TH3) Directed graphs (e.g. tournaments, critical path analysis, network
+
+       flows);
+(TH4) Matchings (e.g. the assignment problem, the stable marriage prob-
+
+       lem, the stable roommates problem, transversals);
+(TH5) The Four Colour Theorem;
+(TH6) The Chinese Postman Problem;
+(TH7) The Travelling Salesman Problem;
+(TH8) Optimisation problems in business (e.g. critical path analysis, Gantt
+
+       charts and PERT charts, resource levelling, scheduling problems, match-
+       ings, network flows, linear programming).
+
+                                               16
+Project Supervisor: James Hind (JH)
+(james.hind@ntu.ac.uk)
+
+(JH1) Quaternions and Virtual Reality
+
+Short Abstract: Virtual and Augmented reality depend on efficient pro-
+cessing of relative positions of virtual objects. While vector transforms make
+for a simple way to translate and rotate sets of positions, quaternions can
+be a versatile and efficient mathematical approach with applications in this
+field and many others. The concepts build on what you already know of
+complex numbers and matrices. This project will make use of departmental
+VR equipment and help you build a solid understanding of the mathemat-
+ics underpinning VR and AR. No coding is required to do this project, but
+those with coding experience may be able to build additional skills in the
+VR/AR fields. This project doesn’t require you to study Computer Science
+and Maths or Data Science, applications are welcome from all subjects.
+
+Introduction to topic: https://www.youtube.com/watch?v=zjMuIxRvygQ
+
+(JH2) Beating the bookies
+
+Short Abstract: Statistics allows us some limited predictive power in mod-
+elling sport results. This project will involve you assembling relevant data
+for a sport of your choice (e.g. Football: player height, player age, average
+yellow cards/game. . . ) and using it to try and better the predictions of book-
+makers. The mathematics of how gambling companies balance their books
+and manage odds will be explored and a range of multivariate statistical
+approaches (logistic regression, artificial neural networks, ARIMA modelling
+etc.) will be used to see if we can improve on bookmaker predictions. The
+exact techniques will vary according to your interests and final year module
+choices, to avoid repeating taught material. This project doesn’t require you
+to study Sport Science and Mathematics, applications are welcome from all
+subjects.
+
+Introduction to topic:
+https://www.journal-aprie.com/article 43050 3a948ff1c96f37f39f16ec113decc317.pdf
+
+(JH3) Portfolio modelling
+
+Short Abstract: A range of quantitative and statistical approaches to mod-
+elling share price fluctuation will be applied. The results will be compared
+with each other and chance. The aim is to (1) find the best method for
+
+                                               17
+short, medium and long term predictions and (2) find the method that can
+be most successfully applied to data the model wasn’t trained on. A range of
+multivariate statistical approaches (logistic regression, artificial neural net-
+works, ARIMA modelling etc.) will be used to see if we can improve on blind
+chance. The exact techniques will vary according to your interests and final
+year module choices, to avoid repeating taught material. This project doesn’t
+require you to study Financial Mathematics, applications are welcome from
+all subjects.
+Introduction to topic: https://www.emerald.com/insight/content/doi/10.1108/JM2-
+11-2011-0057/full/html
+(JH4) Mathematics and Artificial Intelligence
+Short Abstract: As newer generative AI packages begin to integrate Math-
+ematical software, there is scope for new approaches to teaching and learning
+Mathematics. This project will use Copilot and other AI tools to examine
+what this means for the future of University level Mathematics. Will you use
+AI tomorrow as you use a calculator today? Which aspects of Mathematics
+will be most resistant to AI integration and which will be
+the easiest operations for AI to take on? Because of the speed of development
+in this field, there is room for this project’s goals to change as the technology
+changes. This project doesn’t require you to study Computer Science and
+Maths or Data Science, applications are welcome from all subjects.
+Introduction to topic: https://writings.stephenwolfram.com/2023/03/chatgpt-
+gets-its-wolfram-superpowers/
+
+                                               18
+Project Supervisor: Zuzana Hucki (ZH)
+(zuzana.hucki@ntu.ac.uk)
+
+Each of the following projects has a capacity of 2 students.
+
+(ZH1) Hedging strategies
+
+Short Abstract: Many of the participants (Pension fund managers) in the
+shares and derivatives markets are hedgers. Their aim is to use future con-
+tracts to reduce the particular risk they are exposed to (changes of the share
+prices). The aim of the project will be to apply known hedging strategies to
+the real-life data. Student willing to take the project will have to follow the
+market closely and build his own portfolio using the theoretical approaches
+(as well as its own intuition). The aim would be to build a portfolio which
+will have low risk exposure.
+
+This project is most suitable for Financial Mathematics students.
+
+(ZH2) Technical analysis and testing its profitability
+
+Short Abstract: Technical analysis is based on belief that share prices
+do change according to the certain pattern (or trend). Some people believe
+that by graphically analysing the share price behaviour, the trading rules
+could be set, that will lead to making profits (more than risk-free average
+witch would be set as base). Some of the known rules are head and shoulder
+rule, on balance volume average, moving average rule. The student will need
+to collect data on chosen share price (or index), analyse it and using the
+technical analysis rules try to predict behaviour of it. The possible profit
+than needs to be compared to risk free investment, to find out how profitable
+technical analysis is.
+
+This project is most suitable for Financial Mathematics students.
+
+(ZH3) Mathematical capability of AI
+
+The idea of this project is to use the University approved MS Copilot to
+test the ability and limits of Artificial Intelligence when it comes to problem
+solving efficiency, discovering patterns, symbolic reasoning, automated proof
+generation. Student will need to critically assesses all generated outputs,
+experiment with different prompt and explore the algorithms used to gener-
+ate the answers. Interest into AI technology is essential, and knowledge of
+Python is desirable.
+
+                                               19
+(ZH4) Artificial Intelligence in Mathematics Education
+This project will start with literature review of the existing research of uses
+of AI in mathematical education, it will progress by student identifying area
+where AI use could be used to enrich the learning experience, especially with
+aim to make learning mathematics more accessible and enjoyable experience;
+designing the 3 to 4 lessons plan for KS4 or KS5 topic. Potentially, the
+lessons can be delivered to the local school and their effectiveness tested.
+This project is ideal to someone interesting in teaching as a future career.
+
+                                               20
+Project Supervisor: Martin Nelson (MN)
+(martin.nelson@ntu.ac.uk)
+
+(MN1) Modelling muscles
+
+Short Abstract: This project will examine some mathematical models
+of human muscle under various types of load, to explain the mechanisms
+that allow muscles to contract to generate movement under different con-
+ditions. The models to be studied will include simple algebraic equations,
+ordinary differential equations and (possibly) partial differential equations.
+The project will not require any knowledge of mechanics – the student will
+research existing models and become familiar with the mechanical concepts
+as part of the project. The ODE and PDE models (in particular) will lend
+themselves well to being solved numerically in Matlab. This project would
+particularly suit students on the BSc (Hons) Sport Science and Mathematics
+course, although any student is welcome to apply.
+
+(MN2) Modelling glucose metabolism and energy release
+
+Short Abstract: In simplistic terms, metabolism is the way the human
+body converts what you eat and drink in to energy. During this process,
+calories from food are combined with oxygen to release the energy the body
+needs to function. The processes of taking in, storing, converting and using
+energy are central to everything we do, and are particularly key in supporting
+strenuous activities such as manual labour and intensive sport. The most
+important source of energy in our diet is glucose, which is why it features
+heavily in the ingredients of energy drinks and sports drinks. The energy
+that the body requires to perform work is made available by the oxidation of
+glucose to release carbon dioxide and water, with a net release of energy. This
+occurs via the process of glycolysis (among others). This project will examine
+mathematical models of glycolysis and related mechanisms. These models
+will be mostly ordinary differential equation (ODE) based, and will lend
+themselves ready to being simulated in Matlab via some simple numerical
+approaches. This project would particularly suit students on the BSc (Hons)
+Sport Science and Mathematics course, although any student is welcome to
+apply.
+
+(MN3) Mathematical models of cancer
+
+Short Abstract: This project will study a range of models for growing
+cancerous tumours, and their treatment via administration of suitable drugs.
+Most of these models are of the form of a small system of first-order ordinary
+
+                                               21
+differential equations, similar to those studied in NMODEs, which can be
+studied both analytically and numerically in Matlab. Some more-advanced
+models develop these systems through addition of a spatial variable, resulting
+in ODEs becoming PDEs – this is one possible area of further study towards
+the end of this project. Students applying to this project will not require any
+background knowledge of biology or medicine, but some familiarity with the
+Matlab material from INM and NMODEs would be an advantage.
+
+(MN4) Cellular automata
+
+Short Abstract: A cellular automaton is a discrete model consisting of
+a regular array of ‘cells’ (e.g. a rectangular grid), in which each cell can
+be in exactly one of a finite number of states (e.g. on/off, alive/dead,
+red/green/blue). Each cell moves from one state to another according to a
+set of prescribed rules that depend upon the states of that cell’s neighbours.
+These models are used in a wide variety of applications, including Mathe-
+matics, Computer Science and Biology, with the latter including models of
+inflammation and spreading infections, amongst other things. These models
+can generate numerous interesting behaviours and various interesting spatial
+patterns, which a project in this area would investigate. Many examples of
+cellular automata models can be found by searching online; in particular,
+searching for “Conway’s Game of Life” on google will provide you with in-
+formation about what is commonly regarded as one of the first significant
+cellular automata models (and also will allow you to stumble across a ‘Google
+Easter Egg’ in doing so). This project would involve coding up some simula-
+tions of cellular automata models, and analysing the behaviour/patterns they
+produce. This can be done in Matlab, or another programming language of
+your choice. This project would particularly suit students on the BSc (Hons)
+Computer Science and Mathematics course, although any student with an
+interest in computer simulation is welcome to apply.
+
+(MN5) Modelling infectious diseases
+
+This project will consider various models of infectious diseases, within the
+broad remit of Applied Mathematics. The focus would likely be on ordinary
+differential equation (ODE) models initially, at least, but there is scope to
+progress to look at partial differential equations (PDEs), delay differential
+equations (DDEs) or even network- or agent-based models if the student
+wishes to do so. The starting point of the project would be to look at
+standard models of infectious diseases such as the SIR Epidemic model. Any
+student taking this project will also have the opportunity to examine and
+
+                                               22
+simulate existing published models of diseases (which the student would be
+expected to identify themselves); these could include models of influenza,
+SARS, or COVID. Students applying to this project will not require any
+background knowledge of biology or medicine, but some familiarity with the
+Matlab material from INM and NMODEs would be an advantage.
+
+(MN6) Methods for partial differential equations
+
+This project is not available to students taking the module ‘Partial
+Differential Equations’.
+
+Short Abstract: Many of the Applied Mathematics modules studied in
+Years 1 and 2 consider solutions to ordinary differential equations (ODEs),
+in which a dependent variable depends upon only one independent variable
+(e.g. x). Partial differential equations (PDEs) contain dependent variables
+that depend on two or more independent variables (e.g. spatial variable x
+and time t). Such equations appear in many branches of Applied Mathe-
+matics, including Engineering, Physics, Mathematical Biology and others.
+Students may have seen some examples of PDEs in the module NMODEs;
+Mathematics students will also have examined these in Advanced Calculus.
+This project will examine various methods for the solution of PDEs, building
+upon the content of taught modules. These methods include both analytical
+methods and numerical methods implemented in Matlab. Joint honours stu-
+dents, most of whom will not have studied PDEs at all during Years 1 and 2,
+would be particularly suitable for this project, as it will provide an in-depth
+topic with which to supplement other material covered in taught modules;
+however, any student not taking the PDEs module is welcome to apply.
+
+(MN7) Dynamical systems
+
+Short Abstract: Broadly speaking, the term ‘dynamical system’ is usually
+used to describe systems of equations that govern how some measured quan-
+tities evolve over time. Generally, these systems are of two types: systems
+of ordinary differential equations (with examples including predator–prey
+models, the pendulum equation, models of biological/chemical/physical sys-
+tems); or iterative maps (found in many applications, including biology and
+finance). There are many interesting and useful mathematical tools available
+for studying the behaviour of dynamical systems; these include phases por-
+traits, bifurcation analysis and concepts related to the emergence of chaos.
+This project will study these ideas and their applications to relevant ‘real-
+world’ problems.
+
+                                               23
+Note: These concepts are also introduced in the module Numerical Analysis
+& Dynamical Systems. Students who are taking this module will be expected
+to take this project beyond the content of this module in order to receive a
+high mark. There is certainly great scope for doing this.
+
+                                               24
+Project Supervisor: Jonathan Rawlinson (JR)
+
+(JR1) Calculus of Variations
+
+Short Abstract: We can use calculus to find minima of functions. We
+can use calculus of variations to find minima of functionals - functions of
+functions! This might seem a strange idea at first, but in fact functionals
+arise everywhere. The applications are vast: the calculus of variations was
+originally developed to solve problems in geometry and in classical mechanics,
+but more recently has found use in areas such as economics.
+
+In this project you will learn about the mathematical theory of the calculus of
+variations, and explore one or two applications in-depth. You might choose to
+solve the Catenary problem (what shape does a chain make when it hangs?)
+or the Brachistochrone problem (if a bead slides along a wire under gravity,
+what wire shape minimises the time of travel from one end to the other?),
+or (depending on your interests) explore the relevance to modern physics or
+economics.
+
+References
+
+van Brunt, B., 2004. The Calculus of Variations. Springer.
+
+Hadley, G. and Kemp, M.C., 2014. Variational methods in economics. Else-
+vier.
+
+(JR2) Lights Out with Linear Algebra
+
+Short Abstract: The game Lights Out (play it online!) consists of a 5-by-5
+square grid of lighted buttons. Pushing a button turns that light on/off, and
+does the same for all its neighbours. The objective is to turn out all the
+lights.
+
+It turns out that Lights Out can be solved completely using linear algebra.
+In this project you will build on your existing knowledge of linear algebra
+and apply what you learn to solve the game. You could go on to explore
+generalisations of the game, such as Lights Out on square grids bigger than
+5-by-5, or Lights Out when the buttons are arranged on the vertices of a
+graph.
+
+This project would be appropriate for anyone who enjoys linear algebra.
+
+                                               25
+Some of the calculations are too lengthy to do by hand, so you will occasion-
+ally need to use a computer algebra system.
+
+References
+
+Anderson, M. and Feil, T., 1998. Turning lights out with linear algebra.
+Mathematics Magazine, 71(4), pp.300-303.
+
+(JR3) Geometric numerical integration
+
+Short Abstract: Suppose you want to predict the location of the planets in
+our solar system a long time in the future - millions of years from now. The
+planets follow Newton’s laws of motion, which are differential equations. This
+means you need to integrate a differential equation over a very long period of
+time, with the help of a computer and some approximate numerical method.
+It turns out that many numerical methods don’t work very well over such
+long times - the errors gradually build up and we get predictions which don’t
+make any physical sense, such as the total energy in the system increasing
+over time (instead of staying constant). Geometric numerical integration
+methods are special numerical methods which give improved stable long-term
+predictions, by preserving key properties of the differential equation we wish
+to integrate. This project involves learning about the theory of Hamiltonian
+systems (which includes the equations governing the solar system), geometric
+numerical integration, and writing your own MATLAB code to implement
+geometric numerical methods. It combines theory (learning some new maths)
+and computational work (writing MATLAB code).
+
+(JR4) Stochastic simulation of chemical reactions
+
+Short Abstract: Suppose I mix some chemicals together in a test tube.
+Over time, chemical reactions occur and the amount of each kind of molecule
+changes. We can simulate this mathematically. Traditionally this is done by
+treating the number of each kind of molecule as a (continuous) function of
+time which obeys a (deterministic) differential equation known as the reaction
+rate equation. The issue with this is that, in reality, the number of molecules
+is not continuous (I can have 2 or 3 water molecules, but not 2.837 water
+molecules), and is not deterministic (there is always a degree of randomness in
+chemical systems). A more modern approach, known as stochastic chemical
+kinetics, takes into account both of these things and is used in cutting-edge
+research (e.g. in analysis of cellular systems in biology). This project is
+an opportunity for you to learn about this theory, and write some code of
+your own to simulate chemical reactions. It will likely involve elements of
+
+                                               26
+differential equations, coding, probability and some physics.
+(JR5) Group theory
+Short Abstract: This project is a chance to return to the topic of group
+theory (which you may have encountered in your first year), learn about
+the theory in more depth and explore applications of group theory in other
+areas of science. This project is likely to be very theory-based (not so much
+coding), and also involve bits of linear algebra (matrices and vectors). In
+terms of applications, you might choose to explore how group theory is used
+in physics (e.g. classifying molecules according to their ’molecular point
+group symmetry’), how group theory can be applied to the ’Rubik’s Cube’
+puzzle, or other applications depending on your interests!
+(JR6) Bifurcations and Chaos
+Short Abstract: In this project you will learn about two very famous
+mathematical equations: the Lorenz system (a system of differential equa-
+tions originally used to study atmospheric convection), and the logistic map
+(a difference equation with many applications including population modelling
+in biology). These sytems exhibit interesting mathematical behaviour known
+as bifurcations and chaos. You will learn about the relevant theory along-
+side writing code of your own to solve these famous equations, and explore
+this fascinating behaviour in more depth by generating your own plots of
+solutions.
+
+                                               27
+Project Supervisor: Golnaz Shahtahmassebi (GS)
+(golnaz.shahtahmassebi@ntu.ac.uk)
+
+In the following projects you will be investigating the role of statistics in
+applied science as well as developing your knowledge of probability and
+statistics. You will be expected to learn and develop your knowledge of
+R (http://www.r-project.org/)
+
+(GS1) Statistical Learning Theory and Its Application in Machine
+Learning
+
+A combination of contemporary and computational statistical methods in
+application can be seen in this project
+
+Short Abstract: In this project, you will explore the application of sta-
+tistical learning for modelling and understanding complex datasets. With
+the recent advances of computer technology and availability of “Big Data”,
+the application of statistical learning can be found in many scientific areas as
+well as marketing, finance, and other business disciplines. Statistical learning
+blends statistical methods with computer science and, in particular, machine
+learning. The field encompasses many methods such as the lasso and sparse
+regression, classification and regression trees, boosting and support vector
+machines.
+
+References:
+
+    1. James, G., Witten, D., Hastie, T., Tibshirani, R. (2013). An Introduction
+        to Statistical Learning. Springer
+
+    2. Hastie, Trevor, Tibshirani, Robert, Friedman, Jerome (2009). The Elements
+        of Statistical Learning. Springer
+
+(GS2) Bayesian modelling of outcomes of liver or pancreas surgeries
+
+This project illustrates the application of statistics in medicine.
+
+Short Abstract: In collaboration with Derriford hospital in Plymouth,
+this project investigates the effect of possible risk factors associated with the
+outcomes of liver or pancreas surgeries such as mortality and length of stay
+in a Bayesian framework.
+
+                                               28
+(GS3) Bayesian modelling of sport competition outcomes
+
+This project illustrates the application statistics in modelling sport scores.
+
+Short Abstract: Modelling sport match outcomes are becoming increas-
+ingly popular nowadays for both team managers and betting fans. Most of
+the existing literature deals with modelling the number of scores gained by
+each team. In the this project we work in a different direction. Instead of
+modelling the number of scores directly, we focus on the difference of the
+number of scores.
+
+Reference:
+
+    1. Karlis, D. & Ntzoufras, I. (2009). Bayesian modelling of football outcomes:
+        using the Skellam’s distribution for the goal difference. IMA J Management
+        Math, 2009, 20, 133-145
+
+(GS4) Monte Carlo Integrations and their applications
+
+A combination of contemporary and computational statistical methods with
+application to finance or sports science.
+
+Short Abstract: Monte Carlo methods are a broad class of simulation-
+based techniques that rely on repeated random sampling to obtain numer-
+ical results. In other words, such methods enable us to solve a problem by
+generating suitable random numbers and constructing a realisation of the dis-
+tribution of the quantity of interest. One of the applications of such methods
+are in computing the value of complex integrals based on random sampling
+and probabilistic techniques, commonly known as Monte Carlo integration.
+In this project you will explore the mathematical and statistical techniques
+involved in Monte Carlo integration. You will also investigate the application
+of such techniques in finance, medicine or sports science.
+
+Reference:
+
+    1. Rizzo M. (2007). Statistical Computing with R. Chapman and Hall/CRC
+
+(GS5) Inference of Dynamic Linear Models
+
+A combination of contemporary and computational statistical methods in
+application can be seen in this project
+
+Short Abstract: Dynamic linear models (DLM) have attracted significant
+interest over the past three decades. They are developed for the purpose
+
+                                               29
+of modelling non-Gaussian time series. In this project, we investigate the
+application of the DLM models in finance, sport science or medicine.
+Reference:
+
+    1. Petris, G., S. Petrone, and P. Campagnoli (2009). Dynamic Linear Models
+        with R. Use R! London: Springer.
+
+                                               30
+Project Supervisor: Jason Smith (JS)
+(jason.smith@ntu.ac.uk)
+
+(JS1) Neural Simulation
+
+Short Abstract: NEST Simulator is a programming package that allows
+for the modelling and simulation of brain networks. The aim of this project
+is to implement a brain network in NEST simulator, using publicly available
+data from biological research of structural connections in brains. You would
+then create stimuli to feed into the network and analyse the response of your
+artificial brain to different stimuli. The NEST simulator interface uses the
+programming language Python, so a knowledge of (or willingness to learn)
+some Python is needed.
+
+(JS2) Topological Data Analysis
+
+Short Abstract: Topology is an area of mathematics that focuses on the
+global properties of an object, therefore topology is very effective at filtering
+out noise from a data set. Topological Data Analysis (TDA) works by repre-
+senting data as a higher dimensional topological object and using structural
+properties of the object to analyse the data. TDA has been effectively used in
+a variety of fields to classify data, such as image classification. This project
+will pick a data set, analyse it and attempt to classify it using tools from
+TDA.
+
+(JS3) Random Graph Models
+
+Short Abstract: Constructing random graphs and networks has impor-
+tant applications in network science and other fields, particularly in the con-
+struction of controls for experiments. The most widely used model is the
+Erdo˝s–R´enyi model, where we start with n vertices and we add each edge
+with probability p. There are many other random models, with each differ-
+ent model trying to create a random graph which satisfies certain conditions.
+The aims of this project are to study the different random models, investi-
+gate which models are best for which situations, and then to create your own
+random model which tries to satisfy certain restrictive conditions, such as a
+fixed degree sequence or fixed number of cliques.
+
+                                               31
+(JS4) Permutation Patterns
+
+Short Abstract: By considering a permutation as a reordering of the num-
+bers 1, ..., n, we can study patterns in permutations. This is an area of
+combinatorics with close links to sorting algorithms. We say one permuta-
+tion occurs in another if there is a subsequence with the same “pattern”.
+For example, 312 occurs in 4231 as the subsequence 423, as the first number
+is the largest, the second is the smallest and the third is in the middle. A
+large focus of permutation patterns is counting the number of permutations
+avoiding a particular set of permutations. This project will pick a set of
+permutations and aim to enumerate their avoiders.
+
+(JS5) Partially Ordered Sets (Posets)
+
+Short Abstract: Posets are combinatorial structures which are very useful
+for representing data, and the relationship between the elements of said data.
+The focus of this project will be to pick a poset of objects (such as particular
+types of graphs), and analyse the structure of the poset, by looking at prop-
+erties such as its Mo¨bius function, connectivity, unimodality, and size. There
+is also the scope for investigating topological properties, by representing the
+poset as a simplicial complex.
+
+(JS6) The Sandpile Model
+
+Short Abstract: The sandpile model (also called the chip-firing game) is
+a dynamical model on a graph (or network). Every vertex of the graph
+contains some grains of sand, if the number of grains is greater than or equal
+to the number of edges connected to the vertex, then the vertex “topples”
+and sends one grain of sand down each edge to its neighbouring vertices. This
+in turn can cause some of these neighbours to topple, creating an avalanche
+of topplings. This process continues until we reach a stable state, that is, no
+more vertices can topple. The sandpile model has been used to model brains,
+ant colonies, wildfires, earthquakes, and many other real world processes.
+The aim of this project is to explore the background of the model and run
+it on different graphs to model some real-world process and evaluate the
+behaviour of the model.
+
+                                               32
+Project Supervisor: Matt Tranter (MT)
+
+(matt.tranter@ntu.ac.uk)
+
+(MT1) Nonlinear Waves in Fluids
+
+Short Abstract: The problem of describing water waves in fluids has a
+rich history in mathematics. An interesting branch of this is the presence of
+features that cannot be described by linear models, requiring us to consider
+nonlinear equations describing, for example, surface waves in a channel, such
+as a canal. One such special wave is a soliton, which was first observed by a
+Scottish engineer, John Scott Russell, on the Union Canal in Edinburgh in
+the 1830s and was reproduced by Heriot-Watt University in 1995 (see this
+image).
+
+In this project, the student will learn about how water waves are modelled
+in shallow water and the presence of waves such as solitons. These can be
+easily produced experimentally, for example using a small container of water
+and a block to create a sudden change in water height. This was the original
+experiment done by Russell. The student will learn how we model these waves
+and can, if so inclined, perform the experiments to validate the results.
+
+You will learn about a method called asymptotic multiple-scales expansions,
+which can be used to find solutions to complicated equations, such as those
+describing water waves. You can consider the interaction of these waves, or
+extend it further to periodic waves or more complicated equations. There will
+be a combination of analytical and numerical work to the project, however
+a student can choose whether to create their own numerical code as part of
+the project or use existing code in MATLAB.
+
+References:
+
+   1. P. G. Drazin and R. S. Johnson, Solitons: an introduction, Cambridge:
+       Cambridge University Press (1989).
+
+   2. L. N. Trefethen, Spectral Methods in MATLAB, SIAM (2000).
+
+(MT2) Solving Nonlinear Equations
+
+                                               33
+Short Abstract: Nonlinear Partial Differential Equations (PDEs) describe
+many natural phenomena, from water waves to biological systems to nuclear
+reactions. They are often impossible to solve analytically, so approximation
+methods are used. Many of these methods reduce the equation to a system of
+ODEs, which can be solved. However, this can introduces strict restrictions
+on the solutions.
+
+In this project, you will learn about a method known as asymptotic multiple-
+scales expansion. This allows us to reduce a complicated PDE to a series of
+potentially simpler ones. We will consider the initial-value problem for the
+Boussinesq equation as a starting point. The Boussinesq equation can de-
+scribe gravity water waves in shallow water, as well as longitudinal strains
+in a solid bar. You will construct a weakly-nonlinear solution to the Boussi-
+nesq equation and study solutions to this equation such as solitons. If a
+student makes good progress, they can consider more complicated systems,
+including those that are currently unsolved problems. This project can be
+taken in many directions and the specific direction will be determined by the
+student’s interests.
+
+References:
+
+   1. K. R. Khusnutdinova, A. M. Samsonov and A. S. Zakharov, Nonlin-
+       ear layered lattice model and generalized solitary waves in imperfectly
+       bonded structures, Phys. Rev. E 79 056606 (2009).
+
+   2. K. R. Khusnutdinova and K. R. Moore, Initial-value problem for cou-
+       pled Boussinesq equations and a hierarchy of Ostrovsky equations, Wave
+       Motion 48 738-752 (2011).
+
+(MT3) Designing a Graphical User Interface for Solving Nonlinear
+PDEs
+
+Short Abstract: Nonlinear partial differential equations (PDEs) can ap-
+pear in many applications, including water waves, solid mechanics, plasma
+dynamics, to name a few. Many of these equations require advanced numer-
+ical techniques to solve them, which are often coded in languages such as
+C/C++, Python or MATLAB. Efficiently visualising the results is an im-
+portant part of understanding the dynamical behaviour of solutions to these
+
+                                               34
+equations, but this is often outsourced to other packages and requires careful
+handling of files.
+
+This project will consider a series of nonlinear PDE problems, beginning with
+Boussinesq-type equations and their weakly-nonlinear approximations, and
+later considering complicated scattering problems. In each case, either a sys-
+tem or multiple systems of PDEs must be solved using a series of numerical
+techniques that are well-known. The aim of the project is to create a graphi-
+cal user interface that allows a user to select parameters such as domain size,
+start and end times, coefficents in the equation, and request a run of the code
+via this interface. Graphical outputs will be produced using the parameters
+specified, to aid the user’s understanding of the solution. This will allow for
+a more user-friendly system to be created for solving these problems.
+
+The project will require strong programming skills in an appropriate lan-
+guage. Many of the codes are created in C/C++ or MATLAB, but these
+could be incorporated into a Python interface with graphing done via the
+matplotlib.py library, for example. The student could also develop their own
+code for implementing the techniques, if that would be of interest to them.
+The design of the interface will be left to the student’s own preference, for
+example use of numerical imput, sliders, graphical representation of the sce-
+nario, etc. This allows for a more flexible project.
+
+(MT4) Grade Drift: Are GCSEs Becoming Easier?
+
+Short Abstract: Historically, A-levels are seen as the “golden standard” of
+applications to university, especially when compared to qualifications such
+as BTEC or T-levels. However, some subjects have seen a significant slide in
+grade boundaries over the past decade. For example, the A-level equivalent
+in Mathematics on the Pearson (Edexcel) exam board in 2009 a C was 57%,
+while in 2023 the C grade for the corresponding exam had a boundary of
+43%, a decline of 14 percentage points. This would be equivalent to an E in
+2009. This is an effect which we will be referring to as “grade drift” based
+upon the change in the raw marks for the exams.
+
+A previous project explored this impact for A-levels, and now we turn our
+attention to GCSEs. The project will explore the change in grade boundaries
+over time and whether there is a grade drift effect. While we previously
+
+                                               35
+mentioned the drift in Mathematics, the project will consider a wide range
+of subjects across multiple years. This will be a complex study because the
+GCSEs have undergone changes over time and it can be difficult to compare
+equivalent data.
+This project will require a significant amount of data collection and process-
+ing in the first few weeks, in order to have data for analysis. Therefore, a
+student is likely to have to spend more time on the project in the first term
+to ensure they have results to present at the assessment points. This may
+suit a student wishing to complete the majority of their project early, giving
+time to focus on other modules or job applications.
+
+                                               36
+Project Supervisor: Ayse Ulgen (AU)
+(ayse.ulgen02@ntu.ac.uk)
+
+(AU1) Comparison of Machine Learning Methodologies
+
+Short Abstract: This project involves choosing a publicly available dataset
+of your choice ( eg kaggle) and comparing the performance of different classi-
+fication algorithms such as Random Forest, XGBoost, K-Nearest Neighbors
+(KNN), Gradient Boosting, Naive Bayes classifiers, support vector machines,
+using model evaluation (e.g., accuracy, F1 score, confusion matrix, ROC
+curves).For this project, knowledge of R or Python will be required.
+
+References
+
+   1. 4 types of classification techniques in machine learning.
+       https://machinelearningmastery.com/types-of-classification-in-machine-
+       learning/
+
+   2. Classification in Machine Learning: What it is Classification Models.
+       https://machinelearningmastery.com/types-of-classification-in-machine-
+       learning/
+
+(AU2) Decolonisation of the Maths Curriculum
+
+Short Abstract: Decolonisation aims to acknowledge the impact of colo-
+niality on university culture and curriculum by opening perspectives for aca-
+demics and students to engage in different perspectives in addition to the
+Euro-American knowledge by analysing and deconstructing power relations
+that lie in teaching and assessment . In this project, you will need to choose
+one or two modules from the NTU Maths/Data Science curriculum and study
+the course material, talk to course and module leaders and propose new ad-
+ditions from recent or past work of mathematicians or data scientists who
+may be from differing cultures, related to the material in the module that
+could add value. Additional work could also involve, comparing the curricu-
+lum of similar courses at other universities and studying factors that could
+contribute to success for all at the NTU by conducting stratified evaluations
+of such interventions with focus groups of students.
+
+References
+
+   1. Moncrieffe M, Asare Y, Dunford R and Youssef H. (2019) Decolonising
+
+                                               37
+       the curriculum. Teaching and Learning About Race Equality. Univer-
+       sity of Brighton. ISSN 2632-7937.
+
+   2. C. K. Raju, Ending Academic Imperialism, Multiversity, Penang, 2011.
+       http://multiworldindia.org/wpcontent/uploads/2010/05/Academic-imperialism-
+       final.pdf.
+
+   3. C. K. Raju, Is Science Western in Origin? Multiversity, Penang, and
+       Daanish Books, Delhi 2009, 2014. Reprint 2014, Other India Bookstore,
+       Mapusa. Summary at http://ckraju.net/books/Is-Science-Western-in-
+       Origin.html. Whole book at http://dl.dropbox.com/u/6179856/CK
+
+   4. C. K. Raju. Decolonizing Mathematics. Alternation 25,2 (2018) 12 –
+       43. Print ISSN 1023-1757; Electronic ISSN: 2519-5476; DOI
+       https://doi.org/10.29086/2519-5476/2018/v25n2a2
+
+(AU3) Meta-Analysis : Data Science, AI and Bias
+
+Short Abstract: AI is used in all aspects of our lives. This project inves-
+tigates conducting a literature review on AI, Data Science, and ways that
+AI may be using a public bias in presenting results; eg gender, class, or
+racial biases. The project would involve conducting a literature search and a
+meta-analysis related to data science approaches using AI and bias. A meta-
+analysis is a statistical analysis that combines the results of multiple studies.
+The overall effect size derived from the meta-analysis is calculated by com-
+bining the effect sizes of the included studies. For this project, knowledge of
+R or Phyton or another statistical package will be required.
+
+Reference:
+
+   1. Equality, Diversity and Inclusion at NTU. https://www.ntu.ac.uk/about-
+       us/strategy/equality-diversity-and-inclusion
+
+   2. Is AI Biased - Does It Help Or Hinder Women As They Rise To The
+       Top? Forbes, 2024. https://www.forbes.com/sites/barbarakurshan/2024/02/20/is-
+       ai-biaseddoes-it-help-or-hinder-women-as-they-rise-to-the-top/?sh=5aec618b333d
+
+   3. What do we know about the biases and AI ? Harvard Business Review,
+       2019.
+       https://hbr.org/2019/10/what-do-we-do-about-the-biases-in-ai 4.40
+
+                                               38
+   4. Podcasts About the Black British Experience and Race in the UK.
+       https://player.fm/podcasts/Black-British 5.Harvard implicit bias test.
+       https://implicit.harvard.edu/implicit/takeatest.html
+
+   5. Analysing data and undertaking meta-analyses. Cochrane
+       Testing.https://training.cochrane.org/handbook/current/chapter-10
+
+(AU4) A study of meta analyses of Long Covid
+
+Short Abstract: Some people who have been infected with the virus that
+causes COVID-19 can experience long-term effects from their infection, known
+as Long COVID or Post-COVID Conditions. A meta-analysis is a statistical
+analysis that combines the results of multiple scientific studies. The overall
+effect size derived from the meta-analysis is calculated by combining the ef-
+fect sizes of the included studies. In this project, you will use meta-analyses
+for studies related to long covid. This would involve a literature search
+and summarization of the data science and mathematical/statistical models
+and on the implementation of the meta analyses methods. For this project,
+knowledge of R or Phyton or another statistical package will be required.
+
+References
+
+   1. Long COVID or Post-COVID Conditions. CDC.
+       https://www.cdc.gov/coronavirus/2019-ncov/long-term-effects/index.html
+
+   2. Analysing data and undertaking meta-analyses. Cochrane Testing.
+       https://training.cochrane.org/handbook/current/chapter-10
+
+(AU5) Meta-Analysis : Data Science, Pharmacogenomics and AI
+
+Short Abstract: Pharmacogenomics is the study of how genes affect a per-
+son’s response to drugs. This field combines pharmacology and genomics to
+develop effective, safe medications that can be prescribed based on a per-
+son’s genetic makeup. In this project, you will use meta-analyses for studies
+related to data sciences approaches for pharmacogenomics and use of AI. A
+meta-analysis is a statistical analysis that combines the results of multiple
+scientific studies. The overall effect size derived from the meta-analysis is
+calculated by combining the effect sizes of the included studies. This would
+involve a literature search and summarization of the data science approaches
+and mathematical/statistical models and on the implementation of the meta
+
+                                               39
+analyses methods. For this project, knowledge of R or Phyton or another
+statistical package will be required.
+
+References
+
+   1. What is phamacogenomics. Medline Plus.
+       https://medlineplus.gov/genetics/understanding/genomicresearch/pharmacogenomics/
+
+(AU6) – Legacy of Newton E Morton – British Genetic Epidemi-
+ologist
+
+Short abstract: This project will investigate the life and mathematical
+contributions of Newton E. Morton, a British-American population geneti-
+cist and one of the founders of the field of genetic epidemiology. Additionally,
+project will involve a general overview of how these contributions have ex-
+panded and evolved in today’s world.
+
+This project can support up to two students. One student will work on
+the history and legacy of the work of Dr Morton and work on his mathe-
+matical/statistical contributions to the field of genetic epidemiology and the
+other student will primarily work on present genetic epidemiologic research
+and mathematical/statistical models.
+
+In formal terms, Newton E Morton defined the field of genetic epidemiology
+as : ”a science which deals with the etiology, distribution, and control of
+disease in groups of relatives and with inherited causes of disease in pop-
+ulations”. Newton E Morton contributed to almost all aspects of genetic
+epidemiology, from mutation to ethical and philosophical aspects as well as
+mathematical genetics and human gene mapping.
+
+References
+
+   1. Newton E Morton ( 1929-2018 ).
+       https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8175862/
+
+   2. Genetic Epidemiology, 2024. National Human Genome Research Insti-
+       tute.
+       https://www.genome.gov/genetics-glossary/Genetic-Epidemiology
+
+                                               40
+Project Supervisor: Colin Wilmott (CW)
+(colin.wilmott@ntu.ac.uk)
+
+(CW1) Shor’s Quantum Factoring Algorithm
+
+Please contact Dr. Wilmott in advance to discuss suitability.
+
+Who wants to crack The Bank of England? Shor’s algorithm, named after
+mathematician Peter Shor, is a quantum algorithm – an algorithm which
+runs on a quantum computer – for integer factorization formulated in 1994.
+Informally, it solves the following problem: Given an integer N, find its prime
+factors.
+
+Shor’s algorithm consists of two parts:
+
+     A reduction which can be done on a classical computer, of the factoring
+       problem to the problem of order-finding.
+
+     A quantum algorithm to solve the order-finding problem.
+
+This is an excellent project to undertake as a final year student. Mathematics
+students have a great advantage in that this project requires a good working
+knowledge of combinatorics and number theory.
+
+The tools required to understand the principles of Shor’s algorithm are largely
+mathematical — number theory and inner product spaces.
+
+Capacity: 2 students.
+
+(CW2) Quantum Cryptography
+
+Please contact Dr. Wilmott in advance to discuss suitability.
+
+The greatest threat to the world today is the keyboard. In the past, it may
+have been nuclear weapons and the like, but today we see that same level of
+capability being exercised by individuals and small groups using keyboards.
+Hackers are trying to devise ways to steal our money, our identities, our
+secrets. If the internet is compared to a bad neighbourhood full of ne’er-do-
+wells then in the digital world, the ne’er-do-wells are rattling our doors all
+the time.
+
+In this murky world, scientists are trying to harness the laws of mathematics
+and physics to protect us from the hackers. And they have responded by
+
+                                               41
+delivering the ultimate way to share secrets — Quantum Cryptography.
+
+In this project, you will explore the famous BB84 quantum cryptographic
+protocol. You will explore the concepts from the quantum world such as
+quantum qubits, and the spooky reality of entanglement.
+
+Familiarity with the principles of number theory and inner product spaces
+are required.
+
+Capacity: 2 students.
+
+(CW3) Classical Cryptography
+
+Here you have the chance to explore any number of classical cryptographic
+protocols, such as RSA, DES, AES, or elliptic curve cryptography. We can
+also consider how these protocols are used within society from banking secu-
+rity to cloud computing.
+
+Familiarity with algebra and number theory is required.
+
+Capacity: 2 students.
+
+(CW4) Latin Squares
+
+In combinatorics, a Latin square is an n × n array filled with n different
+symbols, each occurring exactly once in each row and exactly once in each
+column. Here is an example:
+
+                                       A B C
+                                       C A B
+
+                                           BCA
+
+The name Latin square was inspired by mathematical papers by Leonhard
+Euler, who used Latin characters as symbols. Other symbols can be used
+instead of Latin letters: in the above example, the alphabetic sequence A,
+B, C can be replaced by the integer sequence 1, 2, 3.
+
+This project will focus on various properties of Latin Squares such as:
+
+     Orthogonal array representation
+     Equivalence classes of Latin squares
+     Number of n × n Latin squares with symbols 1, 2, . . . , n.
+
+                                               42
+Furthermore, the project will also consider Latin Square applications:
+
+     Error correcting codes
+     Mathematical puzzles such as
+
+       – Sudoku
+       – KenKen
+
+(CW5) Error-correcting Codes
+
+Do you want to understand the mathematics of mobile phone communications
+or satellite transmissions?
+
+An error-correcting code is an algorithm for expressing a sequence of numbers
+such that any errors which are introduced can be detected and corrected
+(within certain limitations) based on the remaining numbers. The study of
+error-correcting codes and the associated mathematics is known as coding
+theory.
+
+Early space probes like Mariner used a type of error-correcting code called
+a block code, and more recent space probes use convolution codes. Error-
+correcting codes are also used in CD players, high speed modems, and
+communication devices. Modems use error detection when they compute
+checksums, which are sums of the digits in a given transmission modulo some
+number. The ISBN used to identify books also incorporates a check digit —
+another example of error analysis in play.
+
+During this project, you may explore some different types of error-correcting
+codes, such as;
+
+     Group codes
+     Hamming codes
+     Cyclic codes
+     Perfect codes
+
+Capacity: 2 students.
+
+                                               43
+(CW6) Financial Economics Projects
+Financial economics is a branch of economics that analyzes the use and distri-
+bution of resources in markets in which decisions are made under uncertainty.
+Financial decisions must often take into account future events, whether those
+be related to individual stocks, portfolios or the market as a whole. Financial
+economics employs economic theory to evaluate how time, risk (uncertainty),
+opportunity costs and information can create incentives or disincentives for
+a particular decision.
+Financial economics often involves the creation of sophisticated models to
+test the variables affecting a particular decision. Often, these models assume
+that individuals or institutions making decisions act rationally, though this
+is not necessarily the case. Irrational behavior of parties has to be taken into
+account in financial economics as a potential risk factor.
+Final Year Projects offered in this area are the following:
+
+     The financial crisis of 2008.
+     The mathematical modelling and/or the financial consequences of Covid–
+
+       19.
+
+                                               44
+

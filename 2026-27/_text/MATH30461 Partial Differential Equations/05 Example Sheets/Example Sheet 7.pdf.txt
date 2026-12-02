@@ -1,0 +1,40 @@
+Partial Differential Equations
+
+Example sheet 7: Characteristics 1 (Quasilinear PDEs)
+
+   1. Using characteristic methods, solve the equation
+                                                     ∂u ∂u
+                                                     ∂x + 3x ∂y = u,
+
+       subject to the boundary condition u = exp(y) on x = 0. Sketch the characteristic
+       projections in the (x, y)–plane.
+
+2. Construct and sketch the characteristic projections for
+
+                                     ∂u    +  ∂u  =  x−y
+                                     ∂x       ∂y
+
+and use them to show that if u(x, 0) = f (x), the solution is u(x, y) = (x−y)y+f (x−y).
+Check this by direct substitution.
+
+3. Solve                             ∂u + ∂u = u2
+                                     ∂x ∂y
+
+with u(0, y) = e−y2. Hence show that u → ∞ on curves for which x = e(y−x)2 .
+
+4. Calculate the characteristics of
+
+                                     y ∂u     −  x∂u   =  0
+                                      ∂x           ∂y
+
+and hence show that the general solution is invariant under rotation (i.e. that, when
+expressed in polar coordinates, it has no θ dependence).
+
+5. Find the general solution to the 2D transport equation
+
+          ∂ρ                         +  c     ∂ρ ∂ρ          = 0,
+          ∂t                                  ∂x + ∂y
+
+subject to initial data ρ = f (x, y) at t = 0. What does this solution represent
+physically?
+

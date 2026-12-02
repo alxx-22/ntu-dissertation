@@ -1,0 +1,5 @@
+Lecture 2 Overview
+This week we will cover:
+Similarity transformations for diagonalisable matrices
+Introduction to Jordan Normal Forms
+Go to top

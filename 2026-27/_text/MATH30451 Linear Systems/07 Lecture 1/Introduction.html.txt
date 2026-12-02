@@ -1,0 +1,6 @@
+Lecture 1 Overview
+This week we will cover:
+Brief module/assessment overview
+Recap of ODEs and difference equations
+Motivational examples
+Go to top

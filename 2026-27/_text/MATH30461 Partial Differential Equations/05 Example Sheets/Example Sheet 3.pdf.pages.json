@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Differential Equations\nExample sheet 3: Separation of variables 1\n1. Work through the steps given in Lecture 3 to make sure you understand how to ﬁnd\nseparable solutions to the heat equation,\n∂u = ∂2u (1)\n∂t D ∂x2 ,\nsubject to the Dirichlet boundary conditions u(0, t) = u(L, t) = 0 for some L \u003e 0.\n2. Find solutions to the heat equation (1) subject to the Neumann boundary conditions\nux(0, t) = ux(L, t) = 0.\nHint: you can start with the general solution you found in Question 1, and simply\napply the new boundary conditions.\n3. Use the separation of variables technique to obtain three diﬀerent solutions of the\nwave equation:\n∂2u = c2 ∂ 2u .\n∂t2 ∂ x2\nGiven that this PDE models a wave, comment brieﬂy on which of the three solutions\nare physically feasible.\n4. Use the separation of variables technique to obtain three diﬀerent solutions to the\nPDE ∂2u y ∂u\n∂x2 ∂y\n+ = 0.\nWhy can you not determine which of these solutions to choose?\n5. The proﬁle u(x, t) of a vibrating beam of length l is described by the equation\n∂4u ∂2u\n∂x4 + ∂t2 = 0.\n(a) Determine the general proﬁle u(x, t).\n(b) What additional information is required to determine the solution fully?",
+        "src":  "text"
+    }
+]

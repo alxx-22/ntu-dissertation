@@ -1,0 +1,42 @@
+Partial Differential Equations
+
+Example sheet 8: Characteristics 2 (Fully Nonlinear PDEs)
+
+   1. Solve the fully nonlinear problem:
+
+                                                   ∂u ∂u 2
+                                                   ∂x + ∂y = 0,
+
+       with u(0, y) = ay.
+
+        (a) Write down Charpit’s equations for this problem. Solve these to determine the
+              shape of the characteristic projections and how u evolves along corresponding
+              characteristics.
+
+        (b) For the case a > 0, sketch the characteristic projections in (x, y)-space.
+         (c) Eliminate s and τ to determine the solution u(x, y).
+
+2. Find the solution to the PDE  ∂u 2 ∂u
+   subject to u = 3x on y = 0.   ∂x + ∂y − u = 0,
+
+3. Consider the fully nonlinear PDE
+
+                                     ∂u  ∂u  = u,
+                                     ∂x  ∂y
+
+subject to the boundary condition
+
+                                                           y2
+                                              u(0, y) = .
+
+                                                            2
+
+(a) Write down Charpit’s equations for this problem, giving appropriate initial con-
+     ditions on s = 0.
+
+(b) Solve these equations to show that the characteristic projections are straight
+     lines with gradient one half, and that on corresponding characteristics u increases
+     exponentially.
+
+(c) Eliminate s and τ to determine the solution u(x, y).
+

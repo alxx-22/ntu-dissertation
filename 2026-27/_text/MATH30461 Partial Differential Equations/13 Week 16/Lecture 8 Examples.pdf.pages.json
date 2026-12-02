@@ -1,0 +1,37 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.5: Solve the PDE below using characteristic methods.\nux + 2xuy = u, u(0, y) = sin(y).",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.6: Solve the PDE below using characteristic methods.\nxux + yuy = 0, u(1, y) = sin(y).",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nCharacteristic projections are the lines y = τ x.\nu(x, y) is constant along characteristics.\nSolution is u(x, y) = sin (y/x).\n3\n2.5\n2\ny 1.5\n1\n0.5\n0\n0 0.5 1 1.5 2 2.5 3\nx",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.7: Solve the PDE below using characteristic methods.\nux + uy = sin (x + y − 1) ,\nsubject to the Cauchy data u = x(1 − x) on the line y = 1 − x.",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nCharacteristic projections are linear with gradient one:\ny = x + 1 − 2τ.\nAlong each characteristic, u is sinusoidal, since us = sin (2s).\ny\nx\n(Characteristics propagate information in both directions.)",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.8: Solve the PDE below using characteristic methods.\nux + yuy + uz = a,\nsubject to the Cauchy data u(x, y, 0) = x + y.",
+        "src":  "text"
+    }
+]

@@ -1,0 +1,14 @@
+Learning Outcomes
+Learning Outcomes
+By the end of this module, you should be able to:
+MLO1: Demonstrate knowledge and understanding of fundamental concepts relating to partial differential equations.
+MLO2: Evaluate, select, and implement appropriate analytical or numerical techniques for a range of problems.
+MLO3: Demonstrate an understanding of the need for rigour within mathematics, in particular by demonstrating an ability to apply methods of mathematical proof.
+MLO4: Investigate the assumptions and simplifications underlying mathematical models, and identify their applicability.
+MLO5: Select, adapt and apply appropriate mathematical techniques to problems, and interpret the results.
+MLO6: Construct advanced mathematical arguments, identifying assumptions and conclusions.
+MLO7: Present your arguments and conclusions accurately and clearly.
+MLO8: Formulate, analyse and solve mathematical problems prevalent in many areas of science and technology, using appropriate analytical or numerical techniques.
+MLO9: Use professional mathematical software packages to apply appropriate techniques to a range of problems, analyse the results, and reflect on the skills learnt.
+The learning outcomes will be met by solving problems in the seminar classes and through assessment in the coursework and exam. The lectures will provide the theoretical concepts underpinning your work in this module, while the outcomes are directly met by you applying the theory in practice during the seminars.
+Go to top

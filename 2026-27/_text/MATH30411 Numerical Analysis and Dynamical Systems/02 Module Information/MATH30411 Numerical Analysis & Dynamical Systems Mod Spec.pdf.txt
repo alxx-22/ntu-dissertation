@@ -1,0 +1,165 @@
+                                            Module Information
+
+                                            2026.01, Approved
+
+Summary Information                         Numerical Analysis and Dynamical Systems
+
+  Module title                              MATH30411
+  Module code
+  School                                    School of Science and Technology
+  Department
+                                            Physics and Maths
+Details
+                                            01-Sep-2026
+  Date effective from
+  Date effective to (if applicable)         Overview and Aims
+
+  Module description                        To extend the knowledge and understanding of numerical methods introduced in year 2.
+                                            Particular attention will be paid to numerical optimisation techniques; advanced methods for
+                                            the numerical solution of ordinary differential equations, including two-point boundary value
+                                            problems; and the application of methods to non-linear problems
+                                            To introduce techniques appropriate for the mathematical analysis of continuous dynamical
+                                            systems
+                                            To further develop the ability to use computer packages to apply advanced numerical methods
+                                            and to investigate the properties of continuous dynamical systems
+                                            To further develop the computational and I.T. skills essential to all students of mathematics
+
+                                            Module Content
+
+                                            The Lagrange interpolation polynomial. Error analysis. Application to derivation of numerical
+                                            integration formula (for example Newton-Cotes)
+                                            Numerical optimisation. Gradient based methods. Newton’s method. Application to the solution
+                                            of simultaneous non-linear equations
+                                            Second order, two-point boundary value problems. The shooting method and finite difference
+                                            methods applied to linear problems. The extension to non-linear problems
+                                            Multi-step methods for ODE initial value problems. Derivation of explicit and implicit methods
+                                            using interpolation polynomials. Predictor-corrector methods. Error estimation. Stability of
+                                            methods
+                                            Introduction to dynamical systems: phase-plane portraits; isoclines; fixed points
+                                            Linear systems, similarity classes, classification of fixed points and application to phase-plane
+                                            portraits
+                                            Non-linear systems in the plane, linearisation
+                                            Bifurcations and chaos, Poincaré maps, period doubling
+
+Module level                                FHEQ Level 6
+                                            Classroom-based
+Module type                                 20
+                                            This module does not include any of these approaches
+Credit points (CP)
+
+Contribution to course mandatory learning,
+teaching and assessment approaches
+Module pre-requisites (where applicable)
+
+  Prerequisite
+  . MATH20442 Differential Equations Approved 2025.01
+
+Offerings
+
+Offering               MATH30411
+Offering code          September
+Cohort start month     Clifton campus
+Main site of delivery  Active
+Status                 Full year
+Module length          MATH30411-September-Clifton campus
+Name
+Duration (weeks)       English
+Language of study
+Offering notes
+
+Module Learning Outcomes
+
+  Learning outcomes
+
+Code                   MLO1
+Description
+                       Demonstrate knowledge and understanding of advanced numerical methods, including the capacity to critically evaluate
+                       the properties of such methods and the solutions provided by them
+
+Code                   MLO2
+Description
+                       Demonstrate knowledge and understanding of techniques for the analysis of continuous dynamical systems, including the
+                       capacity to apply such techniques to real-world systems and critically evaluate the results obtained
+
+Code                   MLO3
+Description            Select, implement and evaluate appropriate numerical techniques for a range of problems
+
+Code                   MLO4
+Description            Analyse mathematical models of real-world phenomena and assess their utility
+Code                MLO5
+Description         Apply appropriate techniques to analyse discrete dynamical systems and interpret the results
+
+Code                MLO6
+Description
+                    Use professional mathematical software packages to apply appropriate techniques to a range of problems, and reflect on
+                    the skills learnt.
+
+Code                MLO7
+Description         Demonstrate competence in the use of I.T. appropriate for the preparation of mathematical reports
+
+Code                MLO8
+Description         Communicate effectively by means of written reports, presenting your arguments and conclusions accurately and clearly
+
+Code                MLO9
+Description         Manage your own learning and make use of appropriate texts or other learning resources
+
+Learning activities                   Learning activity Number of hours  Type of Work-Like                             Delivery
+                                                                         Experience (if
+  Learning activities                                                    applicable)                                   Synchronous
+  Pedagogical approach Learning type                                                                                   Synchronous
+                                                                                                                       Asynchronous
+Directed Learning   Lecture           Subject lecture  24
+
+Directed Learning   Seminar           Subject seminar  24
+
+Guided Independent  Preparing for     Coursework       76
+Learning
+                    assessment
+Guided Independent
+Learning            (formative and
+
+                    summative)
+
+                    Preparing for     Examination      76                                                              Asynchronous
+
+                    assessment
+
+                    (formative and
+
+                    summative)
+
+Specific Operational Requirements
+Assessment              Formative
+                        Set exercises
+  Assessments           Set exercises
+                        Set exercises in seminars
+  Summative/Formative
+  Type                  Individual
+  Activity
+  Element description)
+  Element grade
+  Module Learning
+  Outcome(s) Assessed
+
+Summative/Formative     Summative
+Element number          1
+Type                    Exam
+Activity                Exam
+Weighting %             50
+Sub-elements            No
+Element description)    End exam on dynamical systems
+Element grade
+Module Learning         Individual
+Outcome(s) Assessed     MLO2, MLO4, MLO5
+
+Summative/Formative     Summative
+Element number          2
+Type                    Set exercises
+Activity                Set exercises
+Weighting %             50
+Sub-elements            No
+Element description)    Individualised assignment on numerical methods and their application
+Element grade
+Module Learning         Individual
+Outcome(s) Assessed     MLO1, MLO3, MLO4, MLO6, MLO7, MLO8, MLO9
+

@@ -1,0 +1,6 @@
+Lecture 6 Review
+This week we covered:
+examples of computing the JNF for 2 by 2 and 3 by 3 matrices
+After completing this weeks activities you should:
+be able to compute the JNF of matrices up to dimension 3
+Go to top

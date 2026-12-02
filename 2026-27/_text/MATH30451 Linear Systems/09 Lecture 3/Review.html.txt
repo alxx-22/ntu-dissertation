@@ -1,0 +1,10 @@
+Lecture 3 Review
+This week we covered:
+linear algebra background/revision
+Cayley-Hamilton theorem
+minimal polynomial
+After completing this weeks activities you should:
+have a good understanding of linear algebra (revision)
+recall the Cayley-Hamilton
+be able to compute the minimal polynomial and know how it relates to the Jordan structure of a matrix
+Go to top

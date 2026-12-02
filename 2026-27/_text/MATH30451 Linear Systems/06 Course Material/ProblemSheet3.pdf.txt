@@ -1,0 +1,55 @@
+           Linear Systems Problem Sheet 3
+                  Jordan canonical form
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1. Identify which of the following matrices are in Jordan canonical form. For those that are, write
+   the matrix in terms of its Jordan blocks.
+
+      2 1 0 2 1 1 2 1 0 2 1 0 1 2 0 2 0 0
+
+      0 2 1 , 0 2 1 , 0 2 1 , 0 2 0 , 0 1 0 , 0 0 0 .
+
+      002  002                         001              002         002       001
+
+2. Let A be a 3 × 3 matrix whose only eigenvalue is 2. What are the possible Jordan canonical
+   forms of A? Compute the minimal polynomial of each JCF.
+
+3. Compute the Jordan canonical form of each of the following matrices. Construct the matrix of
+   generalised eigenvectors P and verify that P −1AP is in JCF.
+
+(i)
+
+           A=                    0 −1  ,     11      ,       44  ,  −2 −1  .
+                                 12          11            −1 0     9/4 1
+
+(ii)
+
+           −3 −1 1 3 0 0 3 0 1 −9/2 −8 −27/2
+
+      A = −1 −3 1 , 2 2 0 , 1 3 1 ,  1 0                               0 .
+
+           −2 −2 0                     111                 003      −1/6 0 −1/2
+
+4. Find the Jordan canonical form of matrix A below, given that the characteristic polynomial is
+
+χA(t) = (t − 4)(t − 2)(t − 1)2.
+
+                                                2 2 0 0
+
+                                          A  =  0   4  0  0
+                                                2  0  1  1
+
+                                                3001
+
+Construct the matrix P for which P −1AP is in JCF. (Note: you are just asked to ﬁnd P , not
+actually compute P −1AP .)
+
+5.∗ Prove that two 3×3 matrices A and B are similar if and only if they have the same characteristic
+     and minimal polynomials. Give an example to show that this is not true for 4 × 4 matrices.
+
+6.∗ Let J be a Jordan block matrix. Prove that J is similar to its transpose. Deduce that any n × n
+     matrix is similar to its transpose.
+

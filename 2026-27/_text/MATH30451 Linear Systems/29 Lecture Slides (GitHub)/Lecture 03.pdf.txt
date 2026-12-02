@@ -1,0 +1,150 @@
+Linear Systems
+
+          Lecture 3
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L3
+
+   Linear algebra background
+   Cayley-Hamilton theorem
+   Minimal polynomial
+Let us start by recalling some basic facts from linear algebra
+4. The algebraic multiplicity (AM) of an eigenvalue λi​ is the number of times (t −
+
+λi  )  occurs  as  a  factor  of  χA  (t)
+
+    ​                                 ​
+
+For example
+
+                                  χA  (t)  =  (t  −  2)2(t  −  1)(t  +  3)3
+
+                                      ​
+
+has 3 distinct eigenvalues λ1​ = 2, λ2​ = 1 and λ3​ = −3 with respective AMs of
+2, 1 and 3
+
+5. The geometric multiplicity (GM) of an eigenvalue λi​ is the dimension of the
+Recall from last weeks lecture that the matrix
+
+                                       A    =   1   −1  ]
+                                               [1​         ​
+                                                    3
+
+is not diagonalisable
+
+This follows since
+
+                    χA  (t)  =  (t  −  2)2  and     {α  [     −1  ]     :  α  ∈  R}
+                                                                     ​
+                        ​                                     1
+7. For any invertible matrix Q, the expression A = QBQ−1 is called a similarity
+   transformation and the matrices A and B are said to be similar
+
+Note
+Example 3.1
+
+The matrices
+
+              A1 ​  =   1   0                                                                                                                              and                                                                                                                                 A2 ​  =   1   1
+                       [0​  1]​                                                                                                                                                                                                                                                                         [0​  1]​
+
+have the same characteristic polynomial given by
+
+                       χ (t) A1 ​                                                                                                                       =  χ (t) A2 ​                                                                                                                       =  (t  −  1)2
+                                                                                                                                                     ​                                                                                                                                   ​
+The eigenspace of the matrix A2​ is calculated as
+
+(A2 ​  −  I2  )  u  =  0  ⟹         0    1     u(1)         =  0  ⟹  u(2) = 0
+                                   [0​   0]​   [u(2)  ]
+              ​                                          ​
+
+and so the eigenspace is given by
+
+                          {α        1    :  α  ∈  R}
+                                   [0]​
+Linear Systems L3
+
+   Linear algebra background
+   Cayley-Hamilton theorem
+   Minimal polynomial
+Cayley-Hamilton Theorem
+
+Theorem 3.1   (Cayley-Hamilton Theorem)
+
+A square matrix A ∈ Rn×n satisfies its own characteristic equation, i.e.
+
+χA  (A)  =  0
+
+    ​
+We can sometimes use the C-H theorem to compute powers of a matrix
+
+Example 3.3
+
+For  the  matrix  A  =   1   2    we     have
+                        [3​  4]​
+
+                             χA  (t)  =  1−t        2         =  t2  −  5t  −  2
+                                                  4−
+                                 ​       3 ​   ​       t​  ​
+
+So that
+Using this result we can work out any power of A in term sof A and I2​
+
+Since A2 = 5A + 2I2​ ​ we have that
+
+A3     =  (5A  +  2I2  )A  =  5A2  +  2A   =  5(5A  +  2I2  )  +  2A  =  27A  +     10I2​
+
+                       ​                                    ​
+
+A4  ​     A3A                              27A2                                                                                                                                                                                                                                       ​
+
+       =       =  (27A     +  10I2  )A  =        +  10A  =     27(5A     +  2I2  )  +  10A  =  145A  +  54I2​
+
+                                    ​                                            ​
+
+etc.
+Linear Systems L3
+
+   Linear algebra background
+   Cayley-Hamilton theorem
+   Minimal polynomial
+Minimal Polynomial
+Example 3.4
+
+Consider  χ (t) A2 ​                                                                                                                       =  (t  −   1)2  where  A2 ​  is  the  matrix  from  Example  3.1
+                                                                                                                                        ​
+
+Then  we  know  mA2                                                                                                                           ​  (t)  is  either
+
+                                                                                                                                                 ​
+
+                                                                                                                                                           (t − 1)2 or (t − 1)
+Example 3.5
+
+                                                                                                                                                             110
+
+Find the minimal polynomial of the matrix A3​ =                                                                                                              0​ ​  1                                                      0  ​  ​
+                                                                                                                                                                                                                       ​
+
+                                                                                                                                                             001
+
+Solution
+
+Since A3​ has eigenvalue λ = 1 with AM=3 we have that
+
+             χ (t) A3 ​                                                                                                                       =  (t  −  1)3
+                                                                                                                                           ​
+             Lecture 3 Review
+
+In this lecture we covered
+    Linear algebra background
+    Cayley-Hamilton theorem
+    Minimal polynomial
+
+After this lecture you should
+    recall the basics of linear algebra
+    know the Cayley-Hamilton theorem
+

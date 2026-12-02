@@ -1,0 +1,6 @@
+Lecture 17 Overview
+This week we will cover:
+Observability continued
+The observability matrix
+Controllability and observability in discrete systems
+Go to top

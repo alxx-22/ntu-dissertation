@@ -1,0 +1,7 @@
+Engaging With This Module
+You’ll be expected to interact with this module by engaging with the weekly lectures, either 'live' or by reviewing the recording later, or both. In addition, attendance at your weekly timetabled on-campus seminar session is mandatory. Lecture recordings, module notes and seminar sheets are provided in appropriately named folders on NOW, as is the coursework specification and an additional help document.
+Routine communication should be in class or via email or pre-arranged Teams appointments. We also have well-advertised Office Hour periods during which you can contact us in the office or via Teams without an appointment.
+The first half of the module is led by and entirely delivered by Dr. Christian Beardah, who also acts as overall Module Leader.
+The second half of the module is led by and entirely delivered by Dr. Martin Nelson.
+The first half of the module makes significant use of the MATLAB computer package, which you should be familiar with.
+Go to top

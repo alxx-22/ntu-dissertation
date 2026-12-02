@@ -1,0 +1,9 @@
+Lecture 2 Review
+This week we covered:
+similarity transformations for diagonalisable matrices
+introduction to Jordan Normal Forms (JNFs)
+After completing this weeks activities you should:
+be able to use the algebraic and geometric multiplicities of a matrix to determine whether or not it is diagonalisable
+be able to diagonalise a matrix (if possible) given knowledge of its eigenvalues and eigenvectors
+be aware that in the case when a matrix is not diagonalisable one can still simplify the matrix using the so-called JNF
+Go to top

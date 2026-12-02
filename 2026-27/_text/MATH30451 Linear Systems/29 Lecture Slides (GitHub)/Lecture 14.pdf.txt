@@ -1,0 +1,109 @@
+Linear Systems
+
+         Lecture 14
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L14
+
+   Inhomogeneous systems of difference equations
+   Examples
+Inhomogeneous systems of difference
+
+equations
+
+Recall that the homogeneous system of difference equations
+
+              xk+1​ = Axk​ : x0​ = c
+
+Has solution
+Similarly, for an inhomogeneous system of the form
+                                   xk+1​ = Axk​ + fk​ : x0​ = c
+
+We can proceed inductively as follows
+Thus giving us the solution
+
+                                                    k−1
+
+                             xk ​     =  Ak x0​  +  ∑ A fr​ k−1−r ​
+
+                                                    r=0
+
+                                   ​                k−1          ​   ​
+
+                                      =  Ak x0​  +  ∑ A f k−1−r​ r​
+
+                                                    r=0
+
+Note
+z-transforms may be considered a 'discrete' version of the Laplace transform
+Applying z-transforms to the equation
+
+                                   xk+1​ = Axk​ + fk​ : x0​ = c
+We obtain
+
+                                        zxˉ − zx0​ = Axˉ + ˉf
+Here the bars denotes z-transforms i.e. xˉ = z[x] and ˉf = z[f ]
+Let us look at the two terms on the right independently
+
+Starting with the first term:
+
+           (zIn​ − A)−1           =  1     (In​ −  1 −1
+                                     z​              A)
+
+                                                   z​
+
+                               ​     1∞            1     r  ​
+
+                                  = ∑ ( A)​     ​     ​
+
+                                     z     r=0     z
+
+Therefore
+The second term can be written
+
+(zIn​ − A)−1 ˉf                    =    ∞                                                                                                                             z  1    ​  Ar  ˉf
+
+                                      ∑                                                                                                                                  r+1
+                                                                                                                                                                   ​
+
+                                      r=0
+
+                                ​     ∞                                                                                                                                                  ​
+
+                                                                                                                                                                         1 ˉ r
+                                   = ∑ A z f ​
+                                                                                                                                                                         r+1 ​
+
+                                      r=0
+
+Whose inverse transform is
+Putting this all together we obtain our earlier result
+We can take inverse z-transforms of the equation
+
+                              xˉ = (zIn​ − A)−1 zx0​ + (zIn​ − A)−1 ˉf
+To get
+Linear Systems L14
+
+   Inhomogeneous systems of difference equations
+   Examples
+Example 14.1     211
+
+Consider      A = −1 0 −1 = HJ H−1​​​​​
+
+Where            354
+Solution
+
+We need to start by computing Ak:
+Now
+We are now in a position to put this all together
+         Lecture 14 Review
+
+In this lecture we covered
+    inhomogeneous systems of difference equations
+    examples
+
+After this lecture you should
+    be able to solve systems of inhomogeneous difference equations
+

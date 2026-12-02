@@ -1,0 +1,87 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 3\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L3\nLinear algebra background\nCayley-Hamilton theorem\nMinimal polynomial",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Let us start by recalling some basic facts from linear algebra",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "4. The algebraic multiplicity (AM) of an eigenvalue λi​ is the number of times (t −\nλi ) occurs as a factor of χA (t)\n​ ​\nFor example\nχA (t) = (t − 2)2(t − 1)(t + 3)3\n​\nhas 3 distinct eigenvalues λ1​ = 2, λ2​ = 1 and λ3​ = −3 with respective AMs of\n2, 1 and 3\n5. The geometric multiplicity (GM) of an eigenvalue λi​ is the dimension of the",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Recall from last weeks lecture that the matrix\nA = 1 −1 ]\n[1​ ​\n3\nis not diagonalisable\nThis follows since\nχA (t) = (t − 2)2 and {α [ −1 ] : α ∈ R}\n​\n​ 1",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "7. For any invertible matrix Q, the expression A = QBQ−1 is called a similarity\ntransformation and the matrices A and B are said to be similar\nNote",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Example 3.1\nThe matrices\nA1 ​ = 1 0 and A2 ​ = 1 1\n[0​ 1]​ [0​ 1]​\nhave the same characteristic polynomial given by\nχ (t) A1 ​ = χ (t) A2 ​ = (t − 1)2\n​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "The eigenspace of the matrix A2​ is calculated as\n(A2 ​ − I2 ) u = 0 ⟹ 0 1 u(1) = 0 ⟹ u(2) = 0\n[0​ 0]​ [u(2) ]\n​ ​\nand so the eigenspace is given by\n{α 1 : α ∈ R}\n[0]​",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Linear Systems L3\nLinear algebra background\nCayley-Hamilton theorem\nMinimal polynomial",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Cayley-Hamilton Theorem\nTheorem 3.1   (Cayley-Hamilton Theorem)\nA square matrix A ∈ Rn×n satisfies its own characteristic equation, i.e.\nχA (A) = 0\n​",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "We can sometimes use the C-H theorem to compute powers of a matrix\nExample 3.3\nFor the matrix A = 1 2 we have\n[3​ 4]​\nχA (t) = 1−t 2 = t2 − 5t − 2\n4−\n​ 3 ​ ​ t​ ​\nSo that",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Using this result we can work out any power of A in term sof A and I2​\nSince A2 = 5A + 2I2​ ​ we have that\nA3 = (5A + 2I2 )A = 5A2 + 2A = 5(5A + 2I2 ) + 2A = 27A + 10I2​\n​ ​\nA4 ​ A3A 27A2 ​\n= = (27A + 10I2 )A = + 10A = 27(5A + 2I2 ) + 10A = 145A + 54I2​\n​ ​\netc.",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Linear Systems L3\nLinear algebra background\nCayley-Hamilton theorem\nMinimal polynomial",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Minimal Polynomial",
+        "src":  "image"
+    },
+    {
+        "page":  15,
+        "text":  "Example 3.4\nConsider χ (t) A2 ​ = (t − 1)2 where A2 ​ is the matrix from Example 3.1\n​\nThen we know mA2 ​ (t) is either\n​\n(t − 1)2 or (t − 1)",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Example 3.5\n110\nFind the minimal polynomial of the matrix A3​ = 0​ ​ 1 0 ​ ​\n​\n001\nSolution\nSince A3​ has eigenvalue λ = 1 with AM=3 we have that\nχ (t) A3 ​ = (t − 1)3\n​",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Lecture 3 Review\nIn this lecture we covered\nLinear algebra background\nCayley-Hamilton theorem\nMinimal polynomial\nAfter this lecture you should\nrecall the basics of linear algebra\nknow the Cayley-Hamilton theorem",
+        "src":  "text"
+    }
+]

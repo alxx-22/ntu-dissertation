@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Differential Equations\nExample sheet 6: Heat Equation – Harder Problems\n1. Consider\n∂u ∂2u\n∂t = ∂x2 , x ∈ [0, 1], u(0, t) = 10, u(1, t) = 0, u(x, 0) = 0.\n(a) Brieﬂy describe a physical system that this could represent.\n(b) Obtain the solution u(x, t).\n2. Consider\n∂u ∂2u t2\n= ∂x2 , x ∈ [0, 1], u(0, t) = 10, u(1, t) = , u(x, 0) = 0\n∂t 2\n(a) Show that assuming an expansion of the form u(x, t) = v(x, t) + w(x, t) (where\nv(x, t) is linear in x and satisﬁes the spatial boundary conditions) leads to the\nfollowing problem for w(x, t):\n∂w ∂2w\n∂t = ∂x2 − xt, x ∈ [0, 1], w(0, t) = 0, w(1, t) = 0, w(x, 0) = 10(x − 1)\n(b) Show that writing the term xt as a Fourier sine series provides the result\n∞ 2t\n−\nxt = (−1)n sin (nπx) .\nnπ\nn=1\n(c) Seek a solution for w(x, t) of the form\n∞\nw(x, t) = Bn(t) sin (nπx) ,\nn=1\nand show that the functions Bn(t) must satisfy the ODE\nBn′ (t) + n2π2Bn(t) = 2t(−1)n .\nnπ\n(d) Determine the initial condition to be applied to the ODE of part (c). [Hint: your\nsolution from Question 1 might help you here.]\n(e) Solve the ODE from part (c), subject to the initial condition of part (d), to\ndetermine Bn(t), and hence write down the solution to the original problem.",
+        "src":  "text"
+    }
+]

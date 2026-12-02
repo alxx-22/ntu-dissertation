@@ -1,0 +1,169 @@
+Linear Systems
+
+         Lecture 18
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L18
+
+   Introduction to linear stability
+   Routh-Hurwitz criteria
+Introduction to stability
+
+System stability is important for many reasons
+
+   In engineering, we need to know whether a structure will remain standing if it is hit by a
+   strong gust of wind.
+   In physics, we need to know whether a laser will continue to lase if it is perturbed by a
+   small amount of noise
+   And in biology, we need to know whether a population will remain stable or become
+   extinct if it is subjected to a change in its environment
+Let us place the previously discussed ideas of stability on firmer ground
+
+We call the unforced (or homogeneous) system the free system
+
+dx    = Ax : t ≥ 0
+
+dt ​                ​
+
+The obvious equilibrium point for the free system is the point x∗ = 0 and in fact
+this is the only one we need consider
+Definition 18.1 (stability)
+
+We say that the equilibrium solution x∗ = 0 of the free system is stable if
+given ϵ > 0 there exists a δ > 0 such that
+
+                                     ∣∣x(t)∣∣ < ϵ ∀t ≥ 0
+Provided ∣∣x(0)∣∣ < δ
+There is a stronger form of stability
+Example 18.1
+
+Let
+
+              A  =    0   1
+                    [−1​  0]​
+
+Then clearly x∗ = 0 is an equilibrium solution
+It follows that
+
+                                        2                             2
+∣∣x(t)∣∣22​ = (x(1) cos t + x(2) sin t) + (−x(1) sin t + x(2) cos t)
+
+                 ​ = (x(2))2 + (x(1))2                                   ​
+
+                 = ∣∣x(0)∣∣22​
+Considerations of stability can be related to the eigenvalues of the matrix A
+
+To see this recall that the solution of the system
+
+                           dx
+                               = Ax :      x(0) = x0​
+                           dt ​
+
+is given by
+
+             x(t) = eAtx0​ = H eJtH −1x0​  (here A = HJ H−1)
+
+Now for the Jordan matrix
+                                                                                                                                            eJ t n1 ​                                                                                                                                                                                                                                                                0                                                                                                                                   ⋯     0
+                                                                                                                                                                                                                                                                          ​
+
+                                                                                                                                            eJt =                                                                                                                                                                                                                                                                    eJ t n2 ​                                                                                                                           ⋱⋮
+                                                                                                                                                                                                                                                                                                                                                                                                               ​                                                                                                                                   ​
+
+                                                                                                                                                                                                                                                                                                                                                                                                                  ​                                                                                                                                   ​     ​                                                                                                                                  ​  ​
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ⋱0
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               eJ t nk ​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ​
+
+With  eJ t ni ​                                                                                                              being  either
+                                                                                                                          ​
+                         k
+
+x(t)  =  H eJ t H −1  =  ∑       Pi  (t)eλi         t
+
+                                     ​              ​
+
+                              ​                        ​
+
+                         i=1
+
+From the above result we can deduce the following:
+Example 18.2
+
+Suppose that A = HJH−1 where J is one of either
+
+−1 0 0               i                           −1 0 0
+
+   0 −1     1              −i                    0 11
+
+​  ​     ​     ​  ​  ​  ​      −2 ​  ​           ​          ​  ​  ​
+
+   0 0 −1                               −1       0 01
+
+Determine the stability properties of a system of the form
+Next
+
+i                                     eit 0 0 0
+
+      −i                     ⟶ eJt =  0      e−it   0      0      ⟹  stable but not a. stable
+                                              0​   e−2t ​  0​
+​  ​      −2 ​  ​      ​  ​           0​  ​                    ​
+
+                   −1                 0 0 0 e−t
+
+This follows since the e±it = cos t ± i sin t terms are bounded (i.e. they do not
+grow (or shrink))
+Linear Systems L18
+
+   Introduction to linear stability
+   Routh-Hurwitz criteria
+Routh-Hurwitz criteria
+
+A useful test for determining whether a matrix has all eigenvalues with
+negative real part is the Routh-Hurwitz stability criteria
+
+Suppose the characteristic polynomial is given by
+
+χA  (t)  =  tn  +  a1  tn−1  +  a2  tn−2  +  ⋯     +  an−1  t  +  an ​
+
+    ​                  ​            ​                       ​
+Importantly,  the  system  with  characteristic  polynomial  χA  (t)  is  asymptotically
+
+                                                                 ​
+
+stable if and only if all the leading principal minors of H are positive:
+Example 18.3
+
+If a matrix has characteristic polynomial
+
+              χA  (t)  =  t4  +  8t3  +    19t2  +  33t  +  36
+
+                  ​
+
+Then
+In fact, the characteristic polynomial can be factorised as
+
+                χA  (t)  =  (t  +  3)(t  +  4)(t2  +  t  +  3)
+
+                    ​
+
+Which leads to
+
+                λ1​ = −3 λ2​ = −4 and λ3,4​ =            −1 ± 11i  ​
+
+                                                                2     ​  ​
+            Lecture 18 Review
+
+In this lecture we covered
+    introduction to stability
+    Routh-Hurwitz stability criteria
+
+After this lecture you should
+    be able to determine stability properties of both discrete and continuous
+    systems
+    be able to use the Routh-Hurwitz criteria to determine whether a matrix
+

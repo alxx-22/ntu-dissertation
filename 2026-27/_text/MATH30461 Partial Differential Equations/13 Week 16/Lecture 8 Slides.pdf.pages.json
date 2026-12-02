@@ -1,0 +1,77 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\nDr. Martin Nelson\nLecture 8: Characteristic Methods for Quasilinear PDEs\n(continued)",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\nToday’s lecture\nRecap of last lecture.\nCharacteristic methods for quasilinear PDEs – more worked\nexamples.",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nGeneral setup\nConsider a plot of our domain (x, y).\nSomewhere on the picture, on some curve Γ, we will have\nboundary or initial data for our PDE. In this setting, we will call\nthis Cauchy data.\nWe parametrise the Cauchy data via new variable τ ; i.e. write\nΓ = Γ(τ ).\nInformation is propagated from the Cauchy data into the rest of\nthe domain along characteristic projections – curves in\n(x, y)–space along which the PDE reduces to an ODE.\nWe parametrise positions along the characteristic projections\nvia new variable s.\nCharacteristics are curves in (x, y, u)–space, representing the\nsolution over any given characteristic projection.",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\ns\ny\nCharacteristic\nprojections\nΓ(τ )\nCauchy data given here x\ns tells us where we are on a given characteristic (projection).\nτ tells us which characteristic (projection) we are on.",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nConsider the PDE\nA(x, y, u) ∂u + B(x, y, u) ∂u = C(x, y, u).\n∂x ∂y\nOn a characteristic, u = u(s), and chain rule gives:\ndu = dx ∂u + dy ∂u .\nds ds ∂x ds ∂y\nSo, if we choose s such that\ndx = A(x, y, u), and dy = B(x, y, u),\nds ds\nthen du\nds\n= C(x, y, u).",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\ndx = A(x, y, u), dy = B(x, y, u), du = C(x, y, u).\nds ds ds\nThese three ODEs tell deﬁne the characteristics problem for our\nPDE.\nThe ODEs for x and y give us the shape of the characteristic\nprojections. The ODE for u tells us how u evolves along the\ncharacteristic.\nWe will need to solve these three ODEs subject to initial conditions\ndetermined from our Cauchy data, e.g.\nx = x0(τ ), y = y0(τ ), u = u0(τ ) on s = 0.\nNote: the three ODEs are (in general) coupled, so we will need to\nsolve them carefully.",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.5: Solve the PDE below using characteristic methods.\nux + 2xuy = u, u(0, y) = sin(y).",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.6: Solve the PDE below using characteristic methods.\nxux + yuy = 0, u(1, y) = sin(y).",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nCharacteristic projections are the lines y = τ x.\nu(x, y) is constant along characteristics.\nSolution is u(x, y) = sin (y/x).\n3\n2.5\n2\ny 1.5\n1\n0.5\n0\n0 0.5 1 1.5 2 2.5 3\nx",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.7: Solve the PDE below using characteristic methods.\nux + uy = sin (x + y − 1) ,\nsubject to the Cauchy data u = x(1 − x) on the line y = 1 − x.",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nCharacteristic projections are linear with gradient one:\ny = x + 1 − 2τ.\nAlong each characteristic, u is sinusoidal, since us = sin (2s).\ny\nx\n(Characteristics propagate information in both directions.)",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nProblems with more independent variables\nWe can use an extension of the same method for problems with\nmore independent variables.\nFor the case of three independent variables (e.g x, y, z), the\nCauchy data is given on a plane rather than a line. We will need\ntwo variables (e.g. τ1 and τ2) to parametrise this.\nLet’s look at an example...",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.8: Solve the PDE below using characteristic methods.\nux + yuy + uz = a,\nsubject to the Cauchy data u(x, y, 0) = x + y.",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nSeminar this week:\nFinish oﬀ Example Sheet 7 (characteristics for quasilinear\nPDEs).\nNext lecture:\nCharacteristic methods for nonlinear PDEs.",
+        "src":  "text"
+    }
+]

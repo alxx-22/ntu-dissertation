@@ -1,0 +1,37 @@
+[
+    {
+        "page":  1,
+        "text":  "Page 1\nu.-o.-.x.s•--e——\nO\nExample Sheet 2 Solutions Page I",
+        "src":  "ocr"
+    },
+    {
+        "page":  2,
+        "text":  "Page 2\nQ.\n3\nso\nExample Sheet 2 Solutions Page 2\nSRA..—\ne skA.-\nn.—.a.-a--.ca.-.v.-.-.—",
+        "src":  "ocr"
+    },
+    {
+        "page":  3,
+        "text":  "Page 3\nExample Sheet 2 Solutions Page 3",
+        "src":  "image"
+    },
+    {
+        "page":  4,
+        "text":  "Page 4\nExample Sheet 2 Solutions Page 4",
+        "src":  "image"
+    },
+    {
+        "page":  5,
+        "text":  "Page 5\no\nkek\nO A-a..z\nExample Sheet 2 Solutions Page 5",
+        "src":  "ocr"
+    },
+    {
+        "page":  6,
+        "text":  "Page 6\n4.\ncos\nCosu\nExample Sheet 2 Solutions Page 6\nSIA..-\ncos Q",
+        "src":  "ocr"
+    },
+    {
+        "page":  7,
+        "text":  "Page 7\nAS\n2-\nExample Sheet 2 Solutions Page 7\ndee\nN.BS.Q----",
+        "src":  "ocr"
+    }
+]

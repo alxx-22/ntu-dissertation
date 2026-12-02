@@ -1,0 +1,14 @@
+Numerical Analysis & Dynamical Systems
+Lecture 9 Handout
+Consider the system of two nonlinear equations given by
+;
+.
+Set up an appropriate Gauss-Jacobi type iteration scheme for this system.
+You just need to get one of the equations as ‘x = …’ and the other as ‘y = …’ and then set them up as iterations by adding the subscript j+1 on the left and j on the right. Don’t over-think this – one of the equations is in the form ‘x = …’ already!
+Using the start guess x0 = 1, y0 = 2, calculate the values of x1, y1, x2, y2 by hand.
+Using the same initial guess use MATLAB to apply the iteration to convergence and hence show that one solution of the system is at x = 1.2525, y = 0.6375.
+By re-arranging the first equation for y and substituting into the second, or otherwise, find all real solutions of the system (you will have to use the MATLAB roots command to solve a quartic for x).
+By repeating your MATLAB commands from part (c), but with lots of different pairs of initial guesses of your choice, try to get the G-J iteration to converge to the other real solution you found in part (d). Good luck!  [This shows the drawback of these simple iteration methods – although simple, they don’t always work.]
+Convert your G-J type iteration scheme into a Gauss-Seidel type iteration scheme for this system and iterate to converge using MATLAB.
+If you’re keen, go back to part (a) and try other re-arrangements of the equations, set them up as G-J type iterations and see if you can find a re-arrangement and a pair of initial guesses that can be used to find the other solution found in part (d). There’ll be a small prize for the first person to succeed. (But don’t spend too much time on this – I don’t even know if it’s possible! Send me an email to claim your prize if you do manage it.) 
+[Answers: (a) xj+1 = sqrt( 2xj − 1 + (yj / 10) ) and yj+1 = 1 / xj2 ; (b) x1 = 1.095, y1 = 1, x2 = 1.136, y2 = 0.834; (c) MATLAB commands: v = [1 2]; j = 1; (enter) followed by v = [sqrt(2*v(1) – 1 + v(2)/10)  1/v(1)ˆ2]; [j v], j = j + 1; (enter) where the second line is used repeatedly. (d) Use x = roots([10 -20 10 0 -1]) to find the (two) possible real values of x. Then y = x.^(-2) can be used to find the corresponding values of y. This should reveal that there is one other real solution, at x = −0.252, y = 15.687. (f) MATLAB commands: v = [1 2]; j = 1; (enter) followed by x = sqrt(2*v(1) – 1 + v(2)/10); v = [x  1/xˆ2]; [j v], j = j + 1; (enter) where the second line is used repeatedly should converge to the same solution as before, but roughly twice as quickly.]

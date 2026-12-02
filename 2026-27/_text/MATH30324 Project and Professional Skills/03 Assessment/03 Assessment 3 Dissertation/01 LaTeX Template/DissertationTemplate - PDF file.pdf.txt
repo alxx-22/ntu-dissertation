@@ -1,0 +1,332 @@
+Statistical Graph Colourings in
+                 Biology
+
+                          Taylor Swift
+                           N0123456
+
+              Supervised by: Dr. Joe Bloggs
+
+    A dissertation submitted in partial fulﬁlment of the requirements for
+        MMath (Hons) Mathematics at Nottingham Trent University.
+
+                                 April 2016
+                                          Abstract
+
+Phasellus quis risus luctus, tincidunt tortor sit amet, convallis tortor. Quisque
+quam mi, elementum a laoreet eu, rhoncus a nibh. Vivamus mattis dui et
+velit aliquet interdum. Fusce ultricies vestibulum arcu ut hendrerit. Ut
+vestibulum metus vitae accumsan elementum. In commodo sed mauris id
+posuere. Vestibulum imperdiet, mauris sit amet lacinia varius, metus la-
+cus porta ligula, id fermentum justo velit non mi. Nullam semper elit ex,
+nec rhoncus risus tempus at. Integer quis dictum diam, ac dapibus ipsum.
+Fusce eget sem porttitor, ultricies justo ut, posuere quam. Fusce vestibu-
+lum tempus massa sit amet lacinia. Integer nisl quam, aliquam eget lorem a,
+porttitor maximus lorem. Nam fringilla lorem facilisis viverra congue. Donec
+laoreet libero mauris, a dapibus tellus feugiat ut. Nunc posuere lacus semper
+dapibus elementum.
+
+Nulla laoreet feugiat varius. Fusce blandit, elit et ornare mattis, magna ante
+sollicitudin est, vitae volutpat magna purus euismod justo. In rhoncus libero
+lectus, ut imperdiet ipsum tempus eu. Mauris in magna lectus. Praesent
+mattis felis risus, a vulputate ex sodales at. Vivamus ullamcorper malesuada
+gravida. In venenatis mi nec nunc molestie, in auctor felis pulvinar. Phasellus
+ultrices urna id tempus hendrerit.
+Contents
+
+1 Introduction        2
+
+2 Some maths          4
+
+2.1 Model derivation . . . . . . . . . . . . . . . . . . . . . . . . . 4
+
+2.2 Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+
+2.3 Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+
+3 Some more maths     8
+
+4 Even more maths     10
+
+5 Conclusions         12
+
+A Matlab codes        15
+
+A.1 Lorenz system numerically . . . . . . . . . . . . . . . . . . . . 15
+
+                   1
+Chapter 1
+
+Introduction
+
+Donec iaculis sem in lorem ﬁnibus mattis. Fusce laoreet, est malesuada condi-
+mentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non
+lectus. Cras ﬁnibus sed ligula aliquet fringilla. In pellentesque molestie odio,
+vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia
+sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi
+tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+egestas ﬁnibus eﬃcitur. Cras sit amet lectus vitae dolor malesuada facilisis
+a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque
+sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut.
+Nunc dictum elementum ligula.
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae
+mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui
+tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna,
+aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien
+
+                                                2
+Chapter 1: Introduction
+neque, id ﬁnibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+Quisque at ﬁnibus sapien. Proin non porta nulla. Pellentesque magna urna,
+sodales quis justo eﬃcitur, bibendum venenatis elit. Ut et enim quis tellus
+aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros
+vel maximus. Phasellus tristique tellus non cursus fermentum. Integer eges-
+tas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla
+orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula
+lectus, nec sodales mauris aliquet nec.
+
+                                                3
+Chapter 2
+
+Some maths
+
+Donec iaculis sem in lorem ﬁnibus mattis. Fusce laoreet, est malesuada
+condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor
+non lectus. Cras ﬁnibus sed ligula aliquet fringilla. In pellentesque molestie
+odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum,
+lacinia sed tortor nec, pellentesque consectetur lectus.
+
+2.1 Model derivation
+
+Pellentesque habitant morbi tristique senectus et netus et malesuada fames
+ac turpis egestas.
+Donec volutpat mi quis elit scelerisque pretium accumsan nibh molestie:
+
+   1. Aenean tristique risus lorem, iaculis faucibus mi.
+                                                4
+Chapter 2: Some maths
+
+   2. Donec leo sapien, mattis ut vestibulum et, pretium non turpis.
+   3. Donec luctus pulvinar turpis sit amet egestas.
+
+          • Suspendisse potenti.
+          • Aenean volutpat tempus lacinia.
+          • Fusce a tincidunt risus.
+   4. Sed congue consectetur porttitor.
+
+Vestibulum egestas ﬁnibus eﬃcitur. Cras sit amet lectus vitae dolor male-
+suada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet
+dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagit-
+tis elit ultricies ut. Nunc dictum elementum ligula.
+
+d   dv  du
+    (u(x)v(x)) = u(x) + v(x) ,  (2.1)
+dx  dx  dx
+
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae
+mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui
+tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna,
+aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien
+neque, id ﬁnibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+2.2 Results
+
+Quisque at ﬁnibus sapien. Proin non porta nulla. Pellentesque magna urna,
+sodales quis justo eﬃcitur, bibendum venenatis elit. Ut et enim quis tellus
+
+                                                5
+Chapter 2: Some maths
+
+       Figure 2.1: Nullam id magna et dui fringilla iaculis sed vitae mi.
+aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros
+vel maximus. Phasellus tristique tellus non cursus fermentum. Integer eges-
+tas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla
+orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula
+lectus, nec sodales mauris aliquet nec.
+
+2.3 Discussion
+
+Sed tellus elit, aliquet et auctor et, pellentesque quis lacus. Suspendisse
+blandit, ipsum ut consectetur commodo, odio lacus semper lacus, dignissim
+euismod arcu urna sed leo. Cum sociis natoque penatibus et magnis dis par-
+turient montes, nascetur ridiculus mus. Praesent rutrum aliquam euismod.
+Aliquam erat volutpat. Nam id nibh eget velit molestie varius vitae eu libero.
+
+                                                6
+Chapter 2: Some maths
+
+Praesent lacinia tristique nunc, ut egestas lectus porttitor sed. Pellentesque
+mattis dolor tortor, et aliquam leo tristique eu. Sed hendrerit feugiat arcu,
+nec interdum felis dignissim a. Fusce placerat auctor leo et ullamcorper. Ut
+purus risus, semper ac augue nec, accumsan interdum ligula. Vivamus im-
+perdiet mattis consectetur. In hac habitasse platea dictumst. Donec cursus
+vitae dui eu mollis. Integer nulla purus, eﬃcitur in ligula eu, ornare sagittis
+odio. Fusce tempor et justo eu condimentum.
+
+Quisque iaculis malesuada nisl a sollicitudin. Nulla eget eleifend metus. Ali-
+quam viverra eros ac porttitor euismod. Donec a ligula at erat tempus in-
+terdum. Curabitur at vulputate diam. Aenean et ipsum tincidunt, molestie
+ligula commodo, pharetra augue. Fusce vitae tellus luctus, molestie odio ut,
+pulvinar ipsum. Nulla ut iaculis nisi. Cras nec pellentesque eros. Duis auctor
+fringilla felis, tempus tincidunt odio volutpat eget.
+
+Donec ac erat elementum, tristique ipsum id, porttitor purus. Sed ornare
+magna a libero semper, nec cursus tortor posuere. Lorem ipsum dolor sit
+amet, consectetur adipiscing elit. Etiam accumsan id enim sit amet tempus.
+Fusce ﬁnibus tellus molestie pulvinar fermentum. Nullam in tempus magna.
+Praesent a semper dui.
+
+Praesent vitae imperdiet magna. Maecenas elementum fringilla diam. Duis
+pharetra est vel aliquet vehicula. Aliquam fermentum imperdiet luctus.
+Nulla id enim quis dui imperdiet posuere. Ut facilisis dui ac consequat hen-
+drerit. Nullam laoreet enim et nisi pulvinar, sed hendrerit felis lacinia.
+
+                                                7
+Chapter 3
+
+Some more maths
+
+Donec iaculis sem in lorem ﬁnibus mattis. Fusce laoreet, est malesuada condi-
+mentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non
+lectus. Cras ﬁnibus sed ligula aliquet fringilla. In pellentesque molestie odio,
+vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia
+sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi
+tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+egestas ﬁnibus eﬃcitur. Cras sit amet lectus vitae dolor malesuada facilisis
+a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque
+sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut.
+Nunc dictum elementum ligula.
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae
+mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui
+tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna,
+aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien
+
+                                                8
+Chapter 3: Some more maths
+neque, id ﬁnibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+Quisque at ﬁnibus sapien. Proin non porta nulla. Pellentesque magna urna,
+sodales quis justo eﬃcitur, bibendum venenatis elit. Ut et enim quis tellus
+aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros
+vel maximus. Phasellus tristique tellus non cursus fermentum. Integer eges-
+tas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla
+orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula
+lectus, nec sodales mauris aliquet nec.
+
+                                                9
+Chapter 4
+
+Even more maths
+
+Donec iaculis sem in lorem ﬁnibus mattis. Fusce laoreet, est malesuada condi-
+mentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non
+lectus. Cras ﬁnibus sed ligula aliquet fringilla. In pellentesque molestie odio,
+vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia
+sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi
+tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+egestas ﬁnibus eﬃcitur. Cras sit amet lectus vitae dolor malesuada facilisis
+a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque
+sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut.
+Nunc dictum elementum ligula.
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae
+mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui
+tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna,
+aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien
+
+                                               10
+Chapter 4: Even more maths
+
+Name  Born–Died Nationality Nobel Prizes
+
+Albert Einstein 1879–1955 German           1
+
+Isaac Newton 1643–1727 English             0
+
+Marie Curie 1867–1934 Polish               2
+
+      Table 4.1: Some famous scientists
+
+neque, id ﬁnibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+                            k2     mπx
+      f = sin (nπx) + cos               .     (4.1)
+                                3  2
+
+Quisque at ﬁnibus sapien. Proin non porta nulla. Pellentesque magna urna,
+sodales quis justo eﬃcitur, bibendum venenatis elit. Ut et enim quis tellus
+aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros
+vel maximus. Phasellus tristique tellus non cursus fermentum. Integer eges-
+tas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla
+orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula
+lectus, nec sodales mauris aliquet nec.
+
+                            11
+Chapter 5
+
+Conclusions
+
+Donec iaculis sem in lorem ﬁnibus mattis. Fusce laoreet, est malesuada condi-
+mentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non
+lectus. Cras ﬁnibus sed ligula aliquet fringilla. In pellentesque molestie odio,
+vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia
+sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi
+tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+egestas ﬁnibus eﬃcitur. Cras sit amet lectus vitae dolor malesuada facilisis
+a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque
+sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut.
+Nunc dictum elementum ligula.
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae
+mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui
+tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna,
+aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien
+
+                                               12
+Chapter 5: Conclusions
+neque, id ﬁnibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+Quisque at ﬁnibus sapien. Proin non porta nulla. Pellentesque magna urna,
+sodales quis justo eﬃcitur, bibendum venenatis elit. Ut et enim quis tellus
+aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros
+vel maximus. Phasellus tristique tellus non cursus fermentum. Integer eges-
+tas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla
+orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula
+lectus, nec sodales mauris aliquet nec.
+
+                                               13
+Bibliography
+
+[1] Shinsaku Fujita, Typesetting structural formulae with the text formatter
+    TEX/LATEX. Computers & Chemistry, 18:2, 109–116, 1994.
+
+[2] Michael Goossens, The LATEXGraphics Companion. Addison Wesley, Lon-
+    don, 2nd Edition, 2008.
+
+[3] George Gr¨atzer, Math Into LATEX. Birkha¨user, Boston, 3rd Edition, 2000.
+[4] Leslie Lamport, LATEX: A Document Preparation System. Addison Wes-
+
+    ley, Massachusetts, 2nd Edition, 1994.
+
+                                               14
+Appendix A
+
+Matlab codes
+
+A.1 Lorenz system numerically
+
+function lorenz
+    x(1)=10;
+    y(1)=10;
+    z(1)=10;
+    r=28; b=8/3; sigma=10;
+    dt=0.01;
+    for j=1:5000
+         x(j+1)=x(j)+dt*sigma*(-x(j)+y(j));
+         y(j+1)=y(j)+dt*(-x(j)*z(j)+r*x(j)-y(j));
+         z(j+1)=z(j)+dt*(x(j)*y(j)-b*z(j));
+    end
+    plot3(x,y,z);
+    xlabel(’x’);
+    ylabel(’y’);
+    zlabel(’z’);
+
+end
+
+                                               15
+

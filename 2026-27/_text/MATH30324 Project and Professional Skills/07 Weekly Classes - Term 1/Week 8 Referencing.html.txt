@@ -1,0 +1,31 @@
+Week 8 Referencing
+LaTeX
+Before you even consider referencing, you need to decide if you are going to write your dissertation in Word or LaTeX. If you choose LaTeX (and this is probably the better choice for most of you) then you'll want to (re)familiarise yourself with using the software before anything else. Go to the LaTeX Template section of this NOW page for the dissertation template and then try to follow the LaTeX Slides that have been imported from NMODEs. The section LaTeX (Year 2 material) contains all of the resources you need to follow those slides.
+Referencing Styles
+You will need to reference in your dissertation to get a pass and will need to reference well to get a high grade in any of the elements of this module. See MATH30324 Dissertation Grading Grid.
+There are several referencing styles and many subject areas only accept one, but mathematics is happy using both the numeric referencing style (IEEE) and the Harvard style. If your supervisor has a preferred style, then use that, but note that each style has subtle differences with how the references are presented so make sure you are consistent.
+Numeric Referencing
+To reference numerically, we use square brackets containing the number of the reference we are using in the main text at the point where we reference the work. In our reference list, we give the full details of the academic paper/book/web page/picture/etc we are citing. We list the references in order of when they are first cited in the text or alphabetically by author. LaTeX will deal with the numbering for you so if you add additional references at a later date, then you won't have to change all of your referencing numbers manually. Word has similar features if you use its referencing tab and select a numeric style.
+Within Text
+For example, NTU maths covers a lot of research areas, including combinatorics [1]. This references a paper from Jason within the combinatorics area to back up the point made in the sentence. You can also cite two papers at once if they both make the same point. For example, we could say that Mathematical Biology is an area researched by many members of the NTU maths team [2, 3].
+References
+[1] J. P. Smith. Intervals of permutations with a fixed number of descents are shellable. Discrete Mathematics, 339(1) (2016), pp.118-126.
+[2] M. R. Nelson and G. Shahtahmassebi. A corrected formula for uncertainty in estimations of gestational age from fetal head circumference measurements. Ultrasound in Obstetrics and Gynecology. (2015) ISSN 1469-0705
+[3] J. J. Crofts, D. J. Higham, R. Bosnell, S. Jbabdi, P. M. Matthews, T. E. J. Behrens and H. Johansen-Berg, H. Network analysis detects changes in the contralesional hemisphere following stroke. Neuroimage, 54(1) (2011), pp.161-169.
+Harvard Referencing
+With Harvard we reference the author names within the text and the reference list is given in alphabetical order (based on surname of first author).
+Within Text
+For example, NTU maths covers a lot of research areas, including combinatorics (Smith, 2016). If you want to cite a paper with two authors, give both names. If there are three or more, give the first author followed by the Latin phrase "et. al", which simply means "and others". You can still cite two papers at once by using a comma. For example, Mathematical Biology is an area researched by many members of the NTU maths team (Crofts et. al, 2011; Nelson and Shahtahmassebi, 2015).
+References
+Crofts, J.J., Higham, D.J., Bosnell, R., Jbabdi, S., Matthews, P.M., Behrens, T.E.J. and Johansen-Berg, H. (2011). Network analysis detects changes in the contralesional hemisphere following stroke. Neuroimage, 54(1), pp.161-169.
+Nelson, M.R. and Shahtahmassebi, G. (2015). A corrected formula for uncertainty in estimations of gestational age from fetal head circumference measurements. Ultrasound in Obstetrics and Gynecology. ISSN 1469-0705
+Smith, J.P. (2016). Intervals of permutations with a fixed number of descents are shellable. Discrete Mathematics, 339(1), pp.118-126.
+General Referencing Advice
+Be consistent in style in your reference list.
+The higher grades in MATH30324 Dissertation Grading Grid mention "appropriate references". This means academic sources such as journals and textbooks rather than Bob's Blog or a YouTube channel. You may get your ideas form these areas, but try to reference an original academic source.
+GenAI has a habit of making up references. Be careful.
+The quality of referencing is one of the first things your 2nd marker will pick up on when marking your dissertation. Set the right first impression.
+LaTeX may default to calling your references list a bibliography. You should change it to "References" if you can. Bibliography refers to general wider reading. References makes it clear that each of these sources is referred to in your work.
+Library Resources
+The library have guides, videos and workshops on referencing, see Referencing Made Easy. This is their specialist area. If you are lacking confidence, use them.
+Go to top

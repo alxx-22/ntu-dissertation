@@ -1,0 +1,6 @@
+Lecture 8 Overview
+This week we will cover:
+matrix exponential
+properties of the matrix exponential
+examples
+Go to top

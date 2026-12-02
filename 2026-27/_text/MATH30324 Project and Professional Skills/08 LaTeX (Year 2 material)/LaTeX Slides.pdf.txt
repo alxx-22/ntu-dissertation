@@ -1,0 +1,545 @@
+An Introduction to LATEX
+                   What is LATEX ?
+
+• LATEX is a markup language designed to make the creation of
+  complex documents easy.
+
+• Pronounced “lay-tek”, not “lay-tex”.
+                   Why use LATEX ?
+
+• Used widely in scientiﬁc world;
+• Required for some conference or journal submissions;
+• Allows you to think about content separately from formatting;
+• Excellent for typesetting equations/formulae;
+• Many automated features – eg. ﬁgure placement, section
+
+  numbering, citation management, tables of contents, lists of
+  ﬁgures and many, many more;
+• Much better at handling large documents than many
+  alternatives.
+                      LATEX Materials
+
+Everything is available on NOW.
+
+The ﬁle support.pdf contains links to a number of very useful web
+resources.
+
+The LaTeX Wiki-book is an excellent ﬁrst reference for most
+basic queries.
+
+When using LATEX, avoid ﬁlenames that contain spaces or
+special characters.
+
+Also avoid saving things e.g. on the Desktop, since this folder lives
+inside ‘C:\Documents & Settings’ !
+              LATEX Editors & Distributions
+
+Many LATEX editors are available:
+   • Texmaker (popular editor for windows users)
+   • TeXnicCenter (popular editor for windows users)
+   • Kile (popular editor for linux users)
+   • WinEdt
+
+You will also need to install a LATEX packages manager:
+   • Windows users will need to install MikTeX;
+   • Mac users should install MacTex;
+   • Linux users can download the texlive and texlive-latex
+      packages from their package manager, if available.
+
+Make sure you install the package manager before the editor.
+                           Overleaf
+
+In this module we will use an online resource called Overleaf.
+Go to
+
+                               www.overleaf.com
+Create an account using your email address and a password of your
+choice.
+Click New Project, select Blank Project and enter the project
+name ‘LaTeX Intro’.
+                     The LATEX Process
+
+We save our input ﬁle with ﬁle extension .tex – this ﬁle contains
+all the content of our document, together with instructions that
+tell LATEX how to present everything on the page.
+We then run the compiler in Overleaf by clicking on the
+‘Recompile’ button, which converts our tex ﬁle into a pdf ﬁle.
+Overleaf
+             Structure of a LATEX Document
+
+Every LATEX document has two parts:
+
+Preamble
+
+   • Contains any instructions or settings which apply to the
+      whole document.
+
+   • States which extra LATEX packages we want to use (if any).
+   • Always starts with a line stating the documentclass, i.e.
+
+      article, report, book, letter, etc.
+
+Body
+
+   • Contains all the document’s content.
+   • Always starts with \begin{document}.
+   • Always end with \end{document}.
+               Your First LATEX Document
+
+Type the following text into your overleaf tex ﬁle exactly:
+   \documentclass[12pt,a4paper]{report}
+   \begin{document}
+   This is my first Latex document.
+   \end{document}
+
+Press the compile button and check the pdf.
+             Your Second LATEX Document
+
+Download the ﬁle latin.tex from NOW, and save it on to your
+computer.
+Upload the ﬁle to overleaf, open it and press the compile button.
+View the results.
+Note: LATEX has automatically indented your paragraphs for you!
+                         Commands
+
+We will use commands to change the way our document looks.
+Commands do one of three things:
+
+   • Change the way the text looks.
+   • Change the structure of the document.
+   • Automatically generate some content.
+
+Command names will always begin with a backslash (\) and end
+with either a number, a space or any other non-letter.
+
+Some commands require additional arguments – these are placed
+in {}’s after the command name
+
+Any optional arguments will be placed in [ ]’s.
+                         Commands
+
+Changing the font
+
+\textbf{some text} produces bold text (some text),
+\textit{some text} produces italic text (some text),
+\texttt{some text} uses typewriter font (some text),
+\emph{some text} emphasises text.
+
+\emph is the same as \textit by default, but can be over-ridden by
+a journal’s style ﬁle.
+
+Commands can be nested to give two eﬀects at once, eg.
+\textbf{\textit{some text}} produces bold and italic text.
+
+Many more commands are available!
+               Structuring Your Document
+
+LATEX has built-in commands for adding document structure.
+Which elements are available depends upon the document class
+
+being used. The full list of options is:
+
+part           Available for everything apart from letters
+chapter        Only available for books and reports
+section        Available for everything apart from letters
+subsection     Available for everything apart from letters
+subsubsection  Available for everything apart from letters
+paragraph      Available for everything apart from letters
+subparagraph   Available for everything apart from letters
+
+To start a new chapter, simply type \chapter{Chapter title} at
+the appropriate place in the tex ﬁle.
+                       Adding Labels
+
+When we create a new chapter, for example, it will automatically
+be given the appropriate number – all other chapters will be
+renumbered accordingly.
+
+What if we want to refer to “Chapter 1” in the text? If we type
+this directly, the automatic renumbering won’t work.
+
+Instead we use the commands \label and \ref.
+
+After the chapter is created, give it a label. To reference it in the
+text, refer to that label.
+
+\chapter{Introduction}
+\label{chap:intro}
+
+As we saw in Chapter \ref{chap:intro}, . . .
+               Some Automated Content!
+
+To generate a table of contents, we type the command
+\tableofcontents at the beginning of the document’s body. (You
+may need to run PDF-Latex twice to see the result.)
+
+We can deﬁne the document’s title and author by putting the
+following in the preamble:
+
+\title{Document Title}
+\author{Document Authors}
+
+Adding the command \maketitle at the beginning of the body will
+display this information appropriately.
+
+Further commands are available for creating lists of ﬁgures, lists of
+tables, bibliographies and much more...
+               Your Chance to Investigate
+
+Use your document full of Latin text to try out the previous
+commands.
+
+   • Add three chapters and give each chapter at least one section.
+   • Add a table of contents.
+   • Give the document a title and author, and get latex to display
+
+      them.
+   • Make some text bold, some text italic and some text both
+
+      bold and italic.
+
+Try changing the documentclass from ‘report’ to ‘article’ – how
+does the document change?
+Remember: you can’t use ‘chapter’ in an article, so you’ll need to
+restructure slightly!
+                       Environments
+
+Environments are similar to commands, but usually have an eﬀect
+on a wider part of the document.
+
+Environments always start with \begin{} and always end with
+\end{}.
+
+\begin{env name}  \begin{document}  \begin{center}
+   ...               ...               ...
+
+\end{env name}    \end{document}    \end{center}
+
+Can put other commands inside it, also nested environments.
+
+Any command issued within an environment ceases to have eﬀect
+outside the environment.
+                   Bullet Points & Lists
+
+Lists                     Enumerations
+
+\begin{itemize}           \begin{enumerate}
+   \item The first item      \item The first item
+   \item The second item     \item The second item
+   \item The third item      \item The third item
+
+\end{itemize}             \end{enumerate}
+
+• The ﬁrst item           1. The ﬁrst item
+• The second item         2. The second item
+• The third item          3. The third item
+                      Using Packages
+
+Because the functionality of LATEX is so diverse, not all functions
+are available by default. To use some functions you ﬁrst need to
+tell LATEX to use the packages which contain them.
+To use a package, we type the following in the preamble:
+\usepackage[options]{package name}
+
+In complicated documents, we will often have many lines like this
+to include all the packages we need.
+                        Mathematics
+
+Standard LATEX distribution is able to handle relatively simple
+mathematical formulae.
+
+For more complicated expressions we will need to use the American
+Mathematical Society’s packages:
+
+In the preamble...
+
+   \usepackage{amsmath}
+   \usepackage{amssymb}
+
+Two types of mathematical formulae:
+   • in-line – i.e. in the middle of a sentance/paragraph
+   • display – i.e. on it’s own line surrounded by whitespace.
+                        Mathematics
+
+In-line mathematics is surrounded by dollar symbols.
+
+The square root of two is written $\sqrt{2}$ and is a very, very
+interesting number.
+
+                                          √
+The square root of two is written 2 and is a very, very interesting
+number.
+Useful Mathematics Commands
+
+Super/Sub-scripts     Fractions            Trigonometry
+
+        x n, xˆn            \frac{a}{b}        \sin, \cos, \tan
+         xn, xn
+                                        a       sin, cos, tan
+Greek letters                           b
+
+  \alpha, \beta, \pi  Greek letters (caps) Inequalities
+
+         α, β, π      \Gamma, \Delta, \Pi <, >, \leq, \geq
+
+                      Γ, Δ, Π              <, >, ≤, ≥
+                   Display Mathematics
+
+There is a choice of environments that you can use to display
+equations:
+
+   • equation – just one equation in the center of the page.
+   • eqnarray – multiple equations on consecutive lines.
+
+Note: eqnarray is renowned for being rubbish. You would be better
+using one of the following instead, but these are not available in
+this computer room:
+
+   • gather – centers your equations horizontally.
+   • align – you specify how your equations are aligned.
+
+Latex will automatically number your equations. If you don’t want
+an equation to have a number, put a ∗ after the environment name.
+Display Mathematics
+
+Some more complicated examples:
+
+\begin{equation}
+   \int 0ˆ1xˆ2\mathrm{d}x=\frac{1}{3}
+
+\end{equation}
+
+Z  1                                1
+
+    x2dx                         =  3                           (1)
+
+0
+
+Note: You can also give the equation a label so that it can be
+referred to in the text!
+                   Display Mathematics
+
+\begin{eqnarray}
+   \label{eq1} xˆ4+3yˆ2+1&=&0\\
+   \label{eq2} yˆ3-12xˆ2-21&=&0.
+
+\end{eqnarray}
+
+x4 + 3y2 + 1 = 0                        (2)
+
+y3 − 12x2 − 21 = 0.                     (3)
+
+Note 1: The & symbols surround the characters which are aligned
+between the two equations.
+
+Note 2: If you are using align instead of eqnarray, you only need
+one & per equation, not two.
+                       Display Mathematics
+
+\begin{eqnarray∗}      ⎛1 2 3⎞
+   \left(              ⎝4 5 6⎠
+   \begin{array}{ccc}
+      1 & 2 & 3 \\         789
+      4 & 5 & 6 \\
+      7&8&9
+   \end{array}
+   \right)
+
+\end{eqnarray∗}
+
+Note 1: The ∗ symbols remove the equation numbers.
+
+Note 2: ‘ccc’ means that all three columns are centre-aligned.
+                    Special Characters
+
+Many characters have special meaning, often giving the compiler
+some information about how to format the text:
+
+   • $ is used for in-line mathematics;
+   • # is used to deﬁne arguments;
+   • & is used to separate items in arrays/tables;
+   • creates a subscript;
+   • ˆ creates a superscript;
+   • ∼ represents a non-breaking space;
+   • % comments the line (the compiler will ignore the line).
+Special Characters
+
+• If we wish to use any of these symbols in our document, we
+  must tell the compiler to ignore their special meaning. We do
+  so by preceding the character with a backslash.
+
+# = \# $ = \$  & = \&                       =\
+
+% = \% { = \{  } = \}
+
+• One way to get a backslash: $\backslash$
+   Some Typesetting Hints
+
+A quick note on dashes
+
+−  = hyphen (in compound adjectives, eg. man-eating)
+
+−− = en-dash (between numbers or names etc.)
+
+− − − = em-dash (used as punctuation – slightly out-dated)
+
+A quick note on quotation marks
+
+   • The apostrophe key on your keyboard will always give you a
+      closing speech mark.
+
+   • To get an opening speech mark, press the key to the left of 1
+      on your keyboard.
+               Your Chance to Investigate
+
+Try adding the following elements to your Latin document:
+   • Bullet pointed lists.
+   • Numbered lists.
+   • Try putting one list environment inside another to create
+      nested bullet points.
+   • Mathematical equations.
+
+Coming up next: adding ﬁgures and tables...
+                    Including Graphics
+
+To add graphics we will need to use the graphicx package.
+
+In the preamble...
+
+\usepackage{graphicx}
+
+LaTeX only supports certain types of image ﬁles, for example:
+                        • .jpg
+                        • .png
+                        • .pdf
+                    Including Graphics
+
+In the body...
+
+\includegraphics[options]{ﬁlename}
+
+The graphic will be added to the document in the exact place that
+the command is issued. This usually doesn’t look very pretty –
+we’ll see a much better way shortly.
+Options can specify the graphic’s size, angle of rotation, etc.
+Usually just specifying the width is suﬃcient...
+
+For example...
+
+\includegraphics[width=0.7\textwidth]{myﬁgure.jpg}
+
+This will produce a ﬁgure 70% of the width of the page. If you
+prefer you can specify the size in centimetres (cm) or inches (in).
+                       Adding Tables
+
+We use the tabular environment to create a table:
+
+\begin{tabular}{l|c|r}  A  B                       C
+   A & B & C\\
+   \hline               One Two Three
+   One & Two & Three\\
+   Four & Five & Six    Four Five Six
+
+\end{tabular}
+
+Tabular requires a list of arguments containing one letter for each
+column. l = left-aligned, c = centre-aligned, r = right-aligned.
+
+If we want a vertical line between to columns, we put a pipe
+symbol (|) in the appropriate place in the argument list.
+
+& separates the data for the columns, and \\ starts a new row.
+
+\hline draws a horizontal line between two rows.
+                    Float Environments
+
+Float environments improve the placement of graphics and tables
+in the document.
+
+By placing a graphic/table inside a ﬂoat environment, latex will
+automatically position it in the most convenient place – usually at
+the top of a page.
+
+You no longer have exact control over where the graphic/table is
+placed. It may not turn up exactly where you think you want it to;
+however, latex nearly always knows better than you!
+
+By placing graphics/tables inside a ﬂoat environment you can also
+create a caption and give it a label so that it can be referenced in
+the text.
+                    Float Environments
+
+The ﬂoat environment used for graphics is called ﬁgure.
+
+\begin{figure}[tbp]
+    \begin{center}
+         \includegraphics[width=0.7\textwidth]{myfig.jpg}
+    \end{center}
+    \caption{Here is a picture of something}
+    \label{fig:1}
+
+\end{figure}
+
+The options [tbp] tell latex that you want the ﬁgure to be either at
+the top/bottom of a page, on it’s own page. Delete as appropriate.
+
+If latex really can’t accomodate your options it will over-ride them.
+If you want to you can try to stop it from doing so with arguments
+like [t!]. This is generally to be avoided.
+                    Float Environments
+
+The ﬂoat environment used for tables is called table.
+
+\begin{table}[tbp]
+    \begin{center}
+         \begin{tabular}{l|c|r}
+              A & B & C\\
+              \hline
+              1 & 2 & 3\\
+              4&5&6
+         \end{tabular}
+    \end{center}
+    \caption{Here is a table}
+    \label{tab:1}
+
+\end{table}
+               Your Chance to Investigate
+
+Try adding the following elements to your Latin document:
+   • Figures.
+   • Tables.
+ Managing Citations: how to create a bibliography
+
+This is where you put all your references. One way of doing this is
+to use the thebibliography environment, to hold your reference
+list at the end of the tex ﬁle.
+
+To cite a reference...
+
+   Something interesting is written in \cite{nelson2011}.
+
+Which produces something like:
+      Something interesting is written in [2].
+
+To cite two references together...
+
+   Something else is written in \cite{chappell2012,beardah2010}.
+
+Which produces something like:
+      Something else is written in [3,4].
+   Managing Citations: an embedded bibliography
+
+References are held in the thebibliography environment.
+Each citation is deﬁned using the command \bibitem{cite key}.
+
+       \begin{thebibliography}{9}
+            \bibitem{lamport1994}
+            Leslie Lamport,
+            \emph{\LaTeX: A Document Preparation System}.
+            Addison Wesley, Massachusetts,
+            2nd Edition, 1994.
+
+       \end{thebibliography}
+
+The 9 refers to the maximum number of citations in your list.
+

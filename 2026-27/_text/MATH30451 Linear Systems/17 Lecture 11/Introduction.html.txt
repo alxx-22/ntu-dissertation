@@ -1,0 +1,6 @@
+Lecture 11 Overview
+This week we will cover:
+Further examples of Markov processes
+Regular matrices
+Long-term behaviour of Markov processes and equilibrium solutions
+Go to top

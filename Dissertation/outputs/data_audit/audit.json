@@ -1,0 +1,190 @@
+{
+  "timepoint_values": {
+    "0": 364465
+  },
+  "weekday_trips": 4966,
+  "weekday_stop_events": 161347,
+  "links_directed": 2553,
+  "share_links_turn_up_and_go": 0.2698785742264003,
+  "busy_links_median_wait_ratio": 1.0995449374288964,
+  "busy_links_multi_route_median_wait_ratio": 1.137037037037037,
+  "busy_links_single_route_median_wait_ratio": 1.0,
+  "example_irregular": [
+    {
+      "from": "Turpin Avenue",
+      "to": "Newton Road",
+      "per_hour": 12.0,
+      "routes": 2,
+      "mean_headway_min": 4.97,
+      "cv": 0.81,
+      "expected_wait_min": 4.1,
+      "even_wait_min": 2.5,
+      "wait_ratio": 1.64
+    },
+    {
+      "from": "Newton Road",
+      "to": "Turpin Avenue",
+      "per_hour": 12.0,
+      "routes": 2,
+      "mean_headway_min": 4.93,
+      "cv": 0.81,
+      "expected_wait_min": 4.09,
+      "even_wait_min": 2.5,
+      "wait_ratio": 1.64
+    },
+    {
+      "from": "High Street",
+      "to": "Ruddington Green",
+      "per_hour": 8.0,
+      "routes": 2,
+      "mean_headway_min": 7.33,
+      "cv": 0.82,
+      "expected_wait_min": 6.13,
+      "even_wait_min": 3.75,
+      "wait_ratio": 1.63
+    },
+    {
+      "from": "Carlton Square",
+      "to": "Manor Green Walk",
+      "per_hour": 8.0,
+      "routes": 3,
+      "mean_headway_min": 7.44,
+      "cv": 0.71,
+      "expected_wait_min": 5.58,
+      "even_wait_min": 3.75,
+      "wait_ratio": 1.49
+    },
+    {
+      "from": "Leonard Street",
+      "to": "Headstocks",
+      "per_hour": 12.0,
+      "routes": 5,
+      "mean_headway_min": 4.88,
+      "cv": 0.7,
+      "expected_wait_min": 3.64,
+      "even_wait_min": 2.5,
+      "wait_ratio": 1.46
+    }
+  ],
+  "example_busiest": [
+    {
+      "from": "Forest Recreation Ground",
+      "to": "Forest Road",
+      "per_hour": 35.8,
+      "routes": 14,
+      "mean_headway_min": 1.67,
+      "cv": 0.45,
+      "expected_wait_min": 1.01,
+      "even_wait_min": 0.84,
+      "wait_ratio": 1.2
+    },
+    {
+      "from": "Huntingdon Street",
+      "to": "Woodborough Road",
+      "per_hour": 35.8,
+      "routes": 14,
+      "mean_headway_min": 1.68,
+      "cv": 0.45,
+      "expected_wait_min": 1.01,
+      "even_wait_min": 0.84,
+      "wait_ratio": 1.2
+    },
+    {
+      "from": "Forest Road",
+      "to": "Huntingdon Street",
+      "per_hour": 35.8,
+      "routes": 14,
+      "mean_headway_min": 1.68,
+      "cv": 0.45,
+      "expected_wait_min": 1.01,
+      "even_wait_min": 0.84,
+      "wait_ratio": 1.2
+    },
+    {
+      "from": "Woodborough Road",
+      "to": "City, Victoria Centre J1",
+      "per_hour": 35.8,
+      "routes": 14,
+      "mean_headway_min": 1.68,
+      "cv": 0.45,
+      "expected_wait_min": 1.01,
+      "even_wait_min": 0.84,
+      "wait_ratio": 1.2
+    },
+    {
+      "from": "City, Victoria Centre J1",
+      "to": "City, S Sherwood St G3",
+      "per_hour": 34.4,
+      "routes": 15,
+      "mean_headway_min": 1.74,
+      "cv": 0.46,
+      "expected_wait_min": 1.06,
+      "even_wait_min": 0.87,
+      "wait_ratio": 1.21
+    }
+  ],
+  "timing_segments_compared": 0,
+  "segments_am_slower_by_25pct_or_more": NaN,
+  "segments_median_ratio": NaN,
+  "segments_top": [],
+  "trip_patterns_compared": 84,
+  "trip_patterns_median_ratio": 1.221111111111111,
+  "trip_patterns_top": [
+    {
+      "am": 43.0,
+      "ev": 27.0,
+      "ratio": 1.59,
+      "route": "70"
+    },
+    {
+      "am": 42.0,
+      "ev": 26.5,
+      "ratio": 1.58,
+      "route": "71"
+    },
+    {
+      "am": 40.0,
+      "ev": 27.0,
+      "ratio": 1.48,
+      "route": "30"
+    },
+    {
+      "am": 42.5,
+      "ev": 29.0,
+      "ratio": 1.47,
+      "route": "15"
+    },
+    {
+      "am": 38.0,
+      "ev": 26.0,
+      "ratio": 1.46,
+      "route": "44"
+    },
+    {
+      "am": 85.0,
+      "ev": 59.0,
+      "ratio": 1.44,
+      "route": "79"
+    }
+  ],
+  "chains_real": {
+    "chains": 480,
+    "mean_len": 1.9645833333333333,
+    "median_len": 1.0,
+    "p90_len": 4.0,
+    "max_len": 17,
+    "share_deg2_with_both_neighbours_deg2": 0.3107104984093319
+  },
+  "chains_rewired_mean": {
+    "chains": 477.7,
+    "mean_len": 1.9745356046169644,
+    "median_len": 1.45,
+    "p90_len": 3.9,
+    "max_len": 11.0,
+    "share_deg2_with_both_neighbours_deg2": 0.24241781548250266
+  },
+  "blocks_in_service": 260,
+  "max_trips_running_at_once": 222,
+  "time_of_max": "15:35",
+  "blocks_running_more_than_one_route": 154
+}

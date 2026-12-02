@@ -1,0 +1,5 @@
+Welcome to the module
+Welcome to the NOW learning room for MATH30461 Partial Differential Equations.
+This module will be taught by Dr Martin Nelson in both semesters.
+The module builds on previous modules that involve differential equations - in particular, the Year 2 module "Differential Equations". While much of your prior Year 2 teaching has involved ODEs, here we will be looking at PDEs (Partial Differential Equations) - important tools for modelling various systems from the Engineering or Physics areas of Science, and many others.
+Go to top

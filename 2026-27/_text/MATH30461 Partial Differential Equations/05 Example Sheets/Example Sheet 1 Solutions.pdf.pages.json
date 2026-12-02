@@ -1,0 +1,42 @@
+[
+    {
+        "page":  1,
+        "text":  "Page 1\nExample Sheet 1 Solutions Page 1",
+        "src":  "image"
+    },
+    {
+        "page":  2,
+        "text":  "Page 2\nExample Sheet 1 Solutions Page 2",
+        "src":  "image"
+    },
+    {
+        "page":  3,
+        "text":  "Page 3\nx.-r-e—.n\n_ 1-6 — \\\nOGY\nExample Sheet 1 Solutions Page 3",
+        "src":  "ocr"
+    },
+    {
+        "page":  4,
+        "text":  "page 4\ncP\nis\nC.05\nCOS\ns OQ Cao -S B\naoc e\nnot e *\nExample Sheet 1 Solutions Page 4\ncos (20\nCos",
+        "src":  "ocr"
+    },
+    {
+        "page":  5,
+        "text":  "Page 5\noG2b\n— -i- I-Coc =\n\\ YIG\nExample Sheet I Solutions Page 5",
+        "src":  "ocr"
+    },
+    {
+        "page":  6,
+        "text":  "Page 6\nFor\nor\nPor \u003c O\nExample Sheet 1 Solutions Page 6\nRs",
+        "src":  "ocr"
+    },
+    {
+        "page":  7,
+        "text":  "Page 7\nExample Sheet 1 Solutions Page 7",
+        "src":  "image"
+    },
+    {
+        "page":  8,
+        "text":  "Page 8\nas\nCOS\n(\u0027\u0026Ä) = Cos\nZcs\nExample Sheet 1 Solutions Page 8",
+        "src":  "ocr"
+    }
+]

@@ -1,0 +1,8 @@
+Lecture 16 Review
+This week we covered:
+The controllability matrix
+Introduction to Observability
+After completing this weeks activities you should:
+Be able to compute the controllability matrix for a system and use it to determine whether the system is controllable
+Be aware of the concept of Observability and how it relates to Controllability
+Go to top

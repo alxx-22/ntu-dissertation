@@ -1,0 +1,32 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series\nExample 2.1: Solve the heat equation\nut = Duxx,\non the domain x ∈ [0, 1] subject to the boundary/initial conditions\nu(0, t) = 0, u(1, t) = 0, u(x, 0) = f (x) = x − x2.\nWe already know from Lecture 1 that the solution is of the form\n∞\nu(x, t) = Bn sin (nπx) e−n2π2Dt.\nn=1\n(We have set L = 1 here.)\nWe need to write f (x) as a Fourier sine series.",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series\nWrite\n∞\nf (x) = bn sin(nπx),\nn=1\nwhere 1\nbn = 2 f (x) sin(nπx)dx.\n0\nIntegration by parts...",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series\nSo, we know that our general solution is\n∞\nu(x, t) = Bn sin (nπx) e−n2π2Dt,\nn=1\nand at t = 0 we have\n∞\nu(x, 0) = Bn sin (nπx) ,\nn=1\nwhich must equal\n∞ bn = 4 [1 − (−1)n] .\nn3π3\nf (x) = bn sin (nπx) , with\nn=1\nSo, clearly we choose Bn = bn.",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series\nOur particular solution is\n∞ 4\nn3π3\nu(x, t) = [1 − (−1)n] sin (nπx) e−n2π2Dt.\nn=1",
+        "src":  "text"
+    }
+]

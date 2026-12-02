@@ -1,0 +1,5 @@
+Welcome to the module
+Hello, my name is Dr Golnaz Shahtahmassebi, I am Associate Professor in Applied Statistics.
+Stochastic processes as a topic is interesting because they allow us to model and analyse systems that are subject to random fluctuations. This is important because many real-world systems, such as financial markets, traffic flows, and weather patterns, are inherently stochastic.
+You will find the relationship between this module and Linear Systems, Statistical Modelling and Applied Statistics.
+Go to top

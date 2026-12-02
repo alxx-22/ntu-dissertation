@@ -1,0 +1,12 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Differential Equations\nExample sheet 2: Basic PDE Solutions\n1. Find a function u = u(x, t) that satisﬁes the PDE\nuxx = 0\nsubject to the boundary conditions u(0, t) = t2 and u(1, t) = 1.\n2. Find a condition upon the constants a and b (in terms of the diﬀusivity k) under\nwhich the function\nu(x, t) = eat sin (bx)\nis a solution to the one-dimensional heat equation\nut = kuxx.\n3. For u = u(x, y), ﬁnd the general solution of the PDE\nuy + u = exy.\nHint: Treat as an ODE in y.\n4. For u = u(x, t), ﬁnd the general solution to the PDE\nuxt + 3ux = 1.\nHint: Let v = ux and solve for v ﬁrst.\n5. Find the solution to the PDE ∂2u = 0,\n∂x∂y\nwhich satisﬁes the conditions that u(0, y) = sin y + 1 and u(x, 0) = ex.\n6. Solve the PDE ∂2u\n∂y2\n= 2y sin x,\nsubject to the boundary conditions\nu(x, 1) = sin x + cos x + x2, and u(0, y) = y.\n3\n7. Find the general solution u = u(x, y) of the following PDE\n∂u = cosh (x)yu.\n∂y",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Differential Equations\n8. Show that, for any twice diﬀerentiable functions f and g, the function\nu(x, t) = 1 [f (x − ct) + g(x + ct)]\n2\nis a solution to the one-dimensional wave equation, given by\n∂2u = c2 ∂ 2u .\n∂t2 ∂ x2\nHint: Use change of variables z1 = x − ct and z2 = x + ct, and then compute the\npartial derivatives via chain rule. For example\nux = 1 ∂z1 df + ∂z2 dg .\n2 ∂x dz1 ∂x dz2\nNote: This result is connected to the classical result that any solution to the 1D wave\nequation can be written as a sum of a left-travelling wave and a right-travelling wave.\nWe’ll see more solutions like this later in Semester 1.",
+        "src":  "text"
+    }
+]

@@ -1,0 +1,200 @@
+"count_point_id","region_id","region_name","local_authority_id","local_authority_name","road_name","road_type","start_junction_road_name","end_junction_road_name","easting","northing","latitude","longitude","link_length_km","link_length_miles"
+7176,2,"East Midlands",188,"Nottingham","A6005","Major","A6130","A6008",455800,339140,52.94677319,-1.17101568,1.5,0.9
+7350,2,"East Midlands",188,"Nottingham","A6514","Major","A52(T)","A609",454480,339300,52.94834671,-1.19063026,1.5,0.9
+7351,2,"East Midlands",188,"Nottingham","A60","Major","A6011","A6008",457880,339000,52.94529464,-1.14008932,0.3,0.2
+7874,2,"East Midlands",188,"Nottingham","A611","Major","A6514","A6002",455060,345500,53.00401385,-1.18094678,4,2.5
+7875,2,"East Midlands",188,"Nottingham","A6130","Major","A610","A60",456020,341275,52.96593979,-1.16737365,1.8,1.1
+17297,2,"East Midlands",188,"Nottingham","A610","Major","A6514","A6130",455000,341300,52.96626983,-1.18255359,1.2,0.7
+17303,2,"East Midlands",188,"Nottingham","A6514","Major","A610","A611",456073,343426,52.98526762,-1.16621211,2.6,1.6
+17304,2,"East Midlands",188,"Nottingham","A52","Major","A6005","A453 Queens Drive",455600,338000,52.93654724,-1.17418699,1.6,1
+17852,2,"East Midlands",188,"Nottingham","A60","Major","A60 Mansfield Rd","A60 Glasshouse St",457450,340470,52.95855350,-1.14622801,0.8,0.5
+17853,2,"East Midlands",188,"Nottingham","A60","Major","LA Boundary","B685",458050,338300,52.93898452,-1.13768461,0.3,0.2
+17854,2,"East Midlands",188,"Nottingham","A609","Major","A6514","A6130",455000,340100,52.95548431,-1.18275669,1.1,0.7
+17855,2,"East Midlands",188,"Nottingham","A6011","Major","A60","B685",458000,338840,52.94384359,-1.13833223,0.4,0.2
+17856,2,"East Midlands",188,"Nottingham","A6130","Major","A6200","A609",455500,340000,52.95453410,-1.17533234,0.5,0.3
+17857,2,"East Midlands",188,"Nottingham","A6008","Major","Carrington St","A60",457757,339134,52.94651230,-1.14189578,0.5,0.3
+18325,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Upper Parliament Street","A60",457150,340200,52.95615866,-1.15074093,0.8,0.5
+26550,2,"East Midlands",188,"Nottingham","A6200","Major","A6130","A609/A610",455962,339964,52.95416261,-1.16846296,1.2,0.7
+27200,2,"East Midlands",188,"Nottingham","A6005","Major","A6464","A52",455000,338340,52.93966507,-1.18305491,1.9,1.2
+27360,2,"East Midlands",188,"Nottingham","A609","Major","A6002","A6514",454000,340000,52.95468682,-1.19765734,3.6,2.2
+27363,2,"East Midlands",188,"Nottingham","A6002","Major","B682","A611",454360,346100,53.00947810,-1.19127634,0.6,0.4
+27369,2,"East Midlands",188,"Nottingham","A6514","Major","A609","A610",454450,341000,52.96362950,-1.19079220,2.1,1.3
+27898,2,"East Midlands",188,"Nottingham","A60","Major","A6008","Station St",457880,339200,52.94709230,-1.14005373,0.2,0.1
+27899,2,"East Midlands",188,"Nottingham","A6464","Major","A52","A6005",452843,338029,52.93708536,-1.21519698,1.4,0.9
+28303,2,"East Midlands",188,"Nottingham","A60","Major","Station St","A6008",457860,339400,52.94889211,-1.14031576,0.2,0.1
+28415,2,"East Midlands",188,"Nottingham","A6008","Major","A610 South Sherwood Street","A60 Milton Street",457200,340080,52.95507476,-1.15001786,0.2,0.1
+37407,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Collin St","A610",456991,339774,52.95234656,-1.15318212,0.7,0.4
+37409,2,"East Midlands",188,"Nottingham","A610","Major","B6008","A6514",454000,343260,52.98398797,-1.19711516,2.2,1.4
+37416,2,"East Midlands",188,"Nottingham","A52","Major","A6200","A6005",454735,338607,52.94209197,-1.18695234,0.8,0.5
+37959,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Hockley","A6008 Lower Parliament Street",457747,340000,52.95429723,-1.14189079,0.2,0.1
+37960,2,"East Midlands",188,"Nottingham","A611","Major","A60","A6514",456890,342000,52.97236485,-1.15429497,1.8,1.1
+37961,2,"East Midlands",188,"Nottingham","A6005","Major","A52","A6130",455600,339000,52.94553563,-1.17401544,1.2,0.7
+37963,2,"East Midlands",188,"Nottingham","A6130","Major","A609","A610",455430,340500,52.95903530,-1.17628884,1,0.6
+38237,2,"East Midlands",188,"Nottingham","A610","Major","Tollhouse Hill","A6008",457000,340084,52.95513196,-1.15299381,0.4,0.2
+38358,2,"East Midlands",188,"Nottingham","A6008","Major","A60","Glasshouse St",457450,340100,52.95522787,-1.14629344,0.3,0.2
+38423,2,"East Midlands",188,"Nottingham","A6002","Major","LA Boundary","LA Boundary",451013,340600,52.96037067,-1.24202074,0.7,0.4
+46610,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Lower Parliament Street","A6008 Hockley",457850,340000,52.95428616,-1.14035782,0.2,0.1
+47925,2,"East Midlands",188,"Nottingham","A453","Major","A52","A6008",456900,338911,52.94459931,-1.15468752,2.5,1.6
+47927,2,"East Midlands",188,"Nottingham","A6130","Major","A6005","A6200",455600,339200,52.94733326,-1.17398118,0.6,0.4
+48221,2,"East Midlands",188,"Nottingham","A60","Major","A6008","A60 Huntingdon St",457196,340631,52.96002768,-1.14998039,0.8,0.5
+48407,2,"East Midlands",188,"Nottingham","A6002","Major","LA Boundary","B682",452790,345100,53.00064652,-1.21483693,2.3,1.4
+48497,2,"East Midlands",188,"Nottingham","A60","Major","A6008","A6008",457320,340160,52.95578103,-1.14821772,0.3,0.2
+56182,2,"East Midlands",188,"Nottingham","A60","Major","A6130","A611",456930,341700,52.96966420,-1.15375214,0.3,0.2
+56188,2,"East Midlands",188,"Nottingham","A52","Major","A453 Queens Drive","A453 Clifton Lane",456190,336700,52.92480071,-1.16563384,0.8,0.5
+56557,2,"East Midlands",188,"Nottingham","A52","Major","A6464","A6514",454000,338860,52.94444014,-1.19784624,2.1,1.3
+56838,2,"East Midlands",188,"Nottingham","A609","Major","A6130","A610/A6200",456000,340180,52.95610005,-1.16786024,0.9,0.6
+56857,2,"East Midlands",188,"Nottingham","A610","Major","A6130","A609",456000,340520,52.95915594,-1.16780167,1.4,0.9
+56903,2,"East Midlands",188,"Nottingham","A453","Major","C1 Crusader Roundabout","A453 split",455000,335035,52.90995766,-1.18361344,2.5,1.6
+57380,2,"East Midlands",188,"Nottingham","A6514","Major","A611","A60",457300,343919,52.98956933,-1.14785066,1.7,1.1
+57482,2,"East Midlands",188,"Nottingham","A6008","Major","A453","A6005",457060,339140,52.94664064,-1.15226652,0.5,0.3
+57731,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Fisher Gate","A612",457959,339800,52.95247677,-1.13877121,0.3,0.2
+57733,2,"East Midlands",188,"Nottingham","A6008","Major","A453","Carrington St",457299,338970,52.94508721,-1.14873999,0.6,0.4
+57890,2,"East Midlands",188,"Nottingham","A6008","Major","A610","A6008 South Sherwood Street",456900,340000,52.95438757,-1.15449682,0.4,0.2
+57924,2,"East Midlands",188,"Nottingham","A6200","Major","A52","A6130",455000,339220,52.94757484,-1.18290547,1.3,0.8
+57958,2,"East Midlands",188,"Nottingham","A60","Major","A60 Huntingdon Street","A6130",457040,341100,52.96425970,-1.15222004,0.6,0.4
+58064,2,"East Midlands",188,"Nottingham","A610","Major","A609/A6200","A6008",456600,340110,52.95540798,-1.15894248,0.5,0.3
+70291,2,"East Midlands",188,"Nottingham","A60","Major","B685","A6011",457920,338550,52.94124560,-1.13957424,0.4,0.2
+70293,2,"East Midlands",188,"Nottingham","A6011","Major","B685","A6011 Lady Bay Bridge",458300,338810,52.94354150,-1.13387372,0.3,0.2
+70294,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Wilford Street","A6008 Collin Street",457400,339390,52.94885153,-1.14716298,0.4,0.2
+70295,2,"East Midlands",188,"Nottingham","A6008","Major","Collin Street","A60 London Road",457640,339440,52.94927527,-1.14358258,0.4,0.2
+70296,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Hockley","A6008 Fisher Gate",457840,339720,52.95177052,-1.14055647,0.4,0.2
+73856,2,"East Midlands",188,"Nottingham","A52","Major","A453 Clifton Lane","LA Boundary",456459,335966,52.91817494,-1.16176002,0.8,0.5
+73859,2,"East Midlands",188,"Nottingham","A6011","Major","A6011","LA Boundary",458410,338820,52.94361945,-1.13223518,0.2,0.1
+73860,2,"East Midlands",188,"Nottingham","A60","Major","A611","LA Boundary",457111,342229,52.97439969,-1.15096414,1.9,1.2
+73864,2,"East Midlands",188,"Nottingham","A610","Major","LA Boundary","B6008",453480,343580,52.98691624,-1.20480723,0.3,0.2
+73866,2,"East Midlands",188,"Nottingham","M1","Major","LA Boundary","LA Boundary",450830,343135,52.98317359,-1.24434846,0.3,0.2
+73869,2,"East Midlands",188,"Nottingham","A453","Major","LA Boundary","C1 Crusader Roundabout",454150,334000,52.90074073,-1.19642313,1.1,0.7
+73872,2,"East Midlands",188,"Nottingham","A6002","Major","LA Boundary","LA Boundary",451220,341185,52.96560928,-1.23884746,0.1,0.1
+73874,2,"East Midlands",188,"Nottingham","A6002","Major","LA Boundary","LA Boundary",451550,342400,52.97649871,-1.23374212,1.4,0.9
+74204,2,"East Midlands",188,"Nottingham","A6008","Major","A6005","A6008 Collin Street",457210,339420,52.94914142,-1.14998516,0.2,0.1
+75213,2,"East Midlands",188,"Nottingham","A52","Major","A453","A453",456360,336330,52.92145715,-1.16316934,0.4,0.2
+75214,2,"East Midlands",188,"Nottingham","A453","Major","A453 split","A52",456300,336380,52.92191286,-1.16405302,0.3,0.2
+75215,2,"East Midlands",188,"Nottingham","A453","Major","A453 split","A52",456320,336280,52.92101191,-1.16377284,0.3,0.2
+75216,2,"East Midlands",188,"Nottingham","A6514","Major","A609","A609",454350,340050,52.95510100,-1.19243969,0.3,0.2
+75217,2,"East Midlands",188,"Nottingham","A610","Major","A609/A6200","Clarendon Street",456650,340140,52.95567235,-1.15819310,0.4,0.2
+75218,2,"East Midlands",188,"Nottingham","A610","Major","A6008","Clarendon Street",456800,340070,52.95502733,-1.15597286,0.1,0.1
+75219,2,"East Midlands",188,"Nottingham","A60","Major","A60 Glasshouse Street","A60 King Edward Street",457550,340300,52.95701481,-1.14476966,0.3,0.2
+75220,2,"East Midlands",188,"Nottingham","A60","Major","A6008 Lower Parliament St","A60 Huntingdon Street",457600,340170,52.95584099,-1.14404850,0.1,0.1
+75221,2,"East Midlands",188,"Nottingham","A6008","Major","A60 King Edward Street","A6008 Cranbrook St",457600,340110,52.95530170,-1.14405913,0.2,0.1
+75222,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Cranbrook Street","A60 Huntingdon Street",457700,340100,52.95520109,-1.14257255,0.1,0.1
+75223,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Belward Street","A6008 Lower Parliament Street",457850,339940,52.95374687,-1.14036850,0.1,0.1
+75224,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Hockley","A612",457930,339900,52.95337872,-1.13918499,0.1,0.1
+75225,2,"East Midlands",188,"Nottingham","A6008","Major","A60","A6008 Fisher Gate",457860,339560,52.95033024,-1.14028730,0.2,0.1
+89152,2,"East Midlands",188,"Nottingham","A453","Major","A453 split","A52",456186,336485,52.92286858,-1.16573035,0.7,0.4
+89153,2,"East Midlands",188,"Nottingham","A52","Major","A453 split","A52",456324,336578,52.92369009,-1.16366191,0.1,0.1
+89326,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Greyfriar Gate","A6008 Canal Street",457640,339440,52.94927527,-1.14358258,0.4,0.2
+90176,2,"East Midlands",188,"Nottingham","A60","Major","A60 King Edward Street","A6008 Lower Parliament Street",457700,340150,52.95565050,-1.14256367,0.2,0.1
+90202,2,"East Midlands",188,"Nottingham","A6011","Major","A60","A6011 junction",458082,338568,52.94138992,-1.13716067,0.4,0.2
+90309,2,"East Midlands",188,"Nottingham","A453","Major","A52","A6008",456900,338911,52.94459931,-1.15468752,2.9,1.8
+99028,2,"East Midlands",188,"Nottingham","A611","Major","A6002","LA Boundary",454600,347000,53.01754307,-1.18754783,0.5,0.3
+99033,2,"East Midlands",188,"Nottingham","A612","Major","A6011","LA Boundary",459995,339622,52.95065353,-1.10850326,2.8,1.7
+99034,2,"East Midlands",188,"Nottingham","A612","Major","B686","A6011",458250,339560,52.95028814,-1.13448337,1.1,0.7
+99035,2,"East Midlands",188,"Nottingham","A612","Major","A6008","B686",458000,339900,52.95337118,-1.13814318,0.2,0.1
+99037,2,"East Midlands",188,"Nottingham","A60","Major","A60 Huntingdon Street","A6008 Lower Parliament Street",457470,340250,52.95657396,-1.14596924,0.3,0.2
+99038,2,"East Midlands",188,"Nottingham","A60","Major","A60 King Edward Street","A6008 Lower Parliament Street",457700,340150,52.95565050,-1.14256367,0.2,0.1
+99039,2,"East Midlands",188,"Nottingham","A6011","Major","A6011 Lady Bay Bridge","A612",458440,339000,52.94523408,-1.13175646,0.3,0.2
+99702,2,"East Midlands",188,"Nottingham","A6008","Major","A6008 Greyfriar Gate","A6008 Canal Street",457300,339470,52.94958126,-1.14863702,0.3,0.2
+800268,2,"East Midlands",188,"Nottingham","B680","Minor",,,456642,335701,52.91577383,-1.15908479,,
+801330,2,"East Midlands",188,"Nottingham","C","Minor",,,452711,338354,52.94001949,-1.21710830,,
+803981,2,"East Midlands",188,"Nottingham","U","Minor",,,451552,339255,52.94822999,-1.23421015,,
+803982,2,"East Midlands",188,"Nottingham","U","Minor",,,453608,340204,52.95655953,-1.20345809,,
+803983,2,"East Midlands",188,"Nottingham","U","Minor",,,452317,339696,52.95212024,-1.22275515,,
+803984,2,"East Midlands",188,"Nottingham","U","Minor",,,451893,342195,52.97462315,-1.22866728,,
+803985,2,"East Midlands",188,"Nottingham","U","Minor",,,452338,341117,52.96489066,-1.22221439,,
+803986,2,"East Midlands",188,"Nottingham","U","Minor",,,455942,340887,52.96246056,-1.16860177,,
+803987,2,"East Midlands",188,"Nottingham","U","Minor",,,455281,339629,52.95122212,-1.17865466,,
+803988,2,"East Midlands",188,"Nottingham","U","Minor",,,455461,343024,52.98171789,-1.17539577,,
+803989,2,"East Midlands",188,"Nottingham","U","Minor",,,455267,342722,52.97902346,-1.17833640,,
+806383,2,"East Midlands",188,"Nottingham","U","Minor",,,456198,342131,52.97361500,-1.16457523,,
+806509,2,"East Midlands",188,"Nottingham","U","Minor",,,455401,341468,52.96773862,-1.17655531,,
+806855,2,"East Midlands",188,"Nottingham","U","Minor",,,455892,343824,52.98886377,-1.16883919,,
+806974,2,"East Midlands",188,"Nottingham","U","Minor",,,457016,342891,52.98035983,-1.15226195,,
+807002,2,"East Midlands",188,"Nottingham","U","Minor",,,452377,341845,52.97143035,-1.22151667,,
+807119,2,"East Midlands",188,"Nottingham","U","Minor",,,457149,338596,52.94174153,-1.15103771,,
+807262,2,"East Midlands",188,"Nottingham","U","Minor",,,455101,346200,53.01030135,-1.18021668,,
+807301,2,"East Midlands",188,"Nottingham","U","Minor",,,457205,340559,52.95937957,-1.14985910,,
+807667,2,"East Midlands",188,"Nottingham","U","Minor",,,455338,335083,52.91035451,-1.17857998,,
+808145,2,"East Midlands",188,"Nottingham","U","Minor",,,457318,343607,52.98676315,-1.14763785,,
+808341,2,"East Midlands",188,"Nottingham","B683","Minor",,,455932,343896,52.98950675,-1.16823097,,
+808556,2,"East Midlands",188,"Nottingham","U","Minor",,,456812,340175,52.95596981,-1.15577590,,
+808724,2,"East Midlands",188,"Nottingham","U","Minor",,,459625,340593,52.95942220,-1.11383139,,
+809323,2,"East Midlands",188,"Nottingham","U","Minor",,,457935,341297,52.96593464,-1.13886138,,
+809546,2,"East Midlands",188,"Nottingham","U","Minor",,,455826,334508,52.90513591,-1.17142301,,
+809828,2,"East Midlands",188,"Nottingham","U","Minor",,,453776,342729,52.97923772,-1.20053957,,
+810007,2,"East Midlands",188,"Nottingham","U","Minor",,,452913,342428,52.97661800,-1.21344085,,
+810055,2,"East Midlands",188,"Nottingham","U","Minor",,,454630,333849,52.89933507,-1.18931341,,
+810226,2,"East Midlands",188,"Nottingham","B680","Minor",,,456547,336739,52.92511385,-1.16031740,,
+810414,2,"East Midlands",188,"Nottingham","U","Minor",,,457634,342364,52.97555726,-1.14315274,,
+820126,2,"East Midlands",188,"Nottingham","U","Minor",,,454402,345505,53.00412588,-1.19075051,,
+820127,2,"East Midlands",188,"Nottingham","U","Minor",,,455320,346096,53.00934406,-1.17697088,,
+930712,2,"East Midlands",188,"Nottingham","U","Minor",,,454670,345350,53.00270549,-1.18678333,,
+930713,2,"East Midlands",188,"Nottingham","U","Minor",,,452190,338900,52.94497779,-1.22477265,,
+930714,2,"East Midlands",188,"Nottingham","C","Minor",,,459240,340170,52.95566278,-1.11963922,,
+930715,2,"East Midlands",188,"Nottingham","U","Minor",,,456230,340740,52.96110928,-1.16434026,,
+930716,2,"East Midlands",188,"Nottingham","C","Minor",,,458660,341410,52.96687165,-1.12804775,,
+940648,2,"East Midlands",188,"Nottingham","B686","Minor",,,458881,340541,52.95903683,-1.12491521,,
+940650,2,"East Midlands",188,"Nottingham","B6004","Minor",,,454489,343189,52.98330042,-1.18984394,,
+940651,2,"East Midlands",188,"Nottingham","B682","Minor",,,456582,336037,52.91880022,-1.15991862,,
+940652,2,"East Midlands",188,"Nottingham","B682","Minor",,,454881,343638,52.98729620,-1.18392954,,
+940653,2,"East Midlands",188,"Nottingham","B686","Minor",,,458403,340231,52.95630264,-1.13208588,,
+940654,2,"East Midlands",188,"Nottingham","B682","Minor",,,454682,344131,52.99174768,-1.18681042,,
+940655,2,"East Midlands",188,"Nottingham","C","Minor",,,454801,342891,52.98059019,-1.18524748,,
+940657,2,"East Midlands",188,"Nottingham","C","Minor",,,453579,341125,52.96484052,-1.20373810,,
+940658,2,"East Midlands",188,"Nottingham","U","Minor",,,453558,340758,52.96154398,-1.20411116,,
+940659,2,"East Midlands",188,"Nottingham","U","Minor",,,453187,344778,52.99771324,-1.20897466,,
+940660,2,"East Midlands",188,"Nottingham","U","Minor",,,451525,340162,52.95638505,-1.23446861,,
+940661,2,"East Midlands",188,"Nottingham","C","Minor",,,455524,333573,52.89676298,-1.17607189,,
+940662,2,"East Midlands",188,"Nottingham","C","Minor",,,456402,342749,52.97914826,-1.16143010,,
+940663,2,"East Midlands",188,"Nottingham","U","Minor",,,459823,340153,52.95544542,-1.11096520,,
+940664,2,"East Midlands",188,"Nottingham","U","Minor",,,458780,343318,52.98400772,-1.12591546,,
+940665,2,"East Midlands",188,"Nottingham","U","Minor",,,454777,342351,52.97573903,-1.18569619,,
+940666,2,"East Midlands",188,"Nottingham","U","Minor",,,452693,345435,53.00366704,-1.21622762,,
+940668,2,"East Midlands",188,"Nottingham","U","Minor",,,456045,343151,52.98279880,-1.16667668,,
+940669,2,"East Midlands",188,"Nottingham","U","Minor",,,455146,333880,52.89956119,-1.18163826,,
+940670,2,"East Midlands",188,"Nottingham","U","Minor",,,457678,343111,52.98226661,-1.14236454,,
+940671,2,"East Midlands",188,"Nottingham","U","Minor",,,454339,333885,52.89968805,-1.19363288,,
+940672,2,"East Midlands",188,"Nottingham","U","Minor",,,455158,344642,52.99629195,-1.17963272,,
+940673,2,"East Midlands",188,"Nottingham","U","Minor",,,456021,342367,52.97575464,-1.16716978,,
+940675,2,"East Midlands",188,"Nottingham","U","Minor",,,457491,338345,52.93944902,-1.14599346,,
+940676,2,"East Midlands",188,"Nottingham","U","Minor",,,455320,346096,53.00934406,-1.17697088,,
+940677,2,"East Midlands",188,"Nottingham","U","Minor",,,456958,342496,52.97681571,-1.15319521,,
+940678,2,"East Midlands",188,"Nottingham","U","Minor",,,457444,343622,52.98688453,-1.14575858,,
+940679,2,"East Midlands",188,"Nottingham","U","Minor",,,457783,341440,52.96723630,-1.14109876,,
+940680,2,"East Midlands",188,"Nottingham","U","Minor",,,456479,338594,52.94179451,-1.16100714,,
+940681,2,"East Midlands",188,"Nottingham","U","Minor",,,457718,341058,52.96380983,-1.14213440,,
+940682,2,"East Midlands",188,"Nottingham","U","Minor",,,454169,339885,52.95363622,-1.19516115,,
+940683,2,"East Midlands",188,"Nottingham","U","Minor",,,455894,346480,53.01273604,-1.16835088,,
+940684,2,"East Midlands",188,"Nottingham","U","Minor",,,455653,333348,52.89472731,-1.17419295,,
+940686,2,"East Midlands",188,"Nottingham","U","Minor",,,457675,339936,52.95372971,-1.14297375,,
+940688,2,"East Midlands",188,"Nottingham","U","Minor",,,453707,340038,52.95505764,-1.20201194,,
+940689,2,"East Midlands",188,"Nottingham","U","Minor",,,457706,342928,52.98061880,-1.14198020,,
+940690,2,"East Midlands",188,"Nottingham","U","Minor",,,455934,339959,52.95412059,-1.16888052,,
+940693,2,"East Midlands",188,"Nottingham","U","Minor",,,458478,339870,52.95304975,-1.13103456,,
+940694,2,"East Midlands",188,"Nottingham","U","Minor",,,456370,345851,53.00703275,-1.16136662,,
+940695,2,"East Midlands",188,"Nottingham","U","Minor",,,453725,344870,52.99848657,-1.20094382,,
+940696,2,"East Midlands",188,"Nottingham","U","Minor",,,457278,344160,52.99173780,-1.14813571,,
+940697,2,"East Midlands",188,"Nottingham","U","Minor",,,456823,343014,52.98148578,-1.15511441,,
+940698,2,"East Midlands",188,"Nottingham","U","Minor",,,454402,345505,53.00412588,-1.19075051,,
+940699,2,"East Midlands",188,"Nottingham","U","Minor",,,455246,334972,52.90936624,-1.17996666,,
+940700,2,"East Midlands",188,"Nottingham","U","Minor",,,457868,342391,52.97577481,-1.13966363,,
+940701,2,"East Midlands",188,"Nottingham","U","Minor",,,456072,344508,52.99499290,-1.16603974,,
+940702,2,"East Midlands",188,"Nottingham","U","Minor",,,456550,345059,52.99989524,-1.15882280,,
+940703,2,"East Midlands",188,"Nottingham","U","Minor",,,458991,339456,52.94927257,-1.12347483,,
+940704,2,"East Midlands",188,"Nottingham","U","Minor",,,453299,340254,52.95703959,-1.20804913,,
+951474,2,"East Midlands",188,"Nottingham","C","Minor",,,453762,343894,52.98971038,-1.20055468,,
+951475,2,"East Midlands",188,"Nottingham","U","Minor",,,452230,341160,52.96528764,-1.22381531,,
+951476,2,"East Midlands",188,"Nottingham","U","Minor",,,452690,344175,52.99234227,-1.21647753,,
+951477,2,"East Midlands",188,"Nottingham","U","Minor",,,455626,344272,52.99291807,-1.17272429,,
+951478,2,"East Midlands",188,"Nottingham","U","Minor",,,452385,338787,52.94394320,-1.22188916,,
+951479,2,"East Midlands",188,"Nottingham","U","Minor",,,454803,338341,52.93969412,-1.18598566,,
+951483,2,"East Midlands",188,"Nottingham","C","Minor",,,451468,341873,52.97176970,-1.23504666,,
+951925,2,"East Midlands",188,"Nottingham","U","Minor",,,456673,344851,52.99801275,-1.15702669,,
+961210,2,"East Midlands",188,"Nottingham","U","Minor",,,457113,340000,52.95436495,-1.15132679,,
+966765,2,"East Midlands",188,"Nottingham","U","Minor",,,456857,345222,53.00132789,-1.15422032,,
+990055,2,"East Midlands",188,"Nottingham","B679","Minor",,,456770,336800,52.92563864,-1.15699007,,
+990209,2,"East Midlands",188,"Nottingham","U","Minor",,,455990,341878,52.97136271,-1.16771596,,
+990210,2,"East Midlands",188,"Nottingham","C","Minor",,,454560,343300,52.98429090,-1.18876778,,
+990211,2,"East Midlands",188,"Nottingham","U","Minor",,,452002,340770,52.96180422,-1.22727184,,
+990212,2,"East Midlands",188,"Nottingham","U","Minor",,,455560,338690,52.94275339,-1.17466372,,
+990213,2,"East Midlands",188,"Nottingham","U","Minor",,,455670,334840,52.90813616,-1.17368538,,
+990532,2,"East Midlands",188,"Nottingham","B684","Minor",,,454670,345350,53.00270549,-1.18678333,,

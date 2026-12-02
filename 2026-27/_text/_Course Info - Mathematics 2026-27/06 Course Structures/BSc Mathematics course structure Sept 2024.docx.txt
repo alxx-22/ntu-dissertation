@@ -1,0 +1,61 @@
+BSc (Hons) Mathematics FT/SW and FT/SW with Foundation Year MATH003/004/028/029 (G100)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Introduction to Programming
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to 
+Linear Algebra and Computation
+20
+Data Analysis
+20
+Calculus
+20
+Introduction to Discrete Mathematics and its Applications
+20
+Investigations in Analysis
+20
+Foundations of Pure Mathematics
+20
+Level 
+5
+Linear Algebra and its Applications
+20
+Probability and Statistical Inference
+20
+Differential Equations 
+20
+Cryptography and Computational Complexity
+20
+Advanced Calculus
+20
+Mathematical Enterprise
+20
+Optional Placement Year
+Level
+ 6
+Choose one 20cp module from:
+Optimisation
+Stochastic Processes†
+Differential and Integral Equations
+Choose one 20cp module from:
+Partial Differential Equations
+Graph Theory and Combinatorics
+Experimental Design and Machine Learning
+Medical Statistics and Financial Modelling†
+Numerical Analysis and Dynamical Systems
+20
+Linear Systems
+20
+Project and Professional Skills
+40
+†default options (Stochastic Processes, Medical Statistics and Financial Modelling)

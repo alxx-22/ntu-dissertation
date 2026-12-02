@@ -1,0 +1,12 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems Problem Sheet 4\nHomogeneous systems of diﬀerential equations\nThe unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are\noptional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want\na challenge!\n1. Find the general solution to the system\ndx 1\n= Ax : x(0) = 3 ,\ndt 2\n3/2 2 1/4  2 3 −1/2\nfor each of the cases: (a) A = 1/2 0 −1/4, (b) A = −1 −2 1/2.\n44 0 6 6 −2\n1 −1 1  1 1 0\nHint: Both matrices can be diagonalised using P = 0 1 −1, P −1 = −1 0 1/2 .\n202 −1 −1 1/2\n2. For each of the following matrices, determine the matrix exponential eAt by calculating an\nexpression for An and substituting it into the formula for eAt.\n2 0 0  0 1 1  5 −3 2 0 −1\n10\n(a) A = 0 0 0  , (b) A = 0 0 1 , (c) A = 15 −9 6 , (d) A = .\n0 0 −2/7 000 10 −6 4\nHint for (d): Look up the Taylor expansion of cos(t) and sin(t).\n3. Prove the following facts about the matrix exponential:\n(a) eA t=0 = I;\n(b) if A = P J P −1 then eAt = P eJtP −1;\n(c) eAtx0 is the unique solution to the initial value problem dx = Ax : x(0) = x0;\ndt\n(d)∗ the matrix exponential of a symmetric matrix is symmetric;\n(e)∗ the matrix exponential eAt is always an invertible matrix (even if A is not).\n4. Use the result of Q3(b) to compute eAt for both the matrices A in Q1, given their diagonal form\nA = P JP −1. Verify that x(t) = eAtx0 gives the same solution as you obtained in Q1.\n5. (i) Prove that eJ2(λ)t = eλt 1 t .\n01\n(ii) Solve the system of diﬀerential equations\ndy 0\ndt = Jy : y(0) = 1 ,\n1\n1/4 0 0  0 0 0 3 1 0\nfor each of the cases: (a) J =  0 1/2 1 , (b) J = 0 −2 1, (c) J = 0 3 1.\n0 0 1/2 0 0 −2 003",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "6. Solve the initial value problem\ndx1 = −x2,\ndt\ndx2 = x1,\ndt\nsubject to the initial conditions x1(0) = 0 and x2(0) = 1.\nHint: Write x = x1 and put the system in matrix form. You will ﬁnd one of the results of Q2\nx2\nuseful!",
+        "src":  "text"
+    }
+]

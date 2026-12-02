@@ -1,0 +1,12 @@
+Module Overview
+Module aims
+Write a general statement about the module’s aims. This can be based on the Overview and Aims section of either your Module Specification or the 'Module description' field in CourseLoop.
+Delivery mode
+All lectures and seminars will be delivered on-campus and in-person. However, all your lecture materials will be available to you online.
+Schedule
+Our first Lecture is on Tuesday at 10 am. Our seminar sessions are scheduled on Fridays.
+Module content
+We start with introduction to Stochastic Processes, and discrete time processes in term 1. In the second term we will look at more complex topics such as continuous time random processes.
+Peer support and collaboration
+You have  various opportunities to communicate with each other during lecture and seminar sessions. You can also exchange ideas using MS Teams or via email.
+Go to top

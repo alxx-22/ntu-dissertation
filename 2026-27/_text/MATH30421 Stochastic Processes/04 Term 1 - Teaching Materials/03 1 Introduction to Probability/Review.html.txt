@@ -1,0 +1,21 @@
+1 Introduction to Probability: Review
+During lectures 1 and 2 we started by:
+Introduction to Probability
+Union, intersection and complement sets
+Probability Axioms
+Conditional Probability
+Available Materials for lecture 1:
+Lecture Notes : Chapter 1 - Introduction to Probability ( pages 1 to 11)
+Live Lecture – recorded lectures available on NOW
+Seminar 1:Probability seminar sheet: Questions 1 – 4.
+Then proceed to
+Law of Total Probability
+Discrete Random variables
+Discrete Probability Distributions
+Expected Value and Variance of a Discrete Random Variable
+Available Materials for lecture 2:
+Lecture Notes : Chapter 1 - Introduction to Probability ( pages 12 to 22)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Probability seminar sheet: Questions 5 – 8.
+Go to top

@@ -1,0 +1,130 @@
+Linear Systems
+
+          Lecture 9
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L9
+
+   Introduction to systems of linear difference equations
+   Stability of systems of difference equations
+Systems of difference equations
+
+Let  A  be  an  n  by  n  matrix  and  suppose  that  we  have  a  sequence  x0  ,  x1  ,  …  of
+
+                                                                                 ​      ​
+
+vectors that evolve according to the rule
+
+                                       xk+1​ = Axk ​
+
+Then just as for ODEs we can solve via a similarity transformation
+                                                                  0
+
+And that we want to solve the system       xk+1​ = Axk​ :  x0​ =  0​ ​  ​  ​
+
+                                                                  1
+
+Where A is as given on the previous slide
+
+We can rewrite the above as                                     y0​ = H −1x0​
+                          H −1xk+1​ = DH −1xk ⟹ yk+1​ = Dyk​ :
+We can find xk​ as
+Note that there is an easier way to solve the equation
+                                            xk+1​ = Axk ​
+
+By noting that
+We can use this result to solve for xk​ as follows
+What about when A is not diagonalisable?
+
+In this case we have
+
+                      A = HJ H−1
+Example 9.2
+
+Solve the system of difference equations
+
+             xk+1​ = J xk​ :     x = [1 1 1 1 1 1] 0​                             T
+
+                                             ​  ​           ​  ​   ​           ​
+
+where                (3)
+
+                 J1  ​
+
+             J=                  J1  (2)
+
+                                     ​
+
+                 ​            ​           ​     J1  (2)  ​               ​  ​
+
+                                                    ​
+
+                                                               J3  (−1)
+
+                                                                   ​
+Thus
+Linear Systems L9
+
+   Introduction to systems of linear difference equations
+   Stability of systems of difference equations
+Stability properties of difference equations
+
+Recall  that      as  r  tends  to  infinity   Jn  (λ)r  depends  on  the  magnitude  of  λ
+
+                                                   ​
+
+1. Jr ⟶ 0 if ∣λ∣ < 1
+
+2.  Jn  (λ)r  is  unbounded     if  ∣λ∣  >  1
+
+        ​
+
+3.  Jn  (λ)r  is  unbounded     if  ∣λ∣  =  1  unless    n  =  1
+
+        ​
+Now suppose that J has a strictly dominant eigenvalue λ = 1 so that
+
+      Jr                                                                                                                                                                                                                                                                                                                                                                                                                                                0
+
+        n1 ​
+                                                                                                                     ​
+
+      Jr =                                                                                                                                                                                                                                                     ⋱                                                                                                                                                                                     ⟶        ⋱                  as r → ∞
+                                                                                                                                                                                                                                                         ​
+                                                                                                                                                                                                                                                            ​     ​                                                                                                                                                                     ​      ​  ​     ​  ​     ​  0​     ​  ​
+
+                                                                                                                                                                                                                                                                     Jr ​                                                                                                                                                                  1r
+
+                                                                                                                                                                                                                                                                       nq−1 ​
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        1
+
+Thus
+Example 9.3
+
+Recall from Example 9.1 the system
+
+                 xk+1​ = Axk​ : x0​ = c
+
+With
+
+             1 3 33                                                                                0
+
+             A = −1 3 1                                                                   and  c=  0
+             6​  ​     ​                                                      ​     ​  ​           ​  ​  ​
+
+                    1     3                                                      5                 1
+Since         0​x = [0 0 1]T​​​
+We have that
+             Lecture 9 Review
+
+In this lecture we covered
+    introduction to systems of difference equations
+    examples
+
+After this lecture you should
+    know how to deploy iterative techniques to solve systems of linear
+    difference equations
+

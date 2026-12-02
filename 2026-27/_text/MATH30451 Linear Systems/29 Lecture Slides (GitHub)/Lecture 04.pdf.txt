@@ -1,0 +1,166 @@
+Linear Systems
+
+          Lecture 4
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L4
+
+   Introduction to Jordan normal forms
+   The 2 by 2 case
+   Examples
+Similarity transformations and the Jordan
+
+normal form (JNF)
+
+The  Jordan  matrix  (or  block)  Jni     (λ)  is  the  ni  ​  ×  ni  ​  matrix  with  λ  on  the  diagonal
+
+                                       ​  ​
+
+and ones directly above the diagonal, i.e.
+We say that a matrix is in Jordan normal form (JNF) if it is a block diagonal matrix
+where the blocks are Jordan blocks, that is
+
+      J (λ ) n1 ​                                                                                                                                                                                                     1​
+                                                                                                                     ​
+
+J=                                                                                                                                                                                                                           2​J (λ ) n2 ​                                                                                                                                                                                                                                   ∈ Rn×n  with  n1​ + n2​ + ⋯ + nk​ = n
+                                                                                                                                                                                                                   ​                                                                                                                        ​
+
+                                                                                                                                                                                                                          ​                                                                                                                    ​  ⋱​                                                                                                                   ​  ​
+
+                                                                                                                                                                                                                                                                                                                                                      J (λ ) nk ​k​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ​
+
+Note
+Importantly every matrix A ∈ Rn×n is similar to a Jordan matrix J, that is
+                                            A = P J P −1
+
+For some invertible matrix P
+Motivating generalised eigenspaces
+
+Suppose we have a 2 by 2 matrix
+                                            A = P J P −1
+
+where the matrix J is of the form
+
+                                   J  =   λ  1
+                                         [0  λ]​
+The columns in the matrix equation
+
+                      [Au Au ] = [λu u + λu ] 1​​2 ​​1 ​​1​2 ​​
+
+must be equal and so
+
+                      Au1​ = λu1​ ⟹ (A − λI2)​ u1​ = 0
+
+                                    ​                   ​
+
+Au2​ = u1​ + λu2​ ⟹ (A − λI2)​ u2​ = u1​
+
+The first equation above is the usual eigenvalue-eigenvector equation for the
+vector u1​
+Noting that
+
+             (A − λI2)​ u2​ = u1​  ⟹  (A  −   λI2  )2  u2  ​     =  (A  −  λI2 ​)u1 ​  =  0
+
+                                                   ​
+
+we often solve instead
+
+                                   (A − λI2​)u1​ = 0
+
+                                   (A − λI ) u = 0 2​         ​  ​
+
+                                          2​  2​
+
+Note
+Example 4.3
+
+             5421
+
+Suppose A =  0        1    −1  −1
+                      −1​  3​
+             −1 ​  ​           0​  ​
+
+             1 1 −1 2
+
+It can be shown that λ1​ = 1, λ2 = 2 and λ3,4​ = 4
+The eigenspace corresponding to λ = 4 is given by
+
+                  {α [1​  0                                                      −1                                                                                                      1]​ T : α ∈ R}
+                                                                              ​                                                                                                       ​
+
+so that the GM=1
+Linear Systems L4
+
+   Introduction to Jordan normal forms
+   The 2 by 2 case
+   Examples
+Finding the JNF of a 2 by 2 matrix
+
+Suppose that A ∈ R2×2 there are two cases
+
+Case 1
+
+        χA  (t)  =  (t                   −  λ1  )(t  −  λ2  )
+
+            ​                                   ​           ​
+
+In this case J is diagonal and given by
+Case 2
+
+                         χA  (t)  =  (t  −  λ)2
+
+                             ​
+
+To start we compute the eigenspace corresponding to λ
+
+If the GM equals 2 then
+
+                         J   =     λ     0
+                                  [0     λ]​
+To find a basis of eigenvectors and generalised eigenvectors we proceed as
+follows
+Linear Systems L4
+
+   Introduction to Jordan normal forms
+   The 2 by 2 case
+   Example
+Example 4.4
+
+Compute the Jordan normal form of the matrix
+
+             A  =    4   1
+                   [−1​  6]​
+
+Solution
+Let us determine the corresponding eigenspace
+
+A  −  5I2                        =   −1   1    1     −1
+                                    [−1​  1]​ ⟶ [0​      ]
+                                                     0      ​
+
+The eigenspace is thus given by
+From the previous slide we see that we are free to set v equal to any vector that is not a
+multiple of [1​ 1]​ T
+
+Choose as our generalised eigenvector
+
+                                                 v = [1​ 0]​ T
+
+This  is  the  simplest  vector  satisfying  (A  −  5I2  )2  v  =  0  that  does  not  lie  in  the  λ-eigenspace
+
+                                                         ​
+
+We need to choose a related eigenvector, i.e. u and v must satisfy the equation
+    Lecture 4 Review
+
+In this lecture we covered
+    computing the Jordan Normal Form of a matrix
+
+After this lecture you should
+    understand what a generalised eigenspace is
+    be able to compute the JNF of a 2 by 2 matrix
+

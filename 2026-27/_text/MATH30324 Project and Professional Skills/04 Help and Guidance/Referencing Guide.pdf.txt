@@ -1,0 +1,814 @@
+Citing References:
+a guide for users
+6th edition
+
+Published by Libraries and Learning Resources
+
+www.ntu.ac.uk/llr
+Contents
+
+Introduction
+Methods of citation – Harvard & Numeric
+Quotations
+Book references (Harvard)
+Journal article references (Harvard)
+Electronic publications (Harvard)
+Other materials that can cause problems (Harvard)
+Citing references: an example (Harvard)
+Official publications
+References using the Numeric System
+Citing references for items you have not yet read
+Problems with dates
+References
+
+                                                                                                       2
+Introduction
+
+This guide is based on the British Standards BS 1629:1989 (Recommendations
+for references to published material) and BS 5605:1990 (Recommendations for
+citing and referencing published material).
+
+However, as the Standards do not cover all materials equally thoroughly and are
+not always consistent, further guidelines have been developed based on what is
+generally considered to be best practice. This is particularly true in the case of
+electronic publications, as there is currently little consensus on how they should
+be referenced.
+
+Why bother to cite references?
+
+     • To acknowledge debts to other writers
+
+     • To demonstrate the body of knowledge upon which your research is based
+
+     • To enable all those who read your work to locate your sources easily
+
+What is involved?
+
+The process of citing references consists of two interrelated parts:
+
+1) Citing - the way a writer refers from the text to the sources used (i.e. the
+references)
+
+2) Referencing - the process of creating a bibliographic description of each
+source. In other words, providing a consistent description of the elements needed
+to identify a specific source: author, date of publication, title, place of publication,
+publisher, etc.
+
+There are two main citation/reference systems - Harvard and Numeric. You will
+see that this guide gives more space to the Harvard than the Numeric system.
+The reason for this is that a majority of departments at The Nottingham Trent
+University recommend the Harvard approach. However, if you need to use the
+Numeric system, the guide will also be of help because many of the Harvard
+referencing examples can be adapted to comply with the Numeric system by
+merely altering the place of the date in the reference. Don’t worry about this now,
+it should all become clear when you start using the guide.
+
+Don’t panic! Reference citing is not that difficult. The main thing is to be
+consistent and don’t mix the Harvard and Numeric approaches. If you work
+through the examples in this booklet you should be able to tackle most types of
+publication.
+
+Good luck!
+
+                                                                                                       3
+Methods of Citation
+
+Let us look first at how you refer from your text to the description of the
+documents you are using. You need a way of identiying each source you use in
+your text.
+You will see that the Harvard and Numeric styles of citation are very different
+from one another.
+
+Harvard System
+This is by far the most straightforward way of citing references, because all you
+need to do is mention the author and date of publication:
+
+          The work of Dow (1964), Musgrave (1968) and Hansen (1969) concluded...
+          It has been argued (Foster 1972) that the essential...
+          ...the results of the survey were inconclusive (see Kramer 1989).
+The person reading your work can then locate the full description of the item you
+have cited by going to the alphabetical list of references you have provided at the
+end of your report, essay or dissertation.
+You may need to cite more than one work by the same author published in the
+same year. You can do so by adding letters after the dates, eg,
+          Dow (1964a) and Dow (1964b).
+If you are giving exact quotations from other works you should identify the page
+numbers, eg,
+          Dow (1964, p. 28).
+Insertion of extra citations is no problem as the references are listed in one
+alphabetical sequence.
+
+Numeric System
+Numbers are inserted into the text which refer to a numerical sequence of
+references at the end of your document, eg,
+
+          Dow7 and Jenkins9 , or Dow (7 ) and Jenkins (9).
+You can also use numbers on their own, eg,
+
+          it can be argued (10).
+Page numbers can either be given in your list of references, or after the numbers
+in your text, eg,
+
+          Dow p. 27 or Dow (7 p. 27).
+
+                                                                                                       4
+Quotations
+
+As indicated in the above examples, whether you are using the Harvard or
+Numeric system, you should provide page numbers if quoting from a document in
+your text. There are certain other generally accepted conventions which you
+might like to observe, these are described below. If you are only quoting a few
+words, it is usual to do the following:
+
+          Jones (1989, p. 114) has challenged, what he calls, the ‘peculiar assertion’
+          by Howard that the moon is populated by librarians.
+
+          Smith (1986, p. 4) has argued ‘...it is simply not possible to know
+          everything...[but] it can be stated that some knowledge is attainable.’
+
+The quotation forms part of your text and is indicated by enclosing it within
+inverted commas. The ... indicate omissions. Square brackets [ ] tell your reader
+you have added your own words to the quotation.
+
+If you are quoting a longer passage, it is common practice for the whole
+quotation to be indented:
+
+          Heresy requires the presence of at least a semblance of orthodoxy, a
+          remaining vestige of an established paradigm, a doctrine or truth open to
+          contradiction or challenge. Likewise transgression needs a limit, indeed
+          each term evokes the other...(Smart 1993, p. 121).
+
+The above conventions are not prescribed by national or international standards,
+but have been included because they are usually adhered to by the academic
+community.
+
+Book References (Harvard)
+
+A reference is the description of the source you have used. In addition to the
+conventions for referencing a book by a single author, we include a variety of
+more complex examples of works that you might need to reference.
+
+You should use the title-page rather than the cover of the book as the source of
+your reference. The order of the elements (including upper and lower case and
+punctuation) of the reference is:
+
+          AUTHOR, Date. Title. Edition. Place: Publisher. Numeration within item (if
+          only a part is cited.)
+
+Single Authors
+
+          DOW, D., 1964. A history of the world. 3rd ed. London: Greenfield.
+
+If neither a place nor a publisher appears anywhere on the document then use:
+
+          (s.l.) to indicate place unknown (sine loco)
+
+          eg, (s.I.): Greenfield
+
+ and
+
+                                                                                                       5
+(s.n.) to indicate name unknown (sine nomine)
+If you do not know the publisher, you are not going to know the place either, so
+you will have to do the following:
+(s.I.): (s.n.) But try to find publisher if at all possible!
+
+Multiple Authors
+3 or less
+
+          CUTLER, T., WILLIAMS, K., and WILLIAMS, J., 1986.
+          Keynes, Beveridge and beyond. London: Routledge & Kegan Paul.
+          (N.B. The order in which authors are given is that of the title page.)
+4 or more
+          PEARCE, I.F., et al., 1976. A model of output, employment, wages and
+          prices in the UK. Cambridge: Cambridge University Press.
+
+Editors
+          CHESTER, D.N., ed., 1951. Lessons of the British war economy.
+          Westport: Greenwood Press.
+
+Style Tips
+You must highlight titles of books using: bold type, underlining, italics etc. You
+can enclose date in brackets if you wish eg, DOW, D. ed. (1964).
+
+Corporate authors
+          ASSOCIATION OF DIRECTORS OF SOCIAL SERVICES & COMMISSION FOR
+          RACIAL EQUALITY, 1978. Multi-racial Britain: the social services response.
+          London: Commission for Racial Equality.
+          TESCO PLC, 2002. Annual report and financial statements 2002. Cheshunt:
+          Tesco PLC.
+          THAMES WATER PLC, 2002. Environmental review 2002. Reading: Thames
+          Water PLC.
+
+Conferences
+
+                                                                                                       6
+The first element of the reference should be the individual(s) or organisation
+responsible for editing the proceedings. If these cannot be traced, begin your
+reference with the name of the conference. If possible, you should include the
+place and date of the conference.
+
+          PAEPCKE, A., ed., 1992. OOPSLA ‘ 92 conference on object-oriented
+          programming systems, languages, and applications, Vancouver, 18-22
+          October, 1992. New York: The Association for Computing Machinery.
+          CUNNINGHAM, S., ed., 1993. Computer graphics: SIGGRAPH 93
+          conference proceedings, Anaheim, California, 1-6 August, 1993. New York:
+          The Association for Computing Machinery.
+If you need to cite an individual paper within published conference proceedings,
+the author of the paper becomes the first element of your reference. You should
+also include the page numbers of the contributed paper. eg,
+          COOK, W. R., 1992. Interfaces and specifications for the smalltalk-80
+          collection classes. In: A. PAEPCKE, ed. OOPSLA ‘92 conference on object-
+          oriented programming systems, languages, and applications, Vancouver,
+          18-22 October, 1992. New York: The Association for Computing Machinery,
+          pp. 1-15.
+
+"In" references
+These are used when citing, for example, a chapter from an edited work. The
+format is similar to the conference paper reference above.
+
+          ROBINSON, E.A.G., 1951. The overall allocation of resources. In: D. N.
+          CHESTER, ed., Lessons of the British war economy. Westport: Greenwood
+          Press, 1951, pp. 34-57.
+
+Theses and dissertations
+          McCARTHY, D.F., 1981. Group representation in the plural society: the
+          case of the poverty lobby. Ph.D. thesis, Cambridge University.
+
+Anonymous works
+If the book does not appear to have an author use ‘Anon’
+
+          ANON., 1964. A history of radio. London: Beacon Press.
+
+Collaborative Works
+
+                                                                                                       7
+Encyclopedias, dictionaries and other similar publications can be referenced by
+the title
+The Europa World Yearbook 2002. 43rd ed. London: Europa Publications Ltd.
+
+Journal Article References (Harvard)
+
+The order of the elements ( including upper and lower case and punctuation) of
+the reference is:
+
+          AUTHOR, Date. Article title. Journal title, volume(issue/part), pages.
+          GREENFIELD, J., 1990. The Sevso Treasure: the legal case. Apollo,
+          132(341), 14-16.
+          GOTT, R., 1989. Crumbs and the capitalists. The Guardian, 20th Jan, 21-
+          22.
+Multiple Authors - same rules apply as in Book References (Harvard).
+Do not worry if no author is mentioned in the source of your reference. All you
+need to do is as follows:
+          ANON., 1989 . Obscenity or censorship. The Economist, 312(5 August),
+          33-34.
+
+Points to note
+You should always indicate both volume and issue/part. In the above examples
+the numbers before the brackets refer to the volume and those inside the
+brackets to the part.
+
+Style Tips
+You must highlight the journal title not the article title. Months can be
+abbreviated as in the above example, Jan for January.
+You can add pp. before page numbers in journal references if you wish, but it is
+not necessary to do so.
+
+          Apollo,132(341), pp.14-15.
+
+Electronic Publications (Harvard)
+
+                                                                                                       8
+An increasing amount of information is becoming available in a variety of
+electronic formats. At the time of writing, there is little agreement as to how such
+works should be referenced. This section is very much our own interpretation of
+what we consider to be best practice. Our ideas are based upon elements drawn
+from a variety of sources including: the work of the International Organization for
+Standardization (1997).
+
+Our own view is that electronic references are not so very different from the
+hardcopy formats discussed elsewhere in this booklet. The aim, as usual, is to
+provide sufficient information to enable others to trace the works you have
+consulted. As with all referencing, consistency is the key. The examples below,
+which are consistent with the Harvard style, are merely suggestions and are not
+intended to be prescriptive.
+
+Individual Works - websites and other online resources
+
+The order of the elements (including upper and lower case and punctuation) of
+the reference is:
+
+          AUTHOR or EDITOR, year. Title [online]. Place of publication: Publisher.
+          Available at: <URL> [Accessed Date].
+
+The term publisher may seem a little odd when talking of Internet resources. It
+seems usual to regard the organisation responsible for hosting the pages as the
+publisher. However, we view the place of publication/publisher sections as
+optional. As long as you supply the URL then the site can be traced. The
+‘accessed date’ means the date you visited the site. It is important to give this as
+pages and their locations change with great frequency, and you are informing
+your readers that the information was accurate at the date stated.
+
+          BOOTS GROUP PLC, 2003. Corporate social responsibility [online]. Boots
+          Group PLC.
+          Available at: http://www.boots-
+          plc.com/information/info.asp?Level1ID=7&Level 2ID=0 [Accessed 23 July
+          2003].
+
+          DEFOE, D., 1995. The fortunes and the misfortunes of the famous Moll
+          Flanders [online]. Champaign, Illinois: Project Gutenberg. Available at:
+          http://promo.net/cgi-
+          promo/pg/t9.cgi?entry=370&full=yes&ftpsite=http://www.ibiblio.org/gute
+          nberg/ [Accessed 18 November 2002].
+
+          LIBRARY & INFORMATION SERVICES, 2003. Electronic Resources: finding
+          resources by subject [online]. Nottingham: The Nottingham Trent
+          University. Available at: http://www.ntu.ac.uk/llr/eresources.htm
+          [Accessed 3 July 2003].
+
+          TESCO PLC, 2002. Annual report and financial statements 2002 [online].
+          Tesco PLC. Available at:
+          http://81.201.142.254/presentResults/results2001_02/Prelims/Report/
+          pdfs/Tesco_Report2002.pdf [Accessed 30 June 2003].
+
+If a Web page does not appear to have an author, we would recommend
+referencing it by title.
+
+                                                                                                       9
+Individual Works - on CD-ROM
+          AUTHOR or EDITOR, year. Title [CD-ROM]. Place of Publication: Publisher.
+          ALBERS, J., 1994. Interaction of color [CD-ROM]. New Haven: Yale
+          University Press.
+          ANDERSON, L., 1995. Puppet motel [CD-ROM]. New York: Canal Street
+          Communications, Inc.
+
+Electronic Databases
+Databases cover a range of resources from bibliographic information to full-text
+material.
+
+          DATABASE [format, eg, online or CD-ROM]. Place: Publisher.
+          Business Source Premier [online]. Ipswich, MA: EBSCO Publishing.
+          LexisNexis Executive [online]. London: LexisNexis Butterworths Tolley.
+If citing specific articles from databases please see below.
+Electronic Journal Articles
+          AUTHOR, year. Title. Journal title [format], volume(issue), pages if given.
+          Available via: database title [Accessed Date].
+          BLASBERG, J., and VISHWANATH, V., 2003. Making cool brands hot.
+          Harvard Business Review [online], 81(6), 20. Available via: Business
+          Source Premier [Accessed 23 July 2003].
+          WATT, N., 2003. Will you still be sending me a valentine? Cherie's lead
+          vocal rescues Blair in China. The Guardian [online], 23 July, 4. Available
+          via: LexisNexis Executive [Accessed 24 July 2003].
+          WRIGHT, R., ROSENFELD, R., and JACOBS, B.A., 2003. Snitching and the
+          code of the street. The British Journal of Criminology [online], 43(2),
+          291-309. Available via: ingenta [Accessed 23 July 2003].
+If a journal is not part of a database then its website address can be listed in
+place of the database name, as in the example below.
+          COYLE, M., 1996. Attacking the cult-historicists. Renaissance Forum
+          [online], 1(1). Available at:
+          http://www.hull.ac.uk/English/renforum/v1no1/coyle.htm [Accessed 18
+          November 2002].
+
+Electronic Mail
+Discussion lists
+
+                                                                                                     10
+          AUTHOR, year. Title of message. Discussion list [online], day and month.
+          Available at: email address or web address [Accessed Date].
+          SMITH, D., 1997. UK unemployment definitions/figures. European-
+          Sociologist [online], 13 June. Available at:
+          http://www.jiscmail.ac.uk/lists/European-sociologist.html [Accessed 18
+          November 2002].
+          THOMAS, R. 2002. Employment policy. European-Sociologist [online], 27
+          October. Available at jiscmail@jiscmail.ac.uk [Accessed 18 November
+          2002]
+Both of the above approaches are acceptable ways of referencing emails from
+discussion lists.
+Personal email
+          AUTHOR, (email address) year. Title of email, day and month. Email to:
+          recipient’s name (email address).
+Referencing personal emails, like any personal correspondence, is probably not
+something you are likely to need to do very often. But, as most sources we have
+consulted cover them, we thought it would be remiss of us not to include them.
+          HIGGINS, J., (Jeff.Higgins@univ.ac.uk) 1996. Email is fun. 20 June. Email
+          to: Peter Smith (Pete.Smith@amb.ac.uk).
+
+Other Materials that can cause Problems!
+
+British Standards Publications
+BRITISH STANDARDS INSTITUTION, 1981. BS 5930: 1981. Code of practice for
+site investigations.
+
+Patents
+AZIZ, A., 1997. Method and apparatus for a key management scheme for
+Internet protocols. United States Patent Application 68-438. 27 May.
+
+Published Music
+STRAVINSKY, I., 1920. Three pieces for clarinet solo. London: Chester, Ltd.
+
+Sound RecordingS
+          ELY, J., 1990. Drivin' to the poorhouse in a limousine. In: Live at Liberty
+          Lunch. Stereo sound disk. New York: MCA, MCG 6113, side B, track 2.
+
+                                                                                                     11
+Illustration
+          GOSSE, S., 1912. The Garden, Rowlandson House. Etching and aquatint.
+          At: London. British Museum Department of Prints and Drawings. Register
+          number 1915-27-41.
+
+Films, Videos, DVDs and Broadcasts
+As a general rule, they should be cited by title, as they are usually collaborative
+ventures with no one person being the ‘author’ as such.
+
+          Father Ted, 1995. Episode 1, Good Luck Father Ted. TV, Channel 4. Apr 21.
+          Now Voyager, 1942. Film. Directed by Irving RAPPER. USA: Warner.
+          Crimewatch UK, 1993. TV, BBC1. Jan 21.
+
+Company Reports
+Cite in the same way as corporate authors (see Book References Harvard)
+
+          TESCO PLC, 2002. Annual report and financial statements 2002. Cheshunt:
+          Tesco PLC.
+          THAMES WATER PLC, 2002. Environmental review 2002. Reading: Thames
+          Water PLC.
+See Electronic Publications (Harvard) for how to cite electronic company reports.
+
+Citing and referencing: an example (Harvard)
+
+Here is an example of how citations and references should be set out in the
+Harvard style.
+Citing references in the text of an essay
+
+          Dow (1964) has produced a book of great value. However, the text could
+          now do with updating to include recent events as described by Watt
+          (2003). I would also suggest that the work of Albers (1994) and
+          Greenfield (1990) is given careful consideration. Blasberg and Vishwanath
+          (2003, p. 20) make a good point when stating that 'conventional wisdom
+          holds that performance hinges on a brand's size, maturity, category, or
+          leadership within a category'. Take a look at Tesco PLC (2002) for further
+          information….
+
+References at the end of the essay
+          ALBERS, J., 1994. Interaction of color [CD-ROM]. New Haven: Yale
+          University Press.
+
+                                                                                                     12
+          BLASBERG, J. and VISHWANATH, V., 2003. Making cool brands hot.
+          Harvard Business Review [online], 81(6), 20. Available via: Business
+          Source Premier [Accessed 23 July 2003].
+          DOW, D., 1964. A history of the world. 3rd ed. London: Greenfield.
+          GREENFIELD, J., 1990. The Sevso Treasure: the legal case. Apollo,
+          132(341), 14-16.
+          TESCO PLC, 2002. Annual report and financial statements 2002 [online].
+          Tesco PLC. Available at:
+          http://81.201.142.254/presentResults/results2001_02/Prelims/Report/
+          pdfs/Tesco_Report2002.pdf [Accessed 30 June 2003].
+          WATT, N., 2003. Will you still be sending me a valentine? Cherie's lead
+          vocal rescues Blair in China. The Guardian [online], 23 July, 4. Available
+          via: LexisNexis Executive [Accessed 24 July 2003].
+
+Official Publications
+
+This section is divided into two parts: UK Official Publications and European Union
+Publications.
+UK Official Publications
+
+1. Government Publications
+
+These can be treated in the same way as corporate authors, but should be
+prefixed with GREAT BRITAIN.
+
+          GREAT BRITAIN. School Curriculum and Assessment Authority, 1997. The
+          Parents guide to national tests... London: The Stationery Office.
+
+          GREAT BRITAIN. Department for Education and Employment, 1996.
+          Setting targets to raise standards: a survey of good practice. London:
+          Department for Education and Employment
+
+2. Official Reports of Parliamentary Debates (Hansard)
+
+References to Hansard should include the following –
+
+          • abbreviation of House of Commons or House of Lords - HC or HL
+          • the abbreviation ‘Deb’
+          • the date
+          • volume number
+          • column number
+
+          HC Deb 3 February 1977 vol 389 c973
+          HC Deb 17 December 1996 vol 596 cc18-19
+          HL Deb 4 July 1996 vol 280 c505w
+
+Where appropriate the column number should be suffixed with W (to indicate a
+
+written answer), WH (to indicate that the debate took place in Westminster Hall),
+or WS (to indicate a written statement).
+
+If quoting a very old edition of Hansard, the series number should be included:
+HC Deb (5th series) 13 January 1907 vol878 cc69-70
+
+                                                                                                     13
+3. Official reports of Parliamentary Debates in Standing Committees
+
+References to Standing Committee proceedings should include the following
+
+          • the abbreviation ‘SC Deb ’
+          • Standing Committee identifying letter
+          • the date
+          • column number
+
+          SC Deb (A) 13 May 1998 c345
+
+4. Parliamentary Papers
+
+Parliamentary Papers cover a variety of subjects and include Select Committee
+proceedings. Each House of Commons Paper has a serial number printed at the
+bottom left of the title page. House of Lords Papers are identified by a serial
+number in the same place but enclosed within round brackets.
+References should include the following -
+
+          • abbreviation of the House - HC or HL
+          • Paper number
+          • Parliamentary Session
+
+Repair and Maintenance of School Buildings HC 648 (1990-91)
+
+          1st Report of the Select Committee of The House of Lords on Televising
+          the Proceedings of the House HL (213) (1984-85)
+
+References to reports issued by Joint Committees of the House of Lords and the
+House of Commons should include both serial numbers followed by the
+Parliamentary Session
+
+          Joint committee on Statutory Instruments - Minutes of Evidence... HL 32,
+          HC 15-vi (1981-82)
+
+Command Papers
+
+Command Papers are presented to Parliament ‘by command of Her Majesty’.
+There are a number of different types, including –
+
+          • statements of government policy - often referred to as ‘White Papers’
+
+          • discussion or consultation documents - often referred to as ‘Green
+          Papers’,
+ but note that not all Green Papers are published as Command Papers
+
+          • reports of Royal Commissions
+          • reports of Departmental Committees
+          • reports of tribunals or commissions of inquiry
+          • reports of permanent investigatory bodies such as the Law Commission
+          and the Monopolies and Mergers Commission
+          • treaties and agreements with other countries or international
+          organisations
+          • annual accounts
+
+                                                                                                     14
+Command Papers are numbered sequentially regardless of Parliamentary session.
+The running number and prefix can be found at the bottom left-hand corner of
+the cover and title page. The prefix has changed over the years and care should
+be taken in citing this abbreviation correctly. The series of Command Papers
+published so far have been numbered as follows -
+
+          1st series [1]-[4222] 1833-1869
+          2nd series [C. 1] - [C. 9550] 1870-1899
+          3rd series [Cd. 1] - [Cd. 9239] 1900-1918
+          4th series [Cmd. 1] - Cmd. 9889 1919-1956
+          5th series Cmnd. 1 - Cmnd. 9927 1956-1986
+          6th series Cm. 1 - 1986-
+
+References to Command Papers should include the following -
+          • title
+          • Command Paper number
+          • year of publication
+
+          Royal Commission on Local Government, 1966-1969
+          (Cmnd. 4040, 1969)
+
+European Union Publications COM documents
+
+COM documents are proposals for new legislation put forward by the European
+Union. The final versions are only published after much discussion with interested
+parties - earlier drafts are not generally publicly available.
+
+References to COM documents should include the following –
+
+          • the title
+          • the last two digits of the year in round brackets
+          • the serial number
+          • the word ‘final’ to indicate that it is, in fact, the final version and not one
+
+              of the earlier drafts.
+
+Proposal for a Council directive on uniform procedures for checks on the transport
+of dangerous goods by road, COM (93) 965, final.
+
+Secondary legislation
+
+All references to secondary legislation should include the following –
+
+          • its institutional origin - Commission or Council
+          • its form - Regulation, Directive, Decision
+          • its unique number
+          • its year of enactment
+          • the institutional treaty under which it was made - EEC/EC, ECSC,
+
+              Euratom.
+          • the date it was passed
+
+Optional information can include the title of the legislation and a reference to the
+
+                                                                                                     15
+ issue of the Official Journal of the European Communities in which it was
+published.
+
+Regulations are normally cited with the name of institutional treaty, followed by
+the legislation number and the year of enactment.
+
+          Council Regulation (EC) No. 40/94 of 20 December 1993 on the
+          Community trade mark
+
+A shorter version would be cited as follows -
+
+          Council Regulation 40/94/EC
+
+Directives and Decisions are cited by the year of enactment, the legislation
+number and then the institutional treaty.
+
+          Council Directive 90/365/EEC of 28 June 1990 on the right of residence for
+          employees and self-employed persons who have ceased their occupational
+          activity
+
+          Commission Decision 94/10/EC of 21 December 1993 on a standard
+          summary form for the notification of a decision to award the Community
+          eco-label
+
+Shorter versions would be cited as follows -
+
+          Council Directive 90/365/EEC
+
+          Commission Decision 94/10/EC
+
+An example of a comprehensive citation for an EEC regulation follows -
+
+          Council Regulation (EEC) No 2015/92 of 20 July 1992 amending
+          Regulation (EEC) No 1432/92 prohibiting trade between the European
+          Economic Community and the Republics of Serbia and Montenegro (OJ No
+          L205, 22.7.1992, p 2)
+
+Official Journal references
+
+References to the Official Journal should include the following -
+
+          • OJ series –
+
+                     L (Legislation)
+                     C (Communicatons and Information)
+                     S (Supplement)
+          • issue number
+          • date of issue
+          • page numbeR
+
+eg, OJ No. C311, 17.11.93, p.6
+
+                                                                                                     16
+References Using the Numeric System
+
+An alternative method of creating references.
+
+The only major difference between Numeric and Harvard references is the
+position of the date.
+
+In the numeric system the date goes at the end of the monograph reference.
+
+The order of the elements (including upper and lower case and punctuation) of
+the reference is:
+
+AUTHOR. Title. Edition. Place: Publisher, Date. Numeration within item (if only a
+part is cited)
+
+          7. LAYDER, D. Understanding social theory. London: Sage, 1994.
+
+The entries are numbered and run in numeric order. For the creation of particular
+types of reference eg, for official publications, conferences, journals etc. follow
+the examples given for the Harvard system but alter the place of the date.
+
+Journal article references are sometimes confusing so here is an example of a
+numeric one:
+
+          12. GREENFIELD, J. The Sevso Treasure: the legal case. Apollo, 1990,
+          132(341), 14-16.
+
+Points to note
+
+All references are numbered (eg, 7 and 12 above) and are matched with the
+numbers used in the text.
+
+Sometimes the author's name is not inverted as there is no need because the
+order is numerical and not alphabetical.
+
+You will often see the terms Ibid. and op. cit. used in the references.
+Ibid. means - in the same book or passage and is used when references are
+consecutive. eg,
+
+1. DAWSON, J. How to cite references. London: Fictional Publications, 1922.
+2. Ibid. p.24
+
+Op. cit. means - in the work previously referred to and is used when other
+references intervene. eg,
+
+          1. DAWSON, J. How to cite references. London: Fictional Publications,
+               1922
+
+          2. JONES, K. All your questions answered. London: Fisher Publications,
+                1972
+
+          3. DAWSON, J. Op. cit. p. 26
+
+The page references above refer to the books cited. If you think it is necessary
+you could also include the title of the book in the Op. cit. reference, eg,
+
+          DAWSON, How to cite references, Op. cit.
+
+                                                                                                     17
+Citing References for Items you have not Actually Read
+
+How to cite works referred to in textbooks etc.
+
+Let’s suppose you mention an article by Colin Smith which has been referred to
+by Gibbs and Carroll in their book One hundred interesting things to do with
+a cited reference, written in 1978. You have not read the actual article by Smith
+only what Gibbs and Carroll have written about it.
+
+Using the Harvard System, you could do the following within your text:
+
+          The work of Colin Smith (see Gibbs and Carroll 1978, p. 28) is very
+          interesting...
+
+In the references at the end of your work, you would give the full details of Gibbs
+and Carroll (see References using the numeric system for examples) but not Colin
+Smith because you have not read the article and your readers can find reference
+to it in Gibbs and Carroll.
+
+Using the Numeric System you could do the following within your text:
+
+          The work of Colin Smith (see Gibbs and Carroll7) is very interesting...
+
+In the numbered references at the end of your work give full details of Gibbs and
+Carroll at 1 (or whatever the number happens to be). See references using the
+numeric system for examples.
+
+Problems with Dates
+
+When looking in a book for a date to cite, chances are you will find more than one!
+You will always find a copyright date, but you may also have printing and
+different edition dates. Which one do you choose?
+
+One of the reasons for giving references is so that others can locate works you
+have referred to, so you need to supply the date that most accurately reflects the
+particular version of the book you are using.
+
+Editions - if you are using a 2nd or later edition of a book, always give the date
+of that edition, not the original publication date. The reason is quite simple - a
+new edition of a book indicates the text has been substantially revised (often with
+totally different page numbers from previous editions) and so you need to make it
+clear which edition you are referring to.
+
+Reprints - as the name suggests, do not usually involve any change to the text,
+so it is normal practice to give the copyright (or originally published) date.
+However, if you believe that page numbers have changed during reprints and you
+have quoted pages in your work, then give printing date of version you are using
+to avoid any confusion.
+
+If you cannot trace a date of publication you will have to put [no date] within
+your reference.
+
+                                                                                                     18
+References
+
+ANON., Guide to Citing Internet Sources [online]. Bournemeouth: University of
+Bournemouth. Available at
+http://www.bournemouth.ac.uk/library/using/guide_to_citing_internet_sourc.htm
+l [Accessed 25 November 2002]
+BRITISH STANDARDS INSTITUTION, 1989. BS 1629: 1989. Recommendations for
+references to published material.
+BRITISH STANDARDS INSTITUTION, 1990. BS 5605: 1990. Recommendations for
+citing and referencing published material.
+INTERNATIONAL ORGANIZATION FOR STANDARDIZATION, 1997. Excerpts from
+International Standard ISO 690-2 [online]. Ottawa, Canada: National Library of
+Canada. Available at: http://www.nlc-bnc.ca/iso/tc46sc9/standard/690-2e.htm
+[Accessed 25 November 2002].
+
+                                                                                                     19
+Nottingham Trent University
+Burton Street, Nottingham NG1 4BU
+Tel +44 (0)115 941 8418
+www.ntu.ac.uk
+This publication can be made available in large print or on disk.
+© Nottingham Trent University and may not be reproduced in any form
+or in whole or in part without the prior written consent of Nottingham Trent.
+
+                                                                                          Citing References 2008
+
+                                                                                                     20
+

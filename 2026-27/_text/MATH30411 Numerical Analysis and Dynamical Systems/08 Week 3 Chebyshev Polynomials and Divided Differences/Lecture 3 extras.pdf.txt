@@ -1,0 +1,125 @@
+Example 2.7 Let‚Äôs consider an example of using the method of divided differences for the following Table of data.
+
+                                                   xi yi = f(xi)
+                                                  1.0 0.7651977
+                                                  1.3 0.6200860
+                                                  1.6 0.4554022
+                                                  1.9 0.2818186
+                                                  2.2 0.1103623
+
+Let‚Äôs progressively build up straight line, quadratic, cubic etc approximations by using the first two, three, four etc data points.
+
+Two data points
+
+Below we see the situation for the first two data points, so n = 1 and we‚Äôre fitting a straight line, P1(x).
+
+                 x         f(x)                                   First DDs
+
+                 x0 = 1.0 y0 = f(x0) = 0.7651977
+
+                                                  Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1] = (0.6200860 ‚àí 0.7651977)‚ÅÑ(1.3 ‚àí 1.0)
+
+                                                                  = ‚àí0.4837057
+
+                 x1 = 1.3  y1 = 0. 6200860
+
+.
+
+Now ‚Äì using the values (in red) from the top diagonal of the Table of DDs ‚Äì we can calculate P1(x), as follows:
+
+   Ì†µÌ±É1(Ì†µÌ±•) = Ì†µÌ±ì(Ì†µÌ±•0) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) = 0.7651977 ‚àí 0.4837057 √ó (Ì†µÌ±• ‚àí 1) = ‚àí0.4837057Ì†µÌ±• + 1.2489034
+Three data points
+
+Now let‚Äôs add in the third data point (corresponding to x = 1.6) and calculate the quadratic through the first three data points.
+The Table of DDs becomes:
+
+     x          f(x)      First DDs                                                  Second DDs
+x0 = 1.0  y0 = f(x0) =
+          0.7651977
+
+x1 = 1.3 y1 = 0. 6200860            Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1] = ‚àí0.4837057    Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2] = (‚àí0.5489460 ‚àí ‚àí0.4837057)‚ÅÑ(1.6 ‚àí 1.0)
+                                                                                   = ‚àí0.1087339
+                          Ì†µÌ±ì[Ì†µÌ±•1, Ì†µÌ±•2]
+                          = (0.4554022 ‚àí 0.6200860)‚ÅÑ(1.6 ‚àí 1.3)
+                          = ‚àí0.5489460
+
+x2 = 1.6 y2 = 0.4554022
+
+Note that we just have to calculate two new divided differences here ‚Äì a lot of the work was done when we found P1(x).
+
+Now ‚Äì using the values (in red) from the top diagonal of the Table of DDs ‚Äì we can calculate P2(x), as follows:
+
+       Ì†µÌ±É2(Ì†µÌ±•) = Ì†µÌ±ì(Ì†µÌ±•0) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•1) = Ì†µÌ±É1(Ì†µÌ±•) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•1)
+
+                                      P1(x)
+So to find P2(x) we‚Äôre simply adding a quadratic to P1(x). In detail, we have
+
+                   Ì†µÌ±É2(Ì†µÌ±•) = Ì†µÌ±É1(Ì†µÌ±•) ‚àí 0.1087339 √ó (Ì†µÌ±• ‚àí 1) √ó (Ì†µÌ±• ‚àí 1.3) = ‚àí0.1087Ì†µÌ±•2 ‚àí 0.2336Ì†µÌ±• + 1.1075,
+
+where the coefficients of P2(x) have been given to four decimal places for brevity.
+Four data points. Now let‚Äôs add in the fourth data point (corresponding to x = 1.9) and calculate the cubic through the first
+four data points. The Table of DDs becomes:
+
+                                                                                                                                 From above
+
+  x            f(x)      First DDs   Second DDs                                                Third DDs
+x0 =  y0 = 0.7651977
+1.0                    Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1]  Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2]                     Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3]
+                       = ‚àí0.4837057  = ‚àí0.1087339                          = (‚àí0.0494433 ‚àí ‚àí0.1087339)‚ÅÑ(1.9 ‚àí 1.0)
+x1 =  y1 = 0. 6200860                                                      = 0.0658784
+1.3                    Ì†µÌ±ì[Ì†µÌ±•1, Ì†µÌ±•2]  Ì†µÌ±ì[Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3]
+                       = ‚àí0.5489460  = ‚àí0.0494433
+x2 =  y2 = 0.4554022
+1.6                    Ì†µÌ±ì[Ì†µÌ±•2, Ì†µÌ±•3]
+                       = ‚àí0.5786120
+
+x3 =  y3 = 0.2818186
+1.9
+
+Note that we just have to calculate three new divided differences here.
+
+Now ‚Äì using the values (in red) from the top diagonal of the Table of DDs ‚Äì we can calculate P3(x), as follows:
+
+Ì†µÌ±É3(Ì†µÌ±•) = Ì†µÌ±ì(Ì†µÌ±•0) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•1) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•1) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•2)
+
+      P2(x)
+
+                       = Ì†µÌ±É2(Ì†µÌ±•) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•1) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•2)
+
+So to find P3(x) we‚Äôre simply adding a cubic to P2(x). In detail, we have
+
+Ì†µÌ±É3(Ì†µÌ±•) = Ì†µÌ±É2(Ì†µÌ±•) + 0.0658784 √ó (Ì†µÌ±• ‚àí 1) √ó (Ì†µÌ±• ‚àí 1.3) √ó (Ì†µÌ±• ‚àí 1.6) = 0.0659Ì†µÌ±•3 ‚àí 0.3657Ì†µÌ±•2 + 0.09446Ì†µÌ±• + 0.9705
+Five data points. Finally, let‚Äôs add in the fifth data point (corresponding to x = 2.2) and calculate the quartic through all five
+data points ‚Ä¶
+
+  x        f(x)    First DDs   Second DDs                                    Third DDs               Fourth DDs
+x0 =      y0 =
+1.0   0.7651977  Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1]  Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2]
+                 = ‚àí0.4837057  = ‚àí0.1087339
+x1 =   y1 = 0.
+1.3   6200860    Ì†µÌ±ì[Ì†µÌ±•1, Ì†µÌ±•2]  Ì†µÌ±ì[Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3]
+                 = ‚àí0.5489460  = ‚àí0.0494433
+x2 =      y2 =                                                               Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3]  Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3, Ì†µÌ±•4]
+1.6   0.4554022  Ì†µÌ±ì[Ì†µÌ±•2, Ì†µÌ±•3]   Ì†µÌ±ì[Ì†µÌ±•2, Ì†µÌ±•3, Ì†µÌ±•4]                            = 0.0658784             = (0.0680685 ‚àí 0.0658784)‚ÅÑ1.2
+                 = ‚àí0.5786120   = 0.0118183                                                          = 0.0018251
+                                                                             Ì†µÌ±ì[Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3, Ì†µÌ±•4]
+                 Ì†µÌ±ì[Ì†µÌ±•3, Ì†µÌ±•4]                                                = 0.0680685
+                 = ‚àí0.5715210
+x3 =      y3 =
+1.9   0.2818186
+
+x4 =      y4 =
+2.2   0.1103623
+
+Note that we just have to calculate four new divided differences here.
+
+Now ‚Äì using the values (in red) from the top diagonal of the Table of DDs ‚Äì we can calculate P4(x), as follows:
+
+      Ì†µÌ±É4(Ì†µÌ±•) = Ì†µÌ±É3(Ì†µÌ±•) + Ì†µÌ±ì[Ì†µÌ±•0, Ì†µÌ±•1, Ì†µÌ±•2, Ì†µÌ±•3, Ì†µÌ±•4] √ó (Ì†µÌ±• ‚àí Ì†µÌ±•0) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•1) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•2) √ó (Ì†µÌ±• ‚àí Ì†µÌ±•3)
+
+So to find P4(x) we‚Äôre simply adding a quartic to P3(x). In detail, we have
+
+                Ì†µÌ±É4(Ì†µÌ±•) = Ì†µÌ±É3(Ì†µÌ±•) + 0.0018251 √ó (Ì†µÌ±• ‚àí 1) √ó (Ì†µÌ±• ‚àí 1.3) √ó (Ì†µÌ±• ‚àí 1.6) √ó (Ì†µÌ±• ‚àí 1.9)
+                               = 0.0018Ì†µÌ±•4 + 0.0553Ì†µÌ±•3 ‚àí 0.3430Ì†µÌ±•2 + 0.0734Ì†µÌ±• + 0.9777
+Let‚Äôs check that this quartic goes through our five data points ‚Ä¶
+

@@ -1,0 +1,278 @@
+      Partial Diﬀerential Equations
+
+                    Dr. Martin Nelson
+Lecture 7: Introduction to Characteristic Methods
+Partial Diﬀerential Equations
+
+     Today’s lecture
+           Some simple motivating examples.
+           Characteristic methods for quasilinear PDEs.
+Partial Diﬀerential Equations
+   3.1 Motivating Examples
+
+Example 3.1: Consider the function u(x, y), which is the solution
+
+of the PDE:
+
+                               ∂u  =  0,  with  u(0, y) = g(y).
+                               ∂x
+
+Clearly, u is constant w.r.t. x. The solution is u = u(y).
+
+Since u = g(y) when x = 0, we must have u = g(y) ∀x, y.
+
+This gives as a ﬁrst look at the characteristics of a PDE...
+
+                              y
+
+Boundary                                        Characteristic projections
+data given                                u(x, y) is constant along these lines
+at x = 0
+
+                                                                                 x
+Partial Diﬀerential Equations
+   3.1 Motivating Examples
+
+                               ∂u = 0, with u(0, y) = sin(y).
+                               ∂x
+
+                                        y        Characteristic projections
+                                           u(x, y) is constant along these lines
+                               Boundary
+                               data given                                               x
+                               at x = 0
+
+Information is propagated from the boundary data at x = 0
+Partial Diﬀerential Equations
+   3.1 Motivating Examples
+
+Example 3.2: Consider the transport equation
+
+             ∂u + c ∂u = 0,                          with u(x, 0) = f (x).
+             ∂t ∂x
+
+This equation can be used to model the transport of a solute by a
+ﬂuid, for example.
+
+The equation supports travelling wave solutions. We seek a
+solution of the form u = f (ξ) where ξ = x − at, for some a.
+
+Chain rule:
+
+∂u           =                 du  ·  ∂ξ  =  −a  du  ,         ∂u  =   du  ·  ∂ξ  =  du  .
+∂t                             dξ     ∂t         dξ            ∂x      dξ     ∂x     dξ
+
+Substitute these into the PDE to obtain
+
+                                          −a  du  +     c  du  =   0.
+                                              dξ           dξ
+
+Clearly, the PDE is satisﬁed provided a = c.
+Partial Diﬀerential Equations
+   3.1 Motivating Examples
+
+∂u + c ∂u = 0,                 with u(x, 0) = f (x).
+∂t ∂x
+
+The solution is u = f (x − ct).
+The function u(x, t) is constant along the lines x − ct = constant.
+Partial Diﬀerential Equations                                                                                In one unit of time,
+   3.1 Motivating Examples                                                                                   the wave proﬁle
+                                                                                                             moves c units to the
+     For f (x) = exp −2x2 and c = 1...                                                                       right, staying the
+                                                                                                             same shape.
+                                                                                                          t
+                                                                                                                          Characteristic projections
+
+                                                                                                             Initial data given at t = 0  x
+
+Information is propagated from the initial data at t = 0,
+               along the lines x − ct = constant.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+3.2 Characteristics for Quasilinear PDEs
+
+Our task for the rest of today’s lecture is to start to put some
+formalism together that we can use for general PDEs.
+
+For now, we will restrict attention to quasilinear PDEs of the form
+
+A(x,  y,  u)                                 ∂u  +  B(x,  y,  u)  ∂u  =  C(x, y,  u),
+                                             ∂x                   ∂y
+
+in which the coeﬃcients A, B, C depend on x, y and u but not on
+the derivatives of u.
+
+Note that:
+      if A and B do not depend on u, the PDE is semi-linear;
+      if, additionally, C = C0(x, y) + C1(x, y)u, the PDE is linear.
+
+[Sometimes our variables might be e.g. x, t rather than x, y.]
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     General setup
+
+     Consider a plot of our domain (x, y).
+
+     Somewhere on the picture, on some curve Γ, we will have
+     boundary or initial data for our PDE. In this setting, we will call
+     this Cauchy data.
+
+           We parametrise the Cauchy data via new variable τ ; i.e. write
+           Γ = Γ(τ ).
+     Information is propagated from the Cauchy data into the rest of
+     the domain along characteristic projections – curves in
+     (x, y)–space along which the PDE reduces to an ODE.
+           We parametrise positions along the characteristic projections
+           via new variable s.
+     Characteristics are curves in (x, y, u)–space, representing the
+     solution over any given characteristic projection.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+                                                             s
+                                y
+
+                                                                     Characteristic
+                                                                       projections
+
+                                                        Γ(τ )
+                                          Cauchy data given here x
+
+           s tells us where we are on a given characteristic (projection).
+           τ tells us which characteristic (projection) we are on.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+Consider the PDE
+
+      A(x, y, u) ∂u + B(x, y, u) ∂u = C(x, y, u).
+                                             ∂x                 ∂y
+
+On a characteristic, u = u(s), and chain rule gives:
+
+                                             du  =   dx ∂u   +  dy  ∂u
+                                             ds      ds ∂x      ds     .
+
+                                                                    ∂y
+
+So, if we choose s such that
+
+      dx  =  A(x, y, u),                                and     dy   =    B(x, y, u),
+      ds                                                        ds
+
+then                                             du
+                                                 ds
+                                                     =  C(x, y, u).
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+dx  =  A(x,  y, u),                          dy  =  B(x, y, u),  du  =  C(x, y, u).
+ds                                           ds                  ds
+
+These three ODEs tell deﬁne the characteristics problem for our
+PDE.
+
+The ODEs for x and y give us the shape of the characteristic
+projections. The ODE for u tells us how u evolves along the
+characteristic.
+
+We will need to solve these three ODEs subject to initial conditions
+determined from our Cauchy data, e.g.
+
+x = x0(τ ), y = y0(τ ), u = u0(τ ) on s = 0.
+
+Note: the three ODEs are (in general) coupled, so we will need to
+solve them carefully.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+Example 3.3 Consider the transport equation (again), but this
+time in (x, y):
+
+                                 ux + cuy = 0,
+
+with u = f (y) on x = 0.
+
+Characteristics are given by
+
+dx                  =                        1,  dy  =  c,  du  =  0,
+ds                                               ds         ds
+
+subject to initial conditions
+
+x = 0, y = τ, u = f (τ ) on s = 0.
+
+Integrating gives:
+
+x = s, y = cs + τ, u = f (τ ).
+
+Rearranging gives u = f (y − cx), which is a travelling wave
+solution.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Example 3.4: Solve the PDE below using characteristic methods.
+                        ux + 2xuy = 0, u(0, y) = sin(y).
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+In this example, we had x = s, y = s2 + τ , u = sin y − x2 .
+
+Characteristic projections are the lines y = x2 + τ .
+
+Cauchy data was given on the line x = 0.
+
+u(x, y) was constant along characteristics.
+
+                                                3
+
+                                                2
+
+                                                1
+
+                                             y  0
+
+                                                -1
+
+                                                -2
+
+                                                -3
+
+                                                    -3  -2  -1  0  1  2  3
+
+                                                                x
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Quick note: the domain of deﬁnition is the area of our original
+     domain that is spanned by characteristics, given a particular set of
+     Cauchy data.
+
+     For example, in Example 3.4, let’s consider the case where the
+     Cauchy data is restricted to the positive y–axis; i.e.
+
+                          u(0, y) = sin (y) for all y > 0.
+
+     Then, our domain of deﬁnition
+     would be the region y ≥ x2
+     (shaded).
+
+     We have no information to de-
+     termine the solution to our
+     PDE outside of this region.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Seminar this week:
+           Either: start Example Sheet 7 (characteristics for quasilinear
+           PDEs) – we can spend a couple of weeks on this.
+           Or: ﬁnish oﬀ any unﬁnished problems from the previous
+           sheets.
+
+     Next lecture:
+           More examples of using characteristic methods for quasilinear
+           PDEs.
+

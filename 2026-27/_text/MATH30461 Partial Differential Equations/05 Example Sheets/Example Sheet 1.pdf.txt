@@ -1,0 +1,41 @@
+Partial Differential Equations
+
+Example sheet 1: Revision of ODEs
+
+   1. Find the general solution of the ﬁrst-order, homogeneous ODE
+                                                          dy = λy.
+                                                          dt
+
+       How does the behaviour of this solution depend upon the sign of λ?
+
+2. Find the general solution of the following second-order, homogeneous ODEs.
+
+       d2y dy                          d2y                    d2y dy
+(a) dx2 + 3 dx − 4y = 0,        (b) dx2 + 9y = 0,      (c) dx2 − 8 dx + 16y = 0.
+
+3. Find the general solution of the following second-order, inhomogeneous ODEs.
+
+(a)  d2y dy                   (b)  d2y                 (c)  d2y  −8        dy  +16y  =  e3x+x2.
+     dx2 +3 dx −4y = 4x−1,         dx2 +9y = cos(2x),       dx2            dx
+
+Hint: You need to compute complementary functions and particular integrals, but
+the complementary functions can be taken directly from Q2.
+
+4. Compute the general solution to the second-order, homogeneous ODE
+                                                      d2y
+                                                      dx2 = λy
+
+   in each of the following three cases:
+                      (a) λ = k2 > 0, (b) λ = 0, (c) λ = −k2 < 0.
+
+   Note: We will be seeing the solutions to this equation a lot over the next few weeks,
+   so make sure you understand it!
+
+5. Find a particular solution to the ODE from Question 3(a) that satisﬁes the boundary
+   conditions y(0) = 1 and y′(0) = 0.
+
+6. Find a particular solution to the ODE from Question 3(b) that satisﬁes the boundary
+
+conditions y(0) = y  π  = 0.
+                     2
+

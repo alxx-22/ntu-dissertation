@@ -1,0 +1,49 @@
+Numerical Analysis & Dynamical Systems
+Activities for NTU Week 17 (w/c November 16th 2026)
+MATLAB preliminaries
+Using my files with MATLAB on campus
+[Instructions for doing this at home appear in section 3 at the end of this document.]
+Assuming you’re using MATLAB R2026a, when you start each MATLAB session:
+From HOME on the menu bar, choose Set Path and select Add Folder with Subfolders from the drop-down menu at top-left.
+In the window that pops up, scroll down the list of locations on the left hand side. From This PC, find and select the examples drive: examples (\\queen). [If you can’t find this, see section 1.2 below.]
+Select the BEARDAHCC folder and then (with a single click) highlight the work folder and hit the Select folder button. Don’t double-click on the work folder.
+After a short pause, the box will refresh and you can then choose the OK button.
+Do NOT try to save the changes - you need to follow through this procedure each time you enter MATLAB.
+You should now be able to use my files as normal. As a check, try something like help steep in the MATLAB command window.
+Can’t access the examples drive?
+If the examples drive is unavailable on your NTU machine, try the following:
+Open the File Explorer.
+Scroll down the list of locations on the left hand side to find Network.
+Right-click on Network and select Map network drive.
+In the Folder box enter \\queen\examples and then click on Finish. (You may also wish to tick the Reconnect at sign-in box.)
+Activities for NTU Week 17 (w/c November 16th 2026)
+This year, there’s a one-hour gap between the NA&DS lecture and seminar (both on Wednesday). If you’re free, this provides a great opportunity to do some of the below before the seminar, and hence consolidate your learning.
+In your own time (outside of class): 
+OPTIONAL: Watch the ‘Lecture 8 Example’ video (accessed from the More menu, then Video (Panopto)). This is an additional example of the use of Newton’s method for a system of nonlinear equations – covered last week.
+Read through section 3.6.1 of the notes and try the MATLAB examples.
+It would be very good preparation for next week if you go through the Lecture 10 Handout, on the Steepest Descent method.
+If you wish, review the Lecture 9 recording (accessed from the More menu, then Video (Panopto)).
+In the seminar:
+Complete the example on the Lecture 9 Handout.
+Try Exercises 3.7, Q1, 2. Help and guidance for these questions appears below.
+In summary, try to do all of the above before next Wednesday’s lecture and you’ll be completely up-to-date.
+Exercises 3.7, Q1.
+To find the true solution, re-arrange for y from the first equation and substitute into the second. You'll end up with a quartic in x. Use the MATLAB roots command to solve this quartic. To do the rest of the question, use similar MATLAB commands to those shown on page 52 of the notes. For example, for part (d):
+v = [-3.6 1.8], j = 1;
+v = [sqrt(11 - v(2)) sqrt(7 - v(1))]; [j v], j = j + 1;
+The first line above sets up the initial guesses and the iteration counter. (I’ve used j instead of i for the iteration counter to match the question, but this makes no difference.) The second line works out the next pair of iterates (stored in v), displays the results in the form [j xj yj] and adds one to the iteration counter. The second line should be repeated until the x and y values converge to four decimal places. Here we get convergence to an answer of x = 3, y = 2 after eight iterations. In the second line above v(1) plays the role of x and v(2) plays the role of y. 
+[Answers: the roots of the quartic (for x) are given by x = roots([1 0 -22 1 114]) and the corresponding y values can be found via y = 11 - x.^2. You should find that there are four possible solutions. (a) diverges quickly; (b) converges quickly to (-2.81, 3.13); (c) diverges slowly; (d) and (e) converge quickly to (3, 2) and (3.58, -1.85) respectively.]
+Exercises 3.7, Q2: use similar MATLAB commands to those shown at the top of page 53 of the notes.
+[Answers: the MATLAB commands are as follows: 
+v = [-3.6 1.8], j = 1;
+x = sqrt(11 - v(2)); v = [x sqrt(7 – x)]; [j v], j = j + 1;
+As before, the second line should be repeated until the x and y values converge to four decimal places. Here we get convergence to an answer of x = 3, y = 2 after just four iterations.]
+You can also do Questions 1-3 of the Coursework Assignment, and the first part of Question 4.
+Using my files with MATLAB at home
+Firstly, download the work.zip file from the Module Information folder on the NA&DS Learning Room. Now extract this file so that you have a work folder on your home machine. This folder should contain several sub-folders. (Alternatively, when you’re on campus copy the work folder to a flash drive, take it home and copy the folder to your own machine.)
+Assuming you’re using MATLAB R2026a:
+From HOME on the menu bar, choose Set Path and select Add Folder with Subfolders from the drop-down menu at top-left.
+In the window that pops up, scroll down the list of locations on the left hand side. Find and (with a single click) highlight the work folder on your machine and then hit the Select folder button. Don’t double-click on the work folder.
+After a short pause, the box will refresh. You can now tick the Save path for future sessions box and then the OK button.
+You should now be able to use my files as normal. As a check, try something like help steep in the MATLAB command window. 
+You should only have to do this process once as the Path should be saved for future use on your machine.

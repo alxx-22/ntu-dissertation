@@ -1,0 +1,64 @@
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Example 3.5: Solve the PDE below using characteristic methods.
+                        ux + 2xuy = u, u(0, y) = sin(y).
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Example 3.6: Solve the PDE below using characteristic methods.
+                        xux + yuy = 0, u(1, y) = sin(y).
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+Characteristic projections are the lines y = τ x.
+u(x, y) is constant along characteristics.
+Solution is u(x, y) = sin (y/x).
+
+                                                3
+
+                                                2.5
+
+                                                2
+
+                                             y  1.5
+
+                                                1
+
+                                                0.5
+
+                                                0
+
+                                                     0  0.5  1  1.5  2  2.5  3
+
+                                                                x
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Example 3.7: Solve the PDE below using characteristic methods.
+                              ux + uy = sin (x + y − 1) ,
+
+     subject to the Cauchy data u = x(1 − x) on the line y = 1 − x.
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Characteristic projections are linear with gradient one:
+                                     y = x + 1 − 2τ.
+
+     Along each characteristic, u is sinusoidal, since us = sin (2s).
+
+               y
+
+                                    x
+
+     (Characteristics propagate information in both directions.)
+Partial Diﬀerential Equations
+   3.2 Characteristics for Quasilinear PDEs
+
+     Example 3.8: Solve the PDE below using characteristic methods.
+                                   ux + yuy + uz = a,
+
+     subject to the Cauchy data u(x, y, 0) = x + y.
+

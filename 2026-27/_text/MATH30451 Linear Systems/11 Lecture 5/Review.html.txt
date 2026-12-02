@@ -1,0 +1,7 @@
+Lecture 5 Review
+This week we covered:
+JNFs continued
+the 3 by 3 case
+After completing this weeks activities you should:
+be able to compute the Jordan Normal Form of a 3 by 3 matrix
+Go to top

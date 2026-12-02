@@ -1,0 +1,8 @@
+Lecture 15 Review
+This week we covered:
+Introduction to controllability
+Examples
+After completing this weeks activities you should:
+Have an awareness of mathematical control theory and its applications
+Be able to solve simple controllability problems
+Go to top

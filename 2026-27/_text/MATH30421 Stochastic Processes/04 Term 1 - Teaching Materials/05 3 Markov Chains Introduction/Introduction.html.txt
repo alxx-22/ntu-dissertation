@@ -1,0 +1,6 @@
+3 Introduction to Markov Chains
+This week we will cover:
+Introduction to Markov Chains
+Transition Probability and Transition Matrix
+Joint Probabilities
+Go to top

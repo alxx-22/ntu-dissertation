@@ -1,0 +1,127 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\nDr. Martin Nelson\nLecture 1: Module Overview; Introduction to PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\nToday’s lecture\nA brief module overview.\nWhat topics will we be covering?\nTimetable and assessments.\nCourse materials.\nIntroduction to PDEs.\nSome common examples.\nTerminology.",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\nTopics covered in this course\nSemester 1: Analytical Methods for PDEs\nIntroduction to PDEs\nMethods for linear PDEs: separation of variables, Fourier\nseries\nCharacteristic methods for quasilinear and semilinear PDEs\nShocks and discontinuous solutions\nSemester 2: Numerical Methods for PDEs\nFundamental techniques for solving PDEs on a computer\nParticularly useful for e.g. nonlinear PDEs\nBuilding on ODE ideas from Diﬀerential Equations last year",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\nTimetable\nOne lecture per week.\nOne seminar per week.\nLectures will be recorded, but you should still attend – I welcome\nyour questions and interaction in the lectures, and would rather\nnot be talking to myself! Recordings are there in case you have to\nmiss a lecture through illness or need to go back and recap.\nSeminars will not be recorded. These are an opportunity to work\nthrough example problems, with some help. Attendance is very\nimportant.\nSee your personal timetable for details of session times.",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\nCourse materials\nI will be teaching from slides (as you can see) which will be made\navailable on NOW. However, these are incomplete. Lectures will\ninclude many worked examples not included in the slides. We will\nﬁll these in during the lecture.\nI encourage you to attend the lectures and make your own notes as\nwe go through the material.\nExample sheets will be provided prior to the seminars. You should\nwork on these during the seminars, but you may also need to spend\nsome of your own time on these in order to complete all the\nquestions.",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\nAssessment\nElement 1: Coursework (50% of module mark)\nCovering all of the material on analytical methods from\nSemester 1.\nDeadline: TBC, but provisionally 28th January.\nElement 2: Summer Exam (50% of module mark)\nFocusing primarily on the material on numerical methods from\nSemester 2.\nYou are required to pass both elements to pass the module.",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\nContact details\nEmail: martin.nelson@ntu.ac.uk\nOﬃce: MAE 303\nOﬃce hour: Monday 14:00–15:00, or by appointment\nI strongly prefer for you to email me to arrange an\nappointment if you need a chat, so that we will be able to\narrange a suitable time for a meeting, either on Teams or in\nmy oﬃce.",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1. Introduction to PDEs",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 What is a PDE?\nWhat is a PDE?\nBy now we should be fairly comfortable with what an ODE is...\nPerhaps we have some quantity y that varies as a function of\na single independent variable x, and we can only relate y to x\nby making relationships between the derivatives of y. We end\nup with some ODE for y(x), e.g.\nd2y + 3 dy + 17y = 0,\ndx2 dx\nsubject to some relevant initial or boundary data, e.g.\ny(0) = 26.",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 What is a PDE?\nWhat is a PDE?\nA PDE arises when our dependent variable depends upon more\nthan one independent variable, and our diﬀerential equation\ncontains lots of diﬀerent types of derivatives.\nMaybe we have some function u that depends on three\nspace-coordinates and time, i.e. u = u(x, y, z, t). We might end\nup with some PDE such as:\n∂u + D ∂2u + ∂2u + ∂2u = 0,\n∂t ∂x2 ∂y2 ∂z2\nsubject to some initial or boundary condition.\nNote: ∂ for partial derivatives, d for ordinary derivatives – this is\nimportant as we will be using both!",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nTerminology: Boundary and Initial Conditions\nConditions applied at time t = 0 are referred to as initial\nconditions.\nAny other conditions (e.g. applied on a spatial point, or at a\nnon-zero time) are referred to as boundary conditions.\nThere are two types of boundary conditions that we are interested\nin:\nDirichlet boundary conditions are conditions involving the\ndependent variable itself, e.g. u = 0 on x = 0.\nNeumann boundary conditions are conditions involving a\nderivative, e.g. ux = 0 on x = 0.\nNote: we will sometimes use subscripts to denote partial\nderivatives, e.g. ux = ∂u/∂x.",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nSome common PDEs that we will look at in this module include:\nHeat Equation (also called the Diﬀusion Equation)\nWave Equation\nLaplace’s Equation\nTransport Equation\nLet’s start by having a look at what situations these equations\nmodel...",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nProperties of PDEs\nJust as with ODEs, the properties of a PDE will determine the\nmethods that we can use to solve it.\nSome key properties that we need to be able to identify are:\nOrder:\nWhat is the highest derivative that appears (in each variable)?\nWe may talk about a PDE being e.g. “ﬁrst order in time and\nsecond order in space”.",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nLinearity: for u(x, t)...\nA PDE is linear if there are no nonlinearities in u or its\nderivatives.\nNonlinearities in the independent variables are OK (x2, sin(t),\netc).\nLater in the course we will also talk about quasi-linear and\nsemi-linear PDEs... we’ll come back to that!\nHomogeneity: for u(x, t)...\nA PDE is homogeneous if every term involves u.\nOtherwise it is inhomogeneous and solving involves\ncomplementary function and particular integral.",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation",
+        "src":  "text"
+    },
+    {
+        "page":  20,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nClassiﬁcation of PDEs\nConsider the following three second-order, linear PDEs:\n1. Laplace’s Equation 2. Heat Equation 3. Wave Equation\nuxx + uyy = 0 ut = Duxx utt − c2uxx = 0\nClearly these equations are diﬀerent in nature. Eqs 2 and 3 are\nevolution equations involving propagating information forward in\ntime (in two slightly diﬀerent ways). Eq 1 does not involve any\ntemporal information.\nWe can introduce classiﬁcation of such PDEs to make this a little\nmore explicit.",
+        "src":  "text"
+    },
+    {
+        "page":  21,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nConsider a second-order PDE for u(x, t) of the form\nAuxx + Buxt + Cutt + F (u, ux, ut, x, t) = 0, (1)\nwhere A, B, C are constants.\nThen, compute the discriminant ∆ = B2 − 4AC.\nDeﬁnition:\nIf ∆ \u003c 0, the PDE is elliptic.\nIf ∆ = 0, the PDE is parabolic.\nIf ∆ \u003e 0, the PDE is hyperbolic.\nNotes:\n1 If u = u(x, y), we simply switch t for y in this deﬁnition.\n2 Not every PDE ﬁts into the form of (1), but this deﬁnition is\ngood enough for us in this module.",
+        "src":  "text"
+    },
+    {
+        "page":  22,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation",
+        "src":  "text"
+    },
+    {
+        "page":  23,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nWhether our PDE is elliptic, parabolic or hyperbolic will aﬀect our\nchoice of methods that we use to solve it.\nIt can be shown (although we won’t) that all parabolic PDEs have\ndiﬀusion-like solutions, all hyperbolic PDEs have wave-like\nsolutions, and all elliptic PDEs have steady-state solutions.\nFor now, we won’t be too reliant on this classiﬁcation, but we may\nrefer to it occasionally later in the module... particularly when\nconsidering numerical methods in Semester 2.",
+        "src":  "text"
+    },
+    {
+        "page":  24,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nOK, that’s enough terminology for one day!\nWe will study various methods for solving PDEs over the next few\nweeks and months, and will revisit this terminology when we need\nit.\nMany of our methods will involve direct extensions of ODE\ntechniques, or explicitly converting our PDEs to related ODE\nproblems. So for now it is important that we are all comfortable\nwith basic ODE methods. [See Seminar...]",
+        "src":  "text"
+    },
+    {
+        "page":  25,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.2 Examples, Terminology and Classiﬁcation\nNext lecture:\nPDE solutions via direct integration etc.\nSeminar this week:\nRevision of ODE methods.",
+        "src":  "text"
+    }
+]

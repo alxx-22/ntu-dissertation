@@ -1,0 +1,20 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-11-23T22:45:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "Nottingham’s bus network as a complex network",
+  "cover": "cover",
+  "order": ["cover", "why", "questions", "graphs", "maths", "smallworld", "centrality", "robustness", "next", "takehome"],
+  "sections": {
+    "s1": {"description": "Why Nottingham’s bus network, and the three research questions", "start": "cover"},
+    "s2": {"description": "How the timetable becomes graphs, and the maths behind the measures", "start": "graphs"},
+    "s3": {"description": "First results: structure, centrality and robustness", "start": "smallworld"},
+    "s4": {"description": "Next steps and the take-home messages", "start": "next"}
+  },
+  "faces": {
+    "space-grotesk": {"family": "Space Grotesk", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"},
+    "arimo": {"family": "Arimo", "href": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap"}
+  },
+  "designSystems": []
+}

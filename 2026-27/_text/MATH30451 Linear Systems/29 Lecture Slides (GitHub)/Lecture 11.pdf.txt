@@ -1,0 +1,129 @@
+Linear Systems
+
+         Lecture 11
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L11
+
+   Further examples of Markov processes
+
+   Long-term behaviour of Markov processes
+       Examples
+Markov processes (ctd)
+
+Recall that a Markov process on n states
+
+{S1  ,  S2                                ,  …  ,  Sn  }
+
+     ​                                    ​            ​
+Recall from Lecture 10 the simple Markov process given by
+
+                              P  =   0   1
+                                    [1​  0]​
+
+So that the state diagram is
+There is a condition on the transition matrix that ensures that λ = 1 is the
+dominant eigenvalue and so ensures convergence of the sequence
+
+                                           xk+1​ = P T xk ​
+From the previous slide it should be clear that
+
+Pr                                =   1   0    =  I2 ​  r even
+                                     [0​  1]​
+                                                                                                                                                                                                                                                                                                            ​
+                               ​
+                                                        r odd
+Pr                                =   0   1    =  P
+                                     [1​  0]​
+
+Proving that P is not regular
+Linear Systems L11
+
+   Further examples of Markov processes
+
+   Long-term behaviour of Markov processes
+       Examples
+Example 11.1
+
+Let
+
+              P  =   0.2                      0.8
+                    [0.6​                     0.4]​
+
+Then P is clearly regular, just choose r = 1
+To find the equilibrium solution of our problem we solve
+
+                      (P T  −  I2  )u  =  0
+
+                                   ​
+
+Or
+
+                       −0.8 0.6
+                      [ 0.8 ​ −0.6]​ u = 0
+
+Which solves to give
+Example 11.2
+
+Which of the following matrices are regular?
+
+                                      2      0   3   0             1         3                                                         0
+                                      5​         5​                4​        4​
+                    1   0             0      4   0   5
+                   [1​  ] 1 ​                9​                    1                                                                   2
+          P1 ​  =              P2​ =  1​         1​  9​     P3​ =            0
+                                             0​  2​  0​            3​                                                               ​  3​
+                                          ​              ​             ​  ​                                                                ​  ​
+
+                   2​   2​            2​     1   0   2             0         4                                                         3
+                                      0      3​      3​                      7​                                                        7​
+
+Solution
+P2​ :
+P2​ :
+Example 11.3
+
+A certain Markov process is governed by the transistion matrix
+
+                  0.8 0 0.2 0
+
+              P=  0.2     0.6  0 0.2
+                           0​
+                  0​   ​       1​  0​  ​
+
+                  0 0 0.4 0.6
+
+(a) If there are initially 200 elements in each of the four states, how many
+elements will be in each state after one transition?
+Solution
+
+(a)
+
+                           0.8 0.2 0 0              200        200
+
+          x1​ = P T x0​ =  0         0.6  0    0    200        120
+                                      0​  1​  0.4​  200 = ​
+                           0.2 ​  ​                      ​  ​  320 ​  ​  ​  ​
+
+                           0 0.2 0 0.6              200        160
+(c)   For i = 1, 2 there is zero probability of an element moving from state 4 to
+state i, because state 3 is absorbing
+
+For i = 4 the only way to stay in state 4 after n transtions is for the element to
+stay in state 4 for each individual transition. This occurs with probability (0.6)n
+
+For i = 3 note that the probabilities must add up to 1 over all 4 states giving a
+probability of 1 − (0.6)n
+            Lecture 11 Review
+
+In this lecture we covered
+    further examples of Markov processes
+    regular matrices
+    Long-term behaviour of Markov processes and equilibrium solutions
+
+After this lecture you should
+    be confident in applying the taught methods to solve problems
+    concerning Markov processes
+

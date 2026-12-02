@@ -1,0 +1,81 @@
+                           Linear Systems Problem Sheet 6
+                                      Markov processes
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1. Prove that if P is a transition matrix of a Markov process, then P T has λ = 1 as an eigenvalue.
+   Explain why a matrix which has 3 as an eigenvalue cannot be a transition matrix for a Markov
+   process.
+
+2. Draw the state diagrams for the following transition matrices:
+
+              1    0    0           1       0     0                  2/5     3/5   0               2/5    0     3/5  0
+              0   3/4  1/4 , P2     1/2    1/4   1/4                 3/4      0   1/4                     3/4     0
+       P1  =       1/3  2/3        =          1/3   1/3      ,  P3    =           1/3  2/3   ,  P4  =    0      0     1/2  1/4  .
+                0                       1/3                                 0                            1/2  1/3     0
+                                                                                                                            0  
+                                                                                                            0                  
+
+                                                                                                                            2/3
+
+    Which of these matrices is regular? State your reasons clearly.
+
+                                                                   1 2 1 1
+3.  A  Markov  process  has     transition    matrix      P  =        2    0  2.
+                                                                   4    1   1  2
+
+    Suppose we want to compute the probability of an element which begins in state S1 being in S2
+    after three transitions. There are two ways to do this:
+
+    (a) ﬁnding P 3 and giving the entry in the ﬁrst row and second column;
+
+    (b) starting with an initial state x0 = 1 0 0 T , applying P T to it three times and giving the
+         second component.
+
+    Follow both methods and make sure you get the same answer either way.
+
+4. Given that a Markov process has transition matrix
+
+                                                                   2 2 0 0
+
+                                                       P  =     1  0    4  0  0
+                                                                4  2   0  1  1
+
+                                                                      3001
+
+    and that H−1P H = J, where
+
+                           1 1 0 0                    0 1 0 0                                   4 0 0 0
+
+                   H    =  1   0  0  0   ,  H −1  =  1       −1    0  0    ,    and  J  =   1   0   2  0  0   ,
+                           1  5  1  0              −5       4   1  0                    4   0  0  1  1
+
+                           1301                           −3 2 0 1                                  0001
+
+    determine the probability that after 10 transitions, an element will:
+
+    (a) still be in the ﬁrst state, having started there;
+    (b) have moved from the fourth state to the second.
+
+    Draw the state diagram of P and use it to explain the result in (a).
+                                                                 0.2 0.5 0 0.3
+
+5.  Consider  a  Markov process  with  transition  matrix  P  =  0     0.4  0.6  0  .
+                                                                 0.6   0   0.4  0  
+
+                                                                 0 0 0.2 0.8
+
+    (a) Show that P is regular.
+    (b) Find an eigenvector v of P T with eigenvalue 1, and rescale v to determine the long-term
+
+         proportion of elements in each of the four states.
+
+    (c) Given that the Markov process involves a total of 8400 elements, determine the number of
+         elements in each of the four states once the process eventually becomes stationary.
+
+6.∗ A ﬂea hops about at random on the vertices of a triangle (i.e., each hop is from the currently
+     occupied vertex to one of the other two vertices each with probability 1/2 ). Find the probability
+     that after n hops the ﬂea is back where it started.
+

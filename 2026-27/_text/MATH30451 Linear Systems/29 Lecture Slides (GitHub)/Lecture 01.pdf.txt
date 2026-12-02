@@ -1,0 +1,130 @@
+Linear Systems
+
+          Lecture 1
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L1
+    Course Information
+
+  Lecturer: Dr Jonathan Crofts
+   Mary Ann Evans: Room 303
+Email: jonathan.crofts@ntu.ac.uk
+
+        Timetable
+Module content
+Reading list
+Assessment
+Linear Systems L1
+Spring-mass system
+
+Example 1.1
+
+Suppose we have a spring-mass system such as the one shown in the figure
+above
+We would like to write down equations describing the behaviour of the system
+with time; in general these equations will be non-linear, but we can write down
+Note that
+
+   x1​ = x2​ = 0 gives the positions of the masses when the spring is unextended
+   mi​ the masses and ki​ the spring constants
+Therefore the force acting on the first mass is
+
+F1 ​     =  −k x 1 1 ​  ​  +  k (x 3​              2​  −  x1  )
+
+                                                              ​
+
+And the force acting on the second mass is
+
+F2 ​  =  −k3(​ x2​    −    x1               )  +   k2  ​(−x2     )
+
+                                            ​                    ​
+
+      = −k x − k (x − x ) ​                                         ​
+
+            2 2 ​  ​          3​               2​         1​
+Note that we can rewrite this system of two second order ODEs as a larger
+system of first order equations
+
+To see this, write
+
+                    dx1 ​  =  v1 ​  and  dx2 ​  =  v2 ​
+                     dt ​                 dt ​
+We can use the above technique to write a single nth order ODEof the form
+
+         dnx     +  a1 ​  dn−1x     +  a2 ​  dn−2x                                                                                     +  ⋯  +  an−1 ​  dx    +  an  x  =  0
+
+         dtn  ​           dtn−1  ​           dtn−2                                                                              ​                       dt ​         ​
+
+by a system of first order differential equations by writing
+
+              x1​ = x,    x2​ =        dx                                                                                              d2x                    dn−1x
+                                          ,                                                                                     x3​ =      ,…,  xn​ =
+                                                                                                                                       dt2 ​                  dtn−1 ​
+                                                                                                                             ​
+
+                                       dt
+
+so that
+Then
+
+                x1 ​                                                                                                      0     1                                                                                                                                   0 …0 0                                                                                                                                  x1 ​
+                                                                                                                                0
+                x2 ​                                                                                                      0     0                                                                                                                                   1 …0 0                                                                                                                                  x2 ​
+
+      d         x3 ​                                                                                                      0                                                                                                                                      ​  0 …0 0                                                                                                                                  x3 ​
+
+          ​  ​                                                                                                ​  ​  =  ​     ​  ⋮                                                                                                                                                                                                                                                        ​  ​  ​   ​  ​  ​          ​  ​
+
+      dt        ⋮                                                                                                         ⋮                                                                                                                                         ⋮                                                                                                                          ⋮⋮           ⋮
+
+                xn−1 ​                                                                                                    00                                                                                                                                        0 …0 1                                                                                                                                  xn−1 ​
+                 xn                                                                                                                                                                                                                                                                                                                                                                                          xn ​
+                                                                                                                          −an​ −an−1​ −an−2​ … −a2​ −a1​
+Example 1.2
+
+Rewrite the third order ODE
+
+             d3x d2x dx
+                                 +2         +        +x=0
+             dt3 ​                   dt2 ​     dt ​
+
+as a first order system of ODEs
+
+Solution
+Linear Systems L1
+Example 1.3
+
+Suppose that an animal population can be classified in one of three ways
+
+                                              S1​ : young(1)
+
+                                              S :2​  ​  mature(1 − 2)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ​
+
+                                              S3​ : old(2+)
+
+Then  if  yk  ,  mk  ​  and  dk  ​  are  the  number    in  each  category                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           at  the  start  of  the  k  th
+
+              ​
+
+year, it follows
+We can draw a state diagram to better understand the process
+Just as with the ODE system, we can rewrite the above difference equations
+describing the animal population using vector-matrix notation as follows:
+
+                                            pk+1​ = Lpk ​
+
+Here,
+             Lecture 1 Review
+
+In this lecture we covered
+    The module content and assessment criteria
+    Examples of real-world systems that can be modelled by linear systems
+
+After this lecture you should be
+    able to provide examples of real-world linear systems of ODEs and
+    difference equations
+    able to rewrite an nth order ODE as a first order system
+

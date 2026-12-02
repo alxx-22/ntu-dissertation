@@ -1,0 +1,6 @@
+Renewal Processes: Introduction
+This week we will cover:
+Introduction to Renewal Processes
+Distribution of Renewals
+Expected Number of Renewals
+Poisson Process

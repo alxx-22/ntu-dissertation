@@ -1,0 +1,12 @@
+Classification of States: Review
+This week we covered:
+Communicating States
+Equivalence Relation
+Classification of States
+Types of States
+Available Materials:
+Lecture Notes : Chapter 3 - Introduction to Probability ( pages 38 to 43)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 17.
+Go to top

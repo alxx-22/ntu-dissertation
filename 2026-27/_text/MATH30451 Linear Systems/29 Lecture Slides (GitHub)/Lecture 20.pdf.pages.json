@@ -1,0 +1,72 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 20\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L20\nSystem and transfer functions\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "System and transfer functions\nConsider an input-output system of the form\ndx = Ax + Bu\ndt ​ ​ ​\ny = Cx\nThen assuming x(0) = 0 we can take Laplace transforms to obtain",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Thus by transforming the original system we have a system of linear equations\nto solve for the state vector x and output y (after inverting the LT!)\n[sI−n​ C− A B xˉ = 0\n] [−uˉ ]​ [−yˉ ]\n​ 0 ​ ​\n​\nWe call the matrix\nP (s) = [sI−n​ C− A B\n0 ]​\n​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "The function\nG(s) = C(sIn​ − A)−1B ​\nis called the transfer function",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Linear Systems L20\nSystem and transfer functions\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Example 20.1\nDerive the state-space system matrix and transfer function of the following system\nd x(1) 6 −2 −5 x(1) 2\nx(2) = −1 −1 1\ndt​ ​ ​ ​ ​ ​ ​ ​ ​ x(2) + 0 u​​​​ ​ ​\nx(3) 8 −2 −7 x(3) 3\n​ x(1) ​\ny = [1 −2 0] x(2)​​ ​ ​ ​ ​\nx(3)",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "To compute G(s) = C(sI3​ − A)−1B\nwe need to invert sI3​ − A",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Thus",
+        "src":  "image"
+    },
+    {
+        "page":  10,
+        "text":  "We can rewrite using partial fractions (exercise) as\n4s + 2\nyˉ =\n​ (s + 1)(s + 2)(s + 3)​\n​ −1 6 5​\n= + −\ns + 1​ s + 2​ s + 3​\nInverting we obtain\ny(t) = −e−t + 6e−2t − 5e−3t\n​",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Example 20.2\nSuppose we have the discrete time system\nxk+1​ = Axk ​ + Buk ​\n​ ​\nyk ​ = C xk ​\nwith",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Solution\nAs in the continuous case",
+        "src":  "image"
+    },
+    {
+        "page":  13,
+        "text":  "Recalling z [b(a)k] = bz ⟹ z [2(−3)k] = 2z\nSo that z − a​ z + 3​",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Lecture 20 Review\nIn this lecture we covered\nsystem and transfer functions for continuous systems\nexamples (cts systems)\nAfter this lecture you should\nbe able to construct system matrices and transfer functions\nknow how to use properties of the Laplace transform to solve\ncontrollability problems via the transfer function",
+        "src":  "text"
+    }
+]

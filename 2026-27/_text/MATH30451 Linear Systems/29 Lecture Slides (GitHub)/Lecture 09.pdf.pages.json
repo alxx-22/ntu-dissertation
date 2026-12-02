@@ -1,0 +1,82 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 9\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L9\nIntroduction to systems of linear difference equations\nStability of systems of difference equations",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Systems of difference equations\nLet A be an n by n matrix and suppose that we have a sequence x0 , x1 , … of\n​ ​\nvectors that evolve according to the rule\nxk+1​ = Axk ​\nThen just as for ODEs we can solve via a similarity transformation",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "0\nAnd that we want to solve the system xk+1​ = Axk​ : x0​ = 0​ ​ ​ ​\n1\nWhere A is as given on the previous slide\nWe can rewrite the above as y0​ = H −1x0​\nH −1xk+1​ = DH −1xk ⟹ yk+1​ = Dyk​ :",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "We can find xk​ as",
+        "src":  "image"
+    },
+    {
+        "page":  6,
+        "text":  "Note that there is an easier way to solve the equation\nxk+1​ = Axk ​\nBy noting that",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "We can use this result to solve for xk​ as follows",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "What about when A is not diagonalisable?\nIn this case we have\nA = HJ H−1",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Example 9.2\nSolve the system of difference equations\nxk+1​ = J xk​ : x = [1 1 1 1 1 1] 0​ T\n​ ​ ​ ​ ​ ​\nwhere (3)\nJ1 ​\nJ= J1 (2)\n​\n​ ​ ​ J1 (2) ​ ​ ​\n​\nJ3 (−1)\n​",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Thus",
+        "src":  "image"
+    },
+    {
+        "page":  11,
+        "text":  "Linear Systems L9\nIntroduction to systems of linear difference equations\nStability of systems of difference equations",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Stability properties of difference equations\nRecall that as r tends to infinity Jn (λ)r depends on the magnitude of λ\n​\n1. Jr ⟶ 0 if ∣λ∣ \u003c 1\n2. Jn (λ)r is unbounded if ∣λ∣ \u003e 1\n​\n3. Jn (λ)r is unbounded if ∣λ∣ = 1 unless n = 1\n​",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Now suppose that J has a strictly dominant eigenvalue λ = 1 so that\nJr 0\nn1 ​\n​\nJr = ⋱ ⟶ ⋱ as r → ∞\n​\n​ ​ ​ ​ ​ ​ ​ ​ 0​ ​ ​\nJr ​ 1r\nnq−1 ​\n1\nThus",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Example 9.3\nRecall from Example 9.1 the system\nxk+1​ = Axk​ : x0​ = c\nWith\n1 3 33 0\nA = −1 3 1 and c= 0\n6​ ​ ​ ​ ​ ​ ​ ​ ​\n1 3 5 1",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Since 0​x = [0 0 1]T​​​\nWe have that",
+        "src":  "image"
+    },
+    {
+        "page":  16,
+        "text":  "Lecture 9 Review\nIn this lecture we covered\nintroduction to systems of difference equations\nexamples\nAfter this lecture you should\nknow how to deploy iterative techniques to solve systems of linear\ndifference equations",
+        "src":  "text"
+    }
+]

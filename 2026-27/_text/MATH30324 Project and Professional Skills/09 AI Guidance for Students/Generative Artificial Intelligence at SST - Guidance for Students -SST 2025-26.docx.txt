@@ -1,0 +1,169 @@
+Generative Artificial Intelligence at SST: Guidance for students
+Version: 2
+Date: September 3rd, 2025
+1.What is Generative Artificial Intelligence?2
+2.What Generative AI Tools Can I Use in my studies at NTU?2
+Microsoft Copilot2
+Adobe AI Tools3
+Other AI Tools3
+3.Dos and Don’ts3
+Dos3
+Don’ts4
+4.Study Prompts5
+Remember6
+5.Engineering Good Prompts using Generative AI6
+Refining and Iterating on AI Responses7
+6.Legitimate use as part of your studies7
+7.Limitations8
+Potential for bias and misrepresentation8
+Inaccuracy8
+Unidentifiable sources8
+Hallucinations8
+8.Ethical issues9
+Plagiarism and copyright9
+Privacy and data considerations9
+Environmental Considerations9
+Academic integrity10
+9.Responsibilities of students10
+10.Responsibilities of Department & Module Leaders11
+11.Help and support11
+What is Generative Artificial Intelligence?
+Artificial Intelligence (AI) is a field where machines are designed to mimic human intelligence. This means that computers can be programmed to think, learn, and make decisions in ways similar to humans. AI enables systems to carry out tasks like solving problems, making decisions, and understanding language. Often, these systems get better at these tasks over time by using machine learning, a type of AI that allows them to improve through experience and data.
+Generative Artificial Intelligence (GenAI) refers to the use of artificial intelligence technology to create new and original content, such as text, images, music, video, and computer code. These tools use algorithms and machine learning techniques to predict and generate outputs that simulate human-like responses. Unlike traditional AI systems that rely on a set of inflexible rules to carry out tasks, GenAI models learn from the vast amounts of data they contain to enable them to dynamically generate new content on request, by predicting likely words, patterns, or images.
+This guidance should be read alongside NTU’s Academic Integrity policy (NTU Quality Handbook Section 17C: Academic Integrity, Nottingham Trent University, 2023).
+What Generative AI Tools Can I Use in my studies at NTU?
+Microsoft Copilot
+At NTU, we use Microsoft Copilot. This is included within the institutional Microsoft subscription and is aligned with the NTU digital ecosystem. By logging into Microsoft Copilot using your NTU login credentials, you can be assured that your use of the tool will be more secure than that of other generative AI services that operate outside of the NTU digital ecosystem.
+Copilot is Microsoft’s principal Generative AI tool. At its heart, Copilot is a chatbot that can assist you with an almost endless range of tasks. 
+If you are new to Copilot, or Generative AI chatbots in general, Microsoft’s three introductory videos are a great place to start:
+Meet Microsoft Copilot
+What you can do with Copilot
+Start using Copilot
+We use Copilot over ChatGPT etc as NTU has a data security agreement with Microsoft, which ensures enhanced protection when working within the NTU digital ecosystem. You can upload work documents to Copilot but only upload what is strictly necessary.
+You may see instances of Copilot integrated directly into Microsoft apps such as Word, PowerPoint, and Excel. NTU’s licence does not currently provide this level of integration. For now, we only have access to the stand-alone Copilot app.
+To ensure you are using Copilot within the safety of the NTU ecosystem, please login to Copilot using your NTU credentials.
+Adobe AI Tools
+We are covered by Adobe’s data security policy to use their AI tools, such as:
+Adobe Firefly - Generate images, edit existing photos, apply artistic styles, create social media content, flyers, and more using text descriptions.
+Adobe Podcast – Quickly and easily enhance the quality of audio recordings.
+However, some Adobe tools are only available to students within Schools that have named user licences. Please check with your Course Leader if you have access.
+As with Copilot, users are free to upload work-related information and documents but importantly, these must not include any personal, sensitive, or copyrighted content. If we did and Adobe were sued, NTU would incur costs.
+Other AI Tools
+While other GenAI tools may be suitable for general purposes, but you must not upload NTU documentation or any other forms of intellectual property to these platforms. This is essential to keeping everyone’s data and resources secure. If you have any queries about their use in a module, please contact the module leader.
+Dos and Don’ts
+Our list of dos and don’ts will help you feel more confident about using GenAI tools as an NTU student.
+Dos
+Do follow this School guidance on whether GenAI can appropriately be used for your assessments. This is also included in the Coursework Template for each assignment.
+Do follow this School guidance regarding how to reference and/or acknowledge appropriate use of GenAI tools in your assessments This again will be found in the Coursework Template for each assignment. If in doubt, consult your tutor or the author of the assignment. Please refer to the Library‘s guidance on referencing Generative AI  and follow the Quick start guide to Harvard referencing for general support.
+Do always verify GenAI facts, statistics and data using reliable sources, such as those contained in your module resource lists and those accessible through Library OneSearch. Always cross-check AI-generated content with trusted sources, as AI can generate incorrect or fabricated information​​​.
+Do read the GenAI’s Terms and Conditions / Privacy Policy so you can understand how the tool will use your data, and how any content you submit will be used in the future.
+Do use GenAI to gain an insight and understanding into different perspectives and ideas.
+Do use GenAI to break tasks down into more manageable chunks.
+Do assume that any data you contribute to a GenAI tool will be used as part of its training base.
+Do remember that you are here at university to develop your subject knowledge and gain a wide range of academic skills; this cannot be achieved by outsourcing your activities to GenAI.
+Do use AI to support your learning. AI can aid your understanding complex topics, clarify concepts, generate ideas, or help organise your study materials​​​. See the Study Prompts section of this guide for examples of prompts to try.
+Do acknowledge AI use. If you use AI in your work, clearly indicate how it was used. This includes citing the AI tools used, explaining what the AI was used for, and sharing prompts and any outputs generated to ensure transparency​​​.
+Do develop your critical thinking. Engage critically with AI outputs by evaluating their reliability and appropriateness for your studies​​​.
+Do use AI ethically. Apply AI as a tool for supporting you in developing skills rather than as a substitute for your own work​​.
+For every assignment do remember to submit a GenAI usage acknowledgement form along with each submission. Failure to do this could be considered evidence in any subsequent investigation into a breach of Academic Integrity around the work. A copy of the form will be found in your module and course NOW rooms.
+Don’ts
+Do not submit any work which has been produced by GenAI as if it were your own work. This is classed as academic misconduct; the Student Handbook gives important detail of the risks and possible consequences if you do this.
+Do not give GenAI tools access to personal data, primary research data collected as part of your course without consent, copyrighted materials, or university intellectual property (e.g., teaching materials provided by a School, including assessment questions and briefs). Always avoid sharing personal, financial, or confidential information with AI platforms​​.
+Do not upload any original content of your own unless you are comfortable with how the GenAI tool may use that content in the future. Any original content of your own may be used to train the AI, and potentially eventually incorporated into other students’ work who use the same GenAI for a similar purpose.
+Do not use AI bots to attend online classes or meetings for you, or to take notes for you. By doing this you could be sharing sensitive information discussed in meetings with an external party that has not been approved. Sole use of an AI notetaking bot will not provide the same level of learning experience as using your own comprehension.
+Do not run software generated by AI code without fully understanding how it works and the action it will perform.
+Do not rely solely on AI for assessments. AI tools can undermine your development of key academic skills like critical thinking and writing​​​.
+Do not trust AI-generated references. AI tools often fabricate citations and references. Always use trusted referencing tools. Speak with the Library Learning and Teaching team for support with this.
+Do not bypass university rules. Unauthorised use of AI in assessments or coursework can lead to serious consequences​​.
+Study Prompts
+Here are 10 study prompts to use AI ethically and effectively to support your studies:
+Use AI to Simplify Complex Concepts
+Prompt AI to explain difficult topics in simpler terms or through analogies. For example: “Explain [concept] in simple language, like I’m a beginner.”
+Generate Study Aids Tailored to Your Needs
+Ask AI to create tools like flashcards, summaries, mind maps, or quizzes on specific topics. For instance: “Create a mind map of the key points for [subject].”
+Organise and Plan Your Study Time
+Use AI to help structure your workload by creating study schedules, to-do lists, or revision timetables. For example: “Help me design a two-week study plan for [subject or exam].”
+Clarify Instructions
+If you are unsure about something you have been asked to do, ask AI to rephrase, or explain the instructions in a clearer way. For example: “What does this essay prompt mean, and how should I approach it?” Do also ask the person who gave you the instructions.
+Support Idea Generation for Projects and Essays
+Use AI to brainstorm ideas, essay titles, research questions, or topics for creative projects. For example: “Suggest some potential research questions for a paper on [topic].”
+Refine and Improve Your Writing
+Prompt AI to provide feedback on grammar, structure, tone, and clarity in your writing. For example: “Check this paragraph for clarity and flow.” Always review and personalise the suggestions.
+Test Your Understanding with AI Quizzes
+Have AI generate quizzes or mock questions on a topic to help test your knowledge. For example: “Quiz me on [topic] with five medium-level questions and provide the answers.”
+Summarise and Review Study Materials (CAUTION)
+Consider using AI to summarise key points from articles, textbooks, or lecture notes to save time. For example: “Summarise the main arguments of this article in 200 words.” Remember to critically evaluate them afterwards as the summaries may well be inaccurate.
+Enhance Revision with Visual Tools
+Ask AI to organise information into visual formats such as tables or comparisons. For example: “Turn these notes on [topic] into a comparison table of key points.”
+Foster Critical Thinking
+Challenge AI responses to deepen your understanding. For instance: “What are the strengths and weaknesses of this explanation of [concept]?” or “Can you provide an alternative perspective on this topic?”
+Remember
+Always engage critically with AI outputs. Use them as tools for learning, not shortcuts, and ensure your final work reflects your knowledge, voice, and understanding. You must never submit AI output as your own work, including asking AI to rephrase existing text unless you are expressly instructed to do so. If in doubt, err on the side of caution and do not use the AI tool until you have spoken with your tutor.
+Engineering Good Prompts using Generative AI
+Generative AI outputs are only as good as the prompts used to generate them. Creating effective prompts for generative AI involves understanding and clearly defining the role that you want the AI to play, the task you expect it to perform, the constraints it should respect, and the data it can utilise. Below is a short guide on creating good prompts using the Role, Goal, Constraints, Data (RGCD) approach. While this approach may be excessive for simple tasks, it can help generate improved responses for more significant requests.
+Role - define the role of the AI. What do you expect the AI to be in the context of your prompt? Is it a creative assistant, a data analyst, an educator, or something else? Clearly defining the role helps in setting the right expectations and tailoring the prompt to elicit the best response from the AI.
+Goal - specify the task you want the AI to accomplish. This involves detailing what you expect the AI to produce because of your prompt. It could be writing a poem, generating an image, summarising a document, etc. The task should be clearly defined so that the AI understands the goal and can provide a focused response.
+Constraints - outline any constraints or guidelines the AI should follow. This could include limitations on length, style, tone, specific do's and don'ts, ethical considerations, or any other boundaries you want to set. Constraints help in narrowing down the scope and ensuring the output meets your requirements or limitations. For instance, you might specify that the language should be professional, the content must be suitable for all ages, or certain topics should be avoided.
+Data (optional) - define the data context or the input information the AI has at its disposal to execute the task. This could include providing background information or supplying specific data points that should be considered or integrated into the output. The more relevant and precise the data you provide, the better the AI can tailor its response to your needs. For example, if you want the AI to draft an article about renewable energy trends, providing the latest statistics or mentioning key regions of interest would be helpful.
+Example - "Act as a creative writer (Role), your task is to compose a compelling short story (Goal). The story should be set in a futuristic city, be no longer than 500 words, maintain a suspenseful tone, and avoid any explicit content (Constraints). Incorporate the following elements: a protagonist who discovers a mysterious device, a secret society, and a dilemma involving a choice between personal gain and public good (Data)."
+Refining and Iterating on AI Responses
+After getting a response from the AI, take a moment to review it carefully and think about how it could be improved:
+Evaluate the Response: Identify the aspects you find valuable and articulate why they meet your needs. At the same time, pinpoint areas where the response could be enhanced, clarified, or expanded.
+Ask Targeted Follow-Up Questions: Build on the initial output by asking specific follow-up questions. For example, if a response feels too general, you could ask for examples, deeper explanations, or a focus on particular aspects.
+Refine Your Original Prompt: If the response is not aligned with your expectations, revisit your original prompt. Adjust it to be more precise or include additional context, constraints, or examples. Iterative edits can help shape the output towards your goal.
+Encourage Depth of Thought: When appropriate, invite the AI to provide a more nuanced or detailed response by explicitly asking it to "think critically" or "explore the topic in depth." This often leads to richer insights and a more thoughtful outcome.
+Experiment with Alternative Approaches: If needed, try rephrasing your request or presenting the query from a different perspective to explore new angles or generate diverse ideas.
+Legitimate use as part of your studies
+Higher Education is about you developing your own subject knowledge, critical thinking, language, communication, reasoning, and creativity skills.
+Your assessments are an opportunity for you to learn more about your subject area, to demonstrate your understanding and meet the learning outcomes of your modules. It is through this process of reading, thinking, and writing about your subject that most of your learning takes place. If you outsource significant parts of that process to a GenAI tool you will be missing out on valuable learning opportunities, and not developing the basic subject knowledge that employers will be expecting.
+However, there are some legitimate ways in which GenAI tools can support your learning, these include:
+Conversing with AI about a topic to deepen your understanding
+Creating mock exam questions on a topic, to help with revision
+Suggesting alternative ways of structuring your assignment
+Kickstarting idea generation for images or graphics
+Experimenting with different writing styles
+Kickstarting research as a basis for further reading
+Identifying basic grammar errors
+Although remember the ‘don’ts’ given in section 3 above – especially regarding sharing original or copyrighted materials with AI.
+Limitations
+Potential for bias and misrepresentation
+AI often reflects the biases present in the data it was trained on. The training datasets used by GenAI tools will contain assumptions, classifications, opinions, and biases, meaning that the GenAI content is also likely to include social, cultural, political, or other biases and misrepresentations. You will need to use your critical thinking skills to decide if such bias or misrepresentation is present, and how that impacts your use of the content. Unlike humans, AI does not understand the content it generates; it simply predicts what might come next based on patterns​​.
+Inaccuracy
+GenAI tools can produce material which is factually inaccurate and misleading. This is particularly dangerous in fields requiring precision, such as law or medicine​​. Because of this, you should always verify references, facts, statistics, calculations, computer code and other data produced via GenAI. You should use Library OneSearch, library databases and peer-reviewed articles to increase the reliability and legitimacy of your findings.
+Unidentifiable sources
+GenAI tools do not always reference their sources, making it hard to subsequently cite and reference the original authors. Not being able to trace the original sources also makes it harder to question the evidence presented and evaluate its overall quality. GenAI cannot access material behind a paywall, so the quality of resources may well be very limited. Further, Most AI tools do not have access to university-specific databases, journals, or scholarly resources, which limits their usefulness for academic research​​.
+Hallucinations
+Generative AI “hallucinations” occur when the AI produces information that seems credible but is inaccurate or entirely fabricated. This is particularly problematic for students, as it can lead to false claims or fabricated references in academic work, undermining accuracy, and integrity. Students are advised to use AI outputs as starting points, rigorously verifying, and fact-checking any generated information to ensure reliability and maintain strong research standards.
+Ethical issues
+Plagiarism and copyright
+While at NTU we are trying to ensure AI is incorporated into your studies, indiscriminately incorporating content generated by AI tools into your assessed work may lead to hidden plagiarism, as Turnitin could identify matches between its own database of content and the GenAI content. GenAI tools give the impression that they are creating new and “original” content. They are combining pre-existing authored content, and providing either inaccurate references, or no references at all, to the original sources. 
+You should also be aware of copyright implications when using GenAI tools. For example, uploading an article or book chapter to a GenAI tool and asking it to summarise the text for you, would currently be classed as a breach of copyright law. There are similar copyright concerns in relation to using images ‘created’ by GenAI tools, due to the original images being harvested without the creators’ consent or licence.
+The use of generative AI must be acknowledged in an any piece of work where it has been used as a functional tool to assist in the process of creating any type of work (written, audio or visual). 
+You will be given guidance on how to do this in your Coursework Template and should also submit a Gen AI usage acknowledgement form with each assessment submission. If you do not submit this form and there is then a case of suspected breach of academic Integrity, its absence will be used as evidence in the subsequent investigation.
+ As a rule of thumb, the minimum requirement to include in acknowledgement:
+Name of the generative AI system used, e.g. Copilot.
+Publisher (company that made the AI system), e.g. Microsoft.
+URL of the AI system.
+Brief description of context in which the tool was used.
+Privacy and data considerations
+When you use a GenAI tool, you will be contributing to the tool’s databanks and helping it to learn. Because of this you must not enter personal / sensitive / confidential information into the GenAI tool, due to the associated privacy and security risks. Similarly, you should also understand how the GenAI tool will use any original content you submit. You can find out how the GenAI tool will use your personal data and the information you provide by looking at its Privacy Policy and/or Terms and Conditions.
+Environmental Considerations
+Generative AI is a powerful tool, but it comes with significant environmental costs. It is important to be mindful of the environmental impact of Generative AI.
+Energy Use: Generating AI prompts and training large models require enormous amounts of electricity. Training a single large AI model can emit as much CO₂ as five cars over their lifetimes.
+Water Consumption: Data centres rely heavily on water for cooling processors. For instance, Microsoft used 22 billion litres of water in 2022, largely for AI-related work.
+Carbon Footprint: AI workloads in data centres contribute to about 0.3% of global CO₂ emissions. Training models like GPT-3 can produce emissions equivalent to driving 123 cars for a year.
+Educational Responsibility: While AI enhances education, its use should be intentional. Opt for tools that offer clear benefits and prioritise energy-efficient or sustainably powered services.
+Academic integrity
+Academic Integrity is fundamental to studying at University and is defined as acting honestly and responsibly in your academic work. The NTU Academic Integrity Policy emphasises the importance of not presenting others’ work as your own, whether that work was produced by a person or a machine (such as a GenAI tool). This is outlined in section 1.2, c. See section 18, Appendix C for further definitions.
+Actions which include the following would contravene the Academic Integrity Policy and should be avoided (see the NTU Academic Integrity Policy linked above for full details):
+Using AI generated elements in your coursework or assessments where this is not allowed, or where this is allowed but where you have done so without proper referencing. This includes using AI to rewrite the work of others to pass off as your own, or to rewrite your own work and in the process make corrections or improvements. Some quite public examples of AI-related plagiarism include the generation of reference lists and fabricated data.
+Using AI to generate answers or coursework elements for assessment tasks designed to test your knowledge or your application of knowledge.
+Using AI to change text or images to evade plagiarism detection, or to translate text for written assessments in order to provide a false indication of linguistic ability. The use of AI tools to the extent that the ideas are no longer your own.
+It is your responsibility to understand how AI can be used in your coursework and assessments and to understand and apply the NTU Academic Integrity Policy appropriately. If in doubt, speak with your tutor or Course Leader.
+Responsibilities of students
+As a student you must:
+Familiarise yourself with and understand this policy and adhere to the guidelines for the appropriate use of AI at NTU.
+Seek support and clarification if you are unsure about the proper use of AI tools. Further information on this can be found in point 9 below.
+Maintain originality in your academic work, ensuring it reflects your own understanding, analysis, and creativity.
+Help and support.
+If you are unsure how to use AI appropriately to help with a piece of work, please discuss it with your module leader or tutor. Further help is available from the Library team.

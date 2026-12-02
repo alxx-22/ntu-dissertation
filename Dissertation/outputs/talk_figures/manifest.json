@@ -1,0 +1,90 @@
+{
+  "slide_px_sizes": {
+    "cover_network.png": [
+      1920,
+      1080
+    ],
+    "map_routes.png": [
+      920,
+      1080
+    ],
+    "map_betweenness.png": [
+      920,
+      1080
+    ],
+    "scatter_busy_vs_betweenness.png": [
+      808,
+      420
+    ],
+    "bars_degree.png": [
+      736,
+      270
+    ],
+    "bars_changes.png": [
+      736,
+      270
+    ],
+    "robustness.png": [
+      960,
+      520
+    ],
+    "eq_betweenness.png": [
+      367,
+      127
+    ],
+    "eq_subgraph.png": [
+      543,
+      128
+    ],
+    "eq_genfun.png": [
+      728,
+      131
+    ],
+    "eq_giant.png": [
+      818,
+      56
+    ],
+    "eq_fc.png": [
+      561,
+      137
+    ]
+  },
+  "facts": {
+    "map_labels": [
+      "City centre",
+      "Trent Bridge",
+      "Lammas Gardens",
+      "Western Blvd",
+      "Popham St",
+      "Priory Rd"
+    ],
+    "degree_share": {
+      "1": 0.0114,
+      "2": 0.6303,
+      "3": 0.236,
+      "4": 0.0782,
+      "5": 0.0227,
+      "6": 0.0107,
+      "7": 0.004,
+      "8": 0.004,
+      "9": 0.0027
+    },
+    "poisson_share_k2": 0.2536,
+    "changes_share": {
+      "0": 0.0538,
+      "1": 0.3386,
+      "2": 0.4935,
+      "3": 0.114,
+      "4": 0.0002
+    },
+    "at_most_one_change": 0.3923,
+    "f50": {
+      "degree": 0.03289315726290516,
+      "between": 0.047837837837837835,
+      "random": 0.11190824026562027,
+      "theory": 0.29054404589118066,
+      "rewired": 0.28749797132810384
+    },
+    "f_c": 0.4865663621708757
+  }
+}

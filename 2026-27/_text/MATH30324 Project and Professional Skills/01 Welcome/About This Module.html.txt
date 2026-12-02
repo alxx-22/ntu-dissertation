@@ -1,0 +1,9 @@
+About This Module
+Mode of study:
+This module combines independent study with structured professional development activities. Every student will work under the guidance of a supervisor and should expect to meet with their supervisor once per week in general. These meetings may take place either online or face to face, depending on the preferences of the supervisor and student. In addition, students will participate in weekly taught sessions focused on professional development and employability skills to support their academic and career development.
+Peer support and collaboration:
+It is important to remember that the project is an individual piece of work, so there should not be any collaboration with other students in terms of the work that is handed in. However, you are encouraged to talk to your peers about what you are doing, and swap ideas if you wish. Remember that while individual projects are different, many projects contain similar challenges. For example, a lot of Mathematics projects involve the use of software such as Matlab, R or Minitab. If you find these aspects challenging, you should discuss them with your peers to try to find solutions. (If you can't, then your supervisor can help too!)
+Guidance and support:
+Your first source of support in this module is your project supervisor. Each supervisor will have their own preferred means of communication, and you should establish what your supervisor prefers in your first meeting. For many supervisors, email communication works well.
+For more general issues with the Project module, you can contact the module leader, Dr Jonathan Crofts. Email communication is preferred (jonathan.crofts@ntu.ac.uk).
+Go to top

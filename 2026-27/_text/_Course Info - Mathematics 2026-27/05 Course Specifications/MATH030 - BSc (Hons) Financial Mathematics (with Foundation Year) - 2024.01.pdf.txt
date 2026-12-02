@@ -1,0 +1,620 @@
+                                     Course Information
+
+                                     2024.01, Approved
+
+Summary Information                  BSc (Hons) Financial Mathematics (with Foundation Year)
+                                     MATH030
+  Course title                       School of Science and Technology
+  Course code                        Physics and Maths
+  School
+  Department                         BSC-Bachelor of Science
+                                     FHEQ Level 6
+Details                              480
+                                     01-Sep-2024
+  Final award designation
+  Final award level                  Cat1: Courses solely leading to a University award
+  Total Credit Points (CP)           Undergraduate
+  Date effective from                N/A
+  Date effective to (if applicable)
+  Course category
+  Course type
+  Course type subcategory
+
+Available awards                     Award title                                              Associated award level
+Award type                           CertHE Financial Mathematics                             FHEQ Level 4
+Interim exit                         DpiHE Financial Mathematics                              FHEQ Level 5
+Interim exit                         BSc (Hons) Financial Mathematics                         FHEQ Level 6
+Final award                          BSc Financial Mathematics                                FHEQ Level 6
+Interim exit
+
+Collaborative Partnership            No
+
+Reporting codes and groups
+Type         Level 1                  Level 2        Level 3               Weighting
+
+CAH / HECoS  (CAH09-01) mathematical  (CAH09-01-01)  (100403) mathematics  100
+             sciences                 mathematics
+Course Structure                                                                                                               CORE
+
+ Course Structure - 480 credit points                                                                                          CORE
+    Stage Zero - 120 credit points
+                                                                                                                               CORE
+     Students study 120 credit points                                                                                    OPTIONAL
+                                                                                                                         OPTIONAL
+       Core Modules - 120 credit points                                                                                  OPTIONAL
+
+        Students study 120 credit points of core modules
+
+       [MODULE] MATH00011 Introductory Mathematics Approved 2024.01 - 20 credit points
+       [MODULE] MATH00021 Intermediate Mathematics Approved 2024.01 - 20 credit points
+       [MODULE] MATH00031 Computational Mathematics Approved 2024.01 - 20 credit points
+       [MODULE] MATH00041 Introduction to Programming Approved 2024.01 - 20 credit points
+       [MODULE] ENGG00031 Practical and Professional Skills Approved 2022.01 - 40 credit points
+    Stage One - 120 credit points
+
+     Students study 120 credit points
+
+       Core Modules - 120 credit points
+
+        Students study 120 credit points of core modules
+
+       [MODULE] MATH10482 Calculus Approved 2024.01 - 20 credit points
+       [MODULE] MATH10491 Data Analysis Approved 2024.01 - 20 credit points
+       [MODULE] MATH10502 Introduction to Linear Algebra and Computation Approved 2024.01 - 20 credit points
+       [MODULE] MATH10541 Introduction to Discrete Mathematics and its Applications Approved 2024.01 - 20 credit points
+       [MODULE] MATH10531 Introduction to Economics & Finance Approved 2024.01 - 20 credit points
+       [MODULE] BUSI11002 Accounting and Finance for Managers Approved 2023.01 - 20 credit points
+    Stage Two - 120 credit points
+
+     Students study 120 credit points
+
+       Core Modules - 80 credit points
+
+        Students study 80 credit points of core modules
+
+       [MODULE] MATH20442 Differential Equations Approved 2025.01 - 20 credit points
+       [MODULE] MATH20461 Probability & Statistical Inference Approved 2025.01 - 20 credit points
+       [MODULE] MATH20482 Mathematical Enterprise Approved 2024.01 - 20 credit points
+       [MODULE] MATH20493 Discrete-Time Financial Mathematics Approved 2023.01 - 20 credit points
+       Optional Modules - 40 credit points
+
+         Set A - 20 credit points
+
+         [MODULE] MATH20301 Linear Algebra and its Applications Approved 2022.01 - 20 credit points
+         OR [MODULE] MATH20512 Cryptography & Computational Complexity Approved 2025.01 - 20 credit points
+         Set B - 40 credit points
+
+         [MODULE] ACCA20535 Corporate Financial Analysis Approved 2024.01 - 20 credit points
+    OR [MODULE] ACCA20490 Financial Management Approved 2024.01 - 20 credit points                         CORE
+Stage Three - 120 credit points                                                                      OPTIONAL
+                                                                                                     OPTIONAL
+Students study 120 credit points
+                                                                                                     OPTIONAL
+  Core Modules - 80 credit points
+
+  Students study 80 credit points of core modules
+
+  [MODULE] MATH30324 Project and Professional Skills Approved 2025.02 - 40 credit points
+  [MODULE] MATH30471 Medical Statistics and Financial Modelling Approved 2026.01 - 20 credit points
+  [MODULE] MATH30431 Continuous-Time Financial Mathematics Approved 2023.01 - 20 credit points
+  Optional Modules - 40 credit points
+
+  Students study 40 credit points of optional modules, 20 credit points from each set
+
+    Set A - 20 credit points
+
+     Students study 20 credit points of optional modules
+
+    [MODULE] MATH30301 Experimental Design and Machine Learning Approved 2026.01 - 20 credit points
+    OR [MODULE] MATH30421 Stochastic Processes Approved 2026.01 - 20 credit points
+    OR [MODULE] MATH30451 Linear Systems Approved 2026.01 - 20 credit points
+    OR [MODULE] MATH30511 Optimisation Approved 2026.01 - 20 credit points
+    Set B - 20 credit points
+
+     Students study 20 credit points of optional modules
+
+    [MODULE] ACCA33325 Corporate Finance Approved 2022.01 - 20 credit points
+    OR [MODULE] FINS30121 Investment and Portfolio Management Approved 2023.01 - 20 credit points
+Offerings
+
+Offering               MATH030
+Offering code          Full-Time
+Delivery mode          September
+Cohort start month     Clifton campus
+Main site of delivery  Active
+Status                 MATH030-September-Clifton campus-Full-Time
+Name                   120
+Duration (weeks)       Full-Time
+Attendance type        English
+Language of study
+Offering notes         MATH031
+Offering code          Sandwich
+Delivery mode          September
+Cohort start month     Clifton campus
+Main site of delivery  Active
+Status                 MATH031-September-Clifton campus-Sandwich
+Name                   150
+Duration (weeks)       Sandwich
+Attendance type        English
+Language of study
+Offering notes
+
+Aims and Outcomes                  The overarching aim of the foundation year (level 3) is to bring your knowledge,
+                                   understanding and skills up to a level comparable with those who are qualified for entry
+  What are the broad course aims?  directly into level 4 of an undergraduate course in mathematics at NTU.
+
+                                   The modules introduce and combine key topics and applications from mathematics,
+                                   computing, and engineering, and provide general transferable skills to boost your
+                                   professionalism and confidence. A core study skills stream will assist you in learning
+                                   how to learn, covering topics such as:
+
+                                   Note taking and lecture preparedness;
+                                   Time management and revision planning;
+                                   Interpreting instructions for a range of assessments;
+                                   Exam techniques and interpreting GBA grids;
+                                   Citation and referencing;
+                                   Understanding feedback and reflection.
+Modules are designed to track progress closely, and tutoring is designed to identify
+those who might benefit from extra support. The range of assessments used in the
+foundation year aligns with the rest of the course, with each type scaffolded to develop
+your abilities and build your confidence in approaching these assessment types at later
+levels.
+
+In summary, the foundation year aims to:
+
+Develop awareness and understanding of the key themes and approaches in
+mathematics and the skills to apply this knowledge to real world situations;
+Introduce computer programming skills and use these skills to design, code, test and
+debug basic programmes;
+Provide you with experience and skills which are directly applicable to practical situations
+in Engineering;
+Train you in the etiquette, approaches and mechanisms needed to succeed in Higher
+Education;
+Enable you to take a professional and confident first step into your chosen area within
+mathematics;
+Equip you with the knowledge and skills necessary to appreciate a wide range of
+technological developments and the opportunities afforded by them.
+
+From level 4, this innovative course is designed to equip you with in-depth knowledge
+and understanding of mathematics and its practical application to the financial
+environment, and introduces modern techniques for option pricing, such as the
+celebrated Black-Scholes theory, which has been of increasing importance in the
+financial engineering sector.
+
+In recent years there have been great changes in global financial industries, which have
+led to enormous expansion in the financial sectors of the economies of many countries.
+One of the most significant developments has been a dramatic increase in the volume of
+trade in financial derivatives. One essential ingredient in the growth of this area has been
+the introduction of sophisticated mathematical tools for the pricing of such derivatives.
+This increase in financial activity has seen a corresponding growth in the employment of
+graduates in mathematics by banks and investments houses. A sound understanding of
+the mathematics of financial modelling and derivative pricing is essential to be able to
+offer new products, to manage financial risks of all kinds, and potentially give a finance
+house a competitive edge in the market. Creating and managing these products requires
+people with mathematical expertise, thus opening up new career prospects for those
+with high-level mathematical ability, understanding and knowledge.
+
+To this aim you will study the key strands of Calculus, Linear Algebra, Probability and
+Statistics, Discrete Mathematics, and Financial Mathematics. These strands will ensure
+you develop a solid foundation in the fundamentals of mathematics in order to enable
+specialism through optional modules and the project in the final year. To complement the
+mathematics there is a finance strand offered by the Nottingham Business School. An
+additional strand of the course focusses on mathematical investigation, which is
+designed to develop your analytic, investigation and problem-solving skills. This strand
+also draws on your professional and transferable skills that are developed throughout the
+course, and culminates in the substantial final year Project and Professional Skills
+module.
+
+A placement year, usually salaried, is an important feature of the course. It is optional,
+but it can give you a distinct advantage in the job market on graduating. We have an
+experienced Placements Office to provide support in finding a placement that is right for
+you.
+
+The generic attributes and technical skills acquired throughout the course, together with
+the knowledge and understanding you will gain of mathematics and its applications, will
+equip you for a career not only in the financial sector, but also as a specialist
+mathematician or statistician in a variety of sectors as well as making you suitable for
+general graduate employment in a changing job market, or for further study. In particular,
+digital skills and competency in programming are highly sought after by employers, and
+so your acquisition of mathematical knowledge is supported by the use of programming
+and professional software and includes opportunities to gain additional certificates.
+What is the Unique Selling Point (USP) of  This innovative course in conjunction with Nottingham Business School brings
+this course?                               together the study of mathematics, statistics and their practical application to the
+                                           financial sector (the UK's biggest sector for maths graduates) and offers exemptions
+                                           from some accountancy examinations.
+
+                                           Other positive features of this course:
+
+                                           Project-based teaching in the 40 cp Practical and Professional Skills module which
+                                           runs throughout the year. This module is informed by the theoretical content of the other
+                                           modules and you will be expected to synthesize the information in these modules and
+                                           apply it to your projects. In turn, putting theory immediately into practice enables you to
+                                           contextualise the theory by understanding the need for the underpinning knowledge, and
+                                           making links between different topics.
+                                           Personalised courses with enhanced course identity and opportunities to explore
+                                           topics that interest individual students at every stage of study – complete a course that
+                                           truly feels like your course.
+                                           Modern Teaching Methods that include Active Collaborative Learning and promote a
+                                           stimulating classroom experience that everyone can contribute to – exciting lectures for
+                                           an immersive student experience.
+                                           An award-winning teaching team that cares about your learning journey – teaching
+                                           from both a team and individuals that continue to win teaching awards and courses that
+                                           score consistently high student satisfaction.
+                                           A strong and active NTU Mathematics community with a focus on peer support, team
+                                           learning, and help from mentors from different stages of your course - be an individual
+                                           and not a face in the crowd.
+                                           Active relationships with national commerce and industry that provide meaningful
+                                           work-like experience on the courses, as well as inform content development - courses
+                                           informed by industry that employers want you to take.
+                                           Personalised development of transferable skills, with embedded opportunities to
+                                           achieve additional certifications – boost your employability and graduate outcomes with
+                                           extra micro-qualifications planted throughout the course.
+                                           A development of competitive software skills through rich and contextual learning
+                                           throughout the NTU Mathematics course – grow employer-focused digital competencies
+                                           through various opportunities at all stages of study.
+                                           A diverse range of work-relevant assessment methods to ensure all students can
+                                           succeed, regardless of their background – experience modern assessment that gets you
+                                           ready for the workplace, with lower reliance on exams.
+                                           Unrivalled pastoral student support, with trained and award-winning academic staff
+                                           that work closely with dedicated Wellbeing and Support Services - staff that will be there
+                                           every step of the way.
+                                           A focus on business and project management to support the entrepreneurial and
+                                           innovative mathematician, and ensure graduates are ready for a competitive job market -
+                                           a curriculum that actively supports new ideas and personal growth.
+                                           A student experience with opportunities for undergraduates to embed themselves
+                                           into world-leading research groups through competitive scholarship schemes -
+                                           contribute to cutting-edge research as an undergraduate.
+                                           Teaching that utilizes graphics tablets, Mastery tests, virtual reality, 3D printing -
+                                           use leading technologies in your studies and become a competent and digitally skilled
+                                           graduate.
+
+Course Learning Outcomes
+
+Code         CLO1
+Description
+             Demonstrate knowledge and understanding of a broad range of mathematical theories and techniques that
+             underpin widespread real-world applications.
+
+Code         CLO2
+Description
+             Demonstrate skill in calculation and manipulation to solve problems within a broad range of mathematics and its
+             applications in the finance and insurance industries.
+
+Code         CLO3
+Description  Select, adapt and apply appropriate mathematical techniques to well-defined problems and real-world applications,
+Code         and critically evaluate and interpret the results.
+Description
+Code         CLO4
+Description  Construct and implement mathematical models to obtain solutions.
+Code
+Description  CLO5
+Code         Demonstrate an appreciation of the need for a theoretical underpinning to support applications in finance and
+Description  statistical applications (M).
+Code
+Description  CLO6
+Code         Use computer technology and programming competently to solve a broad range of problems within mathematics
+Description  and its applications in the finance and insurance industries.
+Code
+Description  CLO7
+Code         Work independently and as part of a team, taking responsibility for your learning, managing your time effectively,
+Description  and making use of appropriate resources.
+Code
+Description  CLO8
+             Communicate accurately and clearly in written and spoken forms to specialist and non-specialist audiences.
+
+             CLO9
+             Examine the relationship between mathematics and global challenges such as ethics, data security, sustainability,
+             and equality, diversity and inclusion.
+
+             CLO10
+             Evaluate and reflect upon your personal learning journey, focussing on the numerous employability skills developed
+             throughout the course.
+
+             CLO11
+             Demonstrate a critical understanding of theory and practice relating to the finance and insurance industries.
+
+             CLO12
+             Evaluate, select and implement appropriate techniques used in the finance and insurance industries.
+Benchmark mapping (where applicable)       CLO1-6 map to mathematics academic benchmarks and CLO3, 7-10 map to
+                                           mathematics professional standards (see MSOR benchmarks, 2023).
+
+Assessment                                 For the foundation year, a diverse range of assessment methods are used to ensure that
+                                           you are given every opportunity to demonstrate the wide range of knowledge, skills and
+  What is the course assessment and        competences you have developed during the year. This range of assessment methods is
+  feedback strategy?                       chosen to align with the assessments of later years, and will introduce you to new skills
+                                           and approaches as well as encouraging the development of the time management and
+                                           communication skills valued by employers.
+
+                                           To aid effective planning and time management, an assessment and feedback schedule
+                                           is provided at the start of each year and care is taken to provide you with timely and
+                                           constructive feedback, typically within three weeks of submission. You will receive clear
+                                           and transparent grading criteria for your summative assessment tasks, and after
+                                           feedback has been provided, you are encouraged to understand and act on the
+                                           feedback, to set yourself targets and to feed these targets forward to your next period of
+                                           relevant learning and piece of assessment.
+
+                                           Core professional skills are embedded in the foundation year in the 40 credit point
+                                           Practical and Professional Skills module. This will include topics such as:
+
+                                           Professional communication (networking and email etiquette);
+                                           Written communication and report writing;
+                                           PowerPoint presentations and communication skills;
+                                           Online security and data protection;
+                                           Data analysis and presentation in Excel;
+                                           Technical writing in Word and PDFs.
+
+                                           Early assessments are designed to develop your abilities and build confidence through
+                                           the use of scaffolding towards later assessments of a similar type, and feedback will be
+                                           provided before the next assessment of a similar type to enable you to implement the
+                                           feedback you receive. Regardless of the assessment method, you will be supported with
+                                           regular “gateway” or formative assessment tasks to help you and your tutors monitor and
+                                           develop your progress towards the learning outcomes. The assessment activities used
+                                           are aligned with the module learning outcomes and usually take the form of coursework
+                                           or examinations.
+
+                                           Coursework assessments typically require you, individually or in groups, to undertake
+                                           practical work together with evaluation and reflection, in order to demonstrate the link
+                                           between theory and practice. Additional coursework activities may include
+                                           laboratory/technical reports, data analysis and presentation, essays, problem solving
+                                           exercises, individual and group oral presentations, coding and other computer-based
+                                           exercises, project reports and product demonstrations.
+
+                                           From level 4, the broad and diverse range of assessment methods aims to give you a
+                                           variety of ways in which to demonstrate achievement as well as encouraging the
+                                           development of numerous key skills such as teamworking, time management,
+                                           communication skills, programming and other digital skills, all of which are highly valued
+                                           by employers.
+
+                                           As well as traditional examinations and coursework activities, there will be work-relevant
+                                           assessment methods such as group work, presentations, and report writing to help
+                                           prepare you for the workplace, support progression, and allow learning outcomes to
+                                           focus more heavily on the development of skills.
+
+                                           Each type of assessment is appropriately scaffolded throughout the course to build
+                                           confidence and resilience, for example, by providing mock opportunities or working in
+                                           groups in early years before later working on your own.
+
+Assessment regulations that apply to this  Bachelors and Integrated Master’s Common Assessment Regulations
+course
+Any special dispensations from the  No
+Common Assessment Regulations?      20% Stage 2 and 80% Stage 3
+
+Classification weighting
+
+Benchmarking and Accreditation
+
+Relevant external benchmarks        QAA SBS UG/PG - Mathematics, Statistics and Operational Research (2023)
+
+Accreditation
+
+PSRB Name          Institute of Mathematics and its Applications (IMA)
+
+Type of            This programme will meet the educational requirements of the Chartered Mathematician designation, awarded by
+Accreditation      the Institute of Mathematics and its Applications, when it is followed by subsequent training and experience in
+(Use arrows to     employment to obtain equivalent competences to those specified by the Quality Assurance Agency (QAA) for
+scroll through     taught masters degrees.
+values)
+                   01-Sep-2024
+Accreditation
+start date
+
+Accreditation end  31-Aug-2029
+date (if
+applicable)
+
+Any variations
+
+required to the
+
+assessment
+
+regulations for    No
+
+the purpose of
+
+this
+
+accreditation?
+
+Details of
+
+variations to      N/A
+assessment
+
+regulations
+
+Additional
+
+accreditation      N/A
+information
+Teaching and Learning strategy
+
+What are the main learning and teaching     (Mandatory) Active collaborative learning, (Mandatory) Learning through research,
+approaches?                                 (Mandatory) Online or Blended learning, Engaging with texts, Guest speaker,
+                                            Interdisciplinary learning, Lab-based work, Learning to study in HE, Lecture, Mentoring,
+How will the course ensure success for all  Multidisciplinary learning, Negotiation, Networking, One-to-one tutoring, Peer learning,
+students?                                   Portfolio, Practical, Problem-based learning, Reflection, SCALE-UP, Self study, Self-
+                                            assessment, Seminar, Small group tutoring, Team-based learning, Workshop
+What are the opportunities for
+work-like/work-based experiences on the     At the start of each year there is an extended induction programme. This includes an
+course?                                     overview of the way the course runs and introduces the course handbook and the IT and
+                                            library resources. You will also meet your Course Manager, Year Tutor, and Personal
+                                            Tutor whom you will meet regularly to check on engagement and progress, and to
+                                            provide support both pastorally and for skill development. This support is especially
+                                            important for students with specific learning difficulties and other access statements, and
+                                            the course team work closely with Student Support Services to implement appropriate
+                                            adjustments to help level the playing field.
+
+                                            The first year curriculum is designed with the expectation that the cohort presents a
+                                            range of background knowledge and skills and is designed to both challenge the most
+                                            able and encourage those who need support.
+
+                                            As well as traditional lectures, the modules are delivered through active collaborative
+                                            learning, links to research, problem-based learning, flipped classroom techniques, and
+                                            other initiatives to cater for a variety of learning styles. This varied approach also applies
+                                            to the extensive online module information and learning materials, including lecture
+                                            capture and/or videos to enable students to revisit explanations given in lectures. These
+                                            are provided on the University Virtual Learning Environment, NOW, and we have
+                                            excellent computing facilities with some 24-hour availability for IT labs. Several modules
+                                            include a glossary of terms, which helps all students, but especially international
+                                            students, to become familiar with new terminology.
+
+                                            Assessments are scaffolded with mock opportunities or group working, and in the early
+                                            years, students work in teams to foster a sense of community and encourage the
+                                            building of support networks, peer learning and sharing of skills.
+
+                                            The purchasing of a site licence for Matlab allows students to install this software on
+                                            personal devices, which reflects our ethos that financial constraints should not impact
+                                            upon progression and attainment. Other software such as Minitab are available for
+                                            download, whilst R is open access.
+
+                                            Your course includes at least 240 hours of assessed Work-Like Experience (WLE) to
+                                            enhance Graduate Outcomes and strengthen our offering to produce a more work-ready
+                                            graduate. Assessed WLE has direct input from an employer or industry expert and forms
+                                            part of specific core modules across each level of the course.
+
+Does the course include a placement?        Yes
+Length of placement
+                                            Between all levels you may apply for a short summer placement leading to a Certificate
+What is the approach to personal tutoring   in Professional Practice or in SW mode you may undertake a year-long placement
+on the course?                              between level 5 and level 6, leading to a Diploma in Professional Practice.
+
+                                            At the start of your course you will be allocated a Personal Tutor, and you will have
+                                            regular meetings throughout the course, both in groups and individually, to check
+                                            progress and support skill development.
+
+                                            At level 6, your Project Supervisor will also act as your Personal Tutor, and so you will
+                                            have a weekly meeting to discuss both the project and any wider course concerns or
+                                            queries.
+What are students' possible future  Career opportunities exist in a variety of financial institutions including international
+careers/employment opportunities?   banks, investment houses and insurance companies. Jobs range from general
+                                    investment analysis through to careers in the major financial houses such as Mitsubishi
+                                    and Merrill Lynch, which require more advanced mathematical skills. Graduates in
+                                    Financial Mathematics can also choose more conventional business careers or standard
+                                    paths available to mathematicians and statisticians throughout industry, business,
+                                    commerce, and the public sector, or teaching.
+
+                                    Graduates who choose to venture into other sectors will be equally successful in gaining
+                                    employment because of the transferable skills developed on this course. Skills of
+                                    numeracy and reasoning, together with the analytic approach to problem solving that you
+                                    will acquire, are highly valued by employers.
+
+                                    As a graduate from this course, you will be equipped with the knowledge and skills
+                                    needed to engage in further study, either whilst at your place of employment (for
+                                    professional and personal development) or at university (for a higher degree), for
+                                    example, on an MSc course in Financial Mathematics, many of which are now available
+                                    in the UK, or for direct entry onto a suitable PhD.
+
+Strategic Plan theme(s)             Brief details of how the theme is addressed in the course
+Theme
+Active collaborative learning       All modules have lab-based sessions or seminars during which you are
+                                    encouraged to share your learning experiences on solving set exercises.
+Flexibility of learning & teaching
+                                    Several modules at level 4 and level 5 include teamwork, where you will work in
+                                    groups on mathematical investigations and solving problems, some of which are
+                                    industry-based.
+
+                                    Different modules have different learning and teaching methods. Delivery is
+                                    predominantly in-class, but some online teaching approaches are also utilised
+                                    where appropriate. The learning and teaching methods also cater for different
+                                    learning styles, for example, through individual work, group work, report writing,
+                                    presentations, writing code and demonstrating software.
+
+                                    There is also flexibility built into a number of module assessments, where
+                                    students can choose from a range of projects or roles within a group, and so
+                                    focus on their individual strengths, experiences, and interests within the field of
+                                    mathematics.
+Internationalisation     Mathematics is an ancient but evolving international language which has been
+Research-based learning  and continues to be developed by mathematicians through a truly global
+Sustainability           endeavour. Consequently, much of the content has been developed outside of
+                         the UK and so students gain an understanding that mathematics does not change
+                         from country to country.
+
+                         The content of all modules is based on international research, and to illustrate
+                         this, brief biographies for the key characters are presented in modules at each
+                         level of the course. Whilst these biographies will be as diverse as possible, when
+                         looking into the global issue of equality, diversity and inclusion, any reasons for a
+                         lack of diversity will be explored, as will other issues such as those surrounding
+                         facial recognition.
+
+                         Other global issues and challenges are explored, discussed and debated in
+                         several modules. For example, different ethical standards, bias in statistical
+                         research on the subject of global health, the relationships between some
+                         worldwide economic measurements, modelling the spread of disease, corporate
+                         social responsibility, problems in data security, and sustainability linking to various
+                         topics including global health.
+
+                         During your coursework, especially your final year project, you will make use of
+                         journal articles and data sourced internationally to inform your work.
+
+                         You have the opportunity to go abroad during an industrial placement year and as
+                         part of international exchange programs.
+
+                         At all levels of study, you will undertake your own research and investigations into
+                         a variety of areas of mathematics. In addition, several modules at level 6 are
+                         informed by the research interests of staff.
+
+                         Mathematics is linked to many of the sustainability goals since they will require
+                         the application of mathematical and scientific skills to achieve the goals in
+                         practice.
+
+                         Your course is designed to deliver an inclusive and equitable quality education
+                         that promotes lifelong learning (SDG 4), and good health and wellbeing (SDG 3)
+                         is supported through the Personal Tutorial system and though adjustments made
+                         for students with Statements of Access. Additionally, achievement data shows
+                         that gender equality (SDG 5) is achieved on our courses, and we aim to
+                         encourage more women into mathematics by providing travel support for students
+                         wanting to attend Women in Mathematics conferences, for example.
+
+                         In Data Analysis (L4) you will look at the relationships between some economic
+                         measurements (worldwide), such as GDP and unemployment rates. During
+                         Global Week, you will look at examples of bias in statistical research on the
+                         subject of the global health.
+
+                         The module Introduction to Economics and Finance (L4) asks students to apply
+                         economic theory to real world situations and to analyse the fairness and
+                         practicalities involved with differing global economic systems and doctrines (SDG
+                         8, SDG 10).
+
+                         The module Differential Equations (L5) uses numerical solvers for differential
+                         equations to implement mathematical models of newly developed products
+                         promotes a greater use of virtual prototyping. This means fewer physical
+                         prototypes need to be built, and hence improves the sustainability of the product
+                         development cycle through reduced energy and materials usage.
+
+                         In Introduction to Discrete Mathematics and its Applications (L4), Linear Algebra
+                         and its Applications (L5), Cryptography & Computational Complexity (L5) students
+                         learn about efficiencies in computing and developments in current practices,
+                         which links to responsible consumption and production (SDG 12).
+
+                         In Medical Statistics and Financial Modelling (L6) and several Projects and
+                         Professional Skills (L6) students will debate the merits of animal experimentation
+                         and the UK led drive to reuse, reduce and replace animals in experimental
+                         science.
+Synoptic assessment                                Throughout the course you will be required to reflect on your experiences across
+                                                   the range of modules and the skills that you are developing. The final year Project
+                                                   and Professional Skills module includes a synoptic assessment that draws on
+                                                   these prior reflections, and looks at how these skills will continue to develop in
+                                                   your future career.
+
+Does this course include an Erasmus or        Yes
+
+international exchange opportunity?
+
+Admissions and Progression
+
+Entry Codes          Code                          Applies to all Offerings         Offerings
+Type                 GN14                          Yes
+UCAS
+
+Are there any additional course costs?        no
+                                              RPL is done on a case by case basis.
+Are there any course-specific recognition of
+prior learning (RPL) procedures or            N/A
+requirements?
+
+NTIC Progression Agreement(s) (if
+applicable)
+
+Foundation degree progression relationship(s) (where applicable)
+

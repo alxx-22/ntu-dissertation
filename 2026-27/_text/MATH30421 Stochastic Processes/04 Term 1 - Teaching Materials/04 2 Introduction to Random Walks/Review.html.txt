@@ -1,0 +1,11 @@
+Introduction to Random Walks: Review
+In this week we covered:
+Introduction to Stochastic Processes
+Introduction to Random Walks
+Expected value and variance of a random walk process
+Available materials can be found :
+Lecture Notes : Chapter 2 - Introduction to Probability ( pages 23 to 26)
+Live Lecture – recorded lectures available on NOW
+Seminar questions are:
+Random Walks and Markov Chain Seminar Sheet: Questions 1 – 4.
+Go to top

@@ -1,0 +1,22 @@
+Learning Room Accessibility Statement
+About Accessibility
+At NTU we endeavour to ensure that no students are disadvantaged when it comes to accessing the systems and resources we use. We understand that students may require assistive technologies, or prefer to engage in content on their own devices or in their own way. We cater for this by putting accessibility at the forefront of our thoughts when designing, creating or selecting materials to share with you.
+Learning Room Compliance
+The current overall accessibility compliance level for the content within this Learning Room is:
+XX%
+This score was last revised on DD/MM/YYYY using the Blackboard Ally integration, which assesses the content of this Learning Room against Web Content Accessibility Guidelines (WCAG) to ensure compliance, highlighting those items that require improvement.
+Roadmap to improved accessibility
+Whilst every effort is made to ensure all the materials we provide you are accessible, there may be some occasions where it is not possible to make a resource entirely accessible. This could be related to the time needed to do so, the availability of technologies such as Optical Character Recognition (OCR) software, or the caption accuracy on videos. There may also be third party resources needed or used within this Learning Room that aren't fully compliant and which we cannot modify.
+These items listed below will be improved in due course:
+Item 1 (e.g. Lecture Capture recordings with no captions or poor accuracy)
+Item 2 (e.g. PowerPoint presentations with multiple images that require Alt text adding)
+Item 3 (e.g. PDF scans of hand-written notes that have not been OCR'd)
+Requesting support with inaccessible files or features
+If you locate any resource within this Learning Room that you cannot access for any reason, please contact MODULE LEADER NAME on TEL NUMBER or email EMAIL ADDRESS.
+Please also refer to the NOW Accessibility Statement for reporting procedures for if you do not recieve a timely or satisfactory response. You can also review this statement to learn how to access a range of alternative formats of common filetypes located in NOW.
+Third party applications
+During the delivery of this module a range of non-NOW/NTU related applications may be used. These are listed below, together with the Accessibility Statements for these applications:
+Application 1 - Link to Accessibility Statement
+Application 2 - Link to Accessibility Statement
+Application 3 - Link to Accessibility Statement
+Go to top

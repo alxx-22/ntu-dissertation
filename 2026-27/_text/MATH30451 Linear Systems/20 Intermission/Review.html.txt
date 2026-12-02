@@ -1,0 +1,7 @@
+Intermission
+This week we covered:
+z-transforms
+Using z-transforms to solve difference equations
+After completing this weeks activities you should:
+be able to solve first and second order difference equations using z-transforms
+Go to top

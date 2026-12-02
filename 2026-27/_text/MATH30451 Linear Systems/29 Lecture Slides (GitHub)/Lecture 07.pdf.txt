@@ -1,0 +1,187 @@
+Linear Systems
+
+          Lecture 7
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L7
+
+   Powers of a Jordan block
+       Examples
+
+   Introduction to systems of ODEs
+
+   Examples
+Powers of a Jordan block
+
+Consider the n by n Jordan block
+For such a block
+
+                  Jr       =  (λIn​    +  K )r
+
+                    n​
+
+                           =  λr In ​  +   rλr−1K  +  r(r −  1) λr−2K2                                                                       +  ⋯  +  Kr
+                                                         2                                                                                ​
+
+                        ​                                                                                                                                 ​
+
+                           =    r  ​  (r)λr−s K s
+                                       s​
+                              ∑
+
+                              s=0
+
+This follows via application of the Binomial theorem
+Assuming r ≥ n we can rewrite:  Jnr  (λ)  =    r     (r)λr−s  K  s  =  n−1  (r)λr−s  K  s
+
+                                     ​       ∑    ​     ​              ∑       ​
+
+                                             s=0     s                 s=0  s
+Example 7.1
+
+Let n = 4 then
+
+                                λr (1r)​ λr−1 (2r)​ λr−2 (3r)​ λr−3
+                                0      λr     (1r)​ λr−1 (2r)​ λr−2
+                 (J4  (λ))r  =
+                                0​  ​  0   ​  λr  ​  ( )λ r  r−1 ​   ​
+                      ​
+
+                                00            0      1​  λr
+
+So, for example
+Given these results we compute powers of Jordan matrices since if
+
+      Jn1 ​                                                                                                                                                                                                                                                                                                                                                                                                                                                                            Jr                                                                                                                   Jr
+                                                                                                                     ​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         n1 ​                                                                                                                 n2 ​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ​                                                                                                                    ​
+
+      J=                                                                                                                                                                                                                       Jn2 ​                                                                                                                                                                                                                                           ⟹ Jr =
+                                                                                                                                                                                                                         ​                                                                                                                    ​
+
+                                                                                                                                                                                                                            ​                                                                                                                    ​  ⋱​                                                                                                                   ​  ​          ​                                                                                                                 ​                                                                                                                    ​  ⋱​                                                                                                                   ​  ​
+
+                                                                                                                                                                                                                                                                                                                                                        Jnk ​                                                                                                                                                                                                                                                                                                                                                                        Jr
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       nk ​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ​
+
+i.e. we just compute the powers of the individual Jordan blocks
+
+Note
+Example 7.2
+
+Let
+We have that
+
+                    8
+
+                          27 27
+
+              J3 =        0 27
+
+                    ​  ​  64 48 12 ​​ ​  ​  ​
+
+                          0 64 48
+
+                          0 0 64
+Linear Systems L7
+
+   Powers of a Jordan block
+       Examples
+
+   Introduction to systems of ODEs
+
+   Examples
+Linear Systems of ODEs
+
+We wish to solve
+
+dx
+    = Ax  x(0) = x0​ ​
+dt ​
+
+As we know, one way to do this is via a similarity transformation, i.e. setting
+                              y = H−1x where A = HJ H−1
+Alternatively, we could employ Laplace transforms
+
+Recall that
+
+             L  [     dx  ]  =  sxˉ  −  x0 ​  and  L [Ax] = Axˉ
+
+                      dt  ​
+
+Thus our ODE becomes
+
+             dx                 x(0) = x0​ ⟶ sxˉ − x0​ = Axˉ ​
+                 = Ax
+
+             dt ​
+Pulling out a factor of s gives
+
+(sIn​ − A)−1                     =  1   (In​ −  1 −1
+                                    s​            A)
+
+                                                s​
+
+Which can be expanded to give
+Recalling that L [tr] = r!
+                             sr+1 ​
+
+We see that
+
+L−1                                  [(sIn​  −  A)−1]  =    ∞                                                                                                                             tr Ar
+                                                                                                                                                                                          r!​
+                                                          ∑
+                                                                                                                                                                                       ​
+
+                                                       ​ r=0                                                                                                                                     ​  ​
+
+                                                       = eAt
+
+This is the matrix exponential
+Putting this altogether we see that
+                                           x(t) = eAtx(0)
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ​
+
+Which is the familiar exponential solution but for systems
+Importantly if A is diagonalisable then
+Linear Systems L7
+
+   Powers of a Jordan block
+       Examples
+
+   Introduction to systems of ODEs
+
+   Examples
+Example 7.3
+
+Using the matrix exponential solve the system
+
+             dx                                1
+                 = Ax
+                       x(0) = 0                ​  ​  ​
+             dt ​
+                                               0
+
+Where
+Solution
+
+We need to compute eAt
+We  plot  the  trajectories  x1  (t),  x2  (t)  and  x3  (t)  below
+
+                                 ​         ​             ​
+       Lecture 7 Review
+
+In this lecture we covered
+    powers of a Jordan block
+    introduction to systems of ODEs
+
+After this lecture you should
+    know how to compute the powers of a Jordan block
+    be able to solve systems of linear homogeneous ODEs
+

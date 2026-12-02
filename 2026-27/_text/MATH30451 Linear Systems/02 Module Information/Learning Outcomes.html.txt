@@ -1,0 +1,11 @@
+Learning Outcomes
+Module Learning Outcomes (MLOs)
+By the end of this module, you should be able to:
+MLO1. Demonstrate a knowledge and understanding of advanced methods of solution of linear systems of differential and difference equations
+MLO2. Show an understanding of the way that such systems can be applied.
+MLO3. Demonstrate knowledge of the techniques used to design and analyse the performance of control systems.
+MLO4. Analyse mathematical models of real world phenomena which involve linear systems.
+MLO5. Apply appropriate mathematical techniques to various problems.
+MLO6. Formulate, analyse and solve a range of problems.
+MLO7. Use professional mathematical software packages to implement appropriate techniques across a range of problems, and reflect on the skills learnt.
+MLO8. Present mathematically rigorous arguments and conclusions accurately and clearly.

@@ -1,0 +1,8 @@
+Computing, Printing and the Library
+There is excellent on-line information regarding Library and Resource room opening hours available at: Opening hours for Library services | Nottingham Trent University.
+Details of printing facilities can be found at: Print Shop.
+Whilst at university you will be required to:
+Make use of appropriate storage media (One Drive, external hard drives, USB stick, etc.) to hold your programs and documents;
+Keep back-up copies of your files and data.
+You will be expected to take particular care of your storage media and files when developing coursework, as loss or corruption of these will not be accepted as an excuse for failure to deliver coursework. 
+One annoying source of data damage is from computer viruses. There are virus checkers on the University Academic Network, but these are not completely fool proof. If a machine or disk is marked as being infected with a virus, do not use it. Software for cleaning viruses from files and disks does exist, but not all damage can be repaired - so take care. Do not play computer games on University laboratory PCs.

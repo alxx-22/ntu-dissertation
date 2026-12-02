@@ -1,0 +1,77 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 19\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L19\nBIBO stability\nStabilising via feedback",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "BIBO stability\nLet us now return to controlled systems of the form\ndx\n= Ax + Bu : x(0) = x0​\ndt ​\nWe say that such a system is stable for bounded inputs if for a given initial\ncondition x0​ and nonnegative constant L for which\n∣∣u(t)∣∣ ≤ L ∀t ≥ 0",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Recalling that the solution to such a system is given by\nt\nx(t) = eAtx0​ + ∫ eAτ f (t − τ )dτ\n​\n0\n​ t ​\n= eAtx0​ + ∫ eAτ Bu(t − τ )dτ\n​\n0\nWe can make the following observations:",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Now suppose that in addition we consider the output\ny = Cx\nthen we say the system is bounded input bounded output (BIBO) stable if x(t) in\nthe defintion of bounded input stability can be replaced by y(t)\nAgain since\nt\ny(t) = Cx(t) = CeAtx0​ + ∫ CeAτ Bu(t − τ )dτ\n​\n0",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Example 19.1\nDiscuss the BIBO stability of the system\nwhen the matrix A is similar to the following Jordan normal forms\n−1 0 0 0 −1 1 0 0 01 0\n0 −3i 0 0 0 −1 0 0 00 0\n0​ ​ 0 3i ​ ​ 0 ​ ​ ​0 0 2i − 3 ​​ ​ 0 ​ ​ ​ ​ ​ ​ ​\n0 0 0 −10 0 0 0 −2i − 3 0 0 −2",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Next\ne−t te−t 0 0\neJt = 0 e−t 0 0 →0 as t→∞ ⟹ BIBO stabl\n0​ e−3t cos 2t​ −e−3t sin 2t​\n0​ ​ ​\n0 0 e−3t sin 2t e−3t cos 2t\nSince the free system is a. stable the control system is BIBO stable",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Example 19.2\nDiscuss the BIBO stability of a controllable and observable system of the form\ndx = Ax + Bu\ndt ​ ​ ​\ny = Cx\nwhen A has characteristic polynomial\nχA (t) = t4 + αt3 + (α + 1)t2 + αt + 1\n​",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Thus H1​ = α\u003e0 H = α1 2​ ​ ​ 1 α ​ = α2 + α − α = α2 \u003e 0 ​\nAnd ​ + α​\nα α 0 α+1 11 1\nα+1 1\nH = 1 3​​ ​ ​ ​ =α ​ α ​ α − α 0 ​​ ​ ​ α​ ​\n​\n0 α​ ​\nα\n= α(α2) − α2 = α2(α − 1) \u003e 0",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Linear Systems L19\nBIBO stability\nStabilising via feedback",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Stabilising via feedback\nWhen a system is not BIBO stable we can sometimes stabilise it by applying\nfeedback of the form\nu = Kx + v\nThen we obtain",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 19.3 dx\nAx + Bu\nDetermine whether the system\ndt ​\nwith",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Example 19.4\nDetermine a range of α values for which the system in Example 19.3 can be\nstabilised using feedback of the form\nu = Kx + v\nwhere\nK = [α​ 0 −4]​\n​",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Thus the free system is\ndx 1 + α 0 0\n= −1 −1 −2 x\ndt ​ ​ ​ ​ ​ ​\n1 2 −1\nThe characteristic polynomial is given by",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Lecture 19 Review\nIn this lecture we covered\nBIBO stability\nstabilising via feedback\nAfter this lecture you should\nbe able to determine whether a system is bounded-input, bounded-\noutput (BIBO) stable\nunder stand the difference between open and closed loop systems",
+        "src":  "text"
+    }
+]

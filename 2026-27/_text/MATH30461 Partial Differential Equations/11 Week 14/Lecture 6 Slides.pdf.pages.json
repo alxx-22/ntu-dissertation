@@ -1,0 +1,112 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\nDr. Martin Nelson\nLecture 6: Heat Equation – Harder Problems",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nPre-requisite knowledge for today’s lecture:\nHow to compute Fourier series. (From Lecture 4)\nBasic skills for solving inhomogeneous ODEs: complimentary\nfunction, particular integral. (From Year 1)\nIf you are behind with any of the material so far, it is\nimportant that you catch up asap!",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nLet us consider the problem of solving the Heat equation,\n∂u = ∂2u\n∂t D ∂x2 ,\non the domain x ∈ [0, L], subject to the initial condition\nu(x, 0) = 0,\nand the boundary conditions\nu(0, t) = A, u(L, t) = 0 (for t \u003e 0).\nThis could describe a metal rod, held frozen everywhere at t = 0,\nbut then suddenly heated to a temperature A at one end.\nThere is some diﬃculty here owing to the fact that the\nboundary condition at x = 0 and the initial condition are\nsomehow incompatible.",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\n∂u = ∂2u u(x, 0) = 0; u(0, t) = A, u(L, t) = 0 for t \u003e 0.\n∂t D ∂x2 ,\nClearly, we would expect some sort of discontinuity at/near t = 0.\nIntuitively, the long-term behaviour would be that the distribution\nof heat eventually stops changing (ut = 0), which means that\nuxx = 0 and the solution would eventually be linear (decreasing\nfrom u = A at one end to u = 0 at the other).\nLet’s see what happens if we try to solve this problem via our usual\nmethod...",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\n∂u = ∂2u u(x, 0) = 0; u(0, t) = A, u(L, t) = 0 for t \u003e 0.\n∂t D ∂x2 ,\nFollowing our usual method, we set u(x, t) = X(x)T (t) to obtain\nthe ODEs\nT ′ = λDT, X′′ = λX.\nSolving the T –equation gives\nT (t) = C exp (λDt) ,\nand applying the initial condition u(x, 0) = 0 requires T (0) = 0,\nwhich gives C = 0. Thus, u(x, t) = 0.\nClearly, this does not satisfy the spatial boundary conditions, and it\ndoes not capture the long-term behaviour we expected. Nor is it a\nuseful solution.\nTo get around this, we require a slightly diﬀerent method.",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nSolution: Split the problem into two parts by writing\nu(x, t) = v(x) + w(x, t).\nv(x) satisﬁes the spatial BCs and is independent of t. It\ncaptures the anticipated long-term behaviour.\nw(x, t) captures temporal variations as the solution converges\nto u(x, t) = v(x). Since the spatial BCs are met by v(x), we\nwill have w = 0 on both boundaries.\nBlue: Snapshots of u(x, t) at\nthree diﬀerent time points.\nu(x,t) Red: Long-term solution, v(x).\nw(x, t) measures the diﬀerence\nx between the blue and the red.",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nGeneral Set-up:\nut = Duxx, u(0, t) = u0, u(L, t) = u1, u(x, 0) = f (x).\nWrite u(x, t) = v(x) + w(x, t) to give\nvt + wt = D (vxx + wxx) .\nHere, vt = 0 and we choose v(x) such that\nvxx = 0, v(0) = u0, v(L) = u1.\nThen, w satisﬁes:\nwt = Dwxx w(0) = w(L) = 0, w(x, 0) = f (x) − v(x).",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Partial Diﬀerential Equations v(0) = u0, v(L) = u1.\n2.4 Heat Equation – Harder Problems\nProblem for v(x):\nvxx = 0,\nA simple ODE, with linear solution given by:\nv(x) = u1 + (u0 − u1) (L − x) .\nL\nProblem for w(x, t): w(x, 0) = f (x) − v(x).\nwt = Dwxx w(0) = w(L) = 0,\nHeat equation with trivial Dirichlet BCs, with solution\n∞ nπx exp n2π2 .\nL − L2 Dt\nw(x, t) = Bn sin\nn=1\nWe will need to compute the Fourier sine series of the\nfunction f (x) − v(x) in order to apply the initial condition.",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nExample 2.3: Solve ut = Duxx on the domain x ∈ [0, 1] subject\nto\nu(x, 0) = 0; and u(0, t) = 1, u(1, t) = 0 for t \u003e 0.\nv(x) satisﬁes vxx = 0, v(0) = 1 and v(1) = 0, with solution\nv(x) = 1 − x.\nw(x, t) satisﬁes wt = Dwxx, w(0, t) = w(1, t) = 0 and\nw(x, 0) = −v(x) = x − 1.\nSolution for w(x, t) is\n∞\nw(x, t) = Bn sin (nπx) exp −n2π2Dt .\nn=1\nComputing the Fourier sine series of −v(x) = x − 1 gives\nBn = − 2 .\nnπ",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\n∞ 2 sin (nπx) exp\nnπ\nu(x, t) = 1 − x − −n2π2Dt\nn=1\nSolution plotted in Matlab (for D = 0.05), showing the ﬁrst 10\nterms in the summation:\nWe can see that:\nthe long term behaviour is that u(x, t) → 1 − x as t → ∞;\nthere is a rapid change in the solution near t = 0;\nour solution is a good approximation in the limit t → 0.",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "u(x,t)Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nHarder case: Problems with time-dependent boundary conditions\nNow consider the following problem:\nut = Duxx, u(0, t) = u0(t), u(L, t) = u1(t), u(x, 0) = f (x),\nin which the spatial boundary conditions now depend upon time.\nWe can employ a similar approach to before, but now the boundary\npoints are moving in time:\nWrite u(x, t) = v(x, t)+ w(x, t),\nwith v(x, t) still representing the\nlinear function that connects the\nboundary points, but now this\nline moves with time.\nx",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nAs before:\nut = Duxx =⇒ vt + wt = D (vxx + wxx) .\nBecause we want v to be linear in x, we have vxx = 0 with solution\nv(x, t) = u1(t) + (u0(t) − u1(t)) (L − x) .\nL\nBut now, we have vt = 0, so w(x, t) needs to satisfy the new\nproblem\nwt = Dwxx−vt w(0) = w(L) = 0, w(x, 0) = f (x)−v(x, 0).\nBut now the PDE for w is inhomogeneous, and is no longer\nseparable. We can’t use separation of variables to solve for w.",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "u(x,t)Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nu(x,t)\nCase 1: BCs ﬁxed in time\nThe red line (v) is ﬁxed.\nw(x, t) represents heat diﬀusing\nuntil u converges to v.\nx\nCase 2: BCs moving in time\nThe red line (v) is moving.\nw(x, t) ‘chases’ v(x, t).\nx\nIn Case 2, the fact that v is moving is driving additional dynamics\nin w. (wt = Dwxx − vt.)",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nSo how do we solve the w-equation?\nwt = Dwxx−vt w(0) = w(L) = 0, w(x, 0) = f (x)−v(x, 0).\nWe can’t use separation of variables directly, but (due to the BCs)\nwe still expect the solution to be a sum of sine terms.\nBecause of the additional driving term in the PDE, we expect the\namplitudes of the sine terms to depend on t.\nSeek a solution of the form\n∞ nπx .\nL\nw(x, t) = Bn(t) sin\nn=1\nSubstitute this ansatz into the PDE to obtain an ODE for Bn(t).",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nExample 2.4: Solve ut = Duxx on x ∈ [0, 1] subject to\nu(x, 0) = 0; and u(0, t) = 1, u(1, t) = cos (t) for t \u003e 0.\nProblem for v(x):\nvxx = 0, v(0) = 1, v(1) = cos(t).\nwith solution\nv(x, t) = 1 + (cos (t) − 1) x.\nProblem for w(x, t):\nwt = Dwxx−vt w(0) = w(1) = 0, w(x, 0) = f (x)−v(x, 0).\nSubstituting in v(x, t) and f (x) gives the problem:\nwt = Dwxx + x sin (t) w(0) = w(L) = 0, w(x, 0) = −1.",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nwt = Dwxx + x sin (t) w(0) = w(L) = 0, w(x, 0) = −1.\nFirst use Fourier series (in x) to write\n∞ 2 (−1)n sin (nπx) sin (t) .\nnπ\nx sin (t) = −\nn=1\nThen letting ∞\ngives\nw(x, t) = Bn(t) sin (nπx) .\nn=1\n∞ ∞\nwt = Bn′ (t) sin (nπx) , wxx = −n2π2Bn(t) sin (nπx) .\nn=1 n=1\nNow substitute these three results into the PDE...",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nCancelling the sin (nπx) terms, we obtain the ODE\nBn′ (t) + n2π2DBn(t) = −2 (−1)n sin(t). (1)\nnπ\nThis looks hard, but it’s just a ﬁrst-order inhomogeneous ODE –\nwe can solve it using basic methods from Years 1 and 2.\nComplimentary Function:\nSolve Bn′ + n2π2DBn = 0.\nSolution is Bn = An exp(−n2π2Dt) for some new constant\nAn.\nParticular Integral:\nSeek Bn(t) = Cn cos (t) + Dn sin (t) .\nWe get\nCn = nπ (1 2 (−1)n , Dn = −1 2nπD (−1)n .\n+ n4π4D2) + n4π4D2",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nSo the solution for Bn(t) is\nBn(t) = An exp(−n2π2t)+ nπ 2 (−1)n cos(t) − n2π2D sin(t) .\n(1 + n4π4D2)\nThe above gives us the coeﬃcients of our sin terms in the solution\nfor w(x, t),\n∞\nw(x, t) = Bn(t) sin (nπx) .\nn=1\nThe ﬁnal job is to apply the initial condition, in order to determine\nthe remaining constants An...",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nWe require w(x, 0) = −1. Write the RHS as a Fourier sine series\nto get:\n∞ 2 ((−1)n − 1) sin (nπx) .\nnπ\n−1 =\nn=1\nTherefore, we need\nBn(0) = An + 2 (−1)n = 2 ((−1)n − 1) ,\nnπ (1 + n4π4D2) nπ\ngiving (−1)n\n+ n4π4D2\nAn = 2 (−1)n − 1 − 1 .\nnπ",
+        "src":  "text"
+    },
+    {
+        "page":  20,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nWe can now reconstruct the solution to the original problem by\nwriting u(x, t) = v(x, t) + w(x, t) to give...\nu(x, t) =1 + (cos(t) − 1) x\n∞ 2 (−1)n − 1 − 1 (−1)n exp(−n2π2Dt)\nnπ + n4π4D2\n+\nn=1\n+ nπ 2 (−1)n cos(t) − n2π2D sin(t) sin (nπx) .\n(1 + n4π4D2)",
+        "src":  "text"
+    },
+    {
+        "page":  21,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nu(x, t) =1 + (cos(t) − 1) x\n∞ 2 (−1)n − 1 − 1 (−1)n exp(−n2π2Dt)\nnπ + n4π4D2\n+\nn=1\n+ nπ 2 (−1)n cos(t) − n2π2D sin(t) sin (nπx) .\n(1 + n4π4D2)\nSolution plotted in Matlab (for D = 0.05), showing the ﬁrst 10\nterms in the summation:",
+        "src":  "text"
+    },
+    {
+        "page":  22,
+        "text":  "Partial Diﬀerential Equations\n2.4 Heat Equation – Harder Problems\nKey points:\nNow that we’ve seen separation of variables for some simple\nproblems, we can start to solve more advanced problems by\nadapting our usual method.\nWe still need to be good at basic ODE methods (CF/PI) in\norder to do this.\nSeminar this week:\nSome heat equation questions with non-trivial boundary\nconditions – hopefully a little easier than today’s!\nFinal sheet on separation of variables.\nNext lecture:\nOn to a completely new topic: characteristic methods.",
+        "src":  "text"
+    }
+]

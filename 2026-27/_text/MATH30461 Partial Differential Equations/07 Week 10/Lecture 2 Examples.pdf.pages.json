@@ -1,0 +1,47 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.1: Verify that the function\nu(x, t) = e−t sin (3x)\nsatisﬁes the PDE 1\n9\nut = uxx .",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.2: Assuming a solution of the form\nu(x, t) = f (x) cos (kt), ﬁnd the general solution of the PDE\nutt = uxx + 2kux.",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.3: Use direct integration to solve the PDE\n∂u = x sin(t),\n∂t\nsubject to the initial condition u = 3x at t = 0.",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.4: Use direct integration to solve the PDE\n∂2u\n= 1,\n∂x∂y\nsubject to the boundary conditions u(0, y) = y and u(x, 0) = 3x.",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nExample 1.5: Find the general solution of the PDE\nutx + ut = e2x.\nNote: the PDE is inhomogeneous.\nMethod 1: we could try integrating with respect to t. This would\ngive:\nux + u = te2x + f (x),\nwhich is just an ODE in x.\nHowever, this equation is inhomogeneous and contains an unknown\nfunction of x on the RHS, which would make identifying a\nparticular integral harder.",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nutx + ut = e2x.\nMethod 2: use the substitution v = ut to obtain\nvx + v = e2x,\nwhich is still an inhomogeneous ODE in x, but now with a known\nRHS.\nWe can solve via complementary function (CF) and particular\nintegral (PI) as usual...",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Partial Diﬀerential Equations\n1. Introduction to PDEs\n1.1 Basic Examples\nv = A(t)e−x + 1 e2x.\n3\nNow return to the original variable u, recalling that v = ut:\nut = A(t)e−x + 1 e2x.\n3",
+        "src":  "text"
+    }
+]

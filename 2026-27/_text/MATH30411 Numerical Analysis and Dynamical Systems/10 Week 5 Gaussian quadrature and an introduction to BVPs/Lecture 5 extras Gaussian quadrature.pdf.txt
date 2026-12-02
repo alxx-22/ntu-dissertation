@@ -1,0 +1,121 @@
+Letâ€™s look at the final two Gaussian quadrature examples in a bit more
+detail. These were covered at the start of Lecture 5.
+
+Example 2.13 Letâ€™s consider the use of formula (10) on some simple
+polynomial functions. Youâ€™re asked to do this in a bit more detail â€“ but with
+even simpler functions â€“ in Exercises 2.8, Q5 in the seminar (so MATLAB
+isnâ€™t needed). Here, letâ€™s use formula (10) on a â€˜randomâ€™ cubic, f(x) = x3 +
+2x2 â€“ 1, but you could try this for any cubic you like. The true value of the
+integral of f(x) on the range -1 to 1 is
+
+    í µí±¥4 í µí±¥3                1         12                    12
+
+[4  +2    3          âˆ’ í µí±¥]       =  (4 + 3 âˆ’ 1) âˆ’ (4 âˆ’ 3 + 1)  =  âˆ’2/3
+
+                             âˆ’1
+
+This can be checked easily enough in MATLAB as follows:
+
+syms x
+f = x^3 + 2*x^2 - 1
+True = int(f,-1,1)
+
+Now letâ€™s see what formula (10) gives. We have
+
+                        1                     âˆ’1           1
+
+                     âˆ« í µí±“(í µí±¥)í µí±‘í µí±¥ â‰ˆ í µí±“ ( ) + í µí±“ ( )
+                                              âˆš3           âˆš3
+                     âˆ’1
+
+Again, we can find this in MATLAB as shown below, although you should
+do it by hand for the seminar exercise as the functions are very easy!
+
+Approx = subs(f,-1/sqrt(3)) + subs(f,1/sqrt(3))
+
+Youâ€™ll find that the answer is -2/3, the same as the true value of the
+integral. In other words, formula (10) gives exactly the right answer with
+no error. The same is true when itâ€™s applied to any cubic â€“ feel free to try
+it!
+
+Now letâ€™s try a â€˜randomâ€™ quartic, f(x) = x4 â€“ 2x2 â€“ 1. Check that the true
+value of the integral of f(x) on the range -1 to 1 is
+
+í µí±¥5 í µí±¥3              1           12                   âˆ’1 2
+
+[5  âˆ’2 3  âˆ’          í µí±¥]     =   (5  âˆ’  3  âˆ’  1)  âˆ’  (  5  + 3 + 1) = âˆ’44/15
+
+                         âˆ’1
+
+Use MATLAB to check this and also to evaluate formula (10) as follows:
+
+f = x^4 - 2*x^2 - 1
+True = int(f,-1,1)
+Approx = subs(f,-1/sqrt(3)) + subs(f,1/sqrt(3))
+This time the true value and the approximation are different and there is
+an error of 8/45 = 0.1778 to four decimal places. To find the error in
+MATLAB: abs(True - Approx).
+
+Overall, weâ€™ve demonstrated that formula (10) gives exactly the right
+answer for cubics but not for quartics, which is what the theory behind
+Example 2.13 tells us. This is an impressive outcome, since we started by
+fitting a straight line (n = 1) polynomial through two data points defined
+by the quadratic Legendre polynomial Q2(x). Weâ€™re getting â€˜2n+1
+performanceâ€™ due to the special properties of Legendre polynomials.
+
+Now letâ€™s take a look at the final (extra) Gaussian quadrature example from
+the start of Lecture 5. Here the formula we obtain is
+
+        1
+
+    âˆ« í µí±“(í µí±¥)í µí±‘í µí±¥ â‰ˆ 0.3479 Ã— í µí±“(âˆ’0.8611) + 0.6521 Ã— í µí±“(âˆ’0.3400) + 0.6521 Ã— í µí±“(0.3400)
+
+     âˆ’1
+
+                      + 0.3479 Ã— í µí±“(0.8611)
+
+Where all the coefficients and x values are given to four decimal places.
+The x values used in this formula (-0.8611, -0.3400, 0.3400 and 0.8611)
+are the roots of Q4(x), which can be checked as follows:
+
+Q4 = 35*[1 0 -6/7 0 3/35]/8  % vector of coeffâ€™ts of Q4(x).
+x = sort(roots(Q4))'         % vector of roots of Q4(x) = 0 in
+                             % ascending order.
+
+Creating a vector holding the four coefficients too (to four d.p.), we have:
+
+c = [0.3479 0.6521 0.6521 0.3479] % the coeffâ€™ts in the formula.
+
+In the case where f(x) = x3 letâ€™s work out the approximate value of the
+integral on the range -1 to 1 by using the formula in the box above. In
+MATLAB this can be achieved very easily using
+
+sum(c.*(x.^3)) % the approximate integral if f(x) = x^3.
+
+which essentially gives the answer 0. The reason why the answer isnâ€™t
+exactly zero is that the values in the MATLAB vector c were only held to
+four decimal places. The true integral of the function f(x) = x3 on the range
+from -1 to 1 is, of course, zero, so the formula gives the right answer. We
+can try the same kind of thing for f(x) = x4, f(x) = x7 and f(x) = x8 in
+MATLAB as follows:
+
+sum(c.*(x.^4)) % gives 2/5, which is exactly right.
+sum(c.*(x.^7)) % gives â€˜0â€™, which is exactly right.
+sum(c.*(x.^8)) % gives 0.2106, which is NOT exactly right.
+In the final case, the true integral of the function f(x) = x8 on the range
+from -1 to 1 is given by
+
+ í µí±¥9 1        1       (âˆ’1 2
+[     ]    =  (9)  âˆ’        )  =     =  0.2222
+   9                     9        9
+       âˆ’1
+
+to four decimal places. The approximation in red above is close, but there
+is an error. Overall, weâ€™ve demonstrated that the formula in the box gives
+exactly the right answer for power seven polynomials but not for power
+eight polynomials, which is what the theory behind the final Gaussian
+quadrature example of Lecture 5 tells us. We started by fitting a cubic (n =
+3) polynomial through four data points defined by the quartic Legendre
+polynomial Q4(x). Again, weâ€™re getting â€˜2n+1 performanceâ€™ due to the
+special properties of Legendre polynomials.
+

@@ -1,0 +1,76 @@
+Partial Differential Equations
+
+Example sheet 9: Shocks
+
+1. Consider Burger’s equation
+
+                                ut + uux = 0
+
+on the interval x ∈ [0, 2π], with initial data
+
+                               u(x, 0) = f (x) = sin(x).
+
+(a) Use characteristic methods to ﬁnd an implicit expression for the solution to this
+     equation.
+
+(b) Find the time and location of the ﬁrst shock to occur in this system, and sketch
+     the characteristic projections.
+
+(c) Sketch the initial wave proﬁle on the interval [0, 2π] and illustrate how this wave
+     proﬁle evolves as t increases.
+
+2. Explain why shocks cannot occur for Burger’s equation with initial data
+                                                   u(x, 0) = x3.
+
+   Sketch the initial wave proﬁle and illustrate how this evolves as t → ∞.
+
+3. Solve Burger’s equation subject to the following initial data:
+
+                                               x0
+            3                                  0<x<1
+                                               1 x<2
+            3 − 2x                          2 x<3
+                                               x3
+
+u(x, 0) = 1
+
+            3 − x
+            
+            
+            0
+
+(a) In how many places would you expect the wave to break?
+(b) Which of these happens ﬁrst? Determine the time and position of breakage.
+
+4. Consider the two sets of initial data for Burger’s equation u(x, 0) = f1(x) and u(x, 0) =
+   f2(x), where f1 and f2 are deﬁned:
+
+          3                   x0                        1      x<2
+                               0<x<1                             2 x<3
+f1(x) = 3 − 2x                  x1              f2(x) = 3 − x      x3
+
+          1                                             0
+
+(a) Determine the time and location of the shocks associated with f1 and f2.
+
+(b) Use the Rankine–Hugoniot condition to construct discontinuous solutions in each
+     case.
+
+(c) Use this information to determine when and where (if ever) the two shocks as-
+     sociated with the initial data in question 3 collide.
+Partial Differential Equations
+
+5. Consider Burger’s equation with initial condition
+
+            1                 x0
+                               0<x<1
+u(x, 0) = 1 − x                 x1
+
+            0
+
+(a) Sketch the characteristic projections. When does the solution break?
+(b) Obtain an implicit expression for u before breaking.
+(c) Employing the Rankine–Hugoniot condition, determine an appropriate discon-
+
+     tinuous solution and hence obtain u after breaking.
+

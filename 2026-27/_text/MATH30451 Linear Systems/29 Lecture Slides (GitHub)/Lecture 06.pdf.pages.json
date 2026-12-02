@@ -1,0 +1,72 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 6\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L6\nJordan normal form examples\n2 by 2 case\n3 by 3 case",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Example 6.1\nCompute the JNF of the matrix\nA = 10 −1 ]\n[16​ ​\n2\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "We need to compute the eigenspace so we solve\n(A − 6I2 )u = 0 ⟹ 4 −1 u = 0\n[16​ −4]​\n​\nThis is equivalent to 4u(1) − u(2) = 0",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "We are free to choose v to be any vector not in the λ-eigenspace\nLet us set\nv = 1\n[0]​\nTo get a related eigenvector we set u equal to",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Linear Systems L6\nJordan normal form examples\n2 by 2 case\n3 by 3 case",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Example 6.2\nCompute the JNF of the matrix\n5 −1 −3\nA= 1 ​ ​ ​2 −1 ​ ​\n10 1\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "The λ1 -eigenspace is found by solving\n​\n3 −1 −3\n(A − 2I3)​ u1​ = 0 ⟹ ​1 ​ 0 −1 u = 0 ​​ ​ 1​\n1 0 −1\nWe see immediately that u(1) = u(2) = α and that u(3) = 0 giving\n1​ 1​ 1​",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "The λ2 -eigenspace is\n​\n2\n{α ​1 ​ ​ : α ∈ R}\n1\nAnd so λ2​ = 3 has a GM=1\u003c2=AM\nWe need to find a generalised eigenvector v such that\n(A − 3I3 )u = 0 and (A − 3I3 )v = u\n​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "The generalised eigenspace is\n0 1\n{α 1 +β​​​ ​0 ​ ​ : α, β ∈ R}\n1 0\nClearly, the λ2 -eigenspace lies within the generalised space given above\n​",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Example 6.3\nCompute the JNF of the matrix\n012\n​A= 0 0 3​​​ ​\n000\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Let us compute the corresponding eigenspace\n0 1 2 u(1)\n(A − λt)u = 0 ⟹ ​0 0 3 u(2) = 0​​ ​ ​ ​ ​ ​\n0 0 0 u(3)\nThus u(3) = u(2) = 0 and u(1) = α so that the λ-eigenspace is",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "We still require another generalised eigenvector so we consider\nA3w = 0\nBy CH we know that A3 = 0 so the above equation is satisfied for all w ∈ R3\nThat is\nKer [A3] = R3 ​",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Lecture 6 Review\nIn this lecture we covered\nexamples of computing the JNF for 2 by 2 and 3 by 3 matrices\nAfter this lecture you should\nbe able to compute the JNF of matrices up to dimension 3",
+        "src":  "text"
+    }
+]

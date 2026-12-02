@@ -1,0 +1,68 @@
+# Dissertation workspace: complex transport networks (Nottingham)
+
+| Folder / file | What it is |
+|---|---|
+| `Dissertation plan - transport networks.md` | The plan: datasets, research questions, lit review, maths menu, analyses, timeline, references |
+| `code/nottnet.py` | Reusable functions: read GTFS, merge stops, build L-/P-/C-space networks, statistics, null models, percolation theory, robustness simulations |
+| `code/first_look.py` | First-look analysis for the December presentation (writes to `outputs/first_look/`) |
+| `data/raw/nct_gtfs_2026-11-23/` | Nottingham City Transport GTFS timetable as downloaded on 23 Nov 2026 (`nct_gtfs.zip`, unpacked in `gtfs/`) |
+| `outputs/first_look/` | Figures (PNG, 16:9 for slides), `summary.md`, CSV tables, `results.json` |
+| `code/talk_figures.py` | Redraws the first-look results at slide size for the talk deck (writes to `outputs/talk_figures/`). Run after first_look.py: `.venv\Scripts\python.exe -I code\talk_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --first-look outputs\first_look --out outputs\talk_figures` |
+| `code/data_audit.py` | What the timetable holds beyond stops: frequency, waiting times, peak slow-downs, vehicle blocks, chains of two-neighbour stops (writes to `outputs/data_audit/`) |
+| `code/layer_tests.py` | Tests four candidate second datasets against the bus network: DfT traffic counts, Census 2011 bus commuting, IMD 2025 deprivation, NET tram (writes to `outputs/layer_tests/`) |
+| `data/raw/dft_traffic/`, `census_od_2011/`, `imd2025/`, `ons_geography/`, `osm/` | Open data downloaded 24 Nov 2026 for the layer tests (Open Government Licence; OpenStreetMap data under ODbL) |
+| `code/network_metrics.py`, `code/network_figures.py` | Supervisor-meeting follow-up (29 Nov 2026): directed and undirected graphs weighted by road distance, 10-minute walking links over OpenStreetMap paths, edge betweenness, diameters, strongly connected components, modularity, centralities (writes to `outputs/network_metrics/`) |
+| `code/service_sensitivity.py` | Next step 1: compares the full, NCT-only and core networks (NCT links with at least 10 buses a day) and sweeps the cut-off (writes to `outputs/service_sensitivity/`) |
+| `Meeting follow-up - graph computations (2026-11-29).md` | Results of the follow-up, what to focus on in the presentation, suggested next steps, and the step-1 result (section 7) |
+| `docs/` | The research guide exported to Word and PDF (online version: see `LINKS.md` or `HANDOVER.md`) |
+| `presentation/` | Talk notes, the slide deck's source files (Claude Slides format) and PNG previews of the 10 slides |
+| `data/raw/osm_geofabrik/` | OpenStreetMap extract for Nottinghamshire (Geofabrik, 29 Nov 2026; ODbL) used for walking distances |
+| `requirements.txt` | Exact Python package versions, to rebuild `.venv` |
+| `.venv/` | Private Python 3.12 environment with the analysis packages (not synced to OneDrive) |
+
+## Rebuild the Python environment on another computer
+
+```
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+## Rerun everything, in order
+
+```
+.venv\Scripts\python.exe -I code\first_look.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --out outputs\first_look
+.venv\Scripts\python.exe -I code\talk_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --first-look outputs\first_look --out outputs\talk_figures
+.venv\Scripts\python.exe -I code\data_audit.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --out outputs\data_audit
+.venv\Scripts\python.exe -I code\layer_tests.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --raw data\raw --out outputs\layer_tests
+.venv\Scripts\python.exe -I code\network_metrics.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --raw data\raw --out outputs\network_metrics
+.venv\Scripts\python.exe -I code\network_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics
+.venv\Scripts\python.exe -I code\service_sensitivity.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --raw data\raw --out outputs\service_sensitivity
+```
+
+To measure one version of the network on its own, `network_metrics.py` also takes `--operators NCT` (keep only those operators) and `--min-link-buses 10` (drop links with fewer buses a day, both directions together).
+
+## Rerun the first look
+
+Open PowerShell in this folder and run:
+
+```
+.venv\Scripts\python.exe -I code\first_look.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --out outputs\first_look
+```
+
+Options: `--date 20261129` (a Sunday, for a different service day), `--merge-radius 0` (no stop merging, for sensitivity checks), `--random-runs 500` (more random-failure simulations for the final dissertation).
+
+## Explore interactively (Jupyter)
+
+```
+.venv\Scripts\jupyter-lab.exe
+```
+
+In a notebook, start with `import sys; sys.path.insert(0, 'code'); import nottnet as nn`.
+
+## Get a newer timetable
+
+NCT's live feed: https://data.discoverpassenger.com/operator/nctx/dataset/current/download/gtfs. Save each download in a new dated folder under `data/raw/` so results stay reproducible.
+
+## Data licences and attribution
+- NCT GTFS: open data published by Nottingham City Transport. Check their open-data terms before publishing anything beyond the dissertation.
+- If you add BODS or DfT data: Open Government Licence v3.0. OpenStreetMap: ODbL ("© OpenStreetMap contributors").

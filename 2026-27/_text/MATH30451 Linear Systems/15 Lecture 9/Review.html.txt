@@ -1,0 +1,7 @@
+Lecture 9 Review
+This week we covered:
+introduction to systems of difference equations
+examples
+After completing this weeks activities you should:
+deploy iterative techniques to solve systems of linear difference equations
+Go to top

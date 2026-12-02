@@ -1,0 +1,69 @@
+BSc (Hons) Financial Mathematics FT/SW and FT/SW with Foundation Year MATH015/016/030/031 (GN13)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Introduction to Programming
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to
+Linear Algebra and Computation
+20
+Data Analysis
+20
+Calculus
+20
+Introduction to Discrete Mathematics and its Applications
+20
+Introduction to Economics and Finance
+20
+Accounting and Finance for Managers
+20
+Level 
+5
+Choose one 20cp module from:
+Linear Algebra and its Applications*
+Cryptography and Computational Complexity†
+Probability and Statistical Inference
+20
+Differential Equations 
+20
+Mathematical Enterprise
+20
+Discrete-Time
+Financial 
+Mathematics
+20
+Choose one 20cp module from: 
+Financial Management+
+Corporate Financial Analysis†
+Optional Placement Year
+Level
+ 6
+Choose one 20cp module from:
+Linear Systems
+Optimisation*
+Stochastic Processes†
+Experimental Design and Machine Learning
+Medical Statistics and Financial Modelling
+20
+Project and Professional Skills
+40
+Continuous-Time
+Financial Mathematics
+20
+Choose one 20cp module from: 
+Corporate Finance+
+Investment and Portfolio Management†
+Notes on options:
+*Optimisation (level 6) requires Linear Algebra and its Applications (level 5).
++Corporate Finance (level 6) requires Financial Management (level 5) and would normally enable finance related accounting body exemptions.
+Investment and Portfolio Management (level 6) would complement Corporate Financial Analysis (level 5).
+†default options (Cryptography and Computational Complexity (level 5), Corporate Financial Analysis (level 5), Stochastic Processes (level 6), Investment and Portfolio Management (level 6))

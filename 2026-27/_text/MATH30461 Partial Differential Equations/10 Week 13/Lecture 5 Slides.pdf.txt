@@ -1,0 +1,392 @@
+Partial Diﬀerential Equations
+
+           Dr. Martin Nelson
+    Lecture 5: Laplace’s Equation
+Partial Diﬀerential Equations
+   2. Linear PDEs
+
+     So far, all of the problems we have done have involved applying
+     trivial boundary conditions – either zero Dirichlet, or zero
+     Neumann.
+     In the case of non-trivial boundary conditions in e.g. 2D domains,
+     solution rapidly becomes more complicated.
+     Today, we will explore this for the particular case of Laplace’s
+     equation...
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+2.3 Laplace’s Equation
+
+Laplace’s equation is:
+
+                               ∇2u = 0  or  ∂2u  +  ∂2u  =  0.  (1)
+                                            ∂x2     ∂y2
+
+(So, we have two spatial variables and no time variable here.)
+
+Consider the task of solving (1) on the rectangular domain given
+by x ∈ [0, a], y ∈ [0, b] (for some a, b > 0).
+
+We will need to apply boundary conditions (either Dirichlet or
+Neumann, or a mix) on the four sides of the rectangle...
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+For example...
+
+                                    y    u = f1(x)
+                                      ✻
+
+                               (0, b)
+
+ux = h1(y)                               ∇2u = 0    ux = h2(y)
+
+                                         u = f2(x)         ✲x
+                                                    (a, 0)
+
+Here we have Dirichlet conditions on the top/bottom, and
+Neumann conditions on the left/right.
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+     We can exploit the linearity of Laplace’s equation to break the
+     problem down into four simpler problems (u1, . . . , u4), where each
+     problem has just one non-trivial boundary condition to deal with.
+     The solution to our problem is then given by
+
+               u(x, y) = u1(x, y) + u2(x, y) + u3(x, y) + u4(x, y).
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+Problem 1                               Problem 2
+
+      y      u1 = f1(x)                       y  u2 = 0
+
+     ✻                                       ✻
+
+(0, b)                                  (0, b)
+
+u1x = 0      ∇2u1 = 0          u1x = 0  u2x = 0  ∇2 u2 = 0  u2x = 0
+
+             u1 = 0                ✲x                              ✲x
+
+                               (a, 0)            u2 = f2(x) (a, 0)
+
+Problem 3                               Problem 4
+
+      y      u3 = 0                           y  u4 = 0
+
+     ✻                                       ✻
+
+(0, b)                                  (0, b)
+
+u3x = h1(y)  ∇2u3 = 0          u3x = 0  u4x = 0  ∇2 u4 = 0  u4x = h2 (y)
+
+             u3 = 0                ✲x            u4 = 0         ✲x
+
+                               (a, 0)                       (a, 0)
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+     Example 2.2: Solve Laplace’s equation (∇2u = 0) on the domain
+     x ∈ [0, a], y ∈ [0, b] subject to:
+
+          u(x, b) = 10, u(x, 0) = 0, ux(0, y) = ux(a, y) = y.
+
+     Four sub-problems:
+        1 ∇2u1 = 0,
+           u1(x, b) = 10, u1(x, 0) = 0, u1x(0, y) = 0, u1x(a, y) = 0.
+        2 ∇2u2 = 0,
+           u2(x, b) = 0, u2(x, 0) = 0, u2x(0, y) = 0, u2x(a, y) = 0.
+        3 ∇2u3 = 0,
+           u3(x, b) = 0, u3(x, 0) = 0, u3x(0, y) = y, u3x(a, y) = 0.
+        4 ∇2u4 = 0,
+           u4(x, b) = 0, u4(x, 0) = 0, u4x(0, y) = 0, u4x(a, y) = y.
+
+     (Since the boundary condition on y = 0 is trivial, we don’t really
+     need problem 2 here!)
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+In all these problems, the general solution will have the same form.
+
+Seeking solutions u(x, y) = X(x)Y (y) gives
+
+uxx+uyy = 0                    =⇒ X′′Y +XY ′′ = 0 =⇒      X′′ = − Y ′′ = λ
+so                                 X′′ = λX, Y ′′ = −λY.  X  Y
+
+If λ = 0, X and Y are both linear; otherwise one is sin/cos and
+the other is sinh/cosh.
+
+Writing λ = ±k2 as usual, we have
+
+            (A cos(kx) + B sin(kx)) (C cosh(ky) + D sinh(ky)) ,
+            
+u(x, y) = (A + Bx)(C + Dy),
+            (A cosh(kx) + B sinh(kx)) (C cos(ky) + D sin(ky)) .
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+     Problem 1:
+
+     ∇2u1 = 0, u1(x, b) = 10, u1(x, 0) = 0, u1x(0, y) = u1x(a, y) = 0.
+
+     General solution for u1 is as on the previous slide. Diﬀerentiate it
+     to obtain:
+
+                    (−kA sin(kx) + kB cos(kx)) (C cosh(ky) + D sinh(ky)) ,
+                    
+                    
+     u1x(x, y) = B(C + Dy),
+                    (kA sinh(kx) + kB cosh(kx)) (C cos(ky) + D sin(ky)) .
+
+           u1x(0, y) = 0 gives B = 0 in all three cases.
+           u1x(a, y) = 0 gives A = 0 in case 3 and k = nπ/a in case 1.
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+So we had
+
+              (A cos(kx) + B sin(kx)) (C cosh(ky) + D sinh(ky)) ,
+              
+              
+u1(x, y) = (A + Bx)(C + Dy),
+              (A cosh(kx) + B sinh(kx)) (C cos(ky) + D sin(ky)) ,
+
+and the red terms are now eliminated.
+
+Since k = nπ/a in case 1, we are left with
+
+                                       ∞  nπx  Cn cosh  nπy  + Dn sinh  nπy  .
+                                           a             a               a
+u1(x, y) = C0+D0y+ cos
+
+                               n=1
+
+Here, the linear part comes from case 2, the summation comes
+from case 1, and the constants A have been absorbed.
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+                                       ∞  nπx       Cn cosh     nπy   + Dn sinh  nπy  .
+                                           a                     a                a
+u1(x, y) = C0+D0y+ cos
+
+                               n=1
+
+Now, we require
+
+                                                             ∞  nπx  = 0,
+                                                                 a
+                               u1(x, 0) = C0 + Cn cos
+
+                                               n=1
+
+so C0 = 0 and Cn = 0 ∀n.
+
+This leaves
+
+                                 ∞                  nπx         sinh  nπy  .
+                                                     a                 a
+u1(x, y) = D0y + Dn cos
+
+                                          n=1
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+                                 ∞                      nπx     sinh  nπy  .
+                                                         a             a
+u1(x, y) = D0y + Dn cos
+
+                                          n=1
+
+Now, we require
+
+                                ∞                       nπx     sinh  nπb  = 10.
+                                                         a             a
+u1(x, b) = D0b + Dn cos
+
+                                      n=1
+
+Often we would need to Fourier expand at this point, but in this
+case, since the Fourier expansion of 10 is trivial, we can simply
+write
+
+D0b                            =  10  =⇒  D0  =  10  ,  Dn = 0 otherwise.
+                                                 b
+
+The solution is                                         10y
+                                                         b
+                                          u1(x, y)   =       .
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+Problem 3:
+
+∇2u3 = 0, u3(x, b) = u3(x, 0) = 0, u3x(0, y) = y, u3x(a, y) = 0.
+
+General solution is:
+
+              (A cos(kx) + B sin(kx)) (C cosh(ky) + D sinh(ky)) ,
+              
+u3(x, y) = (A + Bx)(C + Dy),
+              (A cosh(kx) + B sinh(kx)) (C cos(ky) + D sin(ky)) .
+
+      u3(x, 0) = 0 gives C = 0 in all three cases.
+      u3(x, b) = 0 gives D = 0 in cases 1 and 2 and k = nπ/b in
+      case 3.
+We are left with:
+
+                    ∞          An cosh  nπx  + Bn sinh  nπx  sin  nπy  .
+                                          b               b        b
+u3(x, y) =
+
+n=1
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+                    ∞             An cosh   nπx      + Bn sinh     nπx    sin  nπy  .
+                                              b                      b          b
+u3(x, y) =
+
+             n=1
+
+For the Neumann conditions, note that
+
+                               ∞  nπ             nπx                nπx             nπy
+                                   b               b                  b              b
+u3x(x, y) =                           An sinh            + Bn cosh             sin       .
+
+             n=1
+
+For the condition at x = 0, we require
+
+                                            ∞    nπ           nπy
+                                                  b            b
+                               u3x(0, y) =           Bn  sin        = y.
+
+                                            n=1
+
+We need to compute the Fourier series of y.
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+Write the function h(y) = y as a Fourier sine series; i.e. treat it as
+an odd function that is periodic on the interval y ∈ [−b, b] (with
+period T = 2b).
+
+We write
+
+         ∞                     nπy  ,   where  bn  =    2   b       nπy  dy.
+                                b                       b             b
+y = bn sin                                                   y sin
+
+n=1                                                        0
+
+It turns out that                   bn  =  2b  (−1)n+1  .
+Exercise: Check this!                      nπ
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+So, we need
+
+                                            ∞     nπ           nπy
+                                                   b            b
+                               u3x(0, y) =            Bn  sin         = y,
+
+                                            n=1
+
+and we know that
+
+         ∞                            nπy      ,  where        bn  =  2b  (−1)n+1  ,
+                                       b                              nπ
+y = bn sin
+
+           n=1
+
+so we set
+
+nπ         Bn                  =  2b  (−1)n+1     =⇒      Bn   =    2b2   (−1)n+1 .
+ b                                nπ                               n2π2
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+The ﬁnal boundary condition was that u3x = 0 on x = a.
+
+We have
+
+                               ∞  nπ           nπx                 nπx        nπy
+                                   b             b                   b         b
+u3x(x, y) =                           An sinh           + Bn cosh        sin       ,
+
+             n=1
+
+so enforcing the boundary condition at x = a requires that
+
+                               An sinh  nπa    + Bn cosh     nπa   = 0,
+                                         b                    b
+
+so                                                cosh  nπa
+                                        An = − sinh       b
+                                                             Bn.
+                                                        nπa
+                                                          b
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+Putting all this together gives our ﬁnal solution for u3(x, y) as:
+
+            ∞    2b2(−1)n+1          nπx     cosh  nπa        nπx       nπy
+                     n2π2              b  − sinh     b          b        b
+u3(x, y) =                     sinh                     cosh       sin       .
+                                                   nπa
+            n=1                                      b
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+Problem 4:
+
+∇2u4 = 0, u4(x, b) = u4(x, 0) = 0, u4x(0, y) = 0, u3x(a, y) = y.
+
+For obvious reasons, we will skip the detail here!
+
+Much of the calculation is similar to Problem 3, but we end up with
+Bn = 0 and An = 0 (and given by the Fourier series calculation).
+
+The answer turns out to be:
+
+                               ∞        2b2(−1)n+1           nπx       nπy
+                                    n2π2 sinh (nπa/b)          b        b
+u4(x, y) =                                             cosh       sin       .
+
+                               n=1
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+Finally, we reconstruct our solution by writing u = u1 + u3 + u4.
+We obtain:
+
+            10y     ∞              2b2(−1)n+1           nπx       nπy
+             b                 n2π2 sinh (nπa/b)          b        b
+u(x, y)  =       +                                cosh       sin
+
+                    n=1
+
+               ∞    2b2(−1)n+1        nπx            cosh    nπa        nπx       nπy
+                        n2π2            b         −            b          b        b
+            +                   sinh                              cosh       sin       .
+                                                     sinh    nπa
+               n=1                                             b
+
+Now show this to all your friends and they’ll think you’re
+cool!
+Partial Diﬀerential Equations
+   2.3 Laplace’s Equation
+
+     Next lecture:
+           Non-trivial boundary conditions for the heat equation.
+
+     Seminar this week:
+           Some Laplace’s equation questions with non-trivial boundary
+           conditions – hopefully a little easier than today’s!
+

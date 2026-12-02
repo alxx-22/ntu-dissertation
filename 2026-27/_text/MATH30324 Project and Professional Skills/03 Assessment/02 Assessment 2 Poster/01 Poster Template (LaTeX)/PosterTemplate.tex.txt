@@ -1,0 +1,133 @@
+\documentclass[25pt, a0paper, portrait]{tikzposter}
+\tikzposterlatexaffectionproofoff
+\usepackage[utf8]{inputenc}
+
+\usetheme{Desert}
+\definecolorstyle{ntuColors}{
+   \definecolor{ntuBlue}{rgb}{0 0.23 0.4}
+   \definecolor{ntuPink}{rgb}{0.81 0.004 0.314}
+   \definecolor{white}{rgb}{1 1 1}
+}{
+   \colorlet{titlebgcolor}{ntuBlue}   
+   \colorlet{titlefgcolor}{white} 
+   \colorlet{blocktitlebgcolor}{ntuBlue}
+   \colorlet{blocktitlefgcolor}{white}
+}
+\usecolorstyle{ntuColors}
+ 
+\title{\bf PROJECT TITLE}
+\author{\bf STUDENT NAME}
+\institute{\bf \textsc{Department of Physics \& Mathematics \vskip.35em Nottingham Trent University}}
+  
+  
+\begin{document}
+ 
+\maketitle
+\,\put(800,1350){\includegraphics[width=0.1\textwidth]{NTU_Shield_CMYK.png}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%
+%% TO USE THIS TEMPLATE...
+%%
+%% Use e.g. \column{0.5} to create a new column that fills half of the page. Column widths can be
+%% altered by changing 0.5 to e.g. 0.33.
+%%
+%% Use the \block{}{} command to create a block of content on the page. The first set of brackets
+%% contains the block's title, and the second contains its content.
+%%
+%% The \vspace{} command can be quite useful to control vertical spacing. For example \vspace{1em} 
+%% creates a vertical gap one line high.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+\begin{columns}
+
+% START OF COLUMN 1    
+\column{0.5}
+    
+%%% INTRODUCTION %%%
+
+\block{INTRODUCTION}{Phasellus quis risus luctus, tincidunt tortor sit amet, convallis tortor. Quisque quam mi, elementum a laoreet eu, rhoncus a nibh. Vivamus mattis dui et velit aliquet interdum. Fusce ultricies vestibulum arcu ut hendrerit. Ut vestibulum metus vitae accumsan elementum. In commodo sed mauris id posuere. Vestibulum imperdiet, mauris sit amet lacinia varius, metus lacus porta ligula, id fermentum justo velit non mi. Nullam semper elit ex, nec rhoncus risus tempus at. Integer quis dictum diam, ac dapibus ipsum. Fusce eget sem porttitor, ultricies justo ut, posuere quam. Fusce vestibulum tempus massa sit amet lacinia. Integer nisl quam, aliquam eget lorem a, porttitor maximus lorem. Nam fringilla lorem facilisis viverra congue. Donec laoreet libero mauris, a dapibus tellus feugiat ut. Nunc posuere lacus semper dapibus elementum.\\
+    
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.}
+    
+%%% SECTION 1 %%%    
+    
+\block{SECTION 1}{Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula.
+
+\begin{equation}
+\label{ode}\frac{\mathrm{d}}{\mathrm{d}x}\left(u(x)v(x)\right)=u(x)\frac{\mathrm{d}v}{\mathrm{d}x}+v(x)\frac{\mathrm{d}u}{\mathrm{d}x},\\
+\end{equation}
+
+\vspace{1em}
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.}
+
+%%% SECTION 2 %%% 
+
+\block{SECTION 2}{Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec.\\
+
+   \begin{center}
+      \begin{tabular}{l|c|l|c}
+         Name & Born--Died & Nationality & Nobel Prizes\\
+         \hline
+         Albert Einstein & 1879--1955 & German & 1\\
+         Isaac Newton & 1643--1727 & English & 0\\
+         Marie Curie & 1867--1934 & Polish & 2
+      \end{tabular}
+   \end{center}
+   
+\vspace{1em}
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna.\\
+
+Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus.
+\begin{itemize}
+ \item Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit.
+ \item Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum.
+ \item Ut lectus magna, aliquet sed magna ut, cursus molestie lectus.
+\end{itemize}
+Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula}
+
+\column{0.5}
+    
+%%% SECTION 3 %%% 
+    
+\block{SECTION 3}{Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas. \cite{latexcompanion}
+
+\vspace{1em}
+\begin{center}
+   \includegraphics[width=0.3\textwidth]{lorenz.png}
+\end{center}
+
+\vspace{1em}   
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec. \cite{einstein}
+
+\vspace{2em}}
+
+%%% FUTURE WORK & CONCLUSIONS %%% 
+
+\block{FUTURE WORK \& CONCLUSIONS}{Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec.\\
+
+In commodo sed mauris id posuere. Vestibulum imperdiet, mauris sit amet lacinia varius, metus lacus porta ligula, id fermentum justo velit non mi. Nullam semper elit ex, nec rhoncus risus tempus at. Integer quis dictum diam, ac dapibus ipsum. Fusce eget sem porttitor, ultricies justo ut, posuere quam. Fusce vestibulum tempus massa sit amet lacinia. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac.\\
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec.\\
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec.\\
+    
+\begin{thebibliography}{9}
+
+\bibitem{latexcompanion}
+Michel Goossens, Frank Mittelbach, and Alexander Samarin.
+\textit{The \LaTeX\ Companion}.
+Addison-Wesley, Reading, Massachusetts, 1993.
+
+\bibitem{einstein}
+Albert Einstein.
+\textit{Zur Elektrodynamik bewegter K{\"o}rper}. (German)
+[\textit{On the electrodynamics of moving bodies}].
+Annalen der Physik, 322(10):891–921, 1905.
+
+\end{thebibliography}}
+      
+\end{columns}
+ 
+\end{document}
+

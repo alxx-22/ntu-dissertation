@@ -1,0 +1,79 @@
+                            Lecture 8 Revision
+
+A. Newtonâ€™s method
+
+In Year 1 (INM) you met Newtonâ€™s method for approximating a root of the
+nonlinear equation f(x) = 0. Using a start guess of x0, the Newtonâ€™s method
+formula is given by:
+
+                            í µí±¥í µí±—+1 = í µí±¥í µí±— âˆ’ í µí µí±“í±“â€²((í µí µí±¥í±¥í µí µí±—í±—)).
+
+The formula is used for j = 0, 1, 2, â€¦ to find approximations x1, x2, x3, â€¦ ,
+which will hopefully converge to a root of the equation f(x) = 0.
+
+To match the notation used when considering the finite difference method,
+weâ€™ll consider the case where the independent variable is y instead of x, so
+our equation is f(y) = 0 and the Newtonâ€™s method formula becomes
+
+                            í µí±¦í µí±—+1 = í µí±¦í µí±— âˆ’ í µí µí±“í±“â€²((í µí µí±¦í±¦í µí µí±—í±—)).
+
+This can be written as:
+
+                                      í µí²ší µí²‹+í µí¿ = í µí²ší µí²‹ + í µí²‰
+
+where â„ = âˆ’ í µí µí±“í±“â€²((í µí µí±¦í±¦í µí±—í µí±—)). Alternatively, we can write í µí²‡â€²(í µí²ší µí²‹) Ã— í µí²‰ = âˆ’í µí²‡(í µí²ší µí²‹).
+
+Compare the formulae in red to the formulae used (see the notes or lecture
+slides) when applying Newtonâ€™s method to a system of equations. Youâ€™ll see
+that when solving a system weâ€™re dealing with a generalisation of Newtonâ€™s
+method from Year 1.
+
+B. Example 3.6
+
+Letâ€™s apply the finite difference method in a little more detail to the ODE
+BVP given by
+
+                                         í µí±‘2í µí±¦ í µí±‘í µí±¦
+                                         í µí±‘í µí±¥2 + í µí±¥ í µí±‘í µí±¥ âˆ’ 3í µí±¦ = 4.2í µí±¥
+
+subject to the boundary conditions y(0) = 0 and y(1) = 1.9. So here we
+have a = 0, í µí»¼ = 0, b=1 and í µí»½ = 1.9. (See also the Example 3.6 slide given
+as part of Lecture 8.)
+
+Replacing derivatives by differences, we have
+
+(í µí²ší µí²Š+í µí¿  âˆ’     í µí¿í µí²ší µí²Š   +  í µí²ší µí²Šâˆ’í µí¿)  +  í µí²™í µí²Š  (í µí²ší µí²Š+í µí¿í µâˆ’í¿í µí²‰í µí²ší µí²Šâˆ’í µí¿)  âˆ’  í µí¿‘í µí²ší µí²Š  =  í µí¿’. í µí¿í µí²™í µí²Š.
+                í µí²‰í µí¿
+                              Lecture 8 Revision
+
+In Example 3.6 the value of n = 4 and we have n â€“ 1 = 3 unknowns, y1, y2
+and y3. To find three unknowns we need three equations, so we plug i = 1,
+2 and 3 into the equation in blue just above.
+
+For example, when i = 1 we get:
+
+(í µí²ší µí¿  âˆ’  í µí¿í µí²ší µí¿  +  í µí²ší µí¿)         +  í µí²™í µí¿  (í µí²ší µí¿í µâˆ’í¿í µí²‰í µí²ší µí¿)  âˆ’  í µí¿‘í µí²ší µí¿  =  í µí¿’.  í µí¿í µí²™í µí¿.
+          í µí²‰í µí¿
+
+[Note that we know that x1 = Â¼, h = Â¼ and y0 = 0. The value of h is the
+distance between x0 and x1, x1 and x2, etc â€¦ See the Example 3.6 slide
+from Lecture 8.]
+
+This simplifies to the following.
+
+                                            í µí¿                                           í µí¿
+í µí¿í µí¿” Ã— (í µí²ší µí¿ âˆ’ í µí¿í µí²ší µí¿ + í µí²ší µí¿) + í µí¿ (í µí²ší µí¿ âˆ’ í µí²ší µí¿) âˆ’ í µí¿‘í µí²ší µí¿ = í µí¿’. í µí¿ Ã— í µí¿’.
+
+Gathering like terms, we get
+
+                                 í µí¿í µí¿“. í µí¿“ í µí²ší µí¿ âˆ’ í µí¿‘í µí¿“ í µí²ší µí¿ + í µí¿í µí¿”. í µí¿“ í µí²ší µí¿ = í µí¿. í µí¿í µí¿“.
+
+This matches what appears on the Example 3.6 slide from Lecture 8. Note
+again that y0 = 0, so that we can simplify further to get
+
+                                       âˆ’í µí¿‘í µí¿“ í µí²ší µí¿ + í µí¿í µí¿”. í µí¿“ í µí²ší µí¿ = í µí¿. í µí¿í µí¿“.
+
+By plugging i = 2 and i = 3 into the equation at the bottom of the previous
+page, check that you can obtain the full system of linear equations given
+about two thirds of the way down Page 42 of the notes.
+

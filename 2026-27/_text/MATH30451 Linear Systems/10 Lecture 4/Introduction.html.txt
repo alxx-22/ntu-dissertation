@@ -1,0 +1,5 @@
+Lecture 4 Overview
+This week we will cover:
+motivate generalised eigenspaces
+computing the Jordan Normal Form of a 2 by 2 matrix
+Go to top

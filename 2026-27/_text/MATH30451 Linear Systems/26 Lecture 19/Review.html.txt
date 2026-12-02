@@ -1,0 +1,9 @@
+Lecture 19 Review
+This week we covered:
+B.I.B.O. stability
+Stabilising via feedback
+After completing this weeks activities you should:
+Determine whether a system is bounded-input, bounded-output (BIBO) stable
+Under stand the difference between open and closed loop systems
+Stabilise a system by applying appropriate feedback
+Go to top

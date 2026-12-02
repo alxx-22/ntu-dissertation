@@ -1,0 +1,67 @@
+Partial Differential Equations
+
+Example sheet 2: Basic PDE Solutions
+
+   1. Find a function u = u(x, t) that satisﬁes the PDE
+                                                          uxx = 0
+
+       subject to the boundary conditions u(0, t) = t2 and u(1, t) = 1.
+
+2. Find a condition upon the constants a and b (in terms of the diﬀusivity k) under
+   which the function
+                                               u(x, t) = eat sin (bx)
+
+   is a solution to the one-dimensional heat equation
+
+                                                     ut = kuxx.
+
+3. For u = u(x, y), ﬁnd the general solution of the PDE
+                                                   uy + u = exy.
+
+   Hint: Treat as an ODE in y.
+
+4. For u = u(x, t), ﬁnd the general solution to the PDE
+
+                                              uxt + 3ux = 1.
+Hint: Let v = ux and solve for v ﬁrst.
+
+5. Find the solution to the PDE                 ∂2u = 0,
+                                               ∂x∂y
+
+which satisﬁes the conditions that u(0, y) = sin y + 1 and u(x, 0) = ex.
+
+6. Solve the PDE                          ∂2u
+                                          ∂y2
+                                                  =  2y   sin x,
+
+subject to the boundary conditions
+
+                  u(x,  1)  =  sin  x  +  cos  x  +  x2,  and     u(0, y) = y.
+                                 3
+
+7. Find the general solution u = u(x, y) of the following PDE
+
+                                          ∂u   =  cosh (x)yu.
+                                          ∂y
+Partial Differential Equations
+
+8. Show that, for any twice diﬀerentiable functions f and g, the function
+
+u(x, t)                         =  1  [f  (x  −  ct)  +  g(x  +  ct)]
+                                   2
+
+is a solution to the one-dimensional wave equation, given by
+
+                                   ∂2u     =  c2  ∂  2u  .
+                                   ∂t2            ∂  x2
+
+Hint: Use change of variables z1 = x − ct and z2 = x + ct, and then compute the
+partial derivatives via chain rule. For example
+
+ux  =                           1     ∂z1  df     +   ∂z2   dg   .
+                                2     ∂x   dz1        ∂x    dz2
+
+Note: This result is connected to the classical result that any solution to the 1D wave
+equation can be written as a sum of a left-travelling wave and a right-travelling wave.
+We’ll see more solutions like this later in Semester 1.
+

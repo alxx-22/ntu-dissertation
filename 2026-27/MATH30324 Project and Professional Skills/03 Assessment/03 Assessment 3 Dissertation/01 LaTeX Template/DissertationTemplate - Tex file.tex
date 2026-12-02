@@ -1,0 +1,253 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{subfigure}
+\usepackage[subfigure]{tocloft}
+\usepackage{fancyhdr}
+
+% Customising headers (optional) - see fancyhdr.pdf
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\rhead{}
+\lhead{\nouppercase{\textsc{\leftmark}}}
+\renewcommand{\headrulewidth}{1pt}
+\makeatletter
+\renewcommand{\chaptermark}[1]{\markboth{\textsc{\@chapapp}\ \thechapter:\ #1}{}}
+\makeatother
+
+
+
+\parskip 1em
+\parindent 0em
+
+\linespread{1.6}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% UNCOMMENT YOUR COURSE TITLE HERE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\newcommand{\course}{BSc (Hons) Mathematics}
+%\newcommand{\course}{BSc (Hons) Financial Mathematics}
+%\newcommand{\course}{BSc (Hons) Computer Science and Mathematics}
+%\newcommand{\course}{BSc (Hons) Sport Science and Mathematics}
+%\newcommand{\course}{BSc (Hons) Mathematics and Secondary Education}
+\newcommand{\course}{MMath (Hons) Mathematics}
+%\newcommand{\course}{MRes Mathematical Sciences}
+
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% TITLEPAGE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{titlepage}
+	\centering
+	\includegraphics[width=0.4\textwidth]{NTU.png}\par\vspace{1cm}
+	\vspace{1cm}
+	\vspace{1.5cm}
+	{\huge\bfseries Statistical Graph Colourings in Biology\par}
+	\vspace{2cm}
+	{\Large Taylor Swift\\ N0123456\par}
+	\vspace{1cm}
+	{\Large Supervised by: Dr. Joe Bloggs\par}
+	\vfill
+	{\textit{A dissertation submitted in partial fulfilment of the requirements for\\ \course ~at Nottingham Trent University.}}
+	\vfill
+	{\large April 2016\par}
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% ABSTRACT
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{abstract}
+Phasellus quis risus luctus, tincidunt tortor sit amet, convallis tortor. Quisque quam mi, elementum a laoreet eu, rhoncus a nibh. Vivamus mattis dui et velit aliquet interdum. Fusce ultricies vestibulum arcu ut hendrerit. Ut vestibulum metus vitae accumsan elementum. In commodo sed mauris id posuere. Vestibulum imperdiet, mauris sit amet lacinia varius, metus lacus porta ligula, id fermentum justo velit non mi. Nullam semper elit ex, nec rhoncus risus tempus at. Integer quis dictum diam, ac dapibus ipsum. Fusce eget sem porttitor, ultricies justo ut, posuere quam. Fusce vestibulum tempus massa sit amet lacinia. Integer nisl quam, aliquam eget lorem a, porttitor maximus lorem. Nam fringilla lorem facilisis viverra congue. Donec laoreet libero mauris, a dapibus tellus feugiat ut. Nunc posuere lacus semper dapibus elementum.
+
+Nulla laoreet feugiat varius. Fusce blandit, elit et ornare mattis, magna ante sollicitudin est, vitae volutpat magna purus euismod justo. In rhoncus libero lectus, ut imperdiet ipsum tempus eu. Mauris in magna lectus. Praesent mattis felis risus, a vulputate ex sodales at. Vivamus ullamcorper malesuada gravida. In venenatis mi nec nunc molestie, in auctor felis pulvinar. Phasellus ultrices urna id tempus hendrerit.
+\end{abstract}
+
+% Table of Contents
+\tableofcontents
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% PROJECT CONTENTS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\chapter{Introduction}
+\label{chap:intro}
+
+Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula.
+
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec. 
+
+\chapter{Some maths}
+\label{chap:maths1}
+
+Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus.
+
+\section{Model derivation}
+
+Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+
+Donec volutpat mi quis elit scelerisque pretium accumsan nibh molestie:
+\begin{enumerate}
+  \item Aenean tristique risus lorem, iaculis faucibus mi.
+  \item Donec leo sapien, mattis ut vestibulum et, pretium non turpis.
+  \item Donec luctus pulvinar turpis sit amet egestas.
+  \begin{itemize}
+    \item Suspendisse potenti.
+    \item Aenean volutpat tempus lacinia.
+    \item Fusce a tincidunt risus.
+  \end{itemize}
+  \item Sed congue consectetur porttitor.
+\end{enumerate}
+
+Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula.
+
+\begin{equation}
+\label{ode}\frac{\mathrm{d}}{\mathrm{d}x}\left(u(x)v(x)\right)=u(x)\frac{\mathrm{d}v}{\mathrm{d}x}+v(x)\frac{\mathrm{d}u}{\mathrm{d}x},\\
+\end{equation}
+
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+\begin{figure}
+   \begin{center}
+      \includegraphics[width=0.7\textwidth]{lorenz.png}
+   \end{center}
+   \caption{Nullam id magna et dui fringilla iaculis sed vitae mi.}
+   \label{fig:1}
+\end{figure}
+
+\section{Results}
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec. 
+
+\section{Discussion}
+
+Sed tellus elit, aliquet et auctor et, pellentesque quis lacus. Suspendisse blandit, ipsum ut consectetur commodo, odio lacus semper lacus, dignissim euismod arcu urna sed leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Praesent rutrum aliquam euismod. Aliquam erat volutpat. Nam id nibh eget velit molestie varius vitae eu libero. Praesent lacinia tristique nunc, ut egestas lectus porttitor sed. Pellentesque mattis dolor tortor, et aliquam leo tristique eu. Sed hendrerit feugiat arcu, nec interdum felis dignissim a. Fusce placerat auctor leo et ullamcorper. Ut purus risus, semper ac augue nec, accumsan interdum ligula. Vivamus imperdiet mattis consectetur. In hac habitasse platea dictumst. Donec cursus vitae dui eu mollis. Integer nulla purus, efficitur in ligula eu, ornare sagittis odio. Fusce tempor et justo eu condimentum.
+
+Quisque iaculis malesuada nisl a sollicitudin. Nulla eget eleifend metus. Aliquam viverra eros ac porttitor euismod. Donec a ligula at erat tempus interdum. Curabitur at vulputate diam. Aenean et ipsum tincidunt, molestie ligula commodo, pharetra augue. Fusce vitae tellus luctus, molestie odio ut, pulvinar ipsum. Nulla ut iaculis nisi. Cras nec pellentesque eros. Duis auctor fringilla felis, tempus tincidunt odio volutpat eget.
+
+Donec ac erat elementum, tristique ipsum id, porttitor purus. Sed ornare magna a libero semper, nec cursus tortor posuere. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam accumsan id enim sit amet tempus. Fusce finibus tellus molestie pulvinar fermentum. Nullam in tempus magna. Praesent a semper dui.
+
+Praesent vitae imperdiet magna. Maecenas elementum fringilla diam. Duis pharetra est vel aliquet vehicula. Aliquam fermentum imperdiet luctus. Nulla id enim quis dui imperdiet posuere. Ut facilisis dui ac consequat hendrerit. Nullam laoreet enim et nisi pulvinar, sed hendrerit felis lacinia. 
+
+\chapter{Some more maths}
+\label{chap:maths2}
+
+Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula.
+
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec. 
+
+\chapter{Even more maths}
+\label{chap:maths3}
+
+Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula.
+
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+\begin{equation}
+\label{functionDefinition}f=\sin\left(n\pi x\right)+\frac{k^2}{3}\cos\left(\frac{m\pi x}{2}\right).
+\end{equation}
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec. 
+
+\begin{table}
+   \begin{center}
+      \begin{tabular}{l|c|l|c}
+         Name & Born--Died & Nationality & Nobel Prizes\\
+         \hline
+         Albert Einstein & 1879--1955 & German & 1\\
+         Isaac Newton & 1643--1727 & English & 0\\
+         Marie Curie & 1867--1934 & Polish & 2
+      \end{tabular}
+      \caption{Some famous scientists}
+      \label{tab:1}
+   \end{center}
+\end{table}
+
+\chapter{Conclusions}
+\label{chap:conc}
+
+Donec iaculis sem in lorem finibus mattis. Fusce laoreet, est malesuada condimentum pretium, nisl orci condimentum ex, dapibus mollis purus tortor non lectus. Cras finibus sed ligula aliquet fringilla. In pellentesque molestie odio, vel hendrerit enim scelerisque et. In eu odio dui. Donec urna ipsum, lacinia sed tortor nec, pellentesque consectetur lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum egestas finibus efficitur. Cras sit amet lectus vitae dolor malesuada facilisis a tempor diam. Phasellus fringilla felis non augue laoreet dapibus. Quisque sagittis arcu elit. Cras mattis magna ante, eleifend sagittis elit ultricies ut. Nunc dictum elementum ligula.
+
+Donec ut ullamcorper felis. Nullam id magna et dui fringilla iaculis sed vitae mi. Curabitur quis dolor sollicitudin diam dapibus sagittis. Vivamus dui tortor, ullamcorper ac risus ac, elementum maximus urna. Ut lectus magna, aliquet sed magna ut, cursus molestie lectus. Suspendisse porttitor sapien neque, id finibus massa tincidunt ac. Nunc aliquet vitae elit eget egestas.
+
+Quisque at finibus sapien. Proin non porta nulla. Pellentesque magna urna, sodales quis justo efficitur, bibendum venenatis elit. Ut et enim quis tellus aliquet commodo ac non turpis. Nulla facilisi. Vestibulum bibendum a eros vel maximus. Phasellus tristique tellus non cursus fermentum. Integer egestas accumsan mauris, vitae suscipit purus hendrerit vitae. Proin at fringilla orci. Quisque in pulvinar felis. Praesent vel varius ipsum. In blandit ligula lectus, nec sodales mauris aliquet nec. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% REFERENCES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+\begin{thebibliography}{9} 
+
+   \bibitem{fujita94}
+   Shinsaku Fujita,
+   Typesetting structural formulae with the text formatter TEX/LATEX.
+   \emph{Computers \& Chemistry},
+   18:2, 109--116, 1994.   
+   
+   \bibitem{goossens08}
+   Michael Goossens,
+   \emph{The \LaTeX Graphics Companion}.
+   Addison Wesley, London,
+   2nd Edition, 2008.   
+   
+   \bibitem{gratzer00}
+   George Gr\"atzer,
+   \emph{Math Into \LaTeX{}}.
+   Birkh\"auser, Boston,
+   3rd Edition, 2000.  
+    
+   \bibitem{lamport94}
+   Leslie Lamport,
+   \emph{\LaTeX: A Document Preparation System}.
+   Addison Wesley, Massachusetts,
+   2nd Edition, 1994.    
+
+\end{thebibliography}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% APPENDICES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\appendix
+\linespread{1.0}
+
+\chapter{Matlab codes}
+
+\section{Lorenz system numerically}
+
+\begin{verbatim}
+function lorenz
+
+   x(1)=10;
+   y(1)=10;
+   z(1)=10;
+   
+   r=28; b=8/3; sigma=10;
+   dt=0.01;
+   
+   for j=1:5000    
+      x(j+1)=x(j)+dt*sigma*(-x(j)+y(j));
+      y(j+1)=y(j)+dt*(-x(j)*z(j)+r*x(j)-y(j));
+      z(j+1)=z(j)+dt*(x(j)*y(j)-b*z(j));
+   end
+
+   plot3(x,y,z);
+   xlabel('x');
+   ylabel('y');
+   zlabel('z');
+   
+end
+\end{verbatim}
+
+
+\end{document}

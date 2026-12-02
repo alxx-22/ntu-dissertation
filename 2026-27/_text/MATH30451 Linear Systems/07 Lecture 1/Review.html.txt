@@ -1,0 +1,9 @@
+Lecture 1 Review
+This week we covered:
+Brief module/assessment overview
+Recap of ODEs and difference equations
+Motivational examples
+After completing this weeks activities you should:
+be able to solve linear ODEs and difference equations
+Understand how linear systems can be used to model real-world phenomena
+Go to top

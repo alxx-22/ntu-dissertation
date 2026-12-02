@@ -1,0 +1,66 @@
+Delivering high quality, cost effective, green IT services in an agile manner t hat support NTU strategic plans
+
+Information Systems – Matlab installation guide.
+
+Matlab TAH Site Licence
+
+Matlab TAH Licence (Total Academic Headcount) is now available for use on the NTU
+Estate and on personal devices. IS have now deployed Matlab to the majority of open
+access PC’s on the Clifton Campus and also in Boots Library on the City Campus. All
+the appropriate teaching rooms at Clifton should also have Matlab available. If you do
+come across a PC without Matlab and it is required, please contact IS Service Desk
+with the PC and room names, they will then request its installation.
+Student – Personal use.
+Please see appendix A on next page for installation. The links below will take you to
+the MathWorks website with the extra resources now available with the TAH
+Create Mathworks account
+Matlab resource kit – student
+Available for Mobile Device
+Delivering high quality, cost effective, green IT services in an agile manner t hat support NTU strategic plans
+
+Appendix A
+
+Students
+
+Students: Download the installer
+
+   1. Create a MathWorks Account using your NTU email address:
+       www.Mathworks.com/accesslogin/createProfile.do.
+
+   2. Go to the License Centre: mathworks.com/licensecenter
+   3. Click Add License in the upper right hand corner
+   4. Choose Associate by Activation Key and click continue.
+   5. When prompted to do so, enter the Activation key:
+
+       01575-28502-10385-65399-39155
+   6. Go to: mathworks.com/downloads/web_downloads/select_release
+   7. Click download button for the current release.
+   8. Click installer button to download installer.
+
+Students: Install and Activate
+
+   1. Locate the installer you downloaded in a file browser. It should be located in default
+       download location, unless you specified another location.
+       Windows: matlab__win64.exe
+       Mac OS X: matlab__maci64.zip
+       *__ represents the release number.
+
+   2. Start the installer.
+       Windows: Double click the installer file you downloaded. The windows self-extractor
+       runs, and then the installer starts.
+       Mac OS X: Double click the installer file you downloaded. This action extracts the files
+       and creates another folder called matlab__maci64. Inside this folder double click
+       InstallForMacOSX to start the installer.
+
+   3. In the MathWorks installer, select Log in with MathWorks Account and follow the
+       online instructions.
+
+   4. When prompted, select license you want to use.
+   5. Select the products you want to download and install.
+   6. After downloading and installing your products, keep the Activate MATLAB checkbox
+
+       selected and click Next.
+   7. When asked to provide a user name, verify that the displayed user name is correct.
+
+       Continue with the process until activation is complete.
+

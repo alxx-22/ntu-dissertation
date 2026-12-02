@@ -1,0 +1,41 @@
+Linear Systems Problem Sheet 2
+     Revision of linear algebra
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1. Compute the rank of the following matrices by using Gaussian elimination:
+
+      1 2 0                                     1 1 0 0         1 −2
+A = 1 −1 1 ,                              B = 1 2 1 5 ,
+                                                             C  =  0    0   .
+        2 11                                        1213           −2  5
+
+                                                                   01
+
+2. (i) For each of the following matrices:
+
+      1 2 1          1 1 1                    1 1 0                      0 1 1
+A = 0 2 2 ,   B = −2 4 2 ,              C = 0 1 1 ,                D = 1 0 1 .
+
+        0 0 −1          −1 1 3                      001                          110
+
+            (a) Find the characteristic polynomial χ(t) and minimal polynomial m(t).
+           (b) Compute the eigenvalues and eigenspaces, and use the AM and GM of each eigenvalue
+
+                 to determine whether the matrix is diagonalisable.
+      (ii) For matrix A from part (i), write down the matrix of eigenvalues P and compute P −1.
+
+           Verify that P −1AP is diagonal.
+
+3.∗ (i) Prove that similar matrices have the same determinant. (Hint: you may assume that for
+           any two matrices A and B, det(AB) = det(A) det(B).) Hence show that similar matrices
+           have the same characteristic polynomial. Explain why this means that similar matrices
+           have the same eigenvalues.
+
+      (ii) Prove that similar matrices have the same minimal polynomial.
+
+4.∗ Let A be an n × n matrix whose entries are all real. Show that the minimal polynomial of A has
+     real coeﬃcients.
+

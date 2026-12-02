@@ -1,0 +1,8 @@
+Week 20 Review
+This week we covered:
+System and transfer functions for continuous systems
+Examples (cts systems)
+After completing this weeks activities you should:
+Be able to construct system matrices and transfer functions
+Use properties of Laplace transforms to solve controllability problems via the transfer function
+Go to top

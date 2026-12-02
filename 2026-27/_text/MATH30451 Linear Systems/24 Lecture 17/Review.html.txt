@@ -1,0 +1,10 @@
+Lecture 17 Review
+This week we covered:
+Observability continued
+The observability matrix
+Controllability and observability in discrete systems
+After completing this weeks activities you should:
+Solve simple problems in controllability and observability
+Use the observability matrix to determine observability properties of a system
+Extend the ideas introduced to the discrete setting
+Go to top

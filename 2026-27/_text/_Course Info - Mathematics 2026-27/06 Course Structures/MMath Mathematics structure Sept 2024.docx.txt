@@ -1,0 +1,78 @@
+MMath (Hons) Mathematics FT/SW and FT/SW with Foundation Year MATH017/018/042/043 (G110)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Introduction to Programming
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to 
+Linear Algebra and Computation
+20
+Data Analysis
+20
+Calculus
+20
+Introduction to Discrete Mathematics and its Applications
+20
+Investigations in Analysis
+20
+Foundations of Pure Mathematics
+20
+Level 
+5
+Linear Algebra and its Applications
+20
+Probability and Statistical Inference
+20
+Differential Equations 
+20
+Cryptography and Computational Complexity
+20
+Advanced Calculus
+20
+Mathematical Enterprise
+20
+Optional Placement Year
+Level
+ 6
+Choose one 20cp module from:
+Differential and Integral Equations†
+Optimisation
+Choose one 20cp module from:
+Partial Differential Equations
+Graph Theory and Combinatorics
+Experimental Design and Machine Learning
+Medical Statistics and Financial Modelling†
+Numerical Analysis and Dynamical Systems
+20
+Linear Systems
+20
+Stochastic Processes
+20
+Report and Professional Skills
+20
+Level
+7
+Choose three 20cp modules from:
+Quantum Computing and Cryptography†
+Computational Statistics and Data Analysis†
+Topics in Mathematical Biology†
+Mathematical Recipes
+Research Project
+60
+†default options (Differential and Integral Equations (level 6), Medical Statistics and Financial Modelling (level 6), Quantum Computing and Cryptography (level 7), Topics in Mathematical Biology (level 7), Computational Statistics and Data Analysis (level 7))
+Key features
+Master’s level qualification, but 120 credits level 7 rather than the usual 180 credits (e.g. MSc or MRes).
+Extended Research Project in the final year chosen from a list of topics, or students can suggest their own.
+Three core strands (as recommended by the Quality Assurance Agency) of:
+Linear Algebra (Intro to Linear Algebra and Computation, Linear Algebra and its Applications, Linear Systems, Optimisation (optional))
+Probability and Statistics (Data Analysis, Probability and Statistical Inference, Stochastic Processes, Experimental Design and Machine Learning (optional), Medical Statistics and Financial Modelling (optional). 
+Calculus (Calculus, Differential Equations, Numerical Analysis and Dynamical Systems, Linear Systems, Differential and Integral Equations (optional), Partial Differential Equations (optional) developed at level 4, level 5, and level 6

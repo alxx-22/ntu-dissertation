@@ -1,0 +1,92 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 2\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L2",
+        "src":  "image"
+    },
+    {
+        "page":  3,
+        "text":  "Similarity transformations\nRecall that if A is a real, symmetric matrix then there exists an invertible matrix\nP such that\nA = P DP −1\nP is called a similarity transformation\nThat is",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Importantly we can use this decompostion to solve systems of linear equations\nsuch as that discussed in last weeks lecture\nFor example, we can transform a linear system of ODEs as follows:\ndx dy\n= Ax ⟶ = Dy\ndt ​ dt ​\nOr",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "To transform from the coupled to the uncoupled system we start by\nintroducing a change of variable:\ny = P −1x\n​\nTo see why, use the matrix decomposition to rewrite dx/dt = Ax as\ndx = P DP −1x or d (P −1x) = DP −1x\ndt ​ dt ​",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "To see how this transformation simplifies matters consider the first equations\nfor each of the two (coupled and uncoupled) systems\nThe first x-equation is given by\ndx1 ​ = a x + 11 1 ​ ​ a x + 12 2 ​​ ⋯ + a x 1n n ​ ​\ndt ​\nWhereas the first y-equation is given by",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Linear Systems L2",
+        "src":  "image"
+    },
+    {
+        "page":  8,
+        "text":  "Example 2.1\nSolve the differential equation\ndx = Ax = −3 1\ndt ​ [1​ −3]​ x\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "λ = λ2​ = −4:\n1 1 u(1) = 0 ⟹ 1 1 u(1) = 0 ⟹ u = α[ −1 ]\n[1​ 1]​ [u(2) ] [0]​ [0​ 0]​ [u(2) ] [0]​ ​\n​ ​ 1 ​\nThus",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Linear Systems L2",
+        "src":  "image"
+    },
+    {
+        "page":  11,
+        "text":  "Question: What happens when A is not symmetric?\nConsider for example\nA = 1 −1 ]\n[1​ ​\n3\nTo diagonalise A we need to compte the matrix of eigenvalues",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "The characteristic polynomial of A = 1 −1 is given by\n[1​ 3 ]​",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Let us compute the corresponding eigenspace to λ = 2\nTo do so, we solve the following eigenvalue-eigenvector problem:\n(A − λI2 ) u = (A − 2I2 ) u = 0\n​ ​\nor",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Let us come back to that last point\nSince the eigenspace is one-dimensional (it is a linear space spanned by a single\nbasis vector ([−1​ 1]​ T in our example))\n{r [ −1 ] : r ∈ R}\n​\n1\ni.e. it is a line",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "The Jordan Normal Form (JNF)\nWe can however find a matrix P such that\nA = P J P −1 with J = 2 1\n[0​ 2]​\nThe matrix J is the Jordan normal form of the matrix A",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "More generally, it can be shown that for any real matrix A ∈ Rn×n one can\nalways decompose it as\nA = P J P −1\nwhere\nJ (λ ) n1 ​1​\n​\nJ= ​ ​ ⋱ ​ ​ ​ n1​ + n2​ + ⋯ + nk​ = n\nJ (λ ) nk ​k​\n​",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Example 2.2\nDetermine the Jordan blocks of the matrices\n200 200 210\n0 2 0,​​​​ ​ ​021​ ​ ​ ​ and 0 2 1​​​​ ​\n002 002 002\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Lecture 2 Review\nIn this lecture we covered\nsimilarity transformations for diagonalisable matrices\nintroduction to Jordan Normal Forms (JNFs)\nAfter this lecture you should\nbe able to use the algebraic and geometric multiplicities of a matrix to\ndetermine whether or not it is diagonalisable\nbe able to diagonalise a matrix (if possible) given knowledge of its",
+        "src":  "text"
+    }
+]

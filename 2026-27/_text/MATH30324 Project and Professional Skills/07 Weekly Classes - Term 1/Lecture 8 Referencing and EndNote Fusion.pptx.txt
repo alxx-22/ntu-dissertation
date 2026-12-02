@@ -1,0 +1,86 @@
+----- Slide 1 -----
+Referencing
+Angela Donaldson, Library Learning and Teaching Team
+----- Slide 2 -----
+Understand how to cite and reference
+Be able to use the EndNote Fusion software
+Learning Outcomes
+----- Slide 3 -----
+Maths project students are expected to use the IEEE referencing style
+Beware of the “Cite” options you might see from inside an ebook or ejournal article – these may not always be accurate or copy across correctly
+Learn how to use EndNote Fusion effectively, so you can use it in Microsoft Word to insert citations and build reference lists for you in the RSC style  
+Getting started with referencing
+----- Slide 4 -----
+ASK Hub
+Learn how to use EndNote Fusion effectively
+EndNote Fusion includes the IEEE – Institute of Electrical and Electronics Engineers style
+Maths project students use the IEEE style
+Manual referencing
+EndNote Fusion
+----- Slide 5 -----
+Be clear what material type you are referencing: 
+Journal (periodical) with DOI
+Journal (periodical) with Article ID
+Book
+Website etc.
+Follow the relevant style template precisely:
+Order of elements / punctuation / italics
+Consistency is key
+Reference as you go along – you’ll thank yourself later!
+Avoid stress when referencing manually
+----- Slide 6 -----
+Let EndNote Fusion take the stress…
+----- Slide 7 -----
+Store source details all in one place
+Automatically add sources at the click of a button
+Organise your sources into folders
+Format references to your required style
+Works with Word and Google Docs
+The benefits of using EndNote Fusion
+Share folders for collaboration
+----- Slide 8 -----
+Accessing EndNote Fusion
+----- Slide 9 -----
+Using EndNote Fusion
+----- Slide 10 -----
+EndNote Fusion help guide
+Access the ASK Hub
+Select the Technology and Software section 
+----- Slide 11 -----
+----- Slide 12 -----
+Click
+Import 
+Upload
+----- Slide 13 -----
+Customising your display
+Required elements which may need checking
+Optional elements which need to be added
+----- Slide 14 -----
+Check each imported reference for accuracy
+To edit, click on the record title and then on the pencil icon
+Select “Show all fields” to ensure you can edit everything
+Make any necessary edits and click Save
+Editing imported references
+----- Slide 15 -----
+EndNote Fusion and Microsoft Word
+----- Slide 16 -----
+Automatically installs when you are signed in with your NTU credentials
+EndNote Fusion will appear in the toolbar
+Click it to open your references in a sidebar
+EndNote Fusion Citation Manager in Word
+----- Slide 17 -----
+EndNote Fusion and LaTeX
+----- Slide 18 -----
+Select your records and then click the Share button
+Click Export References
+Select the BibLaTex option and click Export
+Upload the bib file to LaTeX
+Export from EndNote Fusion in a LaTeX compatible format
+----- Slide 19 -----
+----- Slide 20 -----
+----- Slide 21 -----
+Further help
+Help links in RefWorks
+ASK Hub
+Book an appointment with Library Learning & Teaching Team
+----- Slide 22 -----

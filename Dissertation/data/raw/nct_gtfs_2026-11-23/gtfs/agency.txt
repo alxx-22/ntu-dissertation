@@ -1,0 +1,4 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url
+NOTB,"Nottinghamshire County Council",https://www.NOTB.co.uk,Europe/London,en,,
+CBNL,"Centrebus (North)",https://www.CBNL.co.uk,Europe/London,en,,
+NCT,"Nottingham City Transport LTD",https://www.NCT.co.uk,Europe/London,en,,

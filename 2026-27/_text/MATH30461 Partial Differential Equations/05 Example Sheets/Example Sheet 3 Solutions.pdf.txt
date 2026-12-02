@@ -1,0 +1,31 @@
+Page 1
+
+                                               Example Sheet 3 Solutions Page 1
+Page 2
+
+                                               Example Sheet 3 Solutions Page 2
+Page 3
+
+                                               Example Sheet 3 Solutions Page 3
+Page 4
+
+Case 1 represents exponential blow-up, which is unphysical.
+Case 2 could be a feasible solution, but is usually eliminated by most realistic boundary conditions.
+Case 3 is the physical solution that we're usually most interested in. This is a standing wave whose amplitude oscillates ove r time.
+
+                                               Example Sheet 3 Solutions Page 4
+Page 5
+
+         We can't decide which solution to take because we don't have any boundary conditions, and we also don't really know what this
+         equation might model, so we have no real intuition here. We consider all three solutions feasible unless we know otherwise.
+
+                                               Example Sheet 3 Solutions Page 5
+Page 6
+
+                                               Example Sheet 3 Solutions Page 6
+Page 7
+
+           We need four boundary conditions and two initial conditions to close the problem.
+
+                                               Example Sheet 3 Solutions Page 7
+

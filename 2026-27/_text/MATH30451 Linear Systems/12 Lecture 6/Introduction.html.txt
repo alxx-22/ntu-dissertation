@@ -1,0 +1,4 @@
+Lecture 6 Overview
+This week we will cover:
+examples of computing the JNF of 2 by 2 and 3 by 3 matrices
+Go to top

@@ -1,0 +1,25 @@
+<section id="maths" class="content" data-transition="fade">
+<div class="head">
+<p class="eyebrow">METHOD</p>
+<h2>What does the maths say?</h2>
+</div>
+<div class="row">
+<div class="mcard mleft">
+<h3>Centrality</h3>
+<img class="eq" src="/_blob/1506372d4e7afbae707d88d64cc44283" alt="Betweenness: b of v equals the sum, over pairs s and t other than v, of sigma s t of v divided by sigma s t" style="width:367px; height:127px">
+<p class="note">Betweenness: the share of shortest paths (by travel time) between other stops that pass through stop <i>v</i>.</p>
+<img class="eq" src="/_blob/b06e472cc580fa740859e6e21d3581bd" alt="Subgraph centrality: SC of v equals the v, v entry of e to the A, which equals the sum from k equals 0 to infinity of the v, v entry of A to the k, divided by k factorial" style="width:543px; height:128px">
+<p class="note">Subgraph centrality counts closed walks of every length, weighted by 1/<i>k</i>!: a matrix exponential, as in Linear Systems.</p>
+</div>
+<div class="mcard">
+<h3>Percolation on random graphs</h3>
+<img class="eq" src="/_blob/781896a17eae6af90ea3c9003e43a010" alt="Generating functions: G0 of x equals the sum over k of p k times x to the k; G1 of x equals G0 prime of x divided by G0 prime of 1" style="width:728px; height:131px">
+<img class="eq" src="/_blob/293e53ab8d56c4ad6d7375430c36806c" alt="u equals 1 minus phi plus phi times G1 of u; S equals phi times the quantity 1 minus G0 of u" style="width:818px; height:56px">
+<p class="note">Remove a fraction <i>f</i> of stops at random, so <i>φ</i> = 1 − <i>f</i>. Then <i>u</i> solves the fixed point and <i>S</i> is the giant component’s share.</p>
+<img class="eq" src="/_blob/e2819ed10539828753d19b28738f5da1" alt="f c equals 1 minus 1 over kappa minus 1, where kappa equals the mean of k squared divided by the mean of k" style="width:561px; height:137px">
+<p class="note">Molloy–Reed: a giant component exists only if <i>κ</i> &gt; 2. Nottingham: <i>κ</i> = 2.95, so the critical fraction is 0.49.</p>
+</div>
+</div>
+<div class="pagenum"></div>
+<aside>About 80 seconds. Two bits of maths drive the results. For centrality, betweenness is the share of shortest paths between other stops, here weighted by travel time, that pass through a stop. Subgraph centrality is the diagonal of the matrix exponential of the adjacency matrix: it counts closed walks of every length, weighted by one over k factorial, which links straight to the matrix functions in Linear Systems. For robustness I use generating functions of the degree distribution. If each stop survives with probability phi, the fixed point u equals 1 minus phi plus phi G1 of u gives the size S of the giant component. It vanishes at the critical fraction f_c equals 1 minus 1 over kappa minus 1, where kappa is the second moment of the degree divided by the first. That’s the Molloy–Reed criterion: a giant component needs kappa above 2. Nottingham has kappa equal to 2.95, so theory says the network survives until about half the stops are gone. The dissertation’s maths chapter will derive this properly.</aside>
+</section>

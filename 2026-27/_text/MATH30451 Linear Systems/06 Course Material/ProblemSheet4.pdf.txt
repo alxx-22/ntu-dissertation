@@ -1,0 +1,83 @@
+               Linear Systems Problem Sheet 4
+     Homogeneous systems of diﬀerential equations
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1. Find the general solution to the system
+
+                                       dx                       1
+
+                                           = Ax :        x(0) = 3 ,
+                                       dt                           2
+
+                             3/2 2 1/4                         2 3 −1/2
+
+for each of the cases: (a) A = 1/2 0 −1/4, (b) A = −1 −2 1/2.
+
+                                       44 0                     6 6 −2
+
+                                                                1 −1 1                1 1 0
+
+Hint: Both matrices can be diagonalised using P = 0 1 −1, P −1 = −1 0 1/2 .
+
+                                                                202                    −1 −1 1/2
+
+2. For each of the following matrices, determine the matrix exponential eAt by calculating an
+   expression for An and substituting it into the formula for eAt.
+
+                2 0 0                    0 1 1               5 −3 2                       0 −1
+                                                                                                10
+     (a) A = 0 0 0  , (b) A = 0 0 1 , (c) A = 15 −9 6 ,                          (d) A =        .
+
+                0 0 −2/7                   000                  10 −6 4
+
+Hint for (d): Look up the Taylor expansion of cos(t) and sin(t).
+
+3. Prove the following facts about the matrix exponential:
+
+(a) eA t=0 = I;
+(b) if A = P J P −1 then eAt = P eJtP −1;
+
+(c)  eAtx0  is  the  unique  solution  to  the  initial  value  problem  dx  =  Ax  :  x(0) = x0;
+                                                                         dt
+
+(d)∗ the matrix exponential of a symmetric matrix is symmetric;
+
+(e)∗ the matrix exponential eAt is always an invertible matrix (even if A is not).
+
+4. Use the result of Q3(b) to compute eAt for both the matrices A in Q1, given their diagonal form
+   A = P JP −1. Verify that x(t) = eAtx0 gives the same solution as you obtained in Q1.
+
+5. (i) Prove that eJ2(λ)t = eλt 1 t .
+                                           01
+
+    (ii) Solve the system of diﬀerential equations
+
+                                           dy                   0
+
+                                           dt   = Jy : y(0) = 1 ,
+
+                                                                1
+
+                                       1/4 0 0                     0 0 0           3 1 0
+
+     for each of the cases: (a) J =  0 1/2 1 , (b) J = 0 −2 1, (c) J = 0 3 1.
+
+                                           0 0 1/2                       0 0 −2                 003
+6. Solve the initial value problem
+
+                                    dx1  =  −x2,
+                                    dt
+
+                                    dx2  =  x1,
+                                    dt
+
+subject to the initial conditions x1(0) = 0 and x2(0) = 1.
+
+Hint: Write x =  x1  and put the system in matrix form. You will ﬁnd one of the results of Q2
+                 x2
+
+useful!
+

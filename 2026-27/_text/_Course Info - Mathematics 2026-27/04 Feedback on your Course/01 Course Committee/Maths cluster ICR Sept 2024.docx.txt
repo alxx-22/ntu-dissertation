@@ -1,0 +1,368 @@
+Interim Course Report
+Mathematics Undergraduate Cluster
+Interim Course Report
+Course title
+Mathematics Cluster
+MMath (Hons) Mathematics (MMath)
+BSc (Hons) Mathematics (Math)
+BSc (Hons) Mathematics with Statistics (MathStat)
+BSc (Hons) Financial Mathematics (FMath)
+BSc (Hons) Physics & Mathematics (PhysMath)
+BSc (Hons) Computer Science & Mathematics (CSMath)
+BSc (Hons) Sport Science & Mathematics (SSMath)
+BSc (Hons) Data Science (DataSci)
+These courses are available as: 
+Full-time (FT);
+Sandwich (SW);
+with Foundation Year Full time (FY FT);
+with Foundation Year Sandwich (FY SW).
+The abbreviations given in brackets (e.g. FMath) will be used throughout to make it clear to which course comments apply. If no course is specified, then the comment applies to all courses. 
+Academic session
+2023/24
+Name of Course Leader
+Tim Hetherington
+Current Professional, Statutory and Regulatory Body (PSRB) details (where applicable)  
+Institute of Mathematics and its Applications
+(FT/SW versions of MMath, Math, FMath)
+Nature of any collaborative arrangement 
+None
+Advanced Standing Agreement(s)
+(where applicable)
+None
+Last periodic course review (PCR) date
+25th March 2024
+Next periodic course review date
+Spring 2027?
+Checking everything is in place and appropriate
+Confirmation of accuracy and appropriateness and summary of changes required
+Course, module and placement specifications
+Accurate course and module specs are on Courseloop
+Course Operational Document
+This is no longer required, but this sort of information is included in Course Specs for new versions of the courses starting in Sept 2024. There are CODs for half of the existing courses but there is significant overlap between the courses.
+Information on course finder and in prospectus
+Yes
+Information on NOW:
+Module Teaching Plan
+Yes
+Learning resources
+Yes
+Assessment arrangements
+Yes
+For collaborative courses:
+N/A
+Operation of the course at the collaborative centre
+Collaborative legal agreement(s)
+(where applicable)
+Advanced Standing Agreement(s)
+(where applicable)
+Information on partner website(s) 
+(where applicable)
+Response to feedback – Main Three / Four points only
+Issues arising from external examiner feedback
+Specific action
+Who is leading
+How achievement will be judged
+Intended completion date
+Consistency between assessments
+Review assessments where averages differ from the expected range or there are high failure rates, and use the findings to inform assessments this year.
+Consider workload within each assessment, making sure they are sufficiently different from seen material and previous assessments.
+Make sure assessments align to the learning outcomes they are supposed to assess.
+For assessments using grade criteria, make sure these criteria are used for marking and link to the learning outcomes.
+Share rubrics with those setting similar coursework tasks to achieve consistency of information.
+Course Manager
+Assessors of ‘modules needing attention’ share resulting actions with CM.
+Assessors and moderators to consider and comment on during moderation process.
+To be commented on during moderation.
+Grade criteria link clearly to learning outcomes and are used to inform feedback to students.
+Standardized rubrics for each type of coursework task.  
+November 2024
+February 2025
+February 2025
+June 2025
+April 2025
+Consistency in module reporting
+Moderation forms should include comments from the moderator about what has been done.
+Have a standard module grade sheet for reporting module statistics.
+Course Manager
+Moderation forms include comments from moderator. 
+Standard module grade sheet developed.
+February 2025
+October 2024
+Continue to consider the variety of assessment methods used
+When setting coursework, take the opportunity to make it different from a standard exam, making the skills developed front and centre, and including a reflective component.
+Consider formative assessment on the courses.
+Course Manager
+Coursework brief includes details on the main skills developed, how these skills are useful in industry, and requires students to reflect on the development of these skills.
+List of formative assessments produced.
+February 2025
+May 2025
+Lack of student feedback
+Look at additional ways to gather student feedback. 
+Course Manager
+Multi-pronged approach to gaining feedback.
+December 2025
+Consistency of feedback in shared modules
+Gain consistency with the feedback provided in project modules.
+Project Module Leaders
+Guidance and examples provided to markers, linking to grade criteria and learning outcomes.
+April 2025
+Positive feedback from external examiner – a short paragraph / bullet list of points please
+The course team ensured that I had sufficient information and were able to answer any questions I had. (CK)
+There was generally good evidence of moderation on the scripts. The consideration of module statistics was very good. (CK)
+The module team are very good at communicating when the modules will be available. They are also good at answering questions that I have when reviewing work. (CK) 
+Some very clear presentation within module boxes. (CK)
+I have really enjoyed being an external examiner at Nottingham Trent University. It's been a pleasure to work with the course team. The Course Manager has been particularly excellent. The course team is dedicated to the students, clearly care about them and take plenty of time to make decisions. (CK)
+I encourage the course team to continue reducing the number of exams and to build in more variety in the assessment (and consequently inclusivity). (CK)
+With an increasing number of modules assessed via report writing and non-exam-based assessment I do feel that students' ability to communicate mathematics has received a serious boost. (DH)
+Curriculum maps and clear and I am regularly kept informed of any relevant changes. I am confident the programme team are serious about ensuring learning outcomes are credible and well-aligned for modules and programmes. (DH)
+A good suite of rubrics have been developed for alternative assessment modes. (DH)
+Weaker exam papers have been improved this year over previous years, I think support has been improved with staff who need additional help. Group scrutiny continues to be a strong and useful feature of the process. (DH)
+Full written feedback on substantial portfolio elements by two markers should be helpful to students. (DH)
+NTU students continue to show very well developed skills at communicating their knowledge outside of exams. (DH)
+It is clear that learning outcomes are indeed the focus in a number of modules without final exams. (DH)
+I always get a detailed response to my reports. I feel that I have shared most of my primary thoughts in previous reports and that NTU has listened and responded highly constructively. (DH)
+I was very happy with the way the Award board was organised. (DH)
+As usual careful consideration was clearly present for all students where marginal fails or NECs have impacted their awards. (DH)
+I am very happy that fairness has been applied throughout, with students' welfare also taken into consideration with workloads of referrals, as well as not closing down their options. (DH)
+Issues arising from student feedback (including surveys)
+Specific action
+Who is leading
+How achievement will be judged
+Intended completion date
+The ‘Learning Resources’ section of the NSS shows the NTU Maths Cluster is 6.4 behind the Maths Sector (with joint honours more positive than BSc Financial Maths who are more positive than BSc Maths).
+Open comment: ‘Discrepancy in resources – some tutors not well organised and online content not useful’
+Discuss IT, Library, and subject specific resources at first Course Committee, seeking feedback from students in advance, in order to try to understand the potential issues that caused large drops in this section.
+Course Manager
+Discussion at Course Committee and appropriate actions put in place
+November 2024
+The ‘Teaching on my course’ section of the NSS shows that BSc Financial Maths is 7.9 behind the sector, especially Q2 and Q4. 
+Open comment: ‘Lectures not always engaging’.
+Review the content and order of Continuous-Time Financial Mathematics since this module is only taken by this course, so perhaps has the most influence. 
+Module leader for Continuous-Time Financial Mathematics
+Changes made to the delivery, including more examples from industry
+February 2025
+The ‘Learning Opportunities’ section of the NSS shows that BSc Financial Maths is 7.4 behind the sector, especially Q5, Q6 and Q9 (explore concepts in depth, build on previous knowledge, emphasize the learning of knowledge and skills for the future).
+Make links to previous modules and discuss skills for the workplace in coursework briefs.
+Course Manager
+Skill development and reflection included in coursework tasks.
+February 2025
+Q14 of the NSS shows that BSc Financial Maths is 10.3 behind the sector (feedback helps improve work).
+Review Assessment Schedule to check that feedback will be received in time to influence next submission of a similar type.
+Year 3 Tutor
+Any changes required made to Assessment Schedule, and feedback given on time to allow it to help improve future work.
+October 2024
+The ‘Student Voice’ section of the NSS shows that BSc Financial Maths is 15.5 behind the sector (right opportunities to give feedback, listen to opinions and tell them how we have acted on feedback).
+Target for active Course Reps, ensure follow up to staff-student liaison, and dissemination of actions from this and MCC given in lectures.
+Course Manager
+Regular feedback received and acted upon.
+April 2024
+Open comments: 
+‘Too slow to release seminar questions and answers’
+‘Some lectures have too much content’
+‘Bunching of assessments’
+‘Difficulty in accessing mental health support’
+‘Perhaps more could be done to prepare students for a line of work, and more on digital skills and computer programming’
+Include in part of a ‘You said, we did’ communication to students.
+Course Manager
+‘You said, we did’ communication sent to students addressing the issues raised.
+November 2024
+Positive feedback from students – a short paragraph / bullet list of points please
+NSS 2024: 
+BSc Mathematics (18/25 responded)
+18/18 Q1, Q6, Q13, Q16, Q17: staff good at explaining things, introduce subjects and skills that build on previous learning, timeliness of feedback, staff support learning, course is well organized.
+17/18 Q3, Q8, Q10, Q11, Q14, Q18, Q21: intellectually stimulating, the right balance of directed and independent study, clarity of marking criteria, fairness in marking and assessment, feedback improves work, communication of changes to teaching, ease in accessing subject specific resources.
+16/18: Q4, Q9, Q12, Q15, Q22, Q23, Q27: course challenges to achieve best work, developed knowledge and skills for the future, assessments allow students to demonstrate what they have learnt, ease in contacting staff, right opportunities to give feedback, students’ opinions are valued, felt free to express ideas and opinions. 
+BSc Financial Mathematics (17/19 responded)
+16/17 Q11, Q17: see above 
+15/17 Q1, Q3, Q10, Q15, Q19: see above, Q19 – IT resources supported learning
+Verbatim comments:
+“lecturers who are passionate about teaching and helping students understand in-depth”
+“Overall, I have enjoyed my degree. There are some lecturers that have made particular work extremely interesting and show not only an interest in the results achieved but people's development whilst on the course. There is a feeling that they actually care about the students' wellbeing, which is particularly important in a cohort that started during the unprecedented times of the pandemic. I went on a placement that was advertised by the university, and it was probably the best decision I could've made as I'll be returning after my degree. The university strongly encouraged placements, which was good to see. It's just a shame that more people don't apply!”
+“The maths team is very approachable. Really easy going. There is no fear in approaching them and treating you very well.”
+“The teaching staff are excellent; the maths course is the best in the country in my opinion.”
+“Some of the lecturers are very good and down to earth. Makes it easier to talk to those lecturers and ask for advice and help.”
+“Multiple library spaces in different buildings. Easy access to course resources online.”
+“If you email teachers, they give their feedback and are really detailed with their explanation of what you ask.”
+“The lecturers are going out their way to give extra help and support.”
+“I really enjoyed some of the more independent projects such as my numerical methods project as it allowed self-teaching to produce something instead of direct teaching with a set method. The lecturers are all really good people that know their subject well and care about their students.”
+“Lots of support from tutors, always answering messages quickly, and they were very supportive. Some modules had very passionate tutors, so the quality of the slides and online content was very useful and well done.”
+Issues arising from staff feedback
+Specific action
+Who is leading
+How achievement will be judged
+Intended completion date
+Year 1 progression 
+(up to 69% but still some way off the usual 80%+ before the FY came on stream)
+Year 1 module leaders to monitor student progress and to target students on the FY route since these students are over represented in the academic failures
+Course Manager
+A reduction in the proportion of Year 1 failures attributed to FY students
+June 2025
+Year 2 progression
+(up to 82% but still some way short of the 90% routinely achieved pre-pandemic)
+Year 2 module leaders to maintain additional measures and support introduced in 2022
+Course Manager
+An increase in Year 2 progression
+June 2025
+Attendance and engagement
+Course Team to monitor attendance and engagement closely and to consider ways to improve this with the aim of returning back to pre-pandemic levels
+Course Manager
+Improvement in attendance and engagement, and hence student performance
+June 2025
+Positive feedback from staff 
+Increase in ‘good degrees’: up from 50% to 57% to 66%
+Increase in Y2 progression (before referral): up from 22% to 44% to 49%
+Increase in Y2 progression (after referral): up from 59% to 73.5% to 82%
+Increase in Y1 progression (before referral): up from 31% to 34% to 40%
+Increase in Y1 progression (after referral): down from 67% to 56% and up to 69%
+Modules Needing Attention, post referral board
+Modules with low pass rates/high fail rates – more than 20% failure 
+Modules with low percentages of good outcomes – more than 40% fail/third combined or more than 65% below 2:1 or equivalent for PG
+Modules with low student satisfaction (Overall MySay score below 4.0 – or from student feedback if MySay unavailable).
+For 2024, all modules with published MySay results had an overall score of 4.0 or higher, but the response rates were <17%.  
+Module Name & code
+Action being taken (brief response)
+By whom (name)
+MATH00021 IM2
+Low performance, but improvement on last year. Jonathan Rawlinson has taken over as module leader this year and is developing the course material, reviewing the content and focusing on core A-level material rather than going beyond A-level.
+Jonathan Rawlinson
+MATH00031 CM
+Low performance. This was the first run of the module, so the module team have been reflecting on how it went and what can be improved this year.
+Christian Beardah
+MATH10271 IAA
+Low performance, but an improvement on last year, and no longer a high failure rate. The module is no longer running, but will have similarities to a new module MATH10272 FPM. The Financial Mathematics students struggled with IAA, and they will not take FPM.  
+Jason Smith
+MATH10501 INM
+Low performance. The module is being replaced by MATH10502 ILAC.
+Martin Nelson
+MATH10511 IA
+Low performance. The module had new material added last year and further developments are due this year.
+Colin Wilmott
+MATH20301 LAA
+Low performance. From those who failed, 3 had their studies terminated, 2 are repeating the year, and 11 were referred all of whom passed. Of these 11, 36% achieved a 1st or 2.1 and 27% achieved a 2.2, but unfortunately they are all capped at a 3rd, which skews the data. The module is to be rewritten during 2024/25.
+Tim Hetherington
+MATH20452 DEM
+Low performance and high failure rate. In 2021/22, many of the module notes were completely rewritten, new seminar sheets made, and a simpler exam structure used. There were many past papers, mock papers, revisions sessions, etc. Collectively, these interventions resulted in a significant improvement in performance in 2022/23. This module is running for the last time in 2024/25.
+Martin Nelson and Mark Wilkinson
+MATH30481 GTC
+Low performance. This optional module was taken by a small group of 10 students. The data is skewed by two students having NEC next opportunities next academic year (reported as a 3rd and a fail). The performance in this module is usually good. No action required. 
+Tim Hetherington and Jason Smith
+MATH30511 Opt
+Low performance. This optional module was taken by a small group of 11 students so meaningful conclusions can’t really be made due to the small sample size. For the majority of students, the module grade was in line with grades achieved in other modules. Where this was not the case, it seemed that the students had been strategic, relying on the median grade for their awarding classification. No action required.
+Archie Giannakidis
+3. Course Development Plan progress
+The Course Development Plan should be considered as part of interim monitoring and reporting. Progress on the plan should be recorded and any actions arising from this end-of-cycle monitoring should be added to the plan where appropriate.
+Goal
+How will this be achieved?
+How will you know this has been achieved?
+When will this be achieved? 
+Who is leading on this project?
+Update (Sept 2024)
+Deliver TEF Gold Standard Teaching
+Seek appropriate accreditation of courses, where possible.
+Supporting transition into and through the courses, being mindful of the impact of the pandemic and the lessons learnt from it.
+Improve GOS results.
+Accreditation awarded for all possible courses.
+Improve retention and completion rates, close S4A gaps, and improve efficiency of delivery where appropriate.
+More graduates in highly skilled employment (as defined by GOS).
+For September 2024 cohort
+September 2022
+For September 2021 cohort
+Course Manager
+Module Leaders
+Employability and Placement Tutors
+IMA Accreditation achieved for all in the maths cluster except Sport Science & Maths (14/16 courses and 11 more courses than last time).
+Y1: engagement improved, 21% not continuing (was 32%). Y2: 86% retained (was 88% up from 83%); Y3: 88% achieved honours (was 85%, up from 72%). Efficiency in delivery addressed through course redesign and other initiatives.
+Big improvements over the last three years (100% for SSMath; Math SW; CSMath; MMath; DataSci; 90.9% for FMath (up from 62.5%); 74.1% Math (up from 61.9% up from 55%).  
+Increase employer and student engagement in course design & development 
+Better engagement in student feedback methods.
+Refresh of cluster, seeking input from industry, increasing sustainability, and considering decolonisation.
+Feedback provided by a higher proportion of the student body.
+Changes in course design. 
+November 2023
+May 2023
+Course Manager and Year Tutors
+Course Manager
+Gathering student feedback remains a challenge (e.g. the best MySay response was 17%), but feedback obtained increased for MCC April 2024.
+Successful Sprint Day 2, incorporating ideas from industry for Sept 2024 delivery (some Sept 2023 as part of WLE).
+Increase industrial placement opportunities
+Greater promotion of and support for obtaining year-long and summer placements.
+Consider opportunities for placements and work like learning as part of course refresh for 2023 entry.
+Higher proportion of students engaging in placement support.
+Potential changes in course design.
+July 2023
+May 2023
+Placement Tutor
+Course Manager
+Students engaged with placement support and the number going on placement was broadly stable. During 2023/24 we trialled informal 1-1 sessions, which were successful for the student who engaged. We would like to try writing workshops.
+At least 240hrs WLE has been approved in all our courses and much of this ran in 2023/24 with pleasing success.
+Investigate international partnerships
+Promote study abroad.
+Seek partnerships for top-ups.
+Session(s) to raise awareness of study abroad opportunities.
+Partnership set up for top-ups.
+March 2023
+For September 2023 cohort
+Placement Tutor
+Course Manager
+Session included in Welcome Week
+Nothing to report – SET have been asked to consider whether these courses should remain or not.
+Improve A&F Scores (MySay, NSS & PTES)
+All work returned within three weeks of submission, together with helpful and constructive comments.
+A return to a first quartile position (85+).
+July 2023
+Module Leaders
+9th out of 64 for this section in NSS 2023 and 10th out of 61 in NSS 2024.
+Develop personalisation within courses
+Consider removing requirement for no referrals for transfer to MMath Year 3.
+Consider option sets for Joint Honours courses where appropriate.
+Embed appropriate aspects of the NTU Digital Award.
+Potential changes to the criteria resulting in a greater opportunity for MMath transfers/continuation.
+Changes to option sets or rationale for no change.
+Appropriate aspects of the NTU Digital Award embedded in the courses.
+January 2023
+January 2022
+January 2023
+Course Manager 
+Course Manager
+Year Tutors
+Considered and requirement removed as part of Refresh ’23.
+Changes made for Sport Science and Mathematics, other courses already updated.
+Included in Professional Mathematics Skills module and introduced Sept 2024 into L4 Tutorial programme.
+Restructure assessments across department, decreasing workload / clustering of workload for staff and students
+Assessment review including considering S4A issues and the use of online open book exams.
+Assessment and feedback are used effectively in supporting students’ development, progression, and attainment.
+Provide at least 240 hours of assessed work-like learning for each course.
+Assessment review feeding into course refresh.
+Feedback integrated with assessment deadlines.
+Work-like learning included as part of course refresh. 
+January 2023
+October 2022
+January 2023
+Course Manager
+Year Tutors
+Employability Tutor
+Considered as part of Refresh ’23 – reduction in exams and removal of online exams.
+A&F schedules being developed in line with plans as part of refreshed courses.
+Part of Refresh ’23 but some being included at L4 from Sept 2022. Further successful developments made for Sept 2023. L6 WLE to be included Sept 2024.
+Address drop in NSS scores, particularly where lower in comparison to sector 
+Increased Community focused activity across NTU Mathematics.
+Improve the experience of and support for joint honours students.
+Enhance assessment support for all students, but especially WP, BTech, Mature.
+Increase in NSS Q21 and Q22.
+Fewer comments in the NSS about issues specific to being joint honours. 
+Fewer comments in the NSS about past papers, seminar solutions, etc.
+July 2023
+July 2023
+July 2022
+Year 1 Tutor
+Course Manager
+Course Manager
+NSS 2022 Scores increased substantially but still some way off pre-pandemic scores. Q21 – quartile 2; Q22 – quartile 1. NSS 2023 questions changed.
+Only one such comment NSS 2022. No such comments NSS 2024.
+No such comments NSS 2022. Only one comment NSS 2024. Mock exams were offered. 
+Enhance recruitment and progression
+Refresh of provision to remain competitive in UK HE.
+Increased recruitment and better progression on Mathematics courses.
+January 2023
+Course Manager
+Part of Refresh ’23. Recruitment has been challenging Sept 2024 so progression becomes even more important.

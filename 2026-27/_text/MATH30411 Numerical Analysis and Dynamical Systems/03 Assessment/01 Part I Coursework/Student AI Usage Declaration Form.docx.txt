@@ -1,0 +1,25 @@
+Student GenAI Usage Acknowledgement Form
+At Nottingham Trent University, we recognise artificial intelligence (AI) as an integral part of education, work, and everyday life. Generative AI (GenAI) is AI that can produce text and other media by looking at patterns within existing data. Engaging with AI critically and responsibly during your studies will help you develop the skills to navigate AI-assisted workplaces. Unless specifically prohibited for this assignment, you are encouraged to use AI as a supportive tool while ensuring that your work remains your own.
+This declaration is your opportunity to be transparent about how you have used AI in your assignment.
+It ensures that AI has been used to enhance your learning rather than replace independent thinking and that you have critically evaluated its outputs before including them in your work.
+Failure to complete this form and submit with assignment, or to inaccurately declare your use of AI may be treated as evidence in academic integrity investigations.
+Module Name and code:  
+Assessment Title: 
+Guidance for how to use GenAI in this assessment and what evidence to retain, is found in the Coursework Cover Sheet (see Assessment folder).
+I did not use Generative AI in this assessment.
+⬜ (Tick if you did not use GenAI) 
+I used Generative AI in an appropriate manner for this assessment and have retained appropriate evidence of such use.
+⬜ (Tick if you did use GenAI appropriately) 
+Student Declaration
+By submitting this form, I confirm that:
+Any use of AI was used in accordance with university guidance on academic integrity.
+I have followed the traffic light guidance within the Coursework Template for this assignment.
+I have critically evaluated and edited AI-generated content rather than submitting it unaltered.
+All sources cited in my work have been verified for accuracy and proper attribution.
+This submission reflects my own academic thinking and effort.
+I have retained outputs from GenAI use as advised in the Coursework Template in case of suspected breach of Academic Integrity
+The below optional sections allow you to further explain the use of GenAI either to add clarity or to use as evidence of correct use of GenAI which you may wish to use in application for roles in the future.
+OPTIONAL - Explanation of AI Use
+Briefly explain how you used AI in your work. Be specific about which tools were used and how they contributed to your final submission. Include at least one example of a prompt you used when interacting with AI.
+OPTIONAL - Critical Engagement with AI Output
+How did you assess the reliability, accuracy, and academic appropriateness of the AI-generated content? E.g., Did you fact-check, cross-reference, or make significant edits?

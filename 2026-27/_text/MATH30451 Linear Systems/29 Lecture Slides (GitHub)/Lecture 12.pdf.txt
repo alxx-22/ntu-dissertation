@@ -1,0 +1,115 @@
+Linear Systems
+
+         Lecture 12
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L12
+
+   Solving systems of inhomogeneous ODEs
+   Examples
+Systems of inhomogeneous ODEs
+
+First let us remind ourselves how to solve a single inhomogeneous ODE of the
+form:
+
+                    dx
+                        = ax + f (t) :  x(0) = x0​
+                    dt ​
+
+Rearranging we get
+Finally we solve for x to obtain
+
+                                                    t
+
+x(t)  =                           x0  eat  +  ∫        ​  ea(t−τ)f (τ )dτ  ​
+
+                                      ​
+
+                                                 0
+
+Exercise 12.1
+
+Using the above formula, show that the equation
+Let us now consider a system of the form
+
+dx
+    = Ax + f (t) :                        x(0) = x0​
+dt ​
+
+Applying Laplace transforms we obtain
+
+sxˉ (s) − x0​ = Axˉ (s) + ˉf (s)
+From Lecture 7 we know that
+                   L−1 [(sIn​ − A)−1x0]​ = L−1 [(sIn​ − A)−1] x0​ = eAtx0​
+
+In order to compute
+
+                     L−1 [(sIn​ − A)−1ˉf (s)]
+Setting
+
+                         gˉ (s)                                                  =  (sIn​  −  A)−1
+                                                                              ​
+
+And using the fact that
+
+                         L−1 [(sIn​ − A)−1] = eAt
+
+We can use the convolution theorem to obtain
+Applying inverse Laplace transforms to
+                            xˉ (s) = (sIn​ − A)−1x0​ + (sIn​ − A)−1ˉf (s)
+
+We obtain
+Linear Systems L12
+
+   Solving systems of inhomogeneous ODEs
+   Examples
+Example 12.1  −2 1 0
+
+The matrix    A = 0 −1 1 = HJ H−1​​​​​
+
+Where            1 −1 0
+Solution                             1      t   t2
+                                            1​
+Recall    eAt = HeJtH−1  and  eJt =  0​         t e 2 ​   −t
+
+So that                                  ​          ​  ​
+
+                                     00 1
+Thus
+
+                       t2  −  t   +  1     t − t2                                                                                                                                                                                                                  t2        1           t2  −  t   +  1
+                       2​                                                                                                                                                                                                                                                                2​
+      eAtx0​ = e−t         t2                     2​                                                                                                                                                                                                               2​                                           e−t
+                                                                                                                                                                                                                                                               + t t2        0=              t2
+                                           1 − t2
+                    ​                   ​                                                                                                                                                                                                                   ​          ​  ​  ​  ​  ​  ​                   ​  ​       ​
+                                                  2​
+                              2​             −t                                                                                                                                                                                                                2​            0                  2​
+                                                                                                                                                                                                                                                               1+t
+                              t                                                                                                                                                                                                                                                                 t
+
+And
+Thus we need to compute the integral
+
+    t                                                                                                                   τ2
+
+∫                                                                                                                       2​     e−tdτ
+                                                                                                              ​     + τ τ2
+  0                                                                                                              ​  2​      ​  ​
+
+                                                                                                                    1+τ
+
+For vector (or matrix) functions we perform integration component-wise
+Noting that e−t does not depend on the integration variable τ we can write
+          Lecture 12 Review
+
+In this lecture we covered
+    solving systems of inhomogeneous ODEs
+    examples
+
+After this lecture you should
+    recall how to solve simple 1D inhomogeneous ODEs
+    be able to derive similar results for systems using Laplace transforms
+

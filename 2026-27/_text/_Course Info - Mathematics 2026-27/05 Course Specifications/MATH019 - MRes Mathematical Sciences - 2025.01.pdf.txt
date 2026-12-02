@@ -1,0 +1,380 @@
+                                     Course Information
+
+                                     2025.01, Approved
+
+Summary Information                  MRes Mathematical Sciences
+                                     MATH019
+  Course title                       School of Science and Technology
+  Course code                        Physics and Maths
+  School
+  Department                         MRES-Master of Research
+                                     FHEQ Level 7
+Details                              180
+                                     01-Sep-2025
+  Final award designation
+  Final award level                  Cat1: Courses solely leading to a University award
+  Total Credit Points (CP)           Postgraduate Taught
+  Date effective from                N/A
+  Date effective to (if applicable)
+  Course category
+  Course type
+  Course type subcategory
+
+Available awards                     Award title                                         Associated award level
+Award type                           PG Certificate                                      FHEQ Level 7
+Interim exit                         PG Diploma                                          FHEQ Level 7
+Interim exit                         MRes Mathematical Sciences                          FHEQ Level 7
+Final award
+
+Collaborative Partnership            No
+
+Reporting codes and groups
+
+Type              Level 1                Level 2                 Level 3                 Weighting
+CAH / HECoS  (CAH09-01) mathematical  (CAH09-01-01)  (100403) mathematics  100
+             sciences                 mathematics
+Course Structure                                                                                                   CORE
+                                                                                                             OPTIONAL
+ Course Structure - 180 credit points                                                                        OPTIONAL
+    Stage One - 180 credit points
+
+     Students study 180 credit points
+
+       Core Modules - 140 credit points
+
+        Students study 140 credit points of core modules
+
+       [MODULE] CELS40001 Science Communication Approved 2025.02 - 20 credit points
+       [MODULE] MATH40021 MRes Research Project Approved 2022.01 - 120 credit points
+       Optional Module Set 1 - 20 credit points
+
+        Pick 1 from 2
+
+       [MODULE] MATH44051 Mathematical Recipes Approved 2025.02 - 20 credit points
+       OR [MODULE] MATH44031 Computational Statistics and Data Analysis Approved 2025.01 - 20 credit points
+       Optional Modules - Set 2 - 20 credit points
+
+        Pick 1 from 2
+
+       [MODULE] MATH44041 Topics in Mathematical Biology Approved 2025.01 - 20 credit points
+       OR [MODULE] MATH44022 Quantum Computing and Cryptography Approved 2025.01 - 20 credit points
+Offerings
+
+Offering               MATH019
+Offering code          Full-Time
+Delivery mode          September
+Cohort start month     Clifton campus
+Main site of delivery  Active
+Status                 MATH019-September-Clifton campus-Full-Time
+Name                   53
+Duration (weeks)       Full-Time
+Attendance type        English
+Language of study
+Offering notes
+
+Aims and Outcomes                  Do you want to tackle cutting-edge research problems in Mathematics or Statistics? Do
+                                   you want to work in a team of world-class researchers? Well, this course is designed to
+  What are the broad course aims?  fully prepare you for continued academic research in a topic at the frontier of
+                                   Mathematical Sciences. From day one, your supervisor, an expert in your chosen field,
+                                   will welcome you into the stimulating research environment of the team where you will be
+                                   treated like an equal and expected to participate in regular tutorials, discussions and
+                                   seminar presentations. As well as gaining a deep understanding of a current hot topic in
+                                   Mathematics or Statistics, you will acquire skills in independent and group working,
+                                   critical thinking, project planning and professional communication, making you highly
+                                   employable in finance, computing, consultancy or teaching.
+
+                                   This course is ideal if you are:
+
+                                   a recent graduate with at least a 2i honours degree in Mathematics or a related
+                                   discipline, looking for the indepth knowledge and professional skills needed to enter a
+                                   research career in an academic institution or in a related industry;
+                                   working in a mathematical sciences related industry and want a post-graduate
+                                   qualification to provide you with a competitive edge;
+
+                                   In summary, the course aims to:
+
+                                   provide an intellectually challenging and professionally relevant programme at the
+                                   forefront of academic research led by academic experts in their fields;
+                                   introduce areas of modern Mathematical Sciences research.
+                                   produce postgraduates who are skilled in employing and adapting investigative
+                                   techniques which are applicable to a range of situations;
+                                   develop the theoretical and practical skills needed to plan and execute an in-depth
+                                   research project;
+                                   give students opportunities to deal with complex issues in a systematic and creative way
+                                   and show originality in solving problems;
+                                   encourage students to develop intellectual and communication skills necessary to
+                                   present research findings in both written and verbal formats;
+                                   enable students to develop practical and theoretical skills and the ability to analyse data
+                                   via appropriate numerical and IT skills;
+                                   equip students for the pursuit of independent study.
+What is the Unique Selling Point (USP) of  This course will prepare you for the challenges of research in mathematics or statistics.
+this course?                               Supported by relevant taught modules and by academic supervisors — experts in your
+                                           chosen specialist subject — you’ll undertake a year-long research project in which you’ll
+                                           experience all stages of the research process. You’ll gain a deep knowledge of a chosen
+                                           topic in mathematics or statistics, and you’ll develop your research skills in project
+                                           planning, reviewing literature, group discussions, research presentations, and writing
+                                           publications. Taking two core taught modules will provide you with the underpinning
+                                           theory to support your research work, followed by two optional modules from three
+                                           pathways: statistics, applied mathematics, and pure mathematics.
+
+Course Learning Outcomes
+
+Code         CLO1
+Description
+             Display a comprehensive understanding of knowledge, and a critical awareness of current research at the forefront
+             of a chosen field within Mathematical Sciences;
+
+Code         CLO2
+Description  Understand how to efficiently access and critically appraise specialist literature at the forefront of the subject.
+Code
+Description  CLO3
+             Demonstrate a critical understanding of the research methods required to propose, plan, and perform cutting-edge
+             research which has the potential to contribute to the body of published knowledge in the chosen field.
+
+Code         CLO4
+Description
+             Select, adapt and apply appropriate mathematical and statistical techniques to complex problems, including in new
+             or unfamiliar environments, and critically evaluate and interpret the results.
+
+Code         CLO5
+Description
+             Plan, undertake and communicate the progress and findings of an independent, extended Project at the forefront of
+             a chosen field within Mathematical Sciences.
+
+Code         CLO6
+Description
+             Work constructively and cooperatively as an individual and as a team member, accepting accountability for
+             performance and exercising a range of interpersonal and professional skills.
+
+Benchmark mapping (where applicable)
+Assessment                                 The course uses a variety of assessment techniques to ensure that you can demonstrate
+                                           a range of learning outcomes.
+  What is the course assessment and
+  feedback strategy?                       Formative assessment of your knowledge, understanding and presentation will be given
+                                           during allocated slots in the teaching course.
+
+                                           Summative assessment of the course may be by a combination of a variety of in-course
+                                           assessment methods including oral presentations, written essays, and written critiques
+                                           of published papers. Some modules will also be assessed by examination in addition to
+                                           the in-course assessment.
+
+                                           The Research Project module will involve the design, implementation and reporting of a
+                                           major research task. You will communicate your findings at an interim stage of the
+                                           project in peer-reviewed journal format and you will present your findings orally to your
+                                           peers and to members of the Course Team.
+
+                                           Assessed work will take one or more of the following forms:
+
+                                           Research Project dissertation
+
+                                           This Project dissertation assesses your ability to design and implement a course of
+                                           research, and communicate the findings to an informed audience in a comprehensive
+                                           thesis, written in an appropriate scientific style.
+
+                                           Written assignments
+
+                                           These test your writing skills. You are expected to consider the problems of the
+                                           assignment topic and the way in which they have been resolved; this must be fully and
+                                           appropriately referenced from the current literature.
+
+                                           Oral presentation
+
+                                           This assesses your oral communication skills. You will be assessed on your ability to
+                                           communicate cogently using appropriate visual aids. You will also be assessed on your
+                                           ability to answer questions with knowledge and authority.
+
+                                           Poster presentation
+
+                                           This is a written poster display of the findings of your research project or of a specific
+                                           taught module task. It tests your ability to synthesize arguments and present them in a
+                                           highly condensed, accessible and pictorial form. You will need to defend the work
+                                           verbally to members of the Course Team.
+
+                                           Formal examination
+
+                                           Examinations are used as a means of ensuring your ability to integrate material and
+                                           apply previously learned knowledge under time constraints.
+
+                                           Progress portfolio
+
+                                           The progress portfolio allows students to collate evidence of the progress of their
+                                           research project, including official signed documentation from formal meetings, informal
+                                           presentations and planning and organizational skills.
+
+Assessment regulations that apply to this  Taught Postgraduate Common Assessment Regulations
+course                                     No
+
+Any special dispensations from the
+Common Assessment Regulations?
+Classification weighting                    100% Stage 1
+
+Benchmarking and Accreditation
+
+Relevant external benchmarks                QAA SBS PG - Mathematics, Statistics and Operational Research (MMath) (2015)
+
+Teaching and Learning strategy
+
+What are the main learning and teaching     (Mandatory) Active collaborative learning, (Mandatory) Learning through research,
+approaches?                                 (Mandatory) Online or Blended learning, Autonomous learning, Enquiry-based learning,
+                                            Lecture, One-to-one tutoring, Problem-based learning, Self study, Seminar, Staff-student
+How will the course ensure success for all  research
+students?
+                                            In keeping with the aims of the course, students will be treated as researchers rather
+What are the opportunities for              than taught UG students. They will be immersed in the research environment of their
+work-like/work-based experiences on the     chosen theme, and will find the most useful and immediate support from those working
+course?                                     on similar problems to themselves, including post-docs, PhD students and other
+                                            academics. With these peers, they will participate in Team meetings, attend research
+                                            seminars and contribute to supervision meetings. The taught aspect of the course serves
+                                            primarily to support the research activity rather than to provide the student with a cohort
+                                            identity. This approach has been successful in the Physics Team where Masters
+                                            students are welcomed into the research teams and are involved in seminars,
+                                            discussions and various social events. Many of these students proceed to secure PhDs
+                                            at NTU or elsewhere.
+
+                                            In addition, the Team recognises that for students to receive appropriate support and
+                                            guidance, they need to be able to access support both from within the School (visa
+                                            advice etc. from the International Coordinator) and from central services (Library and
+                                            Learning Resources, ITS, Student Support Services, Careers Advisory and Employment
+                                            Service, Student Union etc.). To ensure this, details of contacts are included in Course
+                                            Handbooks and via the Course Leader. In addition, the School operates an open door
+                                            policy, whereby students may make appointments to see staff at particular times. Email
+                                            is encouraged as a way of communicating and arranging appointments. Also in
+                                            operation is the University “office hours” policy in which each member of staff publishes
+                                            a time when they will be in their office for students to drop in. The Course Leader will be
+                                            available outside of delineated “office hours” as defined above.
+
+                                            A strong ethos of learning skills for the workplace is embedded in many modules with
+                                            multiple assessments replicating work-like activities held to professional standards.
+
+                                            Specialist software in used in many modules, including Computational Statistics and
+                                            Data Analysis, Quantum Computing and Cryptography, Numerical Analysis and
+                                            Dynamical Systems, and Topics in Mathematical Biology.
+
+                                            Presentations are assessed in Research Methodology & Ethics and the Research
+                                            Project.
+
+                                            Experience of research work and report writing in the project, supported by Research
+                                            Methodology & Ethics.
+
+                                            The module Medical Statistics and Financial Modelling includes the opportunity to take
+                                            on a professional consultative role, advising students at De Montfort University regarding
+                                            their dissertation statistical analysis.
+
+Does the course include a placement?        No
+What is the approach to personal tutoring  Students will be supported by their Project supervisor through informal weekly meetings
+on the course?                             and scheduled monthly meetings with the supervisory Team. The second marker will
+                                           provide the student with an alternative member of staff for support. Supervisors will also
+What are students' possible future         advise students regarding which are the most appropriate modules to develop the
+careers/employment opportunities?          knowledge and skills required to successfully undertake the chosen Project.
+
+                                           This course is an excellent platform from which to apply for a PhD in mathematics or
+                                           statistics. If you’re looking for a career in industry, the skills you’ve acquired on this
+                                           course — independence, logical reasoning, project planning, and intellectual discussion
+                                           — will mean you’re highly employable in industries such as finance, IT, business,
+                                           teaching, and consultancy.
+
+Strategic Plan theme(s)                    Brief details of how the theme is addressed in the course
+Theme
+Active collaborative learning              All modules have lab-based sessions or seminars during which you are
+Flexibility of learning & teaching         encouraged to share your learning experiences on solving set exercises.
+
+Internationalisation                       Different modules have different learning and teaching methods. Delivery is
+                                           predominantly in-class, but some online teaching approaches may be utilised
+Research-based learning                    where appropriate. The learning and teaching methods also cater for different
+                                           learning styles, for example, through individual work, group work, report writing,
+                                           presentations, writing code and demonstrating software.
+
+                                           There is also flexibility built into a number of module assessments, where
+                                           students can choose from a range of projects, and so focus on their individual
+                                           strengths, experiences, and interests within the field of mathematics.
+
+                                           The development of mathematics has been and continues to be a truly global
+                                           endeavour and the content of all modules is based on international research. To
+                                           illustrate this, brief biographies for the key characters are presented in modules
+                                           such as Graph Theory and Combinatorics. Whilst these biographies will be as
+                                           diverse as possible, any reasons for a lack of diversity will also be explored.
+
+                                           During your coursework, especially your project, you will make use of journal
+                                           articles and data sourced internationally to inform your work.
+
+                                           In your project, you will undertake your own research and investigations into an
+                                           area of mathematics. In addition, several modules are informed by the research
+                                           interests of staff, and modules such as Linear Systems, Topics in Mathematical
+                                           Biology and Computational Statistics and Data Analysis include research-based
+                                           tasks.
+Sustainability                                                      Mathematics is linked to many of the sustainability goals since they will require
+Synoptic assessment                                                 the application of mathematical and scientific skills to achieve the goals in
+                                                                    practice.
+
+                                                                    Your course is designed to deliver an inclusive and equitable quality education
+                                                                    that promotes lifelong learning (SDG 4), and good health and wellbeing (SDG 3)
+                                                                    is supported through the Personal Tutorial system and though adjustments made
+                                                                    for students with Statements of Access. Additionally, achievement data shows
+                                                                    that gender equality (SDG 5) is achieved on our courses, and we aim to
+                                                                    encourage more women into mathematics by providing travel support for students
+                                                                    wanting to attend Women in Mathematics conferences, for example.
+
+                                                                    In Medical Statistics and Financial Modelling and several Research Projects
+                                                                    students will debate the merits of animal experimentation and the UK led drive to
+                                                                    reuse, reduce and replace animals in experimental science.
+
+                                                                    Medical Statistics and Financial Modelling deals with global and local health
+                                                                    issues, specifically in terms of cultural and linguistic bias in meta-analysis and
+                                                                    through looking at differences in legislation, life expectancy and funding models
+                                                                    between different nations (SDG 3, SDG 10).
+
+                                                                    Topics in Mathematical Biology includes substantial material upon topics related
+                                                                    to key global health issues, such as modelling spreading epidemics, cancer, and
+                                                                    neurological illnesses (SDG 3). Additionally, students study how MRI data may be
+                                                                    used in mathematical modelling in place of testing on animals.
+
+                                                                    Using mathematics in the replacement of such practices is also linked to
+                                                                    Computational Statistics & Data Analysis.
+
+                                                                    The Research Project is an individual project that requires students to draw on
+                                                                    knowledge and skills developed throughout their modules.
+
+                                                                    Throughout the course you will be required to reflect on your experiences across
+                                                                    the range of modules and the skills that you are developing. The Research
+                                                                    Methodology and Ethics module includes a synoptic assessment that draws on
+                                                                    these prior reflections, and looks at how these skills will continue to develop in
+                                                                    your future career.
+
+Does this course include an Erasmus or  No
+
+international exchange opportunity?
+
+Admissions and Progression
+
+Entry Codes          Code                                           Applies to all Offerings  Offerings
+Type                 N/A                                            Yes
+Direct entry
+
+                                                               N/A
+Are there any additional course costs?
+                                               Entry requirements to the MRes course are one of the following:
+
+Are there any course-specific recognition of   an Honours degree in a subject in Mathematics, Statistics or an associated discipline
+prior learning (RPL) procedures or             from a United Kingdom or equivalent University; the minimum degree category for entry
+requirements?                                  to the course will normally be a 2:1 or its equivalent;
+                                               A NARIC-equivalent overseas application;
+                                               a professional qualification of equivalent status;
+                                               any other qualification and experience that the Admissions Panel deem equivalent in
+                                               subject content and level of attainment.
+
+                                               Additionally, overseas students will normally be expected to have a level of English
+                                               language capability demonstrated by attainment of IELTS to grade 6.5, or equivalent.
+                                               Equivalent experience may include the successful completion of a non-UK degree in the
+                                               English language or a significant period of residence/work placement in an English
+                                               speaking country, for which evidence should be provided. This requirement is made
+                                               clear to the students in the course literature before they apply for the course. Students
+                                               who marginally fail to reach the above criteria are expected to attend a pre-term English
+                                               language course for overseas students, organised by Nottingham Trent University.
+                                               Those who wish to continue improving their proficiency in English are encouraged to
+                                               continue attending in-session courses run by the University’s English Language support
+                                               Unit.
+
+NTIC Progression Agreement(s) (if applicable)
+
+Foundation degree progression relationship(s) (where applicable)
+

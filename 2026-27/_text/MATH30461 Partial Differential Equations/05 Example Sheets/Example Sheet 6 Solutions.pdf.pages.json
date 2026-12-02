@@ -1,0 +1,42 @@
+[
+    {
+        "page":  1,
+        "text":  "Page 1\nIo\nor 00.2.--\nV.Sc\nExample Sheet 6 Solutions Page I",
+        "src":  "ocr"
+    },
+    {
+        "page":  2,
+        "text":  "Page 2\n(2-0\n20\nQo\nces\nCOS\nrvs-x\nExample Sheet 6 Solutions Page 2",
+        "src":  "ocr"
+    },
+    {
+        "page":  3,
+        "text":  "Page 3\nExample Sheet 6 Solutions Page 3",
+        "src":  "image"
+    },
+    {
+        "page":  4,
+        "text":  "Page 4\nIo\nGoe\nXX\nCo.z__\nExample Sheet 6 Solutions Page 4\nSkqsaes\noe..a«xj..sæq__ = C--",
+        "src":  "ocr"
+    },
+    {
+        "page":  5,
+        "text":  "Page 5\n20)\n-j\n2- X ss-..e\nCOS\nExample Sheet 6 Solutions Page 5\ncos",
+        "src":  "ocr"
+    },
+    {
+        "page":  6,
+        "text":  "Page 6\nI.A.L\nWe, kk-A-9.-k\n— 20\nExample Sheet 6 Solutions Page 6\nvvn",
+        "src":  "ocr"
+    },
+    {
+        "page":  7,
+        "text":  "Page 7\n2k\nC...q•x\nepsenc.Dl-/\u003ese—\nExample Sheet 6 Solutions Page 7",
+        "src":  "ocr"
+    },
+    {
+        "page":  8,
+        "text":  "Page 8\nExample Sheet 6 Solutions Page 8",
+        "src":  "image"
+    }
+]

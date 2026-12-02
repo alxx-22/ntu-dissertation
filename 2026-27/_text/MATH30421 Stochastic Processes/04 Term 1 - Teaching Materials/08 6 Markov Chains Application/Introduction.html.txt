@@ -1,0 +1,5 @@
+Markov Chains: Application
+This week we will cover:
+Stirling’s Approximation
+Classification of States in a Random Walk
+Go to top

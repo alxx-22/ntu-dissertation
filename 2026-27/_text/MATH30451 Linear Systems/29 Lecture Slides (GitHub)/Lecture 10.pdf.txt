@@ -1,0 +1,116 @@
+Linear Systems
+
+         Lecture 10
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L10
+
+   Introduction to Markov processes
+   Examples
+Markov Processes
+
+A Markov process describes a system made up of elements that can be in one of
+several states, such that after a transition, the numbers in each state changes
+according to certain probabilities
+Markov weather model (ctd)
+Suppose the model predicts the weather correct 75% of the time
+Note
+Multiplying out we see that
+
+x(1)                         =  3 (1)      +  1 (2)                                                                                                                     x(1)  =  c(1)
+                                4 x​          4 x​
+  k+1 ​                               k​                                                                                                                           k​     0​
+
+                                                                                                                                                                ​                      ​
+
+ 1 3 (2)                              (1)                                                                                                                          (2)  x(2)  =  c(2)
+x = 4 x + 4 x k+1​
+                                ​     k​      ​                                                                                                                    k​     0​
+
+Now suppose that cT = [1​ 0]​ , that is it is sunny today, then
+Note that
+
+           χP T  (t)  =  (t  −  1)  (t  −  1
+                                           2)
+                 ​
+
+Thus λ = 1 is a dominant eigenvalue and so for large k the vector xk​ will tend to a
+constant vector x∗
+
+It can be shown that this constant vector is given by the eigenvector v of P T
+corresponding to λ = 1
+More generally we define an n-state Markov process by a transition matrix
+P ∈ Rn×n given by
+
+    p p ⋯ p 11​           1n ​
+              12 ​
+
+P=  p21 ​                 p2n ​
+
+    ​      ​        ​  ​         ​  ​
+
+       ⋮                  ⋮
+
+    p p ⋯ p n1​
+              n2 ​        nn ​
+
+Here, Pij​ gives the probability of moving between states i and j
+Since states at different 'times' are related by the equation
+                                           xk+1​ = P T xk ​
+
+We have that for a given initial condition x0​ the solution is
+
+xk ​  =  (P  T   k  x0 ​
+
+                )         ​
+
+As usual we can use the eigendecomposition of P T in order to compute powers
+of P T :
+It is easy to show λ = 1 is an eigenvalue of P T since
+Linear Systems L10
+
+   Introduction to Markov processes
+   Examples
+Example 10.2
+
+The  transition  matrix  P1 ​  =   0   1    has   characteristic      polynomial  given  by
+                                  [1​  0]​
+
+                                  χP1T  (t)    =  (t  +  1)(t  −  1)
+
+                                            ​
+                                        ​
+
+And the eigenvector corresponding to λ = 1 is
+
+                               v = [0.5​ 0.5]​ T         (Exercise)
+Example 10.3
+
+Let P be the following matrix
+
+                                         2200
+
+                               10400
+                               P=
+                                     4​  2​  ​  0​  1​  1​  ​
+
+                                         3001
+Solution
+
+Recall that (P k)ij​ is the probability of moving from state i to state j in k steps
+
+(a)
+We know that P k = HJ kH−1 and that
+(b)
+           Lecture 10 Review
+
+In this lecture we covered
+    an introduction to Markov processes
+    examples
+
+After this lecture you should
+    have acquired knowledge of the basic properties of Markov processes
+    be able to use these properties to investigate simple Markov models
+

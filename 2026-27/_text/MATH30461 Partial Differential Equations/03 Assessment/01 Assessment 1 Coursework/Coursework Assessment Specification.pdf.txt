@@ -1,0 +1,395 @@
+School of Science and Technology
+
+COURSEWORK ASSESSMENT SPECIFICATION
+
+Module code                        MATH30461
+Module title                       Partial Differential Equations
+Module team                        Dr. Martin Nelson
+Coursework title                   Element 1 Coursework
+Module Learning Outcomes assessed  MLO1, MLO2, MLO4, MLO5, MLO6, MLO8,
+                                   MLO9, MLO10
+Apprentice Learner KSBs evidenced  N/A
+Contribution to module             50%
+Date work set                      23rd November 2026
+Deadline for submissions           28th January 2027 (2:30pm)
+Method of submission               Dropbox
+Deadline for feedback              18th February 2027
+Method of feedback                 Individual (by email)
+Previous coursework that may       MATH20442 Differential Equations
+support this submission
+
+Late submissions and CPCs
+Work handed in up to five working days late will be given a maximum grade of Low Third whilst
+work that arrives more than five working days will be given a grade of Zero.
+
+Please note if you are repeating the work and are capped in your grade, you will receive a Zero
+grade if the work is submitted after the initial deadline.
+
+Work will only be accepted beyond the five working day deadline if you have asked for an extension
+in consideration of your personal circumstances. That means something has occurred, beyond
+your control, that has impacted your ability to complete the work. Details of the process of
+requesting extensions and what is considered valid reasons to request can be found in the Students’
+Handbook.
+
+Breaches of Academic Integrity
+To ensure that you are not accused of any breaches of Academic Integrity, look at the NOW page
+Plagiarism and Academic Integrity at NTU for guidance.
+MATH30461: Partial Differential Equations  2
+
+The University views plagiarism and collusion as serious academic irregularities and there are a
+number of different penalties which may be applied to such offences. Section 17C of the Quality
+Handbook outlines the penalties and states that plagiarism includes:
+
+     presenting someone else’s ideas as your own (including text, graphs, diagrams, videos
+       etc.) in a substantial proportion of your work, with or without consent, by incorporating
+       it into assessment without full acknowledgement, including:
+
+     Self-plagiarism: reproducing or representing work for assessment without proper attribu-
+       tion and attempting to gain credit for this work where credit has already been received.
+
+     Paraphrasing: rephrasing a source’s ideas without proper attribution.
+     Mosaic plagiarism/patchworking: weaving phrases and text from several sources into
+
+       your own work; and/or adjusting sentences without quotation marks or attribution.
+     Source-based plagiarism: providing inaccurate or incomplete information about sources
+
+       such that they cannot be found.
+     Computer code plagiarism: copying or adapting source code without permission from
+
+       and attribution to the original creator.
+
+The explanation of collusion includes:
+
+     Working with other students on an assessment meant for individual submission.
+     Sharing your work with other students enabling them to plagiarise your ideas.
+
+Please note that submitting portions of work already assessed for the same learning outcomes is
+self-plagiarism and is a serious breach of academic integrity.
+
+Penalties for breaches of academic integrity range from capped or zero grades for elements of
+modules, to dismissal from the course and termination of studies.
+
+AI-powered language models
+
+At NTU, we use Microsoft Copilot. This is included within the institutional Microsoft Subscrip-
+tion.
+
+     To ensure you are using Copilot within the safety of the NTU ecosystem, please only access
+       it via your NTU login and password.
+
+     By logging into Microsoft Copilot using your NTU login and password your use of the tool
+       will be more secure than that if you were using other GenAI tools.
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations  3
+
+     At its heart, Copilot is a chatbot that can assist you with an almost endless range of
+       tasks. If you’re new to Copilot, or Generative AI chatbots in general, Microsoft’s three
+       introductory videos are a great place to start:
+
+          – Meet Microsoft Copilot
+          – What you can do with Copilot
+          – Start using Copilot
+
+     We use Copilot over ChatGPT etc as NTU has a data security agreement with Microsoft,
+       which ensures enhanced protection when working within the NTU digital ecosystem.
+
+     You may see instances of Copilot integrated directly into Microsoft apps such as Word,
+       PowerPoint and Excel. NTU’s licence doesn’t currently provide this level of integration.
+       For now, we only have access to the stand-alone Copilot app.
+
+Other GenAI Tools
+While other GenAI tools may be suitable for general purposes, but you must not upload NTU
+documentation or any other forms of intellectual property to these platforms. This is essential to
+keeping everyone’s data and resources secure.
+
+General Guidelines to Using AI Responsibly: It is important to note when using any AI
+platform that they generate the most common responses to questions, not necessarily the correct
+ones. They also fabricate evidence.
+
+     Transparency: Always be transparent about your use of AI. If in doubt, seek clarification
+       from the author of this assessment and reference use appropriately.
+
+     Academic Integrity: AI tools can support your learning, but they must not replace your own
+       critical thinking and analysis. Never use GenAI to produce your submission for you.
+
+     Ethical Use: Follow ethical guidelines when using AI, avoiding plagiarism and misrepresen-
+       tation of AI-generated content as your own.
+
+     Limitations: Never trust an output from GenAI without checking it first. They are poor at
+       summarising resources correctly so you would need to check anyway.
+
+     The material they produce is not your own words. Assessments require you to answer
+       questions giving your own view and in your own words. AI-generated output does not
+       provide this and by presenting such material as your own words you are violating the
+       Academic Integrity policy, a matter that NTU takes very seriously.
+
+The Traffic Light System is a simple framework used at many institutes to clarify when and how
+you can use generative AI in assessments. It categorises AI use into three levels: green, amber
+and red. In this assignment:
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations  4
+
+Green : We encourage the use of GenAI to aid with
+
+     Checking spelling and grammar but not in designing structure of the reports. Reference
+       and use of acknowledgement form needed.
+
+Amber : We allow the use of GenAI to carry out the following tasks, but you must
+reference and keep outputs and mention in acknowledgement form.
+
+     Verifying that your Mathematical calculations (e.g. Fourier series computations) are correct.
+     Sense checking the tone of your report.
+
+Red : You must not use GenAI to
+
+     Complete your work entirely without critical input from yourself.
+
+It is important to note that if you do use GenAI for any other aspects of the assessment
+not listed as amber or green or red you must check with the author of the assessment
+that it is appropriate to do so.
+
+In this assignment, please retain any prompts used in the use of MS Copilot, in addition to any
+text supplied to the system, output received and final version submitted to show correct use of
+the technology in the case of suspected breaches of Academic Integrity. It can also be used as
+excellent evidence of appropriate use of GenAI as a skill for employers.
+
+Acknowledging use of GenAI
+You must also acknowledge if and how you have used GenAI by completing the GenAI usage
+acknowledgement form and then submitting it with your work to the same dropbox as the assign-
+ment. There is no penalty to your grade for not submitting the completed form, but if there is a
+question about inappropriate use of GenAI then lack of completion will be considered as evidence
+in any investigation. Dropbox for this assignment.
+
+Referencing use of GenAI in the assignment
+Where GenAI is permitted, please follow this guide to correctly reference the use of GenAI as part
+of your assignment as you would any reference or resource.
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations        5
+
+                      I Assessment Requirements
+
+Each question in this assignment carries an equal weighting toward your final mark. Every question
+will be graded according to the grading grid given in Part II of this document. Your overall grade
+for the assignment will be given by the mean of the grades for the five individual questions.
+
+There is no requirement to type your submission (in fact, you are advised to hand-write it) al-
+though you can type it if you wish to. The most important thing is to make sure that your
+working is clear. Hand-written and typed submissions will be assessed equally as regards presen-
+tation marks. Sketches and plots may be hand-drawn or computer-drawn, unless the question
+explicitly states otherwise; provided that your sketches/plots are clear, this choice will not affect
+your mark.
+
+This coursework contains questions that are individualised, using constants (a, b, c, k) that are
+derived from your student number. Throughout, let a, b and c represent the last three digits of
+your student number in order (i.e. write your student number as Nxxxxabc), and let k = a+b+c.
+In each question, your calculations should use your own unique values of a, b, c and k – you
+should therefore expect to get different answers to other students taking this assessment.
+
+You should submit your work to the Dropbox on the NOW page by the deadline shown on the
+cover of this document. Your work should be submitted as a single pdf file. (Please attach
+your “GenAI usage acknowledgement form” to the end of the pdf file that contains your work,
+and submit both together as a single pdf file.)
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations                                          6
+
+1. Using a method of your choosing, solve the partial differential equation
+
+                      ∂2u                  ∂u
+                                           + 10 = a + 1,
+                      ∂x∂t ∂x
+
+subject to the following boundary and initial conditions:
+
+                      u(x, 0) = 1, u(0, t) = exp (−10t) + t.
+
+Here, the constant a should be taken from your student number as described above.
+Explain all of the steps of your working clearly and in full.
+[Hint: you may find the methods of Lecture 2 and Example Sheet 2 helpful.]
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations                                             7
+
+2. Consider the problem of solving the heat equation,
+
+                                           ∂u  ∂2u                                    (1)
+                                           ∂t = D ∂x2 ,
+
+where D is a positive constant, on the one-dimensional domain x ∈ [0, 1] subject to the
+following boundary and initial conditions:
+
+                      u(0, t) = a, u(1, t) = b, for t > 0,                            (2)
+
+                                           u(x, 0) = 10.                              (3)
+
+Here, the constants a and b are derived from your student number as described above.
+
+(a) By making the substitution
+
+                                u(x, t) = v(x) + w(x, t),
+
+decompose the problem above into two simpler problems for v(x) (representing a linear
+steady state that satisfies the spatial boundary conditions) and w(x, t), for which you
+should state appropriate boundary and initial conditions.
+
+(b) Find the solutions of the two problems for v(x) and w(x, t) determined above, subject
+     to the boundary/initial conditions you have specified.
+
+(c) Using your answers from part (b) above, plot the solution u(x, t) in Matlab, for (i)
+     D = 0.01, (ii) D = 0.1 and (iii) D = 1. Your plots should include the first 20 modes
+     appearing in any Fourier summation your solution includes.
+
+Comment briefly on your plots to highlight any key features they display, and explain
+what effect changing D has on the solution.
+
+[Hint: you may adapt and reuse the Matlab code used to plot the solution for Example
+2.3 in the lectures. See the “Week 14” folder of the NOW Learning Room for this.]
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations                                       8
+
+3. The following equation is used to model the vibrations of a rectangular plate occupying the
+   region 0 ≤ x ≤ L, 0 ≤ y ≤ H, whose edges are fixed:
+
+                                          ∂2u − ∇2u = 0,                        (4)
+                                          ∂t2
+
+where u(x, y, t) denotes the vertical displacement of the plate.
+
+(a) State appropriate boundary conditions on u.
+
+(b) By seeking separable solutions u(x, y, t) = X(x)Y (y)T (t), obtain ODEs for X, Y and
+     T . State appropriate boundary conditions on X and Y .
+
+(c) Assuming that the solution of (4) is oscillatory in all of t, x, and y, determine the
+     general solution u(x, y, t).
+
+     [Hint: You should obtain a “double summation”, in terms of two arbitrary integers m
+     and n, say, with coefficients Amn, Bmn.]
+
+(d) Given initial conditions
+
+                      u(x, y, 0) = 4 sin  aπx  sin  bπy   and ut(x, y, 0) = 0,
+
+                                           L        H
+
+where a and b are constants derived from your student number as described above,
+determine the particular solution to (4).
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations             9
+
+4. Consider the following PDE:
+
+                                ∂u ∂u                 (5)
+                                           + xt = u,
+                                ∂t ∂x
+
+defined on the spatial domain x ∈ [0, 10], subject to the initial condition u = sin(x) on
+
+t = 0.
+
+(a) Reformulate this problem as a system of ODEs that govern the behaviour of u along
+     the system’s characteristic projections.
+
+     [Hint: You should introduce two new independent variables: s, which represents
+     position along characteristic projections, and τ , which parameterises the initial condi-
+     tion. The resulting characteristics problem is then a system of three ODEs containing
+     derivatives with respect to s.]
+
+(b) By solving two of the ODEs obtained in part (a), determine an expression for the
+     characteristic projections, written in the form x(t) = . . ..
+
+(c) Sketch the characteristic projections on the range t ∈ [0, 3], x ∈ [0, 10]. Clearly
+     indicate the location of the Cauchy data on your plot. (You may use Matlab or a
+     similar computer package if you wish.)
+
+(d) By solving the remainder of the characteristics problem, find the solution of (5) subject
+     to the initial condition given.
+
+(e) Consider the particular characteristic that starts from the point on the Cauchy data
+     given by (x, t) = (a, 0) (that is, the characteristic corresponding to τ = a), where
+     a is a constant determined from your personal student number as described above.
+     Comment briefly on how u evolves along this characteristic in the limit t → ∞. Does
+     u increase, decrease, or remain constant?
+
+(f) What does the solution u(x, t) look like in the limit t → ∞? Justify your answer.
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations                                         10
+
+5. Consider Burger’s equation:
+
+                                  ∂u ∂u                                           (6)
+                                           + u = 0,
+                                           ∂t ∂x
+
+subject to the initial condition
+
+                      u(x, 0) = f (x) = 1 + c − tanh (kx) ,                       (7)
+
+where c and k are constants derived from your student number as described above.
+
+(a) Reformulate this problem as a system of ODEs that govern the behaviour of u along
+     the system’s characteristic projections. Hence determine an expression for the char-
+     acteristic projections, and show that u is constant along these.
+
+(b) Find the time and location of the first shock to occur in this system.
+
+(c) Use the Rankine–Hugoniot condition to construct an ODE for the shock location S(t),
+     giving an appropriate initial condition. Solve this ODE for S(t).
+
+(d) Sketch the following:
+
+       i. A spatial profile of the (continuous) solution u(x, t) at a time (of your choosing)
+          before the first shock occurs.
+
+       ii. The discontinuous solution u(x, t) at a time (of your choosing) after the first
+          shock occurs.
+
+     In both cases, clearly state the time points that you have chosen to plot, and mark
+     any important values on the x and u axes.
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations     11
+
+                      II Assessment Criteria
+
+Element 1 Coursework
+MATH30461: Partial Differential Equations         12
+
+                      III Feedback Opportunities
+
+Formative (Whilst you’re working on the coursework): You are encouraged to work on this
+coursework during relevant timetabled sessions, and are welcome to ask the person leading your
+seminars for formative feedback on your code before you submit.
+
+Summative (After you’ve submitted the coursework): Soon after the submission deadline,
+you will receive an email informing you of your grade for each question and for the overall
+assignment. Group feedback will also be placed on NOW, and you will be invited to arrange a
+meeting to receive one-to-one feedback on your work if you would like to.
+
+                         IV Referencing Styles
+
+Referencing is not required for this assessment, unless you use GenAI as described in Part I of
+this document. Please follow this guide to correctly reference the use of GenAI as part of your
+assignment as you would any reference or resource.
+
+                              V Moderation
+
+All assessments are subject to a two-stage moderation process. Firstly, any details related to
+the assessment (e.g., clarity of information and the assessment criteria) are considered by an
+independent person (usually a member of the module team). Secondly, the grades awarded are
+considered by the module team to check for consistency and fairness across the cohort for the
+piece of work submitted.
+
+           VI Aspects for Professional Development
+
+Many of the skills used in this coursework assignment (problem solving; IT; report writing) are
+useful transferable skills for employment applications.
+
+Element 1 Coursework
+

@@ -1,0 +1,54 @@
+Coursework grading descriptors – Year 3 (Level 6)
+The coursework assessment (an element of assessment, with 50% module weighting) is designed according to NTU’s general grade descriptors for NQF Level 6. For this assessment a grade will be issued, based upon a ‘traditional’ numerical marking scheme (details of which have been supplied with the assignment). The coursework grade will be informed by your individual performance as measured by the numerical marking scheme; the overall class performance in the coursework assessment and the grade descriptors given below.
+Class
+Scale
+General Characteristics
+FIRST
+(Excellent)
+Exceptional 1st 
+Exceptional breadth and depth of knowledge and understanding of concepts and techniques within numerical analysis and dynamical systems.
+Exceptionally well written answers with very few or no errors in notation and all necessary (concise) explanations and working to guide the marker through the mathematics. 
+Most or all answers at or close to being a model answer.
+High 1st
+Excellent knowledge and understanding of concepts and techniques within numerical analysis and dynamical systems.
+Very well written answers with very few errors in notation and all necessary (concise) explanations and working to guide the marker through the mathematics. 
+Some answers may be close to being model answers, particularly for a High 1st.
+Mid 1st
+Low 1st
+UPPER SECOND
+(Very good)
+High 2.1
+As below but very good work characterised by evidence of wider or deeper understanding of concepts and techniques within numerical analysis and dynamical systems. Some of the more demanding aspects of the module assessments may have been tackled with reasonable success. 
+Well written answers, and although there may be some errors notation it is not enough to detract from the quality of the work. 
+Mid 2.1
+Low 2.1
+LOWER SECOND
+(Good)
+High 2.2
+Reasonable or good knowledge and understanding of concepts and techniques within numerical analysis and dynamical systems, although shies away from some of the more demanding aspects of the module assessments or only demonstrates knowledge of limited breadth. 
+Reasonably well written answers, although there may be some errors in notation that may detract in some way from the quality of the work. Lacking in some explanations and working to guide the marker through the mathematics.
+Good demonstration of relevant taught skills, though may be limited in range. 
+Mid 2.2
+Low 2.2
+THIRD
+(Sufficient)
+High 3rd
+Knowledge and understanding is sufficient to deal with terminology, basic facts and concepts but fails to make meaningful synthesis. 
+Adequate demonstration of relevant skills over a limited range. 
+Adequately or poorly written answers where much of the explanations and working is inadequate or flawed. There may be many errors in notation that detracts from the work. 
+Mid 3rd
+Low 3rd
+FAIL
+(Insufficient)
+Marginal Fail
+Insufficient knowledge and understanding of numerical analysis and dynamical systems. 
+Key aspects of the module assessments may have been ignored or omitted and relevant skills are demonstrated over a very limited range. 
+Poorly written answers. There may be numerous errors in notation, which significantly detract from the work. 
+Mid Fail
+Highly insufficient or no evidence of knowledge or understanding of numerical analysis and dynamical systems. 
+Fails to address most or all of the requirements of the module assessments and fails to demonstrate relevant skills. 
+Very poorly written answers. There may be numerous errors in notation, which significantly detract from the work. 
+Low Fail
+ZERO
+Zero
+Work of no merit OR absent, work not submitted, penalty in some misconduct cases.

@@ -1,0 +1,25 @@
+Module Overview
+Module Aims
+This module aims to extend the knowledge and understanding of numerical methods introduced in Year 2 of your course. In the first half of the module (‘Numerical Analysis’) particular attention will be paid to numerical optimisation techniques; advanced methods for the numerical solution of ordinary differential equations, including two-point boundary value problems; and the application of methods to non-linear problems.
+The second half of the module (‘Dynamical Systems’) will introduce techniques appropriate for the mathematical analysis of continuous dynamical systems.
+Throughout the first half of the module you will further develop the ability to use computer packages to apply advanced numerical methods, including to real-world problems.
+In general, you will further develop the problem solving, computational and I.T. skills essential to all students of mathematics.
+Delivery Mode
+Throughout this module you will experience live on-campus lectures that are simultaneously recorded, enabling later review, together with a traditional timetabled, on-campus seminar session. Both the weekly lecture and the weekly seminar session will be of roughly 50 minutes duration.
+Schedule
+Term 1, Weeks 1-12 (NTU Teaching Weeks 9-20): one scheduled on-campus lecture and one scheduled on-campus seminar group. Each student attends both the lecture and the seminar group. All sessions will appear on your timetable.
+Term 2, Weeks 1 and 2 (NTU Teaching Weeks 25 and 26): to be announced.
+Semester 2, from Term 2, Week 3 (NTU Teaching Week 27): one scheduled on-campus lecture and one scheduled on-campus seminar group. Each student attends both the lecture and the seminar group. All sessions will appear on your timetable.
+Module Content
+The Lagrange interpolation polynomial. Error analysis. Application to derivation of numerical integration formula (for example Newton-Cotes).
+Numerical optimisation. Gradient based methods. Newton’s method. Application to the solution of simultaneous non-linear equations.
+Second order, two-point boundary value problems. The shooting method and finite difference methods applied to linear problems. The extension to non-linear problems.
+Multi-step methods for ODE initial value problems. Derivation of explicit and implicit methods using interpolation polynomials. Predictor-corrector methods. Error estimation. Stability of methods.
+Introduction to dynamical systems: phase-plane portraits; isoclines; fixed points.
+Linear systems, similarity classes, classification of fixed points and application to phase-plane portraits.
+Non-linear systems in the plane, linearisation.
+Bifurcations and chaos, Poincaré maps, period doubling.
+Assessment
+1 50% Coursework (CWK) Assignment (ASS)
+2 50% Examination (EXM) Examination (EXM)
+Go to top

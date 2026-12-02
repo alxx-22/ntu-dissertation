@@ -1,0 +1,266 @@
+             MATH30324: Project and Professional Skills
+
+Overview
+
+The Project module is an independent piece of work worth 40 credit points, and is compulsory for
+all students registered on BSc (Hons) courses. You will work on your project under the supervision
+of a member of staff, whom you should meet with regularly: ideally one half-hour meeting per
+week throughout the year. You should plan to spend about two days per week on your project.
+The Project gives you the opportunity to demonstrate and document your skills, knowledge and
+understanding of a mathematical or statistical topic of a complexity appropriate for third-year
+study. Your written and spoken communication skills will make an important contribution to
+the module: you will produce a written report of your investigation, you will produce a scientific
+poster describing your work, and you will give a presentation, to allow you to communicate your
+work orally to a scientific audience. In addition, you will compile a portfolio that evidences
+the skills you have developed throughout the project module, accompanied by a reflective piece
+evaluating your learning and progress.
+
+Assessment
+
+This module has four elements of assessment.
+Element 1 (totalling 10% of module mark)
+
+     Oral presentation (will be scheduled in Week 20 (7th – 11th Dec)
+
+Element 2 (totalling 10% of module mark)
+
+     Poster (to be submitted to Dropbox by 14:30 on Friday 5th March and later presented
+       at the Mathematics Degree Showcase (Wednesday 10th March)).
+
+Element 3 (70% of module mark)
+
+                                                               1
+                                                                                                                              2
+
+     Dissertation (to be submitted to Dropbox by 14:30 on Wednesday 14th April)
+
+Element 4 (10% of module mark)
+
+     Portfolio (to be submitted to Dropbox by 14:30 on Tuesday 20th April)
+
+The dissertation mark is comprised of marks for mathematical content (60%) and the quality of
+the report (10%). Feedback on the oral presentation and the poster will be provided by your
+supervisor within three weeks of these assessments taking place. Feedback on the dissertation
+and portfolio will be provided following the Summer exam board.
+
+You are required to pass all elements to pass the module. The following sections provide general
+guidance for each of these assessments.
+
+Before you start
+
+Before starting your project, you should consider whether your project requires ethical approval.
+On the module NOW page, go to the unit entitled Ethical Approval. Here you will find
+some slides that you need to read through and consider any implications for your project work.
+This should be discussed with your supervisor. Once you have reviewed these slides and
+discussed any ethical issues with your supervisor, you should complete the online
+ethical approval form (via the link in the same section of the NOW page). Your complicated
+form will be forwarded to your supervisor for approval.
+
+As soon as possible at the start of the year, you should complete your NTU Plagiarism
+and Academic Integrity training. To do so, go to the module NOW page and go to the unit
+entitled Academic Integrity. This unit contains a link to another NOW page that contains a
+lot of resources and guidance regarding academic integrity and avoiding plagiarism. Once you
+have reviewed this material, go back to the Project module NOW page, and complete the NTU
+Plagiarism Assessment. This is an online assessment, which is available through the Academic
+Integrity unit of the NOW page. You are required to achieve a score of at least 80% in
+this assessment. Note that the Dropboxes that you will need to use to submit some
+of your assessments below will not be available on NOW until you have passed this
+plagiarism assessment.
+
+Oral presentation
+
+Oral presentations will take place during Week 20 (7th – 11th Dec).
+
+In most cases, students are advised to use e.g. Powerpoint slides to deliver their presentation.
+However, this is not a requirement – you can design your presentation in whichever way you
+                                                                                                                              3
+
+think allows you to communicate your work best. (In some areas of Pure Mathematics, oral
+presentations are sometimes delivered entirely via the whiteboard, for example.) If you do opt for
+a non-Powerpoint or mixed delivery style, you should give full consideration to how to structure
+your talk in advance – whiteboards can be difficult to use well!
+
+Assuming that you opt for a Powerpoint style of delivery, your presentation should be structured
+as follows. Following a title slide, you should begin by describing the topic that you are studying,
+setting out any key research questions and your aims/objectives. You should then talk through the
+mathematical investigations that you have performed, describing the corresponding results and
+their interpretations. Your talk will finish with a summary slide (or two) giving brief conclusions
+and identifying areas for future work.
+
+Your talk should last 10 minutes, following which there will be a five-minute opportunity for
+members of the audience to ask you questions. (You may also be asked some questions during
+your talk – this is perfectly standard in academic talks and is nothing to worry about – the timing
+of your talk will be adjusted to account for this is necessary.) The audience will be comprised of
+a small number of other third-year students and (usually) two members of the Mathematics staff.
+(You will not be asked to present in front of the entire year group!)
+
+You will be marked by two staff members, one of which will be your supervisor. Your mark will
+reflect the quality of your presentation materials (e.g. Powerpoint slides), the standard of your
+oral communication, the level of the mathematical content in your talk, and your plans for future
+work. Full details of the marking scheme that will be used are available on the module’s NOW
+page.
+
+Tips for a good presentation:
+
+     Make sure you reference your material in full if you need to. If you have a list of references,
+       then simply put these on your final slide, although each reference should, of course, be cited
+       at least once in your talk. See the referencing guide on NOW for more details.
+
+     Pitch your talk at your audience; that is, at your fellow students.
+
+     Go to the room where your presentation is scheduled in advance and check that your pre-
+       sentation works, that you can see it from the back of the room, etc.
+
+     Do not include too much information on a slide; cluttered slides are hard to read.
+
+     Speak loudly enough and speak to the audience rather than the screen.
+
+     If you think you will be too nervous to ad-lib, then try using cue cards. This is much better
+       than relying on a script.
+
+     Take a bottle of water to your presentation.
+
+     Send your presentation to yourself as an e-mail attachment just in case your USB stick is
+       not recognised by the computer you are using.
+                                                                                                                              4
+
+     Do not use flashy transitions in PowerPoint, they are vulgar and distracting; keep transitions
+       simple.
+
+     Avoid text-based bullet-point presentations; they are dull. Try to include equations, graphs,
+       pictures, etc. to add variety.
+
+Poster
+
+Your poster should be submitted to Dropbox by 14:30 on Friday 5th March and
+later presented at the Mathematics Degree Showcase (Wednesday 10th March). The
+copy that you submit to Dropbox will be put through TurnItIn – a plagiarism detection tool.
+Note that you will need to have completed the “NTU Plagiarism Assessment” before being able
+to upload your poster to the Dropbox; if you have not done so, the Dropbox will be unavailable.
+
+You should produce a poster that summarises the topic that you are studying, key research
+questions and any results that you have attained so far. You should also include a short section
+that summarises your directions for future work (for the remainder of the project).
+
+Your poster should be printed on A1 paper in portrait format, and can be produced in either
+Powerpoint or LaTeX. Templates for both are available on the module’s NOW page.
+
+Your poster will be displayed at the Mathematics degree showcase. You should expect to be asked
+(and should be able to answer) questions on your work from those people that come to look at
+your poster. In particular, two members of staff will ask you to talk them through your poster –
+this will form part of your assessment. Full details of the marking scheme that will be used are
+available on the module’s NOW page.
+
+Tips for a good poster:
+
+     Use a layout that has a logical order, including text and graphs/figures explaining the aims
+       and importance of the topic, hypotheses/statement of the problem, methods used, results,
+       conclusions and future work/research, plus references and acknowledgements.
+
+     Displayed material should be self-explanatory and enhance the understanding of the topic.
+     Avoid large blocks of text.
+     Make the poster visually eye-catching.
+
+Dissertation
+
+You should submit your dissertation to Dropbox by 14:30 on Wednesday 14th April.
+Your dissertation will be put through TurnItIn – a plagiarism detection tool. Note that you
+                                                                                                                              5
+
+will need to have completed the “NTU Plagiarism Assessment” before being able to upload your
+dissertation to the Dropbox; if you have not done so, the Dropbox will be unavailable.
+
+You should produce a written report that presents a thorough discussion of everything you have
+done in your project. You are advised to write your report in LaTeX, using the template that is
+provided on the module’s NOW page. (If you prefer to create a similar document in Word, that
+is fine, although it is often harder to achieve the same standard of presentation this way.) The
+report should follow a standard academic structure: you should have an introductory chapter that
+summarises the research topic that you are studying, followed by a number of chapters (typically
+about 3) that describe the mathematical work that you have completed, followed by a short
+conclusions chapter (typically 3–6 pages) that summarises your key results and possibly gives
+brief thoughts on the potential for future work. Your report should conclude with a reference list
+and (if needed) appendices. You should also include a one-page abstract that summarises your
+work. There is no formal minimum or maximum number of pages, but a good report will typically
+be around 40–50 pages long (excluding appendices).
+
+Your dissertation will be marked by two members of staff, one of which will be your project
+supervisor. Your marks will reflect the quality of the report’s presentation, the quality of writing
+and the level of the mathematical content. Full details of the marking scheme that will be used
+are available on the module’s NOW page.
+
+Tips for a good dissertation:
+
+     Make sure you use appropriate numbering of equations, figures, tables etc. (Note that
+       LaTeX will do this for you if you use it well.)
+
+     Make sure you reference any external material appropriately. See the Referencing Guide on
+       NOW for more details, or ask your supervisor.
+
+     If you have lots of data, simulations, code, figures etc. then think about how many are
+       needed in the main document in order to convey the key points, and then put the remainder
+       in to appendices.
+
+     Submit your dissertation to the ‘TurnItIn test’ folder on Dropbox a week or two before your
+       final submission to check your plagiarism score. Any score above about 10–15 indicates
+       that you may not have referenced your material properly or you may have plagiarised large
+       volumes of material from elsewhere. You should address this before your final submission –
+       any project found guilty of plagiarism may have their mark reduced as per the University’s
+       usual plagiarism policy. See your Student Handbook for details.
+
+Portfolio
+
+You should submit your portfolio to Dropbox by 14:30 on Tuesday 20th April.
+                                                                                                                              6
+
+The final year project is different for everyone, but some elements are experienced by everyone.
+These include the assessment points (poster, presentation etc.) and more nuanced things like
+prioritising your work, getting the most out of your weekly supervisor meetings etc. The portfolio
+element will support you in the project and expand upon its themes. Tailored sessions will aid
+you in presenting your project, preparing your poster and other key tasks. These sessions will
+often go beyond directly supporting the project and actively bolster your skills in presentation,
+communication and professionalism. There will be support and preparation for your continued
+professional growth, including preparing for job applications, fine tuning your CV, learning about
+how AI is used by hiring teams and how you can use it to bolster your applications - whether for
+an entirely new position, when you graduate or for your first expected promotion opportunity.
+
+Your portfolio is made up of four sections, covering various aspects of applying for your next job
+or course, showcasing the skills you have developed, and reflecting on your own experiences within
+the project module and overall course. The portfolio provides an opportunity to reflect on where
+you are at and what you need to do to get to where you want to be, helping you to evaluate the
+skills you have gained in a manner employers can understand. Developing these skills in reflection
+will support future professional assessments in the workplace.
+
+Tips for a good portfolio:
+
+     Make an honest reflection of how things went, avoid trying to tell the marker what you might
+       think they want to hear. There are no bonus marks for claiming to have really enjoyed the
+       project!
+
+     Take a personal approach to the task. If your intended career is in independent business
+       then your promotion pathways will be very different from someone entering the Civil Service.
+       Different parts of this module will have had different levels of relevance to different people
+       and the lessons you have drawn from your experience might be very different from that of
+       someone else, but they are completely valid for your portfolio.
+
+     Take a structured approach to the task. Personal reflection can feel like a scary prospect if
+       you abandon all rules. Following an established reflective structure (e.g. Gibbs, Kolb etc.)
+       gives you something solid on which to hang your individual experiences.
+
+Support
+
+In all of the above assessments, you are expected to use formal academic referencing. If you are
+unsure about how to do this, the Library offer training courses that you may like to attend. In
+addition, the Library also offer support for academic writing, which you may find helpful. Further
+details of these courses are available on the module’s NOW page.
+
+Your project supervisor will be your main point of contact throughout the project. You will have
+weekly meetings with your supervisor, who will provide you with guidance throughout the project.
+                                                                                                                              7
+
+For any queries relating to the module and its assessments, you can also contact the module
+leader:
+
+                   Dr. Jonathan Crofts
+                   Email: jonathan.crofts@ntu.ac.uk
+                   Office: MAE 303
+

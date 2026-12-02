@@ -1,0 +1,61 @@
+BSc (Hons) Sport Science & Mathematics FT/SW and FT/SW with Foundation Year IDSS005/006/028/029 (CG6C)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Foundation Science
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to
+Linear Algebra and Computation
+20 
+Data Analysis
+20
+Calculus
+20
+Introduction to Sport and Exercise Physiology
+20
+Introduction to Human Movement Science
+20
+Foundations in Sport and Exercise Psychology
+20
+Level 
+5
+Differential
+Equations
+20
+Probability and Statistical Inference
+20
+Mathematical Enterprise
+20
+Analysis of Human Movement
+20
+Applied Sport & Exercise Physiology
+20
+Practical Applications in Sport & Exercise Psychology
+20
+Optional Placement Year
+Level
+6
+Choose one 20cp module from:
+Numerical Analysis and Dynamical Systems
+Medical Statistics and Financial Modelling†
+Stochastic Processes
+Experimental Design and Machine Learning
+20
+Project and Professional Skills
+40
+Applied Human Movement Science for Sport
+20
+Choose one 20cp module from:
+Strength, Power & Endurance for Sport & Exercise†
+Advanced Topics in Sport & Exercise Psychology
+Performance Analysis
+†default options (Medical Statistics and Financial Modelling; Strength, Power and Endurance for Sport and Exercise)

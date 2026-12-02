@@ -1,0 +1,72 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 12\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L12\nSolving systems of inhomogeneous ODEs\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Systems of inhomogeneous ODEs\nFirst let us remind ourselves how to solve a single inhomogeneous ODE of the\nform:\ndx\n= ax + f (t) : x(0) = x0​\ndt ​\nRearranging we get",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Finally we solve for x to obtain\nt\nx(t) = x0 eat + ∫ ​ ea(t−τ)f (τ )dτ ​\n​\n0\nExercise 12.1\nUsing the above formula, show that the equation",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Let us now consider a system of the form\ndx\n= Ax + f (t) : x(0) = x0​\ndt ​\nApplying Laplace transforms we obtain\nsxˉ (s) − x0​ = Axˉ (s) + ˉf (s)",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "From Lecture 7 we know that\nL−1 [(sIn​ − A)−1x0]​ = L−1 [(sIn​ − A)−1] x0​ = eAtx0​\nIn order to compute\nL−1 [(sIn​ − A)−1ˉf (s)]",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Setting\ngˉ (s) = (sIn​ − A)−1\n​\nAnd using the fact that\nL−1 [(sIn​ − A)−1] = eAt\nWe can use the convolution theorem to obtain",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Applying inverse Laplace transforms to\nxˉ (s) = (sIn​ − A)−1x0​ + (sIn​ − A)−1ˉf (s)\nWe obtain",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Linear Systems L12\nSolving systems of inhomogeneous ODEs\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Example 12.1 −2 1 0\nThe matrix A = 0 −1 1 = HJ H−1​​​​​\nWhere 1 −1 0",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Solution 1 t t2\n1​\nRecall eAt = HeJtH−1 and eJt = 0​ t e 2 ​ −t\nSo that ​ ​ ​\n00 1",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Thus\nt2 − t + 1 t − t2 t2 1 t2 − t + 1\n2​ 2​\neAtx0​ = e−t t2 2​ 2​ e−t\n+ t t2 0= t2\n1 − t2\n​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​\n2​\n2​ −t 2​ 0 2​\n1+t\nt t\nAnd",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Thus we need to compute the integral\nt τ2\n∫ 2​ e−tdτ\n​ + τ τ2\n0 ​ 2​ ​ ​\n1+τ\nFor vector (or matrix) functions we perform integration component-wise\nNoting that e−t does not depend on the integration variable τ we can write",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Lecture 12 Review\nIn this lecture we covered\nsolving systems of inhomogeneous ODEs\nexamples\nAfter this lecture you should\nrecall how to solve simple 1D inhomogeneous ODEs\nbe able to derive similar results for systems using Laplace transforms",
+        "src":  "text"
+    }
+]

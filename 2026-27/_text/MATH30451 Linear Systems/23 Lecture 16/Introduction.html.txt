@@ -1,0 +1,5 @@
+Lecture 16
+This week we will cover:
+The controllability matrix
+Introduction to Observability
+Go to top

@@ -1,0 +1,56 @@
+BSc (Hons) Mathematics with Statistics FT/SW and FT/SW with Foundation Year MATH036/037/038/039 
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Introduction to Programming
+20
+Intermediate Mathematics
+20
+Computational Mathematics
+20
+Level 
+4
+Introduction to 
+Linear Algebra and Computation
+20
+Data Analysis
+20
+Calculus
+20
+Introduction to Discrete Mathematics and its Applications
+20
+Investigations in Analysis
+20
+Foundations of Pure Mathematics
+20
+Level 
+5
+Linear Algebra and its Applications
+20
+Probability and Statistical Inference
+20
+Differential Equations 
+20
+Cryptography and Computational Complexity
+20
+Advanced Calculus
+20
+Mathematical Enterprise
+20
+Optional Placement Year
+Level
+ 6
+Optimisation 
+20
+Experimental Design and Machine Learning
+20
+Medical Statistics and Financial Modelling
+20
+Stochastic
+Processes
+20
+Project and Professional Skills
+40

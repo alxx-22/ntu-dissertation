@@ -1,0 +1,2168 @@
+MATH30421: Stochastic Processes (Term 1)
+
+       Modiﬁed by: Dr Golnaz Shahtahmassebi
+
+                                     (golnaz.shahtahmassebi@ntu.ac.uk)
+                                                        2020
+ii
+Contents
+
+1 Introduction to Probability       1
+
+1.1 Probability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+
+1.2 Events and Sample Space . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
+1.2.1 Deﬁnitions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
+1.3 Sets and Venn Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+
+1.3.1 Algebra of sets . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+
+1.3.2 Partitioning S . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+
+1.4 Conditional probability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+
+1.4.1 Law of Total Probability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+
+1.5 Counting methods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+
+1.5.1 Multiplicative rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+
+1.5.2 Full permutations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+
+1.5.3 Partial permutation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+
+1.5.4 Combination . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+
+1.6 Random Variables and probability distributions . . . . . . . . . . . . . . . . . . . . . . 16
+
+1.6.1 Random Variable . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+1.6.2 Discrete Random Variables . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+1.6.3 Discrete probability distributions . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+2 Stochastic Processes              23
+
+3 Markov Chain                      27
+
+3.1 Deﬁnition and examples . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+
+3.2 Calculating Joint Probabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+
+3.3 Chapman Kolmogorov Equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+
+3.3.1 Absolute Probability π(n) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+
+                               iii
+iv                 CONTENTS
+
+          3.3.2 Gambler’s ruin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+    3.4 Classiﬁcation of states . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+
+          3.4.1 Some Deﬁnitions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+          3.4.2 Classiﬁcation of States . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+          3.4.3 Expected number of visits . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+          3.4.4 Application: Random Walk . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+
+4 Renewal Process  45
+
+    4.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+
+    4.2 Distribution of Renewals (N (t)) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+
+    4.3 Expected Number of Renewals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+
+    4.3.1 Special Case: Poisson Process . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+
+    4.3.2 Renewal Equation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+
+    4.4 The elementary renewal theorem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+
+    4.5 Application . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+
+    4.5.1 Application: Age replacement policies . . . . . . . . . . . . . . . . . . . . . . . 53
+1
+
+Introduction to Probability
+
+1.1 Probability
+
+In our everyday life we are dealing with events with unpredictable future, e.g. the outcome of tossing
+a dice, the price of gold in tomorrow’s market or the temperature on the surface of a space shuttle. In
+other words, much of our life is based on the belief that the future is largely unpredictable and perhaps
+this makes our life more exciting. For example, games of chance as dice or roulette would not have
+many fans if their outcomes were known in advance. This belief in “uncertain” behaviour is expressed
+by the use of words such as probability or random, and we seek, by the way of gaming and other expe-
+rience, to assign quantitative as well as qualitative meanings to such usages. Our main acquaintance
+with statements about probability relies on a wealth of concepts, some more reasonable than others.
+A mathematical theory of probability will incorporate those concepts of “chance” or “uncertainty” which
+are expressed and implicit in common rational understanding. These concepts will be formalised as
+a collection of axioms by such a theory, which should lead directly to conclusions in agreement with
+practical experimentation.
+
+The ﬁrst part of this module (Term 1) is organised as follows. We start by reviewing the essential
+materials of the mathematical theory of probability in Chapter 1. Then we will introduce the general
+idea of stochastic processes in Chapter 2. Markov chains and its applications will be discussed in
+Chapter 3. Finally, you will learn about renewal process and its applications in Chapter 4.
+
+                                                              1
+2                             1. INTRODUCTION TO PROBABILITY
+
+1.2 Events and Sample Space
+
+1.2.1 Deﬁnitions
+
+In an experiment or a trial:
+
+Sample Space (S) is the list of all possible outcomes. The elements of the sample space are
+
+     Mutually exclusive - Two or more outcomes cannot occur simultaneously
+
+     Exhaustive - All possible outcomes are in the list. That is, each time the experiment is carried
+       out one of the outcomes in S must occur.
+
+An outcome or Element is each individual member of sample space.
+
+Event is a collection (or a subset) of elements of S. An event is normally denoted by capital letters
+A, B, C, . . . . Note that A is said to have occurred if one element making up A has occurred.
+
+Probability is a numerical quantity used to measure how likely a certain outcome of a trial is to occur.
+Probability can be regarded as the limiting value of the event of interest in a long series of trials. If
+f is the number of times event E occurs in n trials then the relative frequency of E is f /n and as n
+becomes large f /n converges to a number p (0 ≤ p ≤ 1). It is the value of p which is called P (E),
+the probability that E occurs. There are three possible methods of determining probability- subjective
+probability, equal likelihood and relative frequency approach to probability.
+
+Example 1. A die is tossed.
+     The trial is the toss of the die.
+     The possible outcomes are 1,2,3,4,5 and 6.
+     The sample space is S = {1, 2, 3, 4, 5, 6}.
+     The event E “even number” consists of the outcomes 2,4,6
+                                                      i.e. E = {2, 4, 6}.
+1.2. EVENTS AND SAMPLE SPACE                                                                         3
+
+Example 2: For a fair dice, the probability of a 4 will tend towards 1/6 as the number of tosses is
+increased.
+
+   Solution:
+
+   Probability Axiom
+      1. 0 ≤ P (A) ≤ 1.
+      2. P (S) = 1.
+      3. If A and B are mutually exclusive then P (A ∪ B) = P (A) + P (B).
+
+Subjective probability Sometimes the relative frequency approach to probability cannot be used and
+
+we make an informed guess attempting to take all relevant factors into consideration. Horse racing is an
+
+example where subjective probability applies, the bookmaker’s odds reﬂecting the distribution of bets
+
+among the horses. Note that the corresponding probabilities sum to more than 1. If the odds against
+
+a  horse  are  A  to  B  then   the  probability  that  the  horse  will  lose  is    A  .
+                                                                                    A+B
+
+   Example: If the odds against horse A are 5 to 2 what is the probability it will win.
+
+Solution:      Probability  of  A  losing  =    5  probability  A   winning     =   1−   5  =  2  .
+                                              5+2                                        7     7
+
+Equal Likelihood If S contains n elements, all of which are equally likely to occur, then each single
+element has probability of 1/n assigned to it.
+
+    Example: What are the values of P (6) and an even number for a fair die?
+Solution: There is only one way 6 can occur from a trial out of a sample space containing 6 items.
+
+                                                   Hence P (6) = 1/6.
+
+E = {2, 4, 6} i.e. ways out of a total of 6. Hence P (even number) = 3/6 = 0.5.
+4  1. INTRODUCTION TO PROBABILITY
+
+Relative frequency - The probabilities for the value obtained by the throwing of a biased die has the
+following distribution:
+
+                                     value 1 2 3 4 5 6
+                               probability 0.12 0.33 0.13 0.13 0.21 P (6)
+
+(a) What is the value of P (6)?
+     Solution: By axioms 1 and 2
+
+                                P (6) = 1 − 0.12 − 0.33 − 0.13 − 0.13 − 0.21 = 0.08
+
+     .
+(b) What is the probability of an even number.
+
+     P (even number) = P (2) + P (4) + P (6) = 0.54.
+
+1.3 Sets and Venn Diagram
+
+The theory of probability is built on a foundation of set theory. We begin by developing the set theory
+notation:
+
+     Capital letters A, B, C, . . . , Y, Z are used to label sets.
+     Small case letters a, b, c, . . . , y, z are used to label elements of sets.
+     x ∈ A means the element x is a member of the set A , for example {1} ∈ {1, 2, 3, 4, 5}.
+     x ∈/ A means the element x is a member of the set A, for example {0} ∈/ {1, 2, 3, 4, 5}.
+     A ⊆ B the set A is a subset of the set B (possibly equal), for example {4, 2, 3} ⊆ {1, 2, 3, 4, 5}.
+
+Example 3: A dice S is the set of all possible faces of a dice, this is also known as a Sample Space
+(S).
+
+     S = {1, 2, 3, 4, 5, 6}
+     A, a set of even outcomes, is a subset of S and known as an even:
+
+                                                          A = {2, 4, 6}
+1.3. SETS AND VENN DIAGRAM                                                                      5
+
+Let P (A) denotes the probability of occurring event A. There are two possible ways to calculate P (A):
+
+1. Repeat the experiment a large number of times and obtain the relative frequency of A.
+
+P (A) =                     The number of times that A occurs         .
+
+                            total number of trials
+
+Example 4: Toss a coin 80 times and obtain the probability of A = {head}.
+
+Alternatively, for a ﬁnite S the probability of A can be obtained by
+
+P (A) =  number of elements of S where A occurs                       .
+
+                            number of elements in S
+
+2. In cases where it is not possible or feasible to repeat the experiment we try to form a belief about
+   the uncertain outcome.
+
+1.3.1 Algebra of sets
+
+There are various rules to manipulate sets. The 3 most important are: union, intersection and a
+complimentary set.
+
+Union The union of two sets A and B is the set of all elements that belong to A, or to B, or
+to both.
+
+                                  A ∪ B = {x|x ∈ A or x ∈ B or both}
+
+Intersection The intersection of two sets A and B is the set that contains all elements common
+to A and B:
+
+                                     A ∩ B = {x|x ∈ A and x ∈ B}.
+6  1. INTRODUCTION TO PROBABILITY
+
+   Figure 1.1: The union of A and B (A ∪ B) Venn diagram
+
+                       Figure 1.2: The intersection of A and B (A ∩ B) Venn diagram
+
+     Complement The complement of a set A is the set of all elements in S but do not belong to
+     A:
+
+                                                    Ac = {x|x ∈/ A}.
+
+Note that we denote an empty set by ∅, thus we have Sc = ∅.
+Two events are mutually exclusive (or disjoint) if they cannot both occur as outcomes of the same
+experiment, we show this relationship by
+
+                                                        A∩B =∅
+
+Example 5: For the sets A = {1, 2, 3}, B = {0, 3, 5} and C = {0, 1, 2, 3, 4}, show that (A∪B)∩C =
+A ∪ (B ∩ C).
+1.3. SETS AND VENN DIAGRAM                                                     7
+
+                    Figure 1.3: The complement of the set A (Ac) Venn diagram
+
+Solution:                      A ∪ B = {0, 1, 2, 3, 5}
+so                          (A ∪ B) ∩ C = {0, 1, 2, 3}
+On the other hand:
+so                                 B ∩ C = {0, 3}
+                            A ∪ (B ∩ C) = {0, 1, 2, 3}.
+
+Example 6: Suppose there are 100 components in a box. 20 are faulty, 12 with one type of fault f 1,
+5 with another type of fault f 2 and 3 with both types of fault. If a component is selected at random
+then they all have an equal chance of being selected. Calculate the probability that:
+(a) A component with fault f 1 is chosen.
+(b) A component with no fault f 2.
+(c) A component with fault 1 but not fault f 2.
+(d) A component with neither fault f 1 and fault f 2.
+8              1. INTRODUCTION TO PROBABILITY
+     Solution
+
+Now, we look at the third axiom of probability (Figure 1.4). If A and B are mutually exclusive events
+in S, then P (A ∪ B) = P (A) + P (B), thus
+
+                                             A ∩ B = ∅ ⇔ P (A ∩ B) = 0
+
+For example, deﬁne event A as born in the ﬁrst 6 months of the year and event B as born in autumn.
+
+                    Figure 1.4: Venn diagram of two disjoint sets A and B (A ∩ B = ∅)
+
+We can see that events A and B are mutually exclusive. Thus the probability of being born in the ﬁrst
+6 months of the year and in autumn is zero.
+1.4. CONDITIONAL PROBABILITY                                                                        9
+
+1.3.2 Partitioning S
+
+We say A1, . . . , Ak (k events in S) partition S if
+     The events are mutually exclusive: Ai ∩ Aj = ∅ for all i = j.
+     ∪ik=1Ai = S.
+     The probability of occurring Ai is non-zero: P (Ai) > 0.
+     Finally, when a random experiment takes place one and only one of the events can take place.
+
+Using the probability axioms
+     A ∪ Ac = S and A ∩ Ac = ∅, thus
+
+          P (A ∪ Ac) = P (A) + P (Ac) = P (S) = 1 ⇒ P (A) = 1 − P (Ac)
+
+ If A and B are not mutually exclusive (P (A ∩ B) = ∅) it can be shown that
+                                     P (A ∪ B) = P (A) + P (B) − P (A ∩ B)
+
+Example 7: A single card is drawn from a well shuﬄed pack of 52 playing cards. Find the probability
+that it is a heart or an ace.
+
+Solution
+
+1.4 Conditional probability
+
+If the occurrence of an event B is aﬀected by the occurrence of another event A then we say A and B
+are dependent. The probability of B given that event A has occurred is denoted by
+
+                                                          P (B|A)
+10                                                           1. INTRODUCTION TO PROBABILITY
+
+reads as the probability of B given A. The conditional probability of an event A given that event B
+
+has occurred is obtained by
+
+                                        P (B|A) =  P (A ∩ B)  .
+
+                                                      P (A)
+
+Events are said to be independent if the occurrence of one does not aﬀect the probability of occurrence
+of the other. If A and B are independent events then
+
+                                        P (A ∩ B) = P (A)P (B)
+
+thus                                    P (A ∩ B) P (A)P (B)
+
+                             P (B|A) =  P (A)      =  P (A)      = P (B).
+
+For example if you bet on two horses in one race (experiment) you add the probabilities and if you bet
+on two horses in separate races you multiply the probabilities.
+
+Example 8: A batch of 15 tubes is known to contain 3 defectives. A random sample of 2 tubes is
+chosen for testing. What is the probability that both are defective?
+
+      Solution:
+
+Example 9: In the above example, assume three tubes are chosen at random. Find the probability
+that:
+(a) No tubes is defective.
+(b) Exactly one is defective.
+1.4. CONDITIONAL PROBABILITY                                       11
+
+Solution:
+
+Other Important Probability Properties
+     P (A ∩ Bc) = P (A) − P (A ∩ B).
+     P ((A ∪ B)c) = P (Ac ∩ Bc) = 1 − P (A) − P (B) + P (A ∪ B).
+     P (A ∩ B|C) = P (A|B ∩ C)P (B|C)∗.
+     P (A ∩ B ∩ C) = P (A|B ∩ C)P (B|C)P (C)∗.
+
+∗ We use these two properties frequently in this module
+
+1.4.1 Law of Total Probability
+
+Suppose A1, A2, . . . , Ak represent a partition of S into k mutually exclusive events. When a random
+experiment takes place, one and only one of the events occur. Suppose B is another event associated
+with the same random experiment. Then B must be made up of the sum of the intersections of B with
+each of the events in the partition.
+
+                                                   B = ∪ik=1(B ∩ Ai)
+
+thus
+                                                                                           k
+                                                P (B) = P (B ∩ Ai).
+                                                                                         i=1
+
+Using the conditional probability formula, we have
+
+           k                    k
+
+           P (B) = P (B ∩ Ai) = P(B|Ai)P(Ai).
+
+           i=1                  i=1
+12  1. INTRODUCTION TO PROBABILITY
+
+                                       Figure 1.5: The law of total probability
+
+Example 10: In an archery competition, three archers ﬁre together. A’s chance of hitting the target
+is 1/5, B’s chance is 1/4 and C’s is 1/3. Find the probability that
+(a) A and B hit the target.
+(b) A or B hit the target.
+(c) Only one shot hits the target.
+(d) At least one or more shots hit the target.
+(e) One or more shots hit the target.
+(f) More than one shot hits the target.
+(g) At most two shots hit the target.
+(h) Less than one shot hits the target.
+
+     Solution
+1.5. COUNTING METHODS  13
+
+Solution
+
+1.5 Counting methods
+
+1.5.1 Multiplicative rule
+
+If an operation can be performed in n1 ways and after it is performed a second operation performed
+in n2 ways and so on for k operations, then the number of ways the k operations can be performed is
+n1 × n2 × · · · × nk.
+
+Example 11: A component coding scheme uses three letters followed by two digits (0-9). How many
+components can be coded this way?
+
+     Solution
+14                                                   1. INTRODUCTION TO PROBABILITY
+
+1.5.2 Full permutations
+
+Take n objects and arrange them in a particular order. A permutation is an arrangement of distinct
+objects. How many words can be made from the letters A, B, C, D, E irrespective of whether or not
+they are sensible. There are 5 ways of choosing the ﬁrst letter, 4 ways choosing the second letter as
+the ﬁrst letter has been used and so on. Thus, there are
+
+                                  5 × 4 × 3 × 2 × 1 = 120
+
+words. If all 5 letters can be used, there would be
+
+                                  5 × 5 × 5 × 5 × 5 = 3125
+
+words. In general, there will be
+
+                                  n × n − 1 × n − 2 × · · · × 1 = n!
+
+anagrams using n diﬀerent letters. This product is called a factorial and denoted by n!.
+
+Example 12: How many words can be made from the word RIGHT, regardless of whether or not they
+sensible? How about the word STATISTICS?
+
+    Solution
+
+Example 13:
+(a) How many permutations can be made from the letters of the word COUNTRY?
+(b) How many will begin with N and end with R?
+(c) How many will begin with T or end with OY ?
+1.5. COUNTING METHODS                                               15
+
+Solution
+
+1.5.3 Partial permutation
+
+The number of permutations of r objects from n objects is given by
+                                       n!
+                                               = n·n−1·n−2·····n−r+1
+
+                                    (n − r)!
+and is denoted by nPr.
+Example 14: How many 3 lettered anagram can be found from the letters A, B, C, D and E.
+
+     Solution
+
+1.5.4 Combination
+
+The number of combinations of r objects taken from n objects with no regard for the order of selection
+
+is given by
+
+                       nCr =  n  =                   n!          .
+
+                              r                      r!(n − r)!
+
+Note:
+     For permutations, order matters.
+     For combinations, order does not matter, thus
+
+                              nCr =n Cn−r.
+16                                                                        1. INTRODUCTION TO PROBABILITY
+
+Returning to the tube problem in Example 8, we see that we have the same term three times and this
+
+was achieved by adding our individual event probabilities. Another way of looking at this problem is to
+
+see that we are choosing 1 from 3 tubes without replacement where order does not matter and given
+
+that  we  have  found  the  probability     of  one  tube  being  sound,  we  can  multiply  this  by  3C1  =   3!   to  come
+                                                                                                               2!1!
+
+to the answer given.
+
+    Suppose we wanted to ﬁnd the probability that exactly 2 tubes are defective. By the above method,
+
+we calculate             P (tubes 1 and 3 are defective) = 12P1 ·3 P2 =            3     2    12
+                                                                                             ·
+                                                                  15P3                ·
+                                                                                   15 14 13
+
+and   multiply  by  3C2  =   3!   =  3  to  give  the  answer
+                            1!2!
+
+                                                       3 × 3 2 12
+                                                              ··
+
+                                                        15 14 13
+
+or use                                          P (2 defective) = 12C1 ·3 C2 .
+                                                                         15C3
+
+1.6 Random Variables and probability distributions
+
+1.6.1 Random Variable
+
+A random variable - usually denoted by capital letters X and Y , say - is a numerical value associated
+with the outcome of a random experiment.
+
+     Elements of a random variable (e.g. X) are denoted by lower case letters as x1, x2, . . .
+     A random variable can be discrete or continuous
+Here we only are concerned with discrete random variables.
+
+1.6.2 Discrete Random Variables
+
+Deﬁnition Discrete random variables usually arise from counting something. The data can be only
+take speciﬁc separate values such as 0, 1, 2 etc. We deﬁne probability function of X as
+
+                                                  p(x) = P (X = x) = px.
+
+     0 ≤ p(x) ≤ 1.
+1.6. RANDOM VARIABLES AND PROBABILITY DISTRIBUTIONS  17
+
+  ∞    p(xi)  =  1.
+   i=1
+
+ P (X ≤ xk) =        k    p(xi  ).
+                      i=0
+
+Mean and Variance
+
+Mean The mean (or expectation or expected value), E(X), of a a discrete random variable X is
+
+                                                                                                  ∞
+
+                                                µ = E(X) = xip(xi)
+
+                                                                                                 i=1
+
+Variance A measure that is used in addition to the mean as a summary measure is the variance of a
+discrete random variable X, denoted by V(X), is
+
+                                                                                                            ∞
+
+                                σ2 = V(X) = E (X − µ)2 = (xi − µ)2p(xi)
+
+                                                                                                           i=1
+
+Example 15: A fair die is thrown. List the probability distribution of X, the score when tossing die
+and illustrate it with a line chart. Calculate its expected value and variance.
+
+Solution
+
+Example 16: In an archery competition, the probability of hitting target for player A’s 1/4. After 3
+times ﬁring, ﬁnd the probability that
+
+(a) Only one shot hits the target.
+
+(b) At least one or more shots hit the target.
+18                                       1. INTRODUCTION TO PROBABILITY
+(c) One or more shots hit the target.
+(d) More than one shot hits the target.
+(e) At most two shots hit the target.
+(f) Less than one shot hits the target.
+
+     Solution
+
+1.6.3 Discrete probability distributions
+
+Bernoulli Distribution
+Variable X has a Bernoulli distribution if it has only two values: a success (X = 1) and a failure
+(X = 0). The probability function of X of this random variable is
+
+                                                       px = pxq1−x,
+
+where p = P (X = 1) is the probability of success is known as the parameter of the Bernoulli distribution
+and q = 1 − p is the probability of failure.
+
+    The expected value of X is
+
+                                       µ = E(X) = 1 × p1 + 0 × q(1−0) = p,
+
+and the variance of X is given as
+
+                        σ2 = V(X) = E(X2) − µ2 = 12 × p1 + 02 × q(1−0) − p2 = pq.
+1.6. RANDOM VARIABLES AND PROBABILITY DISTRIBUTIONS                                                                 19
+
+Probablity                             X ~ Bernouli(0.2)  Probablity                             X ~ Bernouli(0.5)
+     0.0 0.2 0.4 0.6 0.8 1.0                                   0.0 0.2 0.4 0.6 0.8 1.0
+
+                              Failure  Success                                          Failure  Success
+
+Probablity                             X ~ Bernouli(0.8)
+     0.0 0.2 0.4 0.6 0.8 1.0
+
+                              Failure  Success
+
+       Figure 1.6: Illustrations of the Bernoulli distribution with parameters p = 0.2, 0.5 and 0.8.
+
+Binomial Distribution
+The binomial distribution is the discrete probability distribution of the number of successes in a sequence
+of n independent yes/no experiments, each of which yields success with probability p.
+
+                                                 p(x) = n pxqn−x
+                                                              x
+
+where x is the number of successes, p is the probability of success and q = 1 − p is the probability of
+failure.
+
+Note:
+     When n = 1, the binomial distribution is a Bernoulli distribution.
+     n and p are the parameters of binomial distribution.
+     The mean and the variance of a binomial distribution are np and npq.
+20                                                                       1. INTRODUCTION TO PROBABILITY
+
+                     X ~ Bin(5,0.3)                                         X ~ Bin(10,0.3)
+
+                0.4                                                 0.4
+
+    Probablity  0.2                                     Probablity  0.2
+
+                0.0                                                 0.0
+
+                     0 5 10 15 20                                        0  5 10 15 20
+                                       X ~ Bin(20,0.3)
+
+                0.4
+
+    Probablity  0.2
+
+                0.0
+
+                           0 5 10 15 20
+
+                               Figure 1.7: Illustrations of the binomial distribution.
+Example 17: List the probability table and plot the line chart of X ∼ b(3, 2/3).
+
+     Solution
+1.6. RANDOM VARIABLES AND PROBABILITY DISTRIBUTIONS                                      21
+
+                 X ~ Bin(5,0.8)                                         X ~ Bin(10,0.8)
+
+            0.4                                                 0.4
+
+Probablity  0.2                                     Probablity  0.2
+
+            0.0                                                 0.0
+
+                 0 5 10 15 20                                        0  5 10 15 20
+                                   X ~ Bin(20,0.8)
+
+            0.4
+
+Probablity  0.2
+
+            0.0
+
+                           0 5 10 15 20
+
+                               Figure 1.8: Illustrations of the binomial distribution.
+Example 18: A salesman makes a sale on average to one client in 10. If he has 4 clients to meet on
+in one day, what is the probability that
+(a) He makes four sales?
+(b) He makes less than one sale?
+(c) He makes at least one sale?
+(d) Calculate mean and standard deviation of number of his sales?
+
+     Solution
+22             1. INTRODUCTION TO PROBABILITY
+     Solution
+2
+Stochastic Processes
+
+Let S be a set which we will call the state space. Typically S will be a subset of N, Z, R or Rd. We are
+interested in random variables taking values in S. In addition, let I be a set which we call the index
+set. Typically I = N = {0, 1, 2, 3, . . . } or R+ = {i ∈ R, i ≥ 0}.
+
+    A family of {X(i), i ∈ I} of random variables each taking values in S is called a stochastic process.
+Stochastic processes model the evolution in time of a random phenomenon, such that for
+
+         I = N, is a district time stochastic process (Xi, i ∈ N)
+
+and for
+
+         I = R+, is a continuous time stochastic process (Xi, i ∈ R+).
+
+All the knowledge we can obtain about a stochastic process is contained in the joint distributions, for
+example if I = N, S ⊂ N, we want all probabilities of the form
+
+                             P (X1 = k1, X2 = k2, . . . , Xn = kn)
+
+where {k1, . . . , kn ∈ S}.
+
+Example: One-dimensional Random Walk. Let
+
+                                                      S = Z, I = N
+
+and {X(n), n ∈ N } be a sequence of independent and identically distributed (iid) random variables
+with
+
+                                   P (X(n) = 1) = p, P (X(n) = −1) = 1 − p.
+                                                             23
+24                                                               2. STOCHASTIC PROCESSES
+
+The random walk is the process {S(n), n ∈ N } where each
+
+                                         S(n) = X1 + X2 + X3 + · · · + Xn.
+
+Note that S(n) takes any values from −n to n. A random walk is called symmetric random walk if
+p = 1/2 and X1 = 0. You can experiment further yourself by using the following Rcodes.
+
+                                                10
+
+       30
+
+       20                                       0
+
+       10                                       −10
+
+       0                                        −20
+
+       −10
+
+            0  200  400         600  800  1000       0      200  400         600  800  1000
+
+                         Index                                        Index
+
+               Figure 2.1: Two sample path simulations from a symmetric random walk.
+
+R Codes
+
+x<- 0               # X1 Initial value
+
+N = 1000                 # Sample size
+
+p = 0.5             # Probability
+
+RW- numeric(N)                  # Define a sequence of size N
+
+RW[1]<- x                       # Let the first value be x
+
+## Random walk simulation
+
+for(i in 2:N){
+
+       u<- rbinom(1,1,p)
+
+       ifelse(u == 0,RW[i]<- RW[(i - 1)] - 1
+
+, RW[i]<- RW[(i - 1)] + 1)
+
+    }
+
+## Plot the random walk
+                                                                                  25
+
+200
+
+                                         200
+
+150
+
+                                         150
+
+100
+
+                                         100
+
+50                                       50
+
+0                                        0
+
+     0  200  400         600  800  1000       0  200  400         600  800  1000
+
+                  Index                                    Index
+
+Figure 2.2: Two sample paths simulations from an asymmetric random walk where in p = 0.6 and
+q = 1 − p = 0.4.
+
+plot(RW, type = ,l,, lwd = 1, lty = 1)
+Try to simulate diﬀerent paths using diﬀerent sample sizes (N) and diﬀerent values for p.
+
+Example 1: Find P (S(2) = 0) for a random walk {S(n), n ∈ N}. Show that it has its maximum
+value when the random walk is symmetric.
+
+Solution:
+
+    P (S(2) = 0) = P ({X(2) = −1, X(1) = 1} ∪ {X(2) = 1, X(1) = −1})
+                    = P (X(2) = −1, X(1) = 1) + P (X(2) = 1, X(1) = −1)
+                    = P (X(2) = −1)P (X(1) = 1) + P (X(2) = 1)P (X(1) = −1) by independence
+                    = p(1 − p) + (1 − p)p = 2p(1 − p).
+
+Diﬀerentiating P (S(2) = 0) with respect to p, we see easily that it attains its maximum value when
+1 − 2p = 0, i.e. p = 1/2. Thus, maximum values is 2 × 1/2 × 1/2 = 1/2.
+26  2. STOCHASTIC PROCESSES
+3
+Markov Chain
+
+3.1 Deﬁnition and examples
+
+In general a stochastic process has the Markov property if in any prediction of future, knowledge of the
+entire past is of the same value as knowledge of the present.
+
+    Many of the most popular stochastic processes used in both practical and theoretical and work have
+this property. If S ⊆ R, it is a Markov process and if S ⊆ N or Z, we talk of a Markov chain.In this
+module we only look at Markov chains with discrete time.
+
+Deﬁnition A stochastic process {X(n), n = 0, 1, 2, . . . } is called Markov chain if
+
+          P (X(n + 1) = kn+1|X(n) = kn, X(n − 1) = kn−1, . . . , X(1) = k1, X(0 = k0)
+
+          = P (X(n + 1) = kn+1|X(n) = kn),                                             (3.1)
+
+for all k0, k1, . . . , kn+1 ∈ S and all n ∈ N .
+
+Note: Think of time instants
+     0, 1, 2, 3, . . . , n − 1 to be “the past”.
+
+ n to be “the present”.
+
+ n + 1 to be “the future”.
+
+The probability that X(n + 1) = j given that X(n) = i is called the one-step transition probability and
+
+we write
+
+                             pinj,n+1 = P (X(n + 1) = j|X(n) = i).
+
+                                                   27
+28                                                                                         3. MARKOV CHAIN
+
+In all the examples we consider to have stationary transition probabilities, that is
+
+                                                 Pinj,n+1 = Pij
+
+is the same for all values on n, so the probability of going from i to j in one second (say) is the same
+starting out at time 1, time 2, time 3 etc. We can collect all the transition probabilities together into
+a matrix P = (Pij) called the transition probability matrix or sometimes transition matrix, as follows:
+
+                                       P00 P01 P02 . . . 
+
+                                           P10  P11       P12  ... 
+                                                                   
+
+                                           P20  P21       P22  ...   
+                                                                     
+
+                                           ...       ...  ...   ...  .
+                                                                     
+                                                                     
+
+                                                                     
+
+                                       Pi0 Pi1 Pi2 . . . 
+                                       ... ... ... ... 
+
+Now if S is inﬁnite, this is an inﬁnite matrix, which is pretty hard to deal with mathematically. Even
+so, we have two properties which automatically hold:
+
+(i) For all i, j ∈ S, Pij ≥ 0.
+
+(ii) For all i ∈ S,  ∞    Pij  =  1,  that  is   sum  of   the  rows  of  the  transition  matrix  is  1.
+                     j=1
+
+Conversely, any matrix which satisﬁes (i) and (ii) is said to be stochastic. Markov chains are completely
+deﬁned once their transition matrix and initial condition, P0j, are speciﬁed.
+
+    In many interesting samples, S will be ﬁnite and have say n elements. In this case P is an n × n
+matrix. One of the reasons why Markov chain theory is interesting mathematically is the nice interplay
+between probability and matrix algebra. We will develop the ﬁrst few steps in this. First some examples.
+
+Example 1: Communication system - Starting at time zero, a binary symbol (0 or 1) is transmitted
+every second across a simple communication channel to a receiver. The probability of successful trans-
+mission (i.e. 0 → 0 and 1 → 1) is 1 − p and the probability of error (i.e. 0 → 1 and 1 → 0) is p, where
+0 ≤ p ≤ 1 (in practice p should be small).
+
+    We can model this as a discrete Markov chain with state space S = {0, 1}. The transition matrix is
+
+                                  P00 P01                   1−p           p    .
+                                                      =
+                                  P10 P11                       p 1−p
+3.1. DEFINITION AND EXAMPLES                                           29
+
+In this simple example, not only the rows, but also the columns sum to 1. In general, stochastic matrices
+which have this property are called doubly stochastic.
+
+Example 2: Random walk - Random walks are another example of Markov chains. Let Pi,i+1 =
+P (S(n) = i + 1|S(n − 1) = i) = p and Pi,i−1 = P (S(n) = i − 1|S(n − 1) = i) = q. We set the initial
+condition as P01 = 1. Transition matrix of the random walk process is
+
+                                                         
+         0                             1 0 0 ...
+
+                             1  −  p  0     p  0   .  ..  
+   
+                                                             .
+                                                          
+
+    0 1−p 0 p ... 
+
+    ...                               ... ... ...         
+
+Example 3: A Gambling - A gambler at each game wins £1 with probability p or loses with probability
+1 − p. He gives up either when he goes broke or attains a fortune of £M . We can model this as a
+Markov chain with state space S = {0, 1, 2, . . . , M } and transition probabilities P00 = PMM = 1 and
+
+                              Pi,i+1 = p, Pi,i−1 = 1 − p.
+
+This process is called a ﬁnite state random walk. The states 0 and M are called absorbing as once you
+enter them, you can never leave. Let M = 4, the transition matrix is
+
+      1                                  0     0 0 0
+
+       1−p 0 p 0 0 
+                                                                
+
+P  =                            0     1−p      0      p   0       .
+                                                                
+
+                                                                
+
+       0 0 1−p 0 p 
+                                                                
+
+                                 0 0 0 01
+
+Example 4: Gene frequencies - Let (X1, X2, X3, . . . ) be the number of individuals in successive
+generations with a particular genetic trait, e.g. long legs, blue eyes, etc. For simplicity, we will take the
+population size M to be constant in time. If Xn = i, it may be seen reasonable (as a ﬁrst approximation)
+to argue that any member of the (n + 1)th generation has the trait with i/M , independently of all the
+others. We can then model Xn, n ∈ N as a Markov chain with state space S = {0, 1, 2, . . . , M } and
+binomial transition probabilities:
+
+           M                              ij    1−     i M−j        ,
+Pij = j
+                                       M               M
+30                                          3. MARKOV CHAIN
+for each 0 ≤ i, j ≤ M .
+
+3.2 Calculating Joint Probabilities
+
+Let πj(0) denotes the initial distribution, P (X(0) = j), and P the transition matrix (both are known)
+of a Markov chain. Any joint distribution can be obtained using the following theorem.
+
+Theorem 1 If (X(n), n = 0, 1, 2, . . . ) is a Markov chain, then
+        P (X(0) = k0, X(1) = k1, . . . , X(n + 1) = kn+1) = πk(0)Pk0,k1Pk1,k2 . . . P . kn−1,kn
+
+Proof We do a proof by induction. For the initial step, observed that
+
+                    P (X(0) = k0, X(1) = k1) = P (X(0) = i0)P (X(1) = k1|X(0) = k1)
+                                                     = πk(0)Pk0,k1 .
+
+Now assume the results holds for some n, then by the Markov property,
+
+             P (X(0) = k0, X(1) = k1, . . . , X(n + 1) = kn+1)
+              = P (X(n + 1) = kn+1|X(0) = k0, X(1) = k1, . . . , X(n) = kn)
+              × P (X(0) = k0, X(1) = k1, . . . , X(n + 1) = kn+1)
+              = P (X(n + 1) = kn+1|X(n) = kn)P (X(0) = k0, X(1) = k1, . . . , X(n) = kn).
+
+Hence the result holds for all n ∈ N, by induction.
+
+Example 5: A Markov chain (X(n), n = 0, 1, 2, . . . ) with state space {0, 1, 2} has transition matrix
+
+                          0.3 0.2 0.5 
+
+                          0.1 0.7 0.2 
+                                        
+
+                            0.2 0.4 0.4
+3.3. CHAPMAN KOLMOGOROV EQUATIONS                                                     31
+
+and initial distribution π0(0) = 0.25, π1(0) = 0.5 and π2(0) = 0.25. Calculate the joint probability
+P (X(0) = 0, X(1) = 2, X(2) = 1).
+
+Solution:
+
+3.3 Chapman Kolmogorov Equations
+
+We have already deﬁned the one-step transition probabilities for Markov chain. We can now extend this
+idea and deﬁne n-transition step probabilities as follows:
+
+           Pimj ,m+n = P (X(m + n) = j|X(m) = i).
+
+We will make our usual stationary assumption that these probabilities are the same for all values of m,
+
+i.e. that
+
+                   Pimj ,m+n = Pi(jn)
+
+where
+
+           Pi(jn) = P (X(n) = j|X(0) = i).
+
+Let us proceed as in the case n = 1 and deﬁne the n-transition step matrix P (n) by:
+
+            P0(0n)   P0(1n)       P0(2n)  ... 
+                      P1(1n)       P1(2n)
+             P1(0n)  P2(1n)       P2(2n)  ... 
+                                              
+                        ...          ...
+             P2(0n)                       ...  
+                     Pi(1n)       Pi(2n)       
+                        ...          ...
+             ...                          ...  .
+                                               
+                                               
+
+             Pi(0n)                            
+               ...
+                                          ... 
+                                           ... 
+
+In principle, each of the Pi(jn)s can be computed from the joint probabilities using Theorem 1 but the is
+simpler and more satisfying approach which we will look at it now.
+32                                                                        3. MARKOV CHAIN
+Lemma 1 If A, B and C are event sets, then                                               (3.2)
+
+                                        P (A ∩ B|C) = p(A|B ∩ C)P (B|C).
+
+Proof :
+
+                             P (A ∩ B ∩ C)
+         P (A ∩ B|C) =
+
+                                  P (C)
+
+                               =  P (A ∩ B ∩ C) P (B ∩ C)
+
+                                  B∩C                 P (C)
+
+                               = p(A|B ∩ C)P (B|C).
+
+From now on, we assume the state space is ﬁnite, S = {1, . . . , N }.
+
+Theorem 2: Chapman-Kolmogorov
+
+                                  N
+
+         Pi(jm+n) =                    Pi(km)Pk(jn),
+
+                                  k=1
+
+where P (m) and P (n) are the m and n-step transition matrices
+
+From the theory of matrices we recognise the above relation as the formula for matrix multiplication,
+so that P (n) = P × P (n−1). By iterating this formula, we obtain
+
+                                           P (n) = P n = P × P × · · · × P.
+
+Note
+
+(i) These results extend to inﬁnite state spaces. In that case, the sum on the right hand side of (3.2)
+    must be replaced by an (convergent) inﬁnite series.
+
+(ii) If A and B are N × N matrices, recall that their product C = AB is well-deﬁned and the entries
+     of C are given by the formula
+
+                                            N                             (3.3)
+
+                               Cij = AikBkj.
+
+                                           k=1
+3.3. CHAPMAN KOLMOGOROV EQUATIONS                                                   33
+
+(iii) The system (3.2) are called the Chapman-Kolmogorov equations in honour of their discoveries.
+
+Proof of theorem 2
+
+                             Pi(jm+n) = P (X(n + m) = j|X(0) = i)
+
+                                                                 N
+
+                                       = P (X(n + m) = j, X(n) = k|X(0) = i).
+
+                                                               k=1
+
+Now apply lemma 1 with A = X(n + m) = j, B = X(n) = k and C = X(0) = i to get
+
+                                           N
+
+               Pi(jm+n) = P (X(n + m) = j|X(n) = k, X(0) = i)p(X(n) = k|X(0) = i).
+
+                                          k=1
+
+Apply the Markov property within the ﬁrst term in the sum to get
+
+                     N
+
+Pi(jm+n) = P (X(n + m) = j|X(n) = k)p(X(n) = k|X(0) = i)
+
+                       k=1
+
+                       N
+
+                    =       Pi(kn)Pk(jn,m+n)
+
+                       k=1
+
+                       N
+
+                    =       Pi(kn)Pk(jm).
+
+                       k=1
+
+Comparing this last equation with (3.3) we see that
+
+                            P (m+n) = P (m) × P (n)
+
+in the sense of matrix multiplication, so that e.g.
+
+                                           P (2) = P × P.
+
+The general result follows from this by easy use of induction.
+34                                                      3. MARKOV CHAIN
+Example 6 For the Markov chain of Example 5, calculate
+
+  (i) P 2
+ (ii) P (X(2) = 2|X(0) = 1)
+
+     Solution:
+
+3.3.1 Absolute Probability π(n)
+
+Let πj(n) be the probability that after n steps the process be in state j, P (X(n) = j), and for all possible
+values of j is illustrated as a row vector:
+
+                                             π(n) = (π1(n), π2(n), . . . , πN(n)).
+
+Available information are transition matrix and initial distribution
+
+                                              π(0) = (π1(0), π2(0), . . . , πN(0)).
+
+We calculate π(n) using the following theorem.
+
+     Theorem 3 Let πj(0) and P be the initial distribution and transition matrix of a Markov process,
+     respectively. It can be shown that
+
+                                                      π(n) = π(0)P n
+
+Example 7: For the following Markov chain (X(n), n = 0, 1, 2, . . . ) with state space {0, 1, 2} and
+
+transition matrix
+
+                    0.3 0.2 0.5 
+
+                    0.1 0.7 0.2 
+                                  
+
+                      0.2 0.4 0.4
+3.3. CHAPMAN KOLMOGOROV EQUATIONS                                                        35
+
+ﬁnd the distribution of X(2) if we know that P (X(0) = 0) = 0.3 and P (X(0) = 1) = 0.5.
+
+Solution:
+
+3.3.2 Gambler’s ruin
+
+We discuss further properties of simple random walks under the well known problem of gambler’s ruin.
+Suppose that A has an initial capital of i units and B starts with N − i, where a and i are positive
+integers and N > i. The gambler A wins one unit with probability p and loses one unit with probability
+q = 1 − p in the next contests.
+
+    The process S(n), which represents his fortune after n contests, is clearly a random walk. If N = ∞,
+we say the opponent is inﬁnitely rich or the random walk is unrestricted. Note that once the state 0
+is reached, the process remains in that state. We are interested in the event of reaching 0 which is
+commonly known as the gambler’s ruin.
+
+Remarks
+
+ There is a deﬁnite advantage to player A in each individual trial if p > q.
+
+ There is a deﬁnite advantage to the opponent in each individual trial if p < q.
+
+  A “fair” contest  corresponds  to  p=  q  =  1  .
+                                                2
+
+Gambler’s problem: probability of winning Let Ci be the event that A reaches £N when starting
+with initial fortune i. Then the events S(n) = N for (n = N − i, N − i + 1, . . . ) are mutually exclusive,
+
+thus we have                                       ∞
+
+                                  P (Ci) =            P (S(n) = N ).
+
+                                             n=N −i
+
+Note: The player B, with the initial fortune N − i, must play at least i games in order to reach
+
+S(n) = N .
+36                                                           3. MARKOV CHAIN
+
+    Let
+                                Pi = P (gambler eventually reaches £N |S(0) = i)
+
+(or simply Pi = P (£N |S(0) = i)) be the probability that the gambler eventually reaches £N starting
+with the initial fortune i which can be obtained as
+
+        Pi = P (£N, W |S(0) = i) + P (£N, W c|S(0) = i)      (3.4)
+           = P (£N |S(0) = i, W )p + P (£N |S(0) = i, W c)q
+           = P (£N |S(1) = i + 1)p + P (£N |S(1) = i − 1)q
+
+where W is the event that A wins the ﬁrst game, p(W ) = p, and W c is the event that A loses the ﬁrst
+game, p(W c) = 1 − p = q. Equation (3.4) can be written as
+
+        Pi = Pi+1p + Pi−1q.                                  (3.5)
+
+It can be seen that Equation 3.5 is a second order linear homogeneous diﬀerence equation. The boundary
+conditions for the Equation 3.5 are
+
+                                                  P0 = 0 and PN = 1.
+
+That is if the gambler starts with the initial fortune of N then the reaching £N is certain and if the
+gambler starts with the initial fortune of N then the ruin is impossible. The next step is to ﬁnd a
+formula for Pi. First rewrite Equation (3.5) as
+
+        (p + q)Pi = Pi+1p + Pi−1q
+
+and so
+
+                        q
+        Pi+1 − Pi = p (Pi − Pi−1).
+3.3. CHAPMAN KOLMOGOROV EQUATIONS                                                    37
+                                                                                  (3.6)
+Since P0 = 0,
+
+                         i=1                       q                     q2
+                         i=2         P2 − P1 = p P1                      p P1
+
+                                                   q
+                                     P3 − P2 = p (P2 − P1) =
+
+                               ... ... ...
+
+                                                          q i−1
+                         i=i−1             Pi − Pi−1 = p         P1.
+
+Adding these equations yields
+
+                                            q         q2         q i−1
+                         Pi − P1 = P1         +           +···+                .
+                                            p         p               p
+
+When we sum the geometric progression, we obtain
+
+                                       1−(q/p)i  P1      if p = q
+                                       1−(q/p)           if p = q = 1/2.
+
+                               Pi =
+
+                                      iP1
+
+Now, by knowing PN = 1,
+
+                                          1−(q/p)N   P1  if p = q
+                                           1−(q/p)       if p = q = 1/2.
+
+                         PN = 1 =
+
+                                         N P1
+
+Then P1 is                             1−(q/p)
+
+                                       1−(q/p)N          if p = q
+                               P1 =                       if p = q = 1/2.
+
+                                      1                  if p = q
+                                                          if p = q = 1/2.
+                                                N
+
+Finally, substitute the value of P1 in Equation 3.6
+
+                                      1−(q/p)i
+
+                                      1−(q/p)N
+                               Pi =
+
+                                     i
+
+                                               N
+38                                                                              3. MARKOV CHAIN
+
+Remarks                                                              if p > q
+     We can show that as N → ∞                                      if p ≤ q.
+                                                         1 − (q/p)i
+                                              Pi =
+                                                         0
+
+     If p > 1/2, there is positive probability that the gambler’s fortune with increase indeﬁnitely.
+     If p ≤ 1/2, he eventually goes broke against an inﬁnitely rich opponent.
+
+3.4 Classiﬁcation of states
+
+3.4.1 Some Deﬁnitions
+
+Deﬁnition: Accessible states - State j is said to be accessible from state i if Pi(jn) > 0 for some n ≥ 0.
+That is if we start in state i at some time, then the process has a chance of entering state j at some
+later time. Note: If j is not accessible from i, then Pij = 0.
+
+Deﬁnition: Communication - Two states that can access each other are said to communicate, and
+is illustrated as
+
+                                                           i ↔ j.
+
+Note: Any state communicate with itself:
+
+                                            Pi(i0) = P (X0 = i|X0 = i) = 1.
+
+Consider communication as an equivalence relation
+     Reﬂexive: i ↔ i, for all i ≥ 0.
+     Symmetric: if i ↔ j then j ↔ i, for all i, j ≥ 0.
+     Transitive: if i ↔ j and j ↔ k, then i ↔ k, for all i, j, k ≥ 0.
+
+Communication induces a partition of states into classes so that
+     Two communicating states are in the same class.
+     Two classes are either disjoint or identical.
+3.4. CLASSIFICATION OF STATES                                                                     39
+
+ Communication divides up the state space.
+
+A Markov chain is irreducible if all states communicate with each other (only 1 class exists).
+
+Example 8 Classify the following Markov chain with states S = {0, 1, 2, 3} and transition matrix
+
+                                                               
+
+                                     0.5 0.5 0 0
+
+                                    0.5  0.5       0     0     
+
+                   P  =                                          .
+                                                               
+
+                                0.25 0.25 0.25 0.25 
+                                                               
+
+                                     0001
+
+Solution:
+
+Example 9: Specify the classes of the following Markov chain with states S = {0, 1, 2, 3} and
+
+transition matrix                                        
+
+                                          0.5 0.5 0 0
+
+                                         0.5  0.5  0  0  
+                                     
+                               P  =                        .
+                                                          
+
+                                      0 0 1 0
+                                                         
+
+                                          0 0 01
+
+Solution:
+40                                                                                                          3. MARKOV CHAIN
+     Solution:
+
+3.4.2 Classiﬁcation of States
+
+Let us deﬁne the probability of the ﬁrst passage times of the chain as
+
+                fi(jn) = p(X(1) = j, X(2) = j, . . . , X(n − 1) = j, X(n) = j|X(0) = i)
+
+and
+                                                                                             ∞
+
+                               fij =                                                            fi(jn).
+
+                                      n=1
+
+Also, we deﬁne the probability of the ﬁrst return to origin as
+
+                                                                                                ∞
+
+                               fi = fii =                                                          fi(in).
+
+                                           n=1
+
+Let fi denotes the probability that a process starting in state i ever returns to i
+
+ State i is recurrence if
+
+                            fi = P (X(n) = i for some n ≥ 1|X(0) = i) = 1.
+
+ State i is transient if
+                               fi = P (X(n) = i for some n ≥ 1|X(0) = i) < 1.
+
+In addition, we deﬁned absorbing states as states that once the process reaches to these states, never
+leaves them.
+3.4. CLASSIFICATION OF STATES                                                                  41
+
+Remarks If a Markov chain starts in state i and is
+     recurrent, then it will return to state i for inﬁnite number of times;
+
+     transient, then the process will be in state i for n time periods (including the current state) with
+       the following probability
+                                                    fin−1(1 − fi), n ≥ 1.
+       This is a geometric distribution with ﬁnite mean 1/(1 − fi).
+
+3.4.3 Expected number of visits
+
+Let
+
+                                                         1    if Xn = i
+                                               In =           if Xn = i
+
+                                                         0
+
+and  ∞    In  represents   the     number  of  periods  that  the  process  is  in  state  i.
+     n=0
+
+                                      ∞                     ∞
+
+                                   E( In|X0 = i) = E(In|X0 = i)
+
+                                      n=0                   n=0
+                                                             ∞
+
+                                                        = P (Xn = i|X0 = i)
+
+                                                            n=0
+
+                                                            ∞
+
+                                                        =        Pi(in).
+
+                                                            n=0
+
+This leads to the following proposition
+
+Proposition 1 State i is
+
+      recurrence if  ∞    Pi(in)  =  ∞;
+                      n=0
+
+      transient if   ∞    Pi(in)  <  ∞.
+                      n=0
+
+Corollary 2 If state i is recurrent and state i communicates with state j, then state j is recurrent.
+
+Remarks
+     A transient state will be visited a ﬁnite number of times.
+
+     In a ﬁnite state Markov chain, not all states can be transient (since the process must reside at
+       some state and transient states cannot be visited after some ﬁnite time any more).
+42                                                                                           3. MARKOV CHAIN
+
+Example 10 For the Markov chain in Example 8
+
+(a) Find p(iin) up to 3 steps.
+
+(b) Suggest what   ∞    p(iin)  will  be,  and  therefore  whether  each  state  is  either  transient  or  recurrent
+                   n=1
+
+    Solution:
+
+Corollary 3 If state i is transient then pi(jn) → 0 as n → ∞ for all i.
+
+Example 11 Determine the recurrent states of the Markov chain with states S = {0, 1, 2, 3, 4} and
+
+transition matrix
+
+                                          0.5 0.5 0 0 0 
+
+                                          0.5  0.5 0 0             0
+                                                0 0.5 0.5             
+                                                 0 0.5 0.5
+                                P     =    0                       0       .
+                                                                         
+
+                                                                         
+
+                                         0                         0
+                                                                      
+
+                                            0.25 0.25 0 0 0.5
+
+    Solution:
+3.4. CLASSIFICATION OF STATES                                                                                      43
+
+Corollary 3: If state j is transient then pi(jn) → 0 as n → ∞ for all i.
+
+3.4.4 Application: Random Walk
+
+Notation: If (an), n ∈ N and (bn), n ∈ N are two sequences then an ∼ bn means
+                                                        lim an = 1
+                                                       n→∞ bn
+
+e.g. (n + 1) ∼ n.
+
+Fact 1: If an ∼ bn, then an < ∞ if and only if bn < ∞.
+
+Fact  2  (Stirling’s  approximation):  n!  ∼  nn+  1      √       .  (No    proof)
+                                                   2  e−n 2π
+
+Application: In a random walk with state space consisting of integers (inﬁnite Markov chain, S ∈ Z)
+                                                 i = 0, ±1, ±2, ±3, . . .
+
+                                       Pi,i+1 = p, Pi,i−1 = 1 − p (0 < p < 1)
+
+All states communicate, thus all states are either all transient or all recurrent (Corollary 2)
+
+Proof Consider state 0 and determine if       ∞       P0(0n)  is  ﬁnite  or  inﬁnite.  After  an  odd  number  of  steps
+we must have                                  n=1
+
+                                              P0(02n+1) = 0.
+
+To get back to zero after 2n steps we must have won n and lost n, using binomial distribution
+
+                              P0(02n) =            2n         pn(1 − p)n
+                                                   n
+
+                                           =     (2n)!            −  p))n.
+                                                       (p(1
+                                                 (n!)2
+
+By Stirling’s approximation:                                           √
+                                                                  e−2n 2π
+                                       (2n)!  ∼  (2n)2n+      1
+                                                              2
+44                                                                                  3. MARKOV CHAIN
+
+and
+                                                (n!)2 ∼ (n)2n+1e−2n 2π.
+
+Thus,
+
+                                    P0(02n)     (2n)2n+  1       √            p))n
+                                                         2  e−2n 2π
+
+                                             ∼  (n)2n+1e−2n 2π       (p(1  −
+
+                                                  4n  (p(1 − p))n
+                                             =√
+                                                nπ
+
+                                                (4p(1 − p))n
+                                             =√                 .
+                                                      nπ
+
+By Fact 1,  ∞    P0(02n)  <  ∞  if  and  only   if
+            n=1
+
+                                                ∞ (4p(1 − p))n
+                                                      √            <∞
+                                                            nπ
+                                                n=1
+
+                                ⇔ 4p(1 − p) < 1 ⇔ p < 1/2 or p > 1/2
+
+If p = 1/2, then series diverges. Therefore,
+
+     if p = 1/2, then all states are recurrent;
+
+     if p = 1/2, then all states are transient.
+
+Note: The symmetric random walk is also recurrent in two dimensions but is transient in higher
+dimensions.
+4
+
+Renewal Process
+
+4.1 Introduction
+
+Suppose a system that works with a single component and when this single component fails, it is replaced
+by an identical component (called renewal) with the same lifetime probability. For now, assume there
+is no delay at replacement. How many renewals do we expect in a given time?
+
+    Let N (t) be the number of renewals up to and including time t (assume the ﬁrst component is
+installed at time t = 0) and Xr non-negative random variable that represents the time to failure of the
+rth component measured from its introduction and Sn the time to failure of the ﬁrst n component, and
+is given by
+
+                                              Sn = X1 + X2 + · · · + Xn.
+
+     Deﬁnition: N (t) is a renewal process if Xr’s are i.i.d. random variables. We deﬁne the
+     distribution function of X as
+
+                                                  F (X) = P (Xr ≤ x).
+     When an event occurs, we say that a renewal has taken place.
+
+Furthermore, we let µ = E(Xn), n = 1, 2, 4, . . . and limt→∞ N (t) = ∞ (without proving it).
+
+Example 1:
+     Collection of light bulbs: as soon as one fails replace it with another. N (t) is the number of light
+       bulbs failed by time t.
+                                                             45
+46                                                                  4. RENEWAL PROCESS
+
+     Cars on a motorway: assume distances between cars is i.i.d. Number of cars passing a ﬁxed point
+      is a renewal process.
+
+4.2 Distribution of Renewals (N (t))
+
+Suppose that N (t) ≥ n, then at time t more than n renewal have occurred, therefore Sn ≤ t. Conversely,
+suppose that Sn ≤ t, then at time t at least n renewal have occurred, therefore N (t) ≥ n. Hence,
+
+                                  N (t) ≥ n ⇔ Sn ≤ t.
+
+Now let Fn(t) = P (Sn ≤ t), then
+
+    P (N (t) = n) = P (N (t) ≥ n) − P (N (t) ≥ n + 1)
+
+                                  = P (Sn ≤ t) − P (Sn+1 ≤ t)                                 (4.1)
+                                  = Fn(t) − Fn+1(t).
+
+In principle, we can use (4.1) to calculate distribution of N (t).
+
+4.3 Expected Number of Renewals
+
+For each t ≥ 0 deﬁne M (t) = E(N (t)) which is called the Renewal Function.
+
+     Lemma 1: Suppose X is random variable, taking values 1, 2, 3, . . . , then
+
+                                                                                          ∞
+
+                                                E(X) = P (X ≥ n).
+
+                                                                                         n=1
+4.3. EXPECTED NUMBER OF RENEWALS                                                47
+
+Proof:
+
+                                           ∞
+
+                         E(X) = nP (X = n)
+
+                                          n=1
+
+                                 = P (X = 1) + 2P (X = 2) + 3P (X = 3) + . . .
+
+                         = P (X = 1) + P (X = 2) + P (X = 3) + . . .
+
+                         + P (X = 2) + P (X = 3) + . . .
+
+                         + P (X = 3) + . . .
+
+                         = P (X ≥ 1) + P (X ≥ 2) + P (X ≥ 3) + . . .
+
+                               ∞
+
+                         = P (X ≥ n)
+
+                             n=1
+
+and the result follows.
+
+    Lemma 1 allows us to calculate
+
+                                               M (t) = E(N (t))
+
+                                                                                        ∞
+
+                                                      = P (N (t) ≥ n)
+
+                                                                                      n=1
+
+                                                                                        ∞
+
+                                                      = P (Sn ≤ t)
+
+                                                                                      n=1
+
+                                                                                        ∞
+
+                                                      = Fn(t).
+
+                                                                                      n=1
+
+Note: The expected number of renewals is known as the renewal function and uniquely determines the
+process N (t).
+48                                                                       4. RENEWAL PROCESS
+
+4.3.1 Special Case: Poisson Process
+
+The Poisson process with parameter λ whose interoccurrence times have the exponential distribution
+F (x) = 1 − e−λ x, x ≥ 0. Since N (t) has a Poisson distribution, then
+
+    Pr(N (t) = n) =  (λ t)ne−λ t     , n = 0, 1, . . . ,
+
+                     n!
+
+and
+                                                M (t) = E[N (t)] = λ t.
+
+Example 2: Consider a renewal process in which the failure times are exponentially distribution with
+parameters λ. If
+
+                                                        M (t) = 2t
+
+then what is the distribution of the number of renewals occurring by time 10?
+
+Solution: Let M (t) = E(N (t)) = λt with λ = 2. Then N (t) is a Poisson process with intensity 2:
+    Thus, for example, the probability of 8 renewals by time 10 is
+                                       P (N (10) = 8) = e−20 208 = 0.00131.
+                                                                    8!
+
+Genderalising this example, we see that N (t) is Poisson process of intensity λ if and only if M (t) = λt.
+    We can show M (t) < ∞ ∀ t < ∞.
+
+4.3.2 Renewal Equation
+
+Let Sn be the time to failure of the ﬁrst n components, and is given by
+
+                                              Sn = X1 + X2 + · · · + Xn.
+
+Suppose that Xi, for any i = 1, . . . , n, has a probability density function (pdf) of
+
+                                                                                                     x
+
+                                               F (X = x) = f (x)dx.
+
+                                                                                                   0
+4.3. EXPECTED NUMBER OF RENEWALS                                                                             49
+
+We will deﬁne an integral equation which is always satisﬁed by M (t):
+
+                 M (t) = E(N (t)) = E [E(N (t)|X1 = x)]
+
+                                 ∞
+
+                                   E(N (t)|X1 = x)f (x)dx.
+
+                               0
+
+Now suppose that the ﬁrst renewal starts at time x < t, then as a renewal process starts again,
+
+    number of renewals by time t = number of renewals by time x + number of renewals in time t − x,
+in other words,
+
+number of renewals by time t = 1 + number of renewals in time t − x.
+
+Thus
+
+               E(N (t)|X1  =  x)  =  1 + E(N (t − x))                                            if x < t
+                                                                                                 if x = t
+                                                                                                  if x > t.
+             
+
+             
+
+             
+
+             
+
+                E(N (t)|X1 = x) = 1
+
+             
+             
+             
+             
+             0
+
+As a result
+
+                                     t
+
+                 M (t) = [1 + E(N (t − x))f (x)] dx
+
+                                   0
+
+                          t
+
+                 = (1 + M (t − x))f (x)dx
+
+                        0
+
+                            t            t
+
+                 = f (x)dx + M (t − x)f (x)dx
+
+                 0                    0
+
+                                        t                                                                    (4.2)
+
+                 = F (t) + M (t − x)f (x)dx.
+
+                                      0
+
+Equation (4.2) is called the Renewal Equation. It can sometimes be used to obtain M (t).
+
+Example 3: Solve the renewal equation in Equation (4.2) when X1 is uniform on (0, 1).
+
+Solution: Let f (x) = 1 for 0 < x < 1. Thus,
+
+                                                                                               t
+
+                                                  F (t) = 1dx = t.
+
+                                                                                             0
+50                                                                       4. RENEWAL PROCESS
+
+                                        t
+
+    ∴ M (t) = t + M (t − x) × 1dx let y = t − x
+
+                                      0
+                                        0
+
+                 = t − M (y)dy
+
+                                      t
+                                        t
+
+                 = t + M (y)dy.
+
+                                      0
+
+                                           d M (t)
+                        ∴                                = 1 + M (t)
+                                                  dt
+
+                                           d M (t)
+                        ∴                                − M (t) = 1.
+                                                  dt
+
+Use the integrating factor e−t to obtain
+
+                                          d e−tM (t) = e−t.
+                                          dt
+
+Let M (0) = 0 ⇒ C = 1,      ∴ e−tM (t) = C − e−t
+                                      M (t) = Cet − 1.
+
+                        ∴ M (t) = et − 1 0 ≤ t ≤ 1.
+
+4.4 The elementary renewal theorem
+
+We want to investigate the rate of growth
+
+                        lim               N (t)      and lim   M (t)
+
+                        t→∞ t                               t→∞ t
+
+Consider SN(t) = X1 + · · · + XN(t). If N (t) = n, then XN(t) = Xn and SN(t) = Sn = X1 + Xn is the
+time at which the ﬁrst n renewals occur.
+
+    So we have SN(t) ≤ t ≤ SN(t)+1
+
+                        ∴                 SN (t)  ≤    t    ≤  SN (t)+1
+                                          N (t)      N (t)      N (t)
+4.4. THE ELEMENTARY RENEWAL THEOREM                                                  51
+
+by the strong law of large numbers
+
+                                    SN(t) → µ as N (t) → ∞
+                                    N (t)
+
+                                    SN(t)+1 → µ as N (t) → ∞
+                                     N (t)
+
+Therefore                             t → µ as N (t) → ∞
+                                    N (t)
+
+where µ = E(X) is the mean interoccurrence time. So we have:
+
+                                         N (t) 1
+                                                → as t → ∞
+
+                                           tµ
+
+This leads to a fundamental result in renewal phenomena, known as the elementary renewal theorem:
+
+                                         E(N (t))  = lim  M (t) 1
+                                    lim                          =.
+                         t→∞             t         t→∞ t         µ
+
+Note that when N (t) is Poisson process with parameter λ
+
+                                    lim  E(N (t))            λt
+                                                   = lim = λ
+                                    t→∞     t         t→∞ t
+
+so the rate is µ = 1/λ.
+
+Example 4: A radio works on a single battery. As soon as the battery in use fails, it is immediately
+replaced with a new one. If the battery lifetime (in hours) is uniformly distributed over the interval
+(30, 60), at what rate should the batteries be changed?
+
+Solution: Let N (t) be the the number of batteries that have failed by time t. Then
+
+                                                  N (t) 1
+                                         lim          =.
+                                         t→∞ t            µ
+
+Now each Xn is uniformly distributed in (30, 60), so
+
+                                         f (x) =   1         1
+                                                          =,
+                                                  60 − 30 30
+52                                               4. RENEWAL PROCESS
+
+and       60              1 60          1 x2 60
+
+          µ = xf (x)dx =  30 30  xdx =  30 2 30  = 45.
+
+          30
+
+Therefore, the rate is 45, we should expect to replace one battery in a 45 hour period.
+
+Example 5: Suppose that in the previous example no surplus batteries are on hand so we must go
+out and buy a new battery every time it fails. Suppose the time to buy a new battery is uniformly
+distribution over (0, 1). What is the average rate that batteries are changes?
+
+Solution: Mean time between renewal is now
+                                                  µ = E(u1) + E(u2)
+
+where u1, u2 are distributed uniformly over (30, 60) and (0,1) respectively. Check E(u2) = 1/2
+                                               ∴ µ = 45 + 1/2 = 91/2.
+
+Thus, expect to repair 2 batteries in a 91 time period.
+
+4.5 Application
+
+Before we look at an application, we extend lemma 1 to the continuous case.
+
+Lemma 2:  Let Y be a non-negative random variable with density of f (.) and distribution function
+F (.).
+                                                                            ∞
+
+                                       E(Y ) = [1 − F (y)]dy
+
+                                                                          0
+
+Proof
+
+              E(Y ) =       ∞
+                     =
+                              xf (x)dx
+
+                          0
+
+                            ∞x
+
+                                  dy f (x)dx
+
+                          00
+4.5. APPLICATION                                                        53
+
+Introducing an individual function
+
+                                    Xx(y) = 1 if 0 ≤ y ≤ x
+                                            = 0 if y > x
+
+Then
+
+                                              ∞     ∞
+
+                  E(Y ) =                              Xx(y)dy f (x)dx
+
+                                    0            0
+
+                                             ∞     ∞
+
+                                    =                Xx(y)f (x)dx dy
+
+                                           0     0
+
+                                             ∞     ∞
+
+                                    =                f (x)dx dy
+
+                                           0     y
+
+                                             ∞
+
+                                    = P (Y ≥ y)dy
+
+                                           0
+
+                                             ∞
+
+                                    = [1 − F (y)]dy.
+
+                                           0
+
+4.5.1 Application: Age replacement policies
+
+Let X1, X2, . . . be the lifetimes of items that are successively placed in service. The next one begins
+service as soon as the previous one fails. We model N (t), the number of replacements put in by the
+t as a renewal process. If µ = E(XN ), the elementary renewal theorem tells us to replace items at a
+rate of 1/µ per time unit. However, it may be better to replace items before they fail because of the
+safety implications of the cost of failure.
+
+An age replacement policy: Replace items upon their failure or on reaching age T , whichever comes
+ﬁrst. Let us start by deﬁning the renewal interval as
+
+                                    FT (x) =     F (x) for x < T
+                                                 1 for x ≥ T.
+54                                                                        4. RENEWAL PROCESS
+
+and the mean renewal duration (by lemma 2) is:
+
+                                  µT =     ∞
+                                      =
+                                            [1 − FT (x)]dx
+
+                                         0
+                                           T
+
+                                            [1 − F (x)]dx < µ.
+
+                                         0
+
+Therefore, mean replacement rate
+
+                                                11
+                                                    >.
+
+                                                µT µ
+
+Now let Y1, . . . , YN be times between actual successive failures. Y1 is a random number of time periods
+of length T + A last time period whose distribution is that of failure but conditional on failure before
+
+time t, i.e.
+
+                                         Y1 = N T + Z
+
+where N and Z are random variables (N = 0, 1, . . . ). Now P (N ≥ k) is the probability of no failures
+in k independent time intervals of length T , i.e.
+
+                                  P (N ≥ k) = (1 − F (T ))k
+
+and
+
+                                 P (Failure before z, failure before T )
+                 P (Z ≤ z) =
+
+                                           P (Failure before T )
+
+                                  =  F (z)      0 ≤ z ≤ T.
+
+                                     F (T )
+
+Now E(Y1) = E(N T + Z) = T E(N ) + E(Z), by lemma 1,
+
+                 ∞
+
+              E(N ) = P (N ≥ k) + 0P (N = 0)
+
+                 k=1
+
+                 ∞                           1  −  F (T )
+                                                          ,
+              =       (1  −  F (T ))K    =      F (T )       sum of a geometric product
+
+                 k=1
+4.5. APPLICATION                                                                                                                55
+
+by lemma 2
+
+                                                    T      F (Z)
+
+                                  E(Z) = (1 −              F (T )    )dZ
+
+                                                 0
+
+                                                    1      T
+
+                                           =     F (T ) 0     (F (T ) − F (Z))dZ
+
+Therefore,
+
+                                        1                             T
+
+                            E(Y1) = F (T ) T (1 − F (T )) + 0 (F (T ) − F (X))dX
+
+                                        1                                          T
+
+                               =  F (T )   T − T F (T )) + T F (T ) − F (X)dX
+
+                                                                               0
+
+                                        1        T            T
+
+                               =  F (T ) 0          dx − F (X)dX
+
+                                                           0
+
+                                     1           T                        =  µT       .
+                               =
+                                  F (T ) 0        (1 − F (X))dX              F (T )
+
+{Y1, Y2, . . . }  generate  a  renewal  process  whose  long     run  mean   rate  of    failures  is  E  1    )  .  Depending  on
+                                                                                                          (Y1
+
+F , we may have
+
+                                                          11
+                                                               <.
+
+                                                       E(Y1) µ
+
+Suppose that each replacement (planned or not) costs £K and each failure incurs an additional penalty
+
+of £C. Multiplying costs by mean rates gives long run mean cost per unit time as a function of T :
+
+                                                      KC
+                                           C(T ) = +
+
+                                                      µT E(Y1)
+
+                                                    =      K + CF (T )
+
+                                                        T  (1  −  F  (X  ))dX
+                                                        0
+
+                                                       K + CF (T )
+                                                    =
+
+                                                             µT
+
+We can use calculus to minimise C some situations. For example, suppose K = 1 and C = 4 and
+lifetimes are uniformly distributed
+
+                                           ∴ F (X) = X (0 ≤ X ≤ 1)
+56                                                                                       4. RENEWAL PROCESS
+
+Then  T  (1  −  F (X))dX  =  T  (1  −   X )dX    =  T (1  −   T  )
+      0                      0                                2
+
+                                              ∴  C(T )  =     1 + 4T
+
+                                                             T (1   −  T  )
+                                                                       2
+
+                                dC      =  4T (1 −  T   )  −  (1    +  4T  )(1  −  T  )
+                                dT                  2
+
+                                                    [T (1 − T /2)]2
+
+for minimum                  dC = 0 ⇒ 2T 2 + T − 1 = 0
+                             dT
+                                                                       ∴ T = 1/2, −1,
+
+so optimum choice is T = 1/2.
+
+    Finally, we quote (without proof), the central limit theorem for renewal processes. For large t, N (t)
+
+is approximately normal with mean t/µ and variance tσ2/µ3 where µ and σ2 are the mean and variance
+
+of the interarrival distribution, i.e.
+
+                                                   
+
+                lim P          N (t) − t/µ      < x = √           1        x
+
+                                                                                exp(−y2/2)dy.
+                t→∞                     t σ2                        2π −∞
+                                          µ3
+

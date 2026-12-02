@@ -1,0 +1,8 @@
+Lecture 12 Review
+This week we covered:
+Solving systems of inhomogeneous ODEs
+examples
+After completing this weeks activities you should:
+Recall how to solve simple 1d inhomogeneous ODEs
+Be able to derive similar results for systems using Laplace transforms
+Go to top

@@ -1,0 +1,53 @@
+                      Linear Systems Problem Sheet 1
+           Revision of differential and difference equations
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+                                                                                         dx
+1. Write the following systems of differential equations in the form = Ax + b.
+
+                                                                                          dt
+
+(a)   dx1   =  3x1;       dx2      =  x3  − x2;         dx3  =  1
+      dt                  dt                            dt      2 x2.
+
+      d2x dx
+(b)        +3        − 4x − 4      =  0.
+      dt2       dt
+
+      dx                     d2y
+(c) = x − y;                 dt2 = x + y + sin 2t.
+
+      dt
+
+(d)∗  d3x   =  x  +  et.
+      dt3
+
+2. Write the following systems of difference equations in the form xn+1 = Axn + bn.
+
+(a) xn+1 = xn − yn; yn+1 = yn − zn; zn+1 = zn − xn.
+
+               1       + en) ;                     1    xn − e−n
+(b)   xn+1  =  2  (yn                     yn+1  =  −
+                                                     2
+
+(c)∗ xn+2 = −2xn.
+
+3. Find the solutions to the following differential equations.
+
+           dx 2               x(0) = 3.                           (b) dx = 3x + et;      x(0) = 0
+      (a) = − x;                         dx                            dt                       dx
+                                                                       d2x
+           dt 3              x(0) = 1, (0) = 0.                                        x(0) = (0) = 1.
+           d2x                            dt                      (d) dt2 = −4x;                 dt
+      (c) dt2 = 4x;
+
+4. Find the solutions to the following difference equations.
+
+            (a)   xn+1    =  −  2  xn  ;  x1 = 3.                 (b) xn+1 = 3xn + 4;  x1 = 0.
+                                3
+
+            (c)∗ xn+2 = −2xn;                   x1 = 0, x2 = 1.
+

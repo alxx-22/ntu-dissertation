@@ -1,0 +1,281 @@
+                                     Module Information
+
+                                     2026.01, Approved
+
+Summary Information                  Project and Professional Skills
+                                     MATH30324
+  Module title                       School of Science and Technology
+  Module code
+  School                             01-Sep-2025
+  Department
+
+Details
+
+  Date effective from
+  Date effective to (if applicable)
+Module description                          Overview and aims:
+
+                                            The Project and Professional Skills module combines a substantial, individual piece of work in
+                                            mathematics or its applications (supervised by a member of staff) with activities designed to
+                                            build understanding of the options available professionally after graduation, including relating
+                                            the requirements of graduate schemes to the skillset gained at University.
+
+                                            The project gives you the opportunity to demonstrate and document your skills, knowledge
+                                            and understanding of mathematics and its applications and to show your planning,
+                                            organisation and problem-solving abilities. The module also includes reflection on the skills
+                                            you have developed throughout your degree, and how these will benefit you in a work-like
+                                            environment beyond graduation. Your initiative and communication skills will make an
+                                            important contribution to the project module.
+
+                                            Module content:
+
+                                            The project is a supervised, individual piece of work in the discipline of mathematics or its
+                                            applications. Your project may be selected from a list of approved titles, or you may propose
+                                            your own project title. The choice of project will depend on your interests and skills, and is
+                                            likely to be influenced by the particular course that you are on and the modules you have
+                                            chosen. The project aims must provide sufficient scope for you to demonstrate your initiative
+                                            and analytic skills. In your project you are expected to extend your knowledge and experience
+                                            of mathematics and its applications beyond the taught curriculum. This may be achieved by
+                                            (for instance) extending the application of taught mathematics to areas that are new or
+                                            unfamiliar to you. Outline project aims are agreed between you and your project supervisor at
+                                            the start of the project.
+
+                                            Typically, a project would include most of the following:
+
+                                            information retrieval and literature search;
+                                            data collection and generation;
+                                            investigation and analysis;
+                                            discussion of theoretical aspects;
+                                            selecting, adapting and applying appropriate techniques;
+                                            using an appropriate software package or developing a suitable computer program.
+
+                                            Your supervisor will encourage you to develop, monitor and review a plan for your project.
+                                            During the normal, on-going supervision of the project, the project aims may be reviewed and
+                                            refined.
+
+                                            You will give an assessed oral presentation of your project towards the end of Term 1
+                                            (December). In this presentation you are required to outline your project, review what you have
+                                            accomplished so far, and present your future plan of work. The aim of this presentation is to
+                                            present your work to an academic audience. You will also present a poster of your project
+                                            work to a non-academic audience, including visiting employers at the Mathematics Degree
+                                            Showcase, who will contribute to marking your poster assessment.
+
+                                            The professional skills aspect of the module will be assessed via a reflective essay at the end
+                                            of the year, which is a synoptic assessment in which you will reflect on the skills you have
+                                            developed during your course and how these will translate to future graduate employment.
+
+                                            A full specification of what is required and how you should approach the work is given in the
+                                            Project and Professional Skills Handbook, which is available on NOW.
+
+Module level                                FHEQ Level 6
+                                            Classroom-based
+Module type                                 40
+                                            Learning through research, Synoptic Assessment
+Credit points (CP)
+
+Contribution to course mandatory learning,
+teaching and assessment approaches
+
+Module pre-requisites (where applicable)
+Offerings                MATH30324
+                         September
+  Offering               Clifton campus
+  Offering code          Active
+  Cohort start month     Full year
+  Main site of delivery  MATH30324-September-Clifton campus
+  Status
+  Module length          English
+  Name
+  Duration (weeks)
+  Language of study
+  Offering notes
+
+Module Learning Outcomes
+
+  Learning outcomes
+
+Code                     MLO1
+Description
+                         Plan and conduct a substantial investigation in mathematics or its applications, making use of relevant scientific methods of
+                         enquiry.
+
+Code                     MLO2
+Description              Demonstrate advanced knowledge and understanding of the mathematics that underpins the project.
+
+Code                     MLO3
+Description
+                         Construct and implement appropriate mathematical models, identifying assumptions and simplifications, and demonstrate
+                         expertise in calculation and manipulation to obtain solutions and assess their usefulness.
+
+Code                     MLO4
+Description              Select, adapt and apply appropriate mathematical, statistical, or computing techniques, and critically evaluate the results.
+
+Code                     MLO5
+Description
+                         Construct and communicate straightforward logical arguments and scientific information to an academic audience using
+                         good oral communication skills.
+Code         MLO6
+Description
+             Present a logical and coherent written account of a project in mathematics or its applications that synthesises information
+             from across the course and considers links to global challenges such as ethics, data security, sustainability, and equality,
+             diversity and inclusion.
+
+Code         MLO7
+Description  Communicate the results of your investigation to a non-specialist audience.
+
+Code         MLO8
+Description  Manage your own learning and make use of appropriate texts or other learning resources.
+
+Code         MLO9
+Description
+             Demonstrate knowledge of the current opportunities for Mathematics graduates and show an understanding of the aspects
+             of Mathematics applicable within different career sectors.
+
+Code         MLO10
+Description
+             Adapt specialised techniques previously learned in subject-specific computer packages for use in more widely used
+             software.
+
+Code         MLO11
+Description  Evidence professional competencies and reflective self-assessment.
+
+Code         MLO12
+Description
+             Analyse and develop your own personal experiences, skills, and strengths and weaknesses as a professional
+             mathematician, and articulate and reflect upon your personal learning journey, focussing on continued personal
+             development, employability skills, development of a professional mindset and emotional resilience.
+
+Learning activities
+
+  Learning activities
+Pedagogical approach Learning type      Learning activity Number of hours          Type of Work-Like      Delivery
+                                                                                   Experience (if
+                                                                                   applicable)
+
+Directed Learning       Lecture         Subject lecture  16
+
+Directed Learning       Seminar         Subject seminar  20                        Other work experience
+
+Directed Learning       Tutorial        Supervision      10
+
+Guided Independent      Preparing for   Presentation     20
+Learning
+                        assessment
+Guided Independent
+Learning                (formative and
+Guided Independent
+Learning                summative)
+
+                        Guided and      Research         254
+
+                        wider reading
+
+                        Preparing for   Dissertation     80
+
+                        assessment
+
+                        (formative and
+
+                        summative)
+
+Specific Operational Requirements
+
+Assessment              Formative
+                        Set exercises
+  Assessments           Set exercises
+                        Set exercises in class to support the synoptic assessment
+  Summative/Formative
+  Type                  Individual
+                        No
+  Activity
+                        MLO9, MLO11, MLO12
+  Element description)
+
+  Element grade
+
+  Eligible for in year
+  retrieval?
+  Module Learning
+  Outcome(s) Assessed
+
+Summative/Formative     Formative
+Type                    Dissertation
+                        Dissertation
+Activity                You may submit a draft chapter for feedback during the year (ideally January)
+
+Element description)    Individual
+                        No
+Element grade
+                        MLO1, MLO2, MLO3, MLO4, MLO5, MLO6, MLO8
+Eligible for in year
+retrieval?
+Module Learning
+Outcome(s) Assessed
+Summative/Formative   Summative
+Element number        1
+                      Oral assessment/presentation
+Type                  Presentation
+Activity              10
+                      No
+Weighting %           Oral presentation to a specialist audience at the end of Term 1 (December).
+Sub-elements
+                      Individual
+Element description)  No
+Element grade
+                      MLO1, MLO2, MLO3, MLO5
+Eligible for in year
+retrieval?
+Module Learning
+Outcome(s) Assessed
+
+Summative/Formative   Summative
+Element number        2
+                      Project output
+Type                  Poster
+                      10
+Activity              No
+                      Poster presentation to a non-specialist audience at the Mathematics Degree Showcase (March).
+Weighting %
+                      Individual
+Sub-elements          No
+
+Element description)  MLO2, MLO3, MLO7
+
+Element grade
+Eligible for in year
+retrieval?
+Module Learning
+Outcome(s) Assessed
+
+Summative/Formative   Summative
+Element number        3
+Type                  Dissertation
+Activity              Dissertation
+Weighting %           70
+Sub-elements          No
+Element description)  Dissertation
+Element grade
+                      Individual
+Eligible for in year  No
+retrieval?            MLO1, MLO2, MLO3, MLO4, MLO6, MLO8
+
+Module Learning
+Outcome(s) Assessed
+
+Summative/Formative   Summative
+Element number        4
+                      Portfolio
+Type                  Portfolio
+Activity              10
+                      No
+Weighting %           Synoptic assessment on employability
+Sub-elements
+                      Individual
+Element description)  No
+Element grade
+                      MLO9, MLO10, MLO11, MLO12
+Eligible for in year
+retrieval?
+Module Learning
+Outcome(s) Assessed
+

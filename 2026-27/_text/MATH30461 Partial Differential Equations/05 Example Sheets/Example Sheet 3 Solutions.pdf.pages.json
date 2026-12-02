@@ -1,0 +1,37 @@
+[
+    {
+        "page":  1,
+        "text":  "Page 1\nOSS..-\nay.—.e—\nExample Sheet 3 Solutions Page I\nc.-a.R.-\nsuo.-R",
+        "src":  "ocr"
+    },
+    {
+        "page":  2,
+        "text":  "Page 2\nQs\nCoS\no\ncosu\nc-+4-e_\noye-\ncos\ncos\nhw.e.k A-zo\nExample Sheet 3 Solutions Page 2\nYs-=o\nC as-OO",
+        "src":  "ocr"
+    },
+    {
+        "page":  3,
+        "text":  "Page 3\nExample Sheet 3 Solutions Page 3",
+        "src":  "image"
+    },
+    {
+        "page":  4,
+        "text":  "Page 4\nCase 1 represents exponential blow-up, which is unphysical.\nCase 2 could be a feasible solution, but is usually eliminated by most realistic boundary conditions.\nCase 3 is the physical solution that we\u0027re usually most interested in. This is a standing wave whose amplitude oscillates ove r time.\nExample Sheet 3 Solutions Page 4",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Page 5\nWe can\u0027t decide which solution to take because we don\u0027t have any boundary conditions, and we also don\u0027t really know what this\nequation might model, so we have no real intuition here. We consider all three solutions feasible unless we know otherwise.\nExample Sheet 3 Solutions Page 5",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Page 6\nExample Sheet 3 Solutions Page 6",
+        "src":  "image"
+    },
+    {
+        "page":  7,
+        "text":  "Page 7\nWe need four boundary conditions and two initial conditions to close the problem.\nExample Sheet 3 Solutions Page 7",
+        "src":  "text"
+    }
+]

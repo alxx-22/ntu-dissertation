@@ -1,0 +1,7 @@
+Introduction to Random Walks
+In this section we will look at:
+Definition of a stochastic process
+Introduction to random walks
+Expected value and variance of a random walk process
+We will cover this topic during lecture 3. You can find more details in Section 2: Stochastic Processes pages 23 to 26 of you lecture notes.
+Go to top

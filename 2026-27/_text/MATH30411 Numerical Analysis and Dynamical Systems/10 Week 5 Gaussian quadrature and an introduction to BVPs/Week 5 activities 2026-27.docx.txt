@@ -1,0 +1,46 @@
+Numerical Analysis & Dynamical Systems
+Activities for NTU Week 13 (w/c October 19th 2026)
+MATLAB preliminaries
+Using my files with MATLAB on campus
+[Instructions for doing this at home appear in section 3 at the end of this document.]
+Assuming you’re using MATLAB R2026a, when you start each MATLAB session:
+From HOME on the menu bar, choose Set Path and select Add Folder with Subfolders from the drop-down menu at top-left.
+In the window that pops up, scroll down the list of locations on the left hand side. From This PC, find and select the examples drive: examples (\\queen). [If you can’t find this, see section 1.2 below.]
+Select the BEARDAHCC folder and then (with a single click) highlight the work folder and hit the Select folder button. Don’t double-click on the work folder.
+After a short pause, the box will refresh and you can then choose the OK button.
+Do NOT try to save the changes - you need to follow through this procedure each time you enter MATLAB.
+You should now be able to use my files as normal. As a check, try something like help steep in the MATLAB command window.
+Can’t access the examples drive?
+If the examples drive is unavailable on your NTU machine, try the following:
+Open the File Explorer.
+Scroll down the list of locations on the left hand side to find Network.
+Right-click on Network and select Map network drive.
+In the Folder box enter \\queen\examples and then click on Finish. (You may also wish to tick the Reconnect at sign-in box.)
+Activities for NTU Week 13 (w/c October 19th 2026)
+This year, there’s a one-hour gap between the NA&DS lecture and seminar (both on Wednesday). If you’re free, this provides a great opportunity to do some of the below before the seminar, and hence consolidate your learning.
+In your own time (outside of class): 
+Read through section 2.7 of the notes.
+If you wish, read the Lecture 5 extras document, which goes through some of the demo material from the lecture in a bit more detail.
+OPTIONAL (or wait for next week): Read through section 3.1 of the notes up to the end of section 3.1.2. Pay particular attention to Examples 3.1, 3.2, 3.3 and the MATLAB examples. Note: this takes you further than was covered in the Week 5 lecture, but is good preparation for Week 6, when this will be covered in more detail.
+If you wish, review the lecture recording (accessed from the More menu, then Video (Panopto)).
+In the seminar, try Exercises 2.8, Q5, 7 if you didn’t do them last week. Then move on to Exercises 3.2, Q1. Help and guidance for all these questions appears below. 
+A worked solution for Exercises 2.8, Q7 will appear on NOW immediately after the seminar.
+In summary, try to do all of the above before next Wednesday’s lecture and you’ll be completely up-to-date. Note: you may have more time to do Exercises 3.2, Q1 next week, but it’s preferable to do it now.
+Exercises 2.8, Q5, 7. 
+Q5: for f(x) = x, find the true integral and the approximation using formula (10); they should be the same. Repeat for f(x) = x2, f(x) = x3 and f(x) = x4. In the last case, the true value and the approximation should be different, with an error of |0.4 – 0.2222| = 0.1778. The Lecture 5 extras document goes through very similar stuff.
+Q7: when t = a, what is x? When t = b, what is x? To approximate the integral: what are the values of a and b here? Use these values to get a formula for x in terms of t, and rearrange to get t in terms of x. Also differentiate to get dt/dx. Now re-write the original integral as an integral involving x instead of t – you’ll need to change the limits (when t = 0, what is x? when t = 1, what is x?) and substitute for t and dt in the original integral. Once your integral is wholly in terms of x and dx, use formula (10). [Answers: a = 0 and b = 1; the equivalent integral in terms of x is 
+Approximating this integral using formula (10) gives 0.746824.]
+OPTIONAL: if you’re particularly keen, try Exercises 2.8, Q6.
+End of last week’s material (Gaussian quadrature).
+Now, moving on to consider section 3 of the notes:
+Exercises 3.2, Q1.
+Q1: Follow the hint and show that the left-hand side simplifies to 0. [All we’re doing here is checking that  is the general solution to this ODE BVP. That is, it satisfies the differential equation.] We also need to find the values of C and D such that y(0) = -1 and y(2) = 1.98168 – this gives the particular solution that satisfies the differential equation and the boundary conditions. Note that this question has nothing to do with the shooting method!
+The first two coursework questions (of five) have been released - see the Assessment folder. Also see the Coursework Help document in the same folder for some general and some Question-specific hints and tips.
+Using my files with MATLAB at home
+Firstly, download the work.zip file from the Module Information folder on the NA&DS Learning Room. Now extract this file so that you have a work folder on your home machine. This folder should contain several sub-folders. (Alternatively, when you’re on campus copy the work folder to a flash drive, take it home and copy the folder to your own machine.)
+Assuming you’re using MATLAB R2026a:
+From HOME on the menu bar, choose Set Path and select Add Folder with Subfolders from the drop-down menu at top-left.
+In the window that pops up, scroll down the list of locations on the left hand side. Find and (with a single click) highlight the work folder on your machine and then hit the Select folder button. Don’t double-click on the work folder.
+After a short pause, the box will refresh. You can now tick the Save path for future sessions box and then the OK button.
+You should now be able to use my files as normal. As a check, try something like help steep in the MATLAB command window. 
+You should only have to do this process once as the Path should be saved for future use on your machine.

@@ -1,0 +1,88 @@
+                  Linear Systems Problem Sheet 9
+              System and transfer function matrices
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1.
+                                                            s −1 0 | 0
+
+                                                   0 s −1 | 0
+
+                                     P  (s)  =         0     0  s | 1 .
+                                                  
+
+                                                                            
+                                                   − − − | −
+
+                                                  −4 −8 −5 | 0
+
+Given the state-space system matrix P (s) above, determine the transfer function (matrix) of the
+system and hence determine the output of the system when the input has the following forms:
+
+(i) cos(2t);
+(ii) δ(t − 1) − δ(t − 3).
+
+2. Show that the state-space system matrix
+
+                                               s + 3 0 0 | 2 
+
+                                                0 s 1 | 1
+
+                           P         (s)    =       1     0     s+1      |  0  
+                                                                               
+
+                                                    −     −        − | −
+                                               
+
+                                                     0 −1 0 | 0
+
+gives rise to the transfer function
+
+                                        G(s) =          s2 + 4s + 5          .
+
+                                                     s(s + 1)(s + 3)
+
+What is the response of a system represented by P (s) to an input of u = 6e−t?
+
+3. Show that the system of diﬀerence equations
+
+                           x(k1+)1 = −xk(1) + xk(2) + u(k1) + uk(2)
+                           xk(2+)1 = −x(k1) − 3xk(2) + uk(2)
+
+                              yk = x(k1)
+
+gives rise to the state-space system matrix
+
+                                               z + 1 −1 | 1 1 
+
+                           P (z)            =       1     z  +  3  |  0  1    .
+                                                    −        −     |  −  −
+
+                                               
+
+                                                  −1 0 | 0 0
+
+By determining the transfer function matrix of the system, determine the response of the system
+
+to the input
+
+                                     u(k1)   =    1     (−3)k−2u(k − 2).
+                                     u(k2)        0
+4. Determine the transfer function of the system whose state-space system matrix is
+
+           z + 7 −6 | 4 
+
+P  (z)  =    4  z  −  3  |  3   ,
+             −     −     |  −
+
+           
+
+              1 −2 | 0
+
+and hence ﬁnd the response of the system to the input uk = δk1 + 3δk2.
+
+Write down the system of diﬀerence equations that give rise to the above state-space system
+matrix.
+

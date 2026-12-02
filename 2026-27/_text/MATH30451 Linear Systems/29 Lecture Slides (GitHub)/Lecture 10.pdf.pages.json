@@ -1,0 +1,82 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 10\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L10\nIntroduction to Markov processes\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Markov Processes\nA Markov process describes a system made up of elements that can be in one of\nseveral states, such that after a transition, the numbers in each state changes\naccording to certain probabilities",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Markov weather model (ctd)\nSuppose the model predicts the weather correct 75% of the time",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Note",
+        "src":  "image"
+    },
+    {
+        "page":  6,
+        "text":  "Multiplying out we see that\nx(1) = 3 (1) + 1 (2) x(1) = c(1)\n4 x​ 4 x​\nk+1 ​ k​ k​ 0​\n​ ​\n1 3 (2) (1) (2) x(2) = c(2)\nx = 4 x + 4 x k+1​\n​ k​ ​ k​ 0​\nNow suppose that cT = [1​ 0]​ , that is it is sunny today, then",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Note that\nχP T (t) = (t − 1) (t − 1\n2)\n​\nThus λ = 1 is a dominant eigenvalue and so for large k the vector xk​ will tend to a\nconstant vector x∗\nIt can be shown that this constant vector is given by the eigenvector v of P T\ncorresponding to λ = 1",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "More generally we define an n-state Markov process by a transition matrix\nP ∈ Rn×n given by\np p ⋯ p 11​ 1n ​\n12 ​\nP= p21 ​ p2n ​\n​ ​ ​ ​ ​ ​\n⋮ ⋮\np p ⋯ p n1​\nn2 ​ nn ​\nHere, Pij​ gives the probability of moving between states i and j",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Since states at different \u0027times\u0027 are related by the equation\nxk+1​ = P T xk ​\nWe have that for a given initial condition x0​ the solution is\nxk ​ = (P T k x0 ​\n) ​\nAs usual we can use the eigendecomposition of P T in order to compute powers\nof P T :",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "It is easy to show λ = 1 is an eigenvalue of P T since",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Linear Systems L10\nIntroduction to Markov processes\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 10.2\nThe transition matrix P1 ​ = 0 1 has characteristic polynomial given by\n[1​ 0]​\nχP1T (t) = (t + 1)(t − 1)\n​\n​\nAnd the eigenvector corresponding to λ = 1 is\nv = [0.5​ 0.5]​ T (Exercise)",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Example 10.3\nLet P be the following matrix\n2200\n10400\nP=\n4​ 2​ ​ 0​ 1​ 1​ ​\n3001",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Solution\nRecall that (P k)ij​ is the probability of moving from state i to state j in k steps\n(a)\nWe know that P k = HJ kH−1 and that",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "(b)",
+        "src":  "image"
+    },
+    {
+        "page":  16,
+        "text":  "Lecture 10 Review\nIn this lecture we covered\nan introduction to Markov processes\nexamples\nAfter this lecture you should\nhave acquired knowledge of the basic properties of Markov processes\nbe able to use these properties to investigate simple Markov models",
+        "src":  "text"
+    }
+]

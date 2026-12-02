@@ -1,0 +1,229 @@
+Partial Diﬀerential Equations
+
+           Dr. Martin Nelson
+ Lecture 3: Seperation of Variables
+Partial Diﬀerential Equations
+
+     Today’s lecture
+           Separation of Variables for Linear, Separable PDEs
+Partial Diﬀerential Equations
+   2. Linear PDEs
+
+                          2. Linear PDEs
+Partial Diﬀerential Equations
+   2. Linear PDEs
+
+For now, we restrict attention to linear PDEs.
+
+For dependent variable u(x, t):
+      no nonlinearities in u or it’s derivatives;
+      nonlinearities in the independent variables are OK (x2, sin(t),
+      etc).
+
+Two common PDEs that we’ll think about a lot are:
+
+                               Heat equation     Wave equation
+
+                               ∂u  =  D  ∂2u  ,  ∂2u  =  c2  ∂  2u  ,
+                               ∂t        ∂x2     ∂t2         ∂  x2
+
+(Here these equations are on a 1D spatial domain, but there are
+
+higher-dimensional versions too.)
+
+Both of these PDEs are homogeneous because every term
+involves u.
+
+These two PDEs are also both separable, because it turns out
+that we can separate t–dependence from x–dependence.
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+     2.1 Separation of variables – Heat equation
+
+Consider the PDE
+
+                  ut = Duxx, (D > 0).             (1)
+
+Seek a solution of the form u(x, t) = X(x)T (t).
+
+We have
+
+                   ut = X(x)T ′(t),
+                  uxx = X′′(x)T (t).
+
+So, (1) becomes:
+
+                  X(x)T ′(t) = DX′′(x)T (t).
+
+Dividing by D X(x)T (t) gives:
+
+                  1  T ′(t)     =  X ′′ (x)  .
+                  D  T (t)         X (x)
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+                                      1  T ′(t)  =  X ′′ (x)  .
+                                      D  T (t)      X (x)
+
+The LHS is a function of t only, while the RHS is a function of x
+only. The only way that these can be equal to each other for all
+values of t and x is if both sides are equal to the same constant, λ.
+
+                                   1  T ′(t)  =  X ′′ (x)  =     λ.
+                                   D  T (t)      X (x)
+
+From this we obtain the two ODEs:
+
+                                          T ′ = λDT,
+                                         X′′ = λX.
+
+We now solve these two ODEs using basic ODE methods that you
+have seen before.
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+T ′ = λDT
+      Solution is T (t) = A exp (λDt).
+
+X′′ = λX
+
+Seek a solution of the form X = exp (mx) .
+
+Solution depends on the sign of λ. (See Ex. Sheet 1, Q4.)
+
+We get
+
+                                          ±k, λ = k2 > 0,
+                                         
+                                   m = 0, λ = 0,
+                                          ±ik, λ = −k2 < 0.
+
+Case 1 (λ > 0): distinct real roots; exponential solutions.
+Case 2 (λ = 0): repeated real root; linear solution.
+Case 3 (λ < 0): imaginary roots; solution contains sin, cos.
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+     Case 1 (m = ±k, λ = k2 > 0):
+           The obvious solution is
+
+                            X(x) = A exp (kx) + B exp (−kx) .
+
+           More convenient, in this module:
+
+                            X(x) = A cosh (kx) + B sinh (kx) .
+
+           Same thing, although the constants A and B are diﬀerent.
+
+     Case 2 (m = 0, λ = 0):
+           Solution is X(x) = A + Bx.
+
+     Case 3 (m = ±ik, λ = −k2 < 0):
+           Solution is X(x) = A cos(kx) + B sin(kx).
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+Now we know X(x) and T (t), we can reconstruct the solution for
+u(x, t) by multiplying the two together.
+
+We obtain
+
+            (A cosh(kx) + B sinh(kx)) ek2Dt, λ = k2 > 0,
+           
+
+u(x, t) =                          A + Bx,  λ = 0,
+
+            (A cos(kx) + B sin(kx)) e−k2Dt, λ = −k2 < 0.
+
+Case 1: Exponential blow-up over time. Unphysical – usually
+eliminate via boundary conditions.
+
+Case 2: Linear steady state. Feasible solution, but not very
+interesting.
+
+Case 3: Spatial oscillations; amplitude decays over time.
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+            (A cosh(kx) + B sinh(kx)) ek2Dt, λ = k2 > 0,
+           
+
+u(x, t) =                          A + Bx,                            λ = 0,
+
+            (A cos(kx) + B sin(kx)) e−k2Dt, λ = −k2 < 0.
+
+Consider applying the boundary/initial conditions
+
+u(0, t) = 0, u(L, t) = 0, u(x, 0) = f (x),
+
+for some L > 0 and some f (x).
+
+Cases 1 and 2: u(0, t) = 0 ⇒ A = 0 and u(L, t) = 0 ⇒ B = 0. In
+both cases, the solution is u(x, t) = 0.
+
+Case 3: u(0, t) = 0 ⇒ A = 0 and u(L, t) = 0 ⇒ B sin (kL) = 0,
+so either B = 0 or k = nπ/L for some integer n.
+
+We are left with an inﬁnite family of solutions of the form
+
+                                   un(x, t) = Bn sin  nπx  e−  n2 π2  Dt  .
+                                                       L         L2
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+We are left with an inﬁnite family of solutions of the form
+
+                                   un(x, t) = Bn sin    nπx  e−  n2 π2  Dt  .
+                                                         L         L2
+
+Because the Heat Equation is linear, we can apply the principle of
+superposition and add these solutions together, giving:
+
+                                                     ∞  nπx  e−  n2 π2  Dt     .
+                                                         L         L2
+                                   u(x, t) = Bn sin
+
+                                   n=0
+
+Reminder: The principal of superposition tells us that if u1 and u2
+are both solutions of the same linear diﬀerential equation, then so
+is the sum u = u1 + u2.
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+Our solution after applying the spatial boundary conditions is:
+
+                                                     ∞  nπx  e−  n2 π2  Dt  .
+                                                         L         L2
+                                   u(x, t) = Bn sin
+
+                                   n=0
+
+Note: We are yet to apply the initial condition u(x, 0) = f (x).
+
+To do this we will generally need to deploy Fourier series (next
+lecture). This step will allow us to determine the remaining
+constants Bn.
+Partial Diﬀerential Equations
+   2. Linear PDEs
+      2.1 Separation of variables
+
+     Next lecture:
+           Using Fourier series for application of initial conditions or to
+           handle inhomogeneous linear PDEs.
+
+     Seminar this week:
+           Practise separation of variables, including for other PDEs (e.g.
+           Wave equation, ...) or other boundary conditions.
+           Key point: even if the PDE is diﬀerent, the process is exactly
+           the same.
+

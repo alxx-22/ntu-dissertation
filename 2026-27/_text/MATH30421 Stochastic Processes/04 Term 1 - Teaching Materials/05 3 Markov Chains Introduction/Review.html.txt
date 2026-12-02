@@ -1,0 +1,11 @@
+3 Introduction to Markov Chains: Review
+This week we covered:
+Introduction to Markov Chains
+Transition Probability and Transition Matrix
+Joint Probabilities
+You can find further reading:
+Lecture Notes : Chapter 3 - Introduction to Probability ( pages 27 to 31)
+Live Lecture – recorded lectures available on NOW
+Seminar questions are:
+Random Walks and Markov Chain Seminar Sheet: Questions 5 – 7.
+Go to top

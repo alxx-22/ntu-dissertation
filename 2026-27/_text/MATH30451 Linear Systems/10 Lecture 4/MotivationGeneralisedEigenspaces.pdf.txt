@@ -1,0 +1,106 @@
+Linear Systems (MATH30451)
+
+Motivation behind the use of generalised eigenspaces
+
+2-d Case: Suppose we have a 2 by 2 matrix
+
+                                           A = P J P −1,
+
+where the matrix J is of the form
+
+                                           J=  λ1              .
+
+                                               0λ
+
+In this case we know that the matrix A has eigenvalue λ with A.M. equal to two and G.M. equal to one. If this was
+not the case the matrix would be diagonalisable. Now, suppose the matrix P = u1 u2 , where u1 and u2 are two
+column vectors. Then we can write
+
+A = P J P −1 =⇒ AP = P J =⇒ A u1 u2 = u1 u2 J =⇒ Au1 Au2 = u1 u2            λ1
+                                                                            0λ
+
+                                                                  =⇒ Au1 Au2 = λu1 u1 + λu2
+
+The columns in the matrices in the last line above must be equal therefore
+
+                                      Au1 = λu1 =⇒ (A − λI) u1 = 0,                                    (1)
+
+                                      Au2 = u1 + λu2 =⇒ (A − λI) u2 = u1.                              (2)
+
+Thus, in order to obtain a matrix P s.t. P −1AP = J, we need to solve the two above equations. The ﬁrst equation
+
+is the eigenvector-eigenvalue equation that we are so familiar with. The second equation is slightly diﬀerent, but lets
+
+multiply it by a factor of (A − λI):
+
+                                      (A − λI)2 u2 = (A − λI) u1 = 0,                                  (3)
+
+where the result on the right follows since u1 is an eigenvector. Our vector u2 should satisfy both (2) and (3) which
+
+means that it can’t be an eignevector and so we seek a vector that satisﬁes (3) but is not an eigenvector. Vectors that
+
+solve (3) are called generalised eigenvectors and the set of all such vectors is termed the generalised eigenspace. In the
+
+2-d case, it follows via Cayley-Hamilton that all vectors in R2 satisfy (3) and so the generalised eigenspace is just R2.
+
+Technically we say that
+
+                                           ker (A − λI)2 = R2.
+
+Since eigenvectors trivially satisfy Equation (3) we see that
+
+                                      ker [(A − λI)] ⊂ ker (A − λI)2 .
+
+3-d Case: There are a number of diﬀerent cases for the 3 by 3 case but we shall restrict to just one:
+
+                                                               λ 1 0
+
+                                      A = P JP −1 where 0 λ 1 .
+                                                                      
+
+                                                                  00λ
+
+                                               1
+As in the previous case, we want to ﬁnd a P = u1 u2 u3 with u1, u2 and u3 column vectors, such that
+
+                                      λ 1 0
+
+A u1  u2  u3           =  u1  u2  u3  0  λ  1 =⇒          Au1  Au2  Au3  =  λu1  u1 + λu2  u2 + λu3 .
+                                             
+
+                                      00λ
+
+Thus, it follows that
+
+                                          Au1 = λu1 =⇒ (A − λI) u1 = 0,                                  (4)
+
+                                      Au2 = u1 + λu2 =⇒ (A − λI) u2 = u1,                                (5)
+
+                                      Au3 = u2 + λu3 =⇒ (A − λI) u3 = u2.                                (6)
+
+Multiplying (5) by (A − λI) and (6) by (A − λI)2 we get
+
+                                      (A − λI)2 u2 = (A − λI) u1 = 0,                                    (7)
+
+                                      (A − λI)3 u3 = (A − λI)2 u2 = 0.                                   (8)
+
+As in the 2-d case, u2 should lie in the generalised eigenspace given by solutions of (7), but not satisfy (4) (i.e. it
+shouldn’t be an eigenvector). Similarly, we see that u3 should be chosen to solve Equation (8), but not equations (4)
+or (7). In other words u3 should lie in the generalised eigenspace given by
+
+                                                                   ker (A − λI)3 ,
+
+but not in either the eigenspace ker [(A − λI)] or the ‘lower order’ generalised eigenspace given by ker (A − λI)2 . In
+practice, we need to determine the generalised eigenspace ker (A − λI)2 , which will be a plane in this case, and then
+choose a vector u3 that lies outside of this plane. To ﬁnd u2 and u1 we use equations (6) and (5), respectively.
+
+Since solutions of (5) and (6) trivially solve (8) we see that
+
+                              ker [(A − λI)] ⊂ ker (A − λI)2 ⊂ ker (A − λI)3 .                           (9)
+
+Geometrically, ker [(A − λI)] is a line, ker (A − λI)2 a plane and ker (A − λI)3 the whole space (i.e. R3). The state-
+ment in (9) simply says that the line (given by ker [(A − λI)]) is contained within the plane (given by ker (A − λI)2 ),
+which is trivially contained within R3(= ker (A − λI)3 ). (In the sense that R3 contains everything!)
+
+                                                         2
+

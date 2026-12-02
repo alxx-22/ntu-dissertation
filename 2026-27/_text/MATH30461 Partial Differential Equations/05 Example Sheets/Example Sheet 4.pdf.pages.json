@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Differential Equations\nExample sheet 4: Separable Solutions and Fourier Series\n1. Find solutions to the heat equation,\n∂u = D ∂2u ,\n∂t ∂x2\non the domain x ∈ [0, 1], subject to the boundary and initial conditions given below.\n(a) u(0, t) = u(1, t) = 0, u(x, 0) = 10 sin (3πx).\n(b) u(0, t) = u(1, t) = 0, u(x, 0) = 2x(x − 1).\n(c) ux(0, t) = ux(1, t) = 0, u(x, 0) = 1 − cos (2πx).\n(d) ux(0, t) = 0, u(1, t) = 0, u(x, 0) = cos(πx/2).\n2. Solve the wave equation,\n∂2u = c2 ∂ 2u ,\n∂t2 ∂ x2\non the domain x ∈ [0, π], subject to the boundary conditions\nux(0, t) = ux(π, t) = 0,\nand the initial conditions\nu(x, 0) = 1 x3 − π x2,\n32\nut(x, 0) = 0.\n[Hint: when you apply the initial conditions, apply the derivative one ﬁrst!]",
+        "src":  "text"
+    }
+]

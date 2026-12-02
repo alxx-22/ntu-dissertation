@@ -1,0 +1,97 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 4\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L4\nIntroduction to Jordan normal forms\nThe 2 by 2 case\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Similarity transformations and the Jordan\nnormal form (JNF)\nThe Jordan matrix (or block) Jni (λ) is the ni ​ × ni ​ matrix with λ on the diagonal\n​ ​\nand ones directly above the diagonal, i.e.",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "We say that a matrix is in Jordan normal form (JNF) if it is a block diagonal matrix\nwhere the blocks are Jordan blocks, that is\nJ (λ ) n1 ​ 1​\n​\nJ= 2​J (λ ) n2 ​ ∈ Rn×n with n1​ + n2​ + ⋯ + nk​ = n\n​ ​\n​ ​ ⋱​ ​ ​\nJ (λ ) nk ​k​\n​\nNote",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Importantly every matrix A ∈ Rn×n is similar to a Jordan matrix J, that is\nA = P J P −1\nFor some invertible matrix P",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Motivating generalised eigenspaces\nSuppose we have a 2 by 2 matrix\nA = P J P −1\nwhere the matrix J is of the form\nJ = λ 1\n[0 λ]​",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "The columns in the matrix equation\n[Au Au ] = [λu u + λu ] 1​​2 ​​1 ​​1​2 ​​\nmust be equal and so\nAu1​ = λu1​ ⟹ (A − λI2)​ u1​ = 0\n​ ​\nAu2​ = u1​ + λu2​ ⟹ (A − λI2)​ u2​ = u1​\nThe first equation above is the usual eigenvalue-eigenvector equation for the\nvector u1​",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Noting that\n(A − λI2)​ u2​ = u1​ ⟹ (A − λI2 )2 u2 ​ = (A − λI2 ​)u1 ​ = 0\n​\nwe often solve instead\n(A − λI2​)u1​ = 0\n(A − λI ) u = 0 2​ ​ ​\n2​ 2​\nNote",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Example 4.3\n5421\nSuppose A = 0 1 −1 −1\n−1​ 3​\n−1 ​ ​ 0​ ​\n1 1 −1 2\nIt can be shown that λ1​ = 1, λ2 = 2 and λ3,4​ = 4",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "The eigenspace corresponding to λ = 4 is given by\n{α [1​ 0 −1 1]​ T : α ∈ R}\n​ ​\nso that the GM=1",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Linear Systems L4\nIntroduction to Jordan normal forms\nThe 2 by 2 case\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Finding the JNF of a 2 by 2 matrix\nSuppose that A ∈ R2×2 there are two cases\nCase 1\nχA (t) = (t − λ1 )(t − λ2 )\n​ ​ ​\nIn this case J is diagonal and given by",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Case 2\nχA (t) = (t − λ)2\n​\nTo start we compute the eigenspace corresponding to λ\nIf the GM equals 2 then\nJ = λ 0\n[0 λ]​",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "To find a basis of eigenvectors and generalised eigenvectors we proceed as\nfollows",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Linear Systems L4\nIntroduction to Jordan normal forms\nThe 2 by 2 case\nExample",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Example 4.4\nCompute the Jordan normal form of the matrix\nA = 4 1\n[−1​ 6]​\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Let us determine the corresponding eigenspace\nA − 5I2 = −1 1 1 −1\n[−1​ 1]​ ⟶ [0​ ]\n0 ​\nThe eigenspace is thus given by",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "From the previous slide we see that we are free to set v equal to any vector that is not a\nmultiple of [1​ 1]​ T\nChoose as our generalised eigenvector\nv = [1​ 0]​ T\nThis is the simplest vector satisfying (A − 5I2 )2 v = 0 that does not lie in the λ-eigenspace\n​\nWe need to choose a related eigenvector, i.e. u and v must satisfy the equation",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Lecture 4 Review\nIn this lecture we covered\ncomputing the Jordan Normal Form of a matrix\nAfter this lecture you should\nunderstand what a generalised eigenspace is\nbe able to compute the JNF of a 2 by 2 matrix",
+        "src":  "text"
+    }
+]

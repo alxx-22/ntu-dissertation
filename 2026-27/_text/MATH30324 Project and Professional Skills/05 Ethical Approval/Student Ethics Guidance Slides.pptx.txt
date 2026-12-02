@@ -1,0 +1,129 @@
+----- Slide 1 -----
+Ethics in Research
+Introduction
+Key Principles
+Student Project Ethical Approval Checklist
+----- Slide 2 -----
+Ethics in ResearchIntroduction
+----- Slide 3 -----
+Introduction
+Research can often involve gathering data from other people or animals. These activities carry ethical responsibilities. 
+Your own safety and that of others involved in your research always needs to be considered. Therefore, risk assessments for all primary research is mandatory.
+----- Slide 4 -----
+Student Projects
+All students must submit a Student Project Ethical Approval Checklist, and any related documents. 
+If you are doing any primary data collection or practical work, even if this is online, you must not start until you have gained approval from your supervisor; 
+Doing any practical work without ethical approval is an academic offence which may result in significant penalties for your overall degree.
+The Student Project Ethical Approval Checklist may highlight that your project needs to be redesigned or that your supervisor needs to apply to an ethics committee. 
+More details about the Checklist in Part 2. 
+----- Slide 5 -----
+Ethics in ResearchPart 1: Key Principles
+----- Slide 6 -----
+Working with people
+Nonmaleficence, or ‘do no harm’ is a founding principle of ethics. 
+Consider that harm can be physical, psychological, social or emotional.
+You must consider the risk of harm to you as the investigator, your participants (if you have any), and any other people directly or indirectly affected by the project.
+----- Slide 7 -----
+Working with people
+You must gain informed consent from all participants, in advance of their participation.
+To give informed consent, the participant must be fully informed of what is expected of them – this is the purpose of a Participant Information Sheet.
+Participants have withdrawal rights if they want to leave the project and these should be clearly explained. 
+----- Slide 8 -----
+Potentially vulnerable participants
+If you wish to specifically work with potentially vulnerable participants, your supervisor will have / will need to submit a further ethics application through a staff system called Worktribe.   You should still complete the checklist.
+Potentially vulnerable participants include (but are not limited to): 
+children under 18 years old
+people over 65 years old
+people with dementia, mind or brain impairments, or learning or communication difficulties
+adults with a physical disability or mental illness
+homeless people
+drug or alcohol addicts
+victims of abuse 
+prisoners or other detained people
+----- Slide 9 -----
+Images / recordings
+Photography, video, transcripts etc. are types of data
+They should be stored securely like any other data. 
+Consent is required for images of identifiable individuals and from anyone in a private space
+Images of groups in public places do not require consent.
+----- Slide 10 -----
+Internet / social media
+If an online post is openly accessible, created by an adult and not regarding a sensitive topic (see next slide), it can be used …
+... otherwise a full Worktribe application is needed
+Posts by ‘everyday users’ should be anonymised
+----- Slide 11 -----
+Sensitive Topics
+A sensitive subject or issue needs to be dealt with carefully because it is likely to cause disagreement or make people angry or upset.
+Sensitive topics can be categorised into 3 areas:
+Intrusive threat: areas that are ‘private, stressful or sacred’. 
+Sanctionable threat: possibility of revealing information that is stigmatising or incriminating. 
+Political threat; refers to the vested interests of those who are powerful in society, or areas that involve social conflict.
+----- Slide 12 -----
+Data storage / GDPR
+Always use NTU systems, never your own / commercial.
+Any data gathered should be kept confidential, except where the participant has explicitly consented to be quoted …
+… and be anonymised or pseudonymised unless the participant has explicitly consented to be named.
+You should also have a plan about how and when you will destroy all the data.
+More GDPR information here
+----- Slide 13 -----
+Ethics in ResearchPart 2: The Student Project Ethical Approval Checklist
+----- Slide 14 -----
+Completing the Checklist – step by step
+1 Complete this ethics briefing
+2 Discuss project & ethical issues with tutor
+3 Complete Student Project Ethical Application Checklist & submit
+Supervisor approves submission and documents
+Proceed with your project! Well done and good luck.
+Include ethics declaration in your final written work
+Checklist shows modification of project or Worktribe application required
+Discuss with supervisor:  you modify the project or your supervisor submits a Worktribe application (supervisors should be aware if a project needs a Worktribe application). 
+Modified project: Undertake checklist again
+4 Supervisor reviews submission and documents
+Supervisor to submit application through Worktribe to SST Non-Invasive Ethics Committee or Human Invasive Ethics Committee.
+Please be aware it may take a few months to gain final approval; Supervisors may well have already submitted the application.
+----- Slide 15 -----
+Student Project Ethical Approval Checklist
+----- Slide 16 -----
+The Checklist: questions 3–6
+3. Have you discussed and agreed your proposed methodological approach with your supervisor?   YES / NO
+4. Have you discussed the potential ethical issues arising from your project with your supervisor, and been given guidance?   YES / NO
+5. Will all data, including any recordings, be kept securely and in compliance with legal requirements such as the General Data Protection Regulation?   YES / NO
+If the answer is NO to 3, 4, or 5 students are directed to their supervisor.
+6. Does your project include any primary research (i.e. where you generate new data)?   YES / NO
+If the answer is NO to 6 the student submits the form for the supervisor to approve. 
+----- Slide 17 -----
+The Checklist: questions 7 & 8
+7. Does your project involve the use of hazardous chemicals or substances, potentially infectious agents, or high-risk equipment?   YES / NO
+8. Does your project involve human participants?   YES / NO
+If the answer is NO to 8 (regardless of the answer to 7) the student is asked to upload any required documents (Risk assessment, COSHH, both or neither) and submit the form for the supervisor to approve. 
+----- Slide 18 -----
+The Checklist: questions 9 & 10
+9. Will participants give informed consent freely and, after being fully informed about the project, the use of any data collected and their withdrawal rights?   YES / NO
+10. Will all information on participants be treated as confidential and be  anonymised/pseudonymised?   YES / NO
+If the answer is NO to 9 or 10 the student is directed to their supervisor. They need to either modify their project or the supervisor needs to submit a Worktribe ethical application, which they are likely to already know.
+----- Slide 19 -----
+The Checklist: questions 11–14
+11. Does your project specifically involve potentially vulnerable participants?   YES / NO 
+12. Will your project purposefully alter participants’ normal everyday activities?   YES / NO
+13. Do you wish to use material that is: obtained from a private group or forum, OR created by a person under 18, OR regarding a sensitive topic?   YES / NO
+14. Does your proposed project involve a significant risk of physical, psychological, social or emotional harm to participants, yourself or anyone else?   YES / NO
+----- Slide 20 -----
+15. Does your project involve the use of hazardous chemicals or substances, potentially infectious agents, or high-risk equipment with particpants?   YES / NO
+16. Does your proposed project involve the use of animals, other than the observation of animals in their everyday environments?   YES / NO
+17. Does your proposed project include deceiving the participants?   YES / NO
+If the answer is YES to any question 11-17 the student is directed to their supervisor. They need to either modify their project or the supervisor needs to submit a Worktribe ethical application, which they likely already know.
+If all responses are NO, the student is directed to upload supporting documents (PIS, IC, RA, any other research tools, eg questionnaires, interview schedules etc.) and submit the form.
+The Checklist: questions 15–17
+----- Slide 21 -----
+There are 3 possible outcomes:
+1. The checklist indicates your project does not involve working with people: You submit the checklist to your supervisor along with risk assessments and COSHH forms if required. 
+2. The checklist indicates you need to discuss your project further with your supervisor: there are areas which require further thought or development, or your supervisor needs to apply for ethics through Worktribe, which they should already know and may have already done.
+3. The checklist indicates all areas of ethical concern have been covered: You submit the checklist to your supervisor along with relevant supporting documents. 
+The Checklist: What happens next?
+----- Slide 22 -----
+The Checklist
+Have you 
+Discussed the details of your project with your supervisor?
+Prepared any supporting documents required?
+If no, go and do these things!
+If yes, complete the checklist using the link provided by your module leader.

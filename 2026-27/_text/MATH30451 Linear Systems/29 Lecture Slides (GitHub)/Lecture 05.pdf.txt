@@ -1,0 +1,174 @@
+Linear Systems
+
+          Lecture 5
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L5
+
+   Jordan normal forms (Ctd)
+       The 3 by 3 case
+
+   Example
+Jordan normal forms (Ctd)
+
+Just as for the 2 by 2 case there are several cases to work through
+
+Case 1
+
+        χA  (t)  =  (t  −  λ1  )(t  −  λ2  )(t  −  λ3  )
+
+            ​                  ​           ​           ​
+
+In this case we have 3 distinct eigenvalues and so A is diagonalisable
+Case 2
+
+                            χA  (t)      =  (t  −  λ1  )(t  −  λ2  )2
+
+                                ​                      ​           ​
+
+1.  Start  by  finding  an  eigenvector  u1 ​  such  that   Au1 ​      =  λ u 1 1 ​  ​
+
+2. Next we need to find eigenvectors corresponding to λ2​
+
+3. There are 2 cases
+
+sub-case a
+sub-case b
+
+                    dim  (Ker  [A  −  λ2  I3 ​  ])  =  1
+
+                                                ​
+
+In this case the GM=1<2=AM and so the matrix is not diagonalisable
+
+Its Jordan form is
+Note
+
+As noted on the previous slide the order of the vectors
+
+              ​P = [u u v] 1​​​
+
+is important
+Case 3
+
+            χA  (t)  =  (t  −  λ)3
+
+                ​
+
+1. Start by finding as many eigenvectors as possible
+2. There are 3 cases
+
+sub-case a
+sub-case b
+
+            dim  (Ker  [A    −  λI3  ])  =          2
+
+                                     ​
+
+In this instance we know that J will take the form
+
+                       λ00
+
+            J= 0 λ 1   ​  ​     ​    ​   ​
+
+                       00λ
+To find the generalised eigenvector v we simultaneously solve
+
+                                   (A  −  λI3  )u     =  0
+
+                                               ​
+
+                                                   ​        ​
+
+                                   (A  −  λI3  )v     =  u
+
+                                               ​
+
+Recall u is a related eigenvector
+sub-case c
+
+                  dim  (Ker        [A   −  λI3  ])  =  1
+
+                                                ​
+
+To start compute
+
+                  Ker              [(A  −  λI3  )2  ]
+
+                                                ​
+
+And recall by the CH theorem that
+Linear Systems L5
+
+   Jordan normal forms (Ctd)
+       The 3 by 3 case
+
+   Example
+Example 5.1
+
+Compute the JNF of the matrix  −3 −1 1
+
+             A = −1 −3 1       ​  ​  ​  ​  ​
+
+                               −2 −2 0
+
+Solution
+This is case 3
+
+We start by computing the eigenspace
+
+                  Ker  [(A            +  2I3  )]
+
+                                              ​
+
+That is we solve
+
+                  (A  +  2I3          )u  =   0
+
+                                      ​
+
+Since
+Setting u(3) = α and u(2) = β gives u(1) = α − β so that
+
+                                       α−β
+
+                                   u=    β  ​  ​
+
+                                       ​
+
+                                       α
+
+And so the eigenspace is given by
+Recalling that a generalised eigenvector v must come with a related
+eigenvector u, i.e.
+
+(A  +  2I3  )u     =  0
+
+            ​
+
+(A  +  2I3  )v  ​  =                                                        ​
+
+            ​         u
+
+And that v must not be an eigenvector, we choose v ∈ R3 such that it does not
+lie in our eigenspace
+Finally, we need another eigenvector which is linearly independent of u (not a
+multiple)
+
+The easiest way to do this is to just choose one of the basis vectors from our
+eigenspace, say
+
+                   w = [1​  0                                                      1]​ T
+                                                                                ​
+
+So that P becomes
+        Lecture 5 Review
+
+In this lecture we covered
+    JNFs: the 3 by 3 case
+
+After this lecture you should be
+    able to compute the Jordan normal form of a 3 by 3 matrix
+

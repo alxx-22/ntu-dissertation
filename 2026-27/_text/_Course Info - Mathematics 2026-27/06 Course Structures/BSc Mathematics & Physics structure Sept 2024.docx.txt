@@ -1,0 +1,59 @@
+BSc (Hons) Mathematics & Physics FT/SW and FT/SW with Foundation Year MATH044/045/046/047 (FG31/FG32)
+Level 3
+(Foundation Year)
+Introductory Mathematics
+20
+Practical & Professional Skills
+40
+Foundation Science
+20
+Intermediate Mathematics
+20
+Foundation Engineering
+20
+Level 
+4
+Introduction to
+Linear Algebra and Computation
+20
+Calculus
+20
+Data Analysis
+20
+Instrumentation and Physics Skills
+20
+Properties of Matter
+20
+Classical and Quantum Mechanics
+20
+Level 
+5
+Differential Equations 
+20
+Advanced Calculus
+20
+Mathematical Enterprise
+20
+Thermodynamics and Statistical Physics
+20
+Fundamental Forces
+20
+The Quantum World
+20
+Optional Placement Year
+Level
+ 6
+Choose one 20cp module from:
+Differential and Integral Equations†
+Numerical Analysis and Dynamical Systems
+Linear Systems
+Partial Differential Equations
+20
+Project and Professional Skills
+40
+Applied Fluid Dynamics
+20
+Choose one 20cp module from:
+Solid State Physics
+Cosmology and General Relativity†
+†default options (Differential and Integral Equations, Cosmology and General Relativity)

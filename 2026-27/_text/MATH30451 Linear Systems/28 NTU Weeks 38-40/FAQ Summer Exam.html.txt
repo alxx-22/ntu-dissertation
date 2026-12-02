@@ -1,0 +1,11 @@
+Below is a list of typical exam questions
+How long will the exam be? The exam is 2.5 hours long.
+What will be on the exam? There will be four questions. Broadly speaking, there will be one on systems of differential equations, one Markov processes, one on controllability and observability, and one on matrix exponentials and Jordan normal forms, with applications to solving systems of linear difference and differential equations. Previous exams serve as a guide to the kind of thing that might be asked.
+Do we need to answer all questions? You should attempt all questions.
+Will I have to learn all the proofs for the exam? No. Any examinable proofs will be highlighted well in advance of the exam, but the paper is largely practical.
+What should I concentrate my revision on? As a minimum, make sure that you have
+worked through all the past papers
+looked at the relevant seminar questions
+worked through the examples from the appropriate sections in the notes
+Can I get more practice questions? Three past papers are provided for you and the seminar questions are excellent practice too. However, if you look on the reading list, then you will find additional questions in those books.
+Do you have any other advice? The best advice is to look at the past paper solutions in order to see how to structure your solutions. They should make sense. Take care with notation and lay your work out clearly. Use notation wherever possible and write full explanations using proper sentences.

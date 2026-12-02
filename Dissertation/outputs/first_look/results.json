@@ -1,0 +1,75 @@
+{
+ "date": "20261125",
+ "merge_radius_m": 200.0,
+ "trips_per_day_this_week": {
+  "Mon 23 Nov": 4966,
+  "Tue 24 Nov": 4966,
+  "Wed 25 Nov": 4966,
+  "Thu 26 Nov": 4966,
+  "Fri 27 Nov": 4966,
+  "Sat 28 Nov": 4059,
+  "Sun 29 Nov": 2106
+ },
+ "agencies": [
+  "Nottinghamshire County Council",
+  "Centrebus (North)",
+  "Nottingham City Transport LTD"
+ ],
+ "routes_total": 101,
+ "stop_points_total": 2425,
+ "trips_on_date": 4966,
+ "routes_on_date": 95,
+ "stops_with_placeholder_coordinates": [
+  {
+   "stop_id": "3390WO96A",
+   "stop_name": "Kevin Road",
+   "imputed": true
+  },
+  {
+   "stop_id": "3390WO97A",
+   "stop_name": "Humberston Road",
+   "imputed": true
+  }
+ ],
+ "small_world_sigma_L": 26.14954886367242,
+ "betweenness_gini": 0.6594509047837251,
+ "spearman_betweenness_vs_km_from_centre": -0.08624209526025366,
+ "top10_betweenness_merge_any_100m": [
+  "County Hall",
+  "City, Elite E1",
+  "Arkwright Street",
+  "Nottingham Station S2",
+  "Canal Street",
+  "Popham Street",
+  "Priory Road",
+  "Woodborough Road",
+  "Lwr Parliament St, Boston St",
+  "Woodland Road"
+ ],
+ "top10_betweenness_no_merging": [
+  "Canal Street",
+  "Popham Street",
+  "Tollhouse Hill",
+  "Belward Street, Ice Arena",
+  "Trent Bridge, Victoria Embknt",
+  "Medical School",
+  "Pryzm",
+  "Wollaton Street",
+  "Radcliffe Road, Cyril Road",
+  "City, Maid Marian Way M2"
+ ],
+ "degree_moments": {
+  "mean_k": 2.554812834224599,
+  "mean_k2": 7.530748663101604,
+  "kappa": 2.9476713762428046
+ },
+ "theory_f_c": 0.4865663621708757,
+ "f50": {
+  "Random failure (mean)": 0.11190824026562027,
+  "Degree attack": 0.03289315726290516,
+  "Betweenness attack": 0.05721518987341771,
+  "Betweenness attack (recalculated)": 0.047837837837837835,
+  "Random failure on degree-preserving null": 0.28749797132810384,
+  "Configuration-model theory": 0.29054252147226606
+ }
+}

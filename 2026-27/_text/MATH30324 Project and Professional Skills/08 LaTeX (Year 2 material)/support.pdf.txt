@@ -1,0 +1,25 @@
+                    LATEX Support Resources
+
+Below is a list of a number of web resources where you can nd help on various LATEX issues and
+
+download useful latex packages or helpful software.
+    • The LaTeX Wikibook
+       Denitely one of the best LaTeX reference pages for easy lookup of commands.
+    • The LaTeX cheat sheet
+       The most important commands distilled into two handy pages.
+    • The not so short introduction into LaTeX
+       A very good book denitely worth a read before starting writing up. Also helpful as a reference
+       on certain topics. Tip: If English is not your mother tongue, please do have a look at the
+       DANTE FTP server where this manual is oered in almost 20 dierent languages (including
+       the source which will be helpful if your language uses non-latin characters).
+    • The Comprehensive LaTeX Symbol List
+       Lists every symbol LaTeX can produce (164 pages!)
+    • LaTeX symbol nder
+       Useful graphical tool for nding the name of the symbol you need.
+    • CTAN
+       The Comprehensive TeX Archive Network  the main central website of the LaTeX community.
+       It has everything from help les (in their latest versions) to package downloads (including their
+       documentation).
+
+                                                                1
+

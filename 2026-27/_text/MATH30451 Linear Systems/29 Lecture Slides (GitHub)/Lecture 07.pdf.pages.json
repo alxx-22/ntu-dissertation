@@ -1,0 +1,107 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 7\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L7\nPowers of a Jordan block\nExamples\nIntroduction to systems of ODEs\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Powers of a Jordan block\nConsider the n by n Jordan block",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "For such a block\nJr = (λIn​ + K )r\nn​\n= λr In ​ + rλr−1K + r(r − 1) λr−2K2 + ⋯ + Kr\n2 ​\n​ ​\n= r ​ (r)λr−s K s\ns​\n∑\ns=0\nThis follows via application of the Binomial theorem",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Assuming r ≥ n we can rewrite: Jnr (λ) = r (r)λr−s K s = n−1 (r)λr−s K s\n​ ∑ ​ ​ ∑ ​\ns=0 s s=0 s",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Example 7.1\nLet n = 4 then\nλr (1r)​ λr−1 (2r)​ λr−2 (3r)​ λr−3\n0 λr (1r)​ λr−1 (2r)​ λr−2\n(J4 (λ))r =\n0​ ​ 0 ​ λr ​ ( )λ r r−1 ​ ​\n​\n00 0 1​ λr\nSo, for example",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Given these results we compute powers of Jordan matrices since if\nJn1 ​ Jr Jr\n​\nn1 ​ n2 ​\n​ ​\nJ= Jn2 ​ ⟹ Jr =\n​ ​\n​ ​ ⋱​ ​ ​ ​ ​ ​ ⋱​ ​ ​\nJnk ​ Jr\n​\nnk ​\n​\ni.e. we just compute the powers of the individual Jordan blocks\nNote",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Example 7.2\nLet",
+        "src":  "image"
+    },
+    {
+        "page":  9,
+        "text":  "We have that\n8\n27 27\nJ3 = 0 27\n​ ​ 64 48 12 ​​ ​ ​ ​\n0 64 48\n0 0 64",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Linear Systems L7\nPowers of a Jordan block\nExamples\nIntroduction to systems of ODEs\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Linear Systems of ODEs\nWe wish to solve\ndx\n= Ax x(0) = x0​ ​\ndt ​\nAs we know, one way to do this is via a similarity transformation, i.e. setting\ny = H−1x where A = HJ H−1",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Alternatively, we could employ Laplace transforms\nRecall that\nL [ dx ] = sxˉ − x0 ​ and L [Ax] = Axˉ\ndt ​\nThus our ODE becomes\ndx x(0) = x0​ ⟶ sxˉ − x0​ = Axˉ ​\n= Ax\ndt ​",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Pulling out a factor of s gives\n(sIn​ − A)−1 = 1 (In​ − 1 −1\ns​ A)\ns​\nWhich can be expanded to give",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Recalling that L [tr] = r!\nsr+1 ​\nWe see that\nL−1 [(sIn​ − A)−1] = ∞ tr Ar\nr!​\n∑\n​\n​ r=0 ​ ​\n= eAt\nThis is the matrix exponential",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Putting this altogether we see that\nx(t) = eAtx(0)\n​\nWhich is the familiar exponential solution but for systems",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Importantly if A is diagonalisable then",
+        "src":  "image"
+    },
+    {
+        "page":  17,
+        "text":  "Linear Systems L7\nPowers of a Jordan block\nExamples\nIntroduction to systems of ODEs\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Example 7.3\nUsing the matrix exponential solve the system\ndx 1\n= Ax\nx(0) = 0 ​ ​ ​\ndt ​\n0\nWhere",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Solution\nWe need to compute eAt",
+        "src":  "image"
+    },
+    {
+        "page":  20,
+        "text":  "We plot the trajectories x1 (t), x2 (t) and x3 (t) below\n​ ​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  21,
+        "text":  "Lecture 7 Review\nIn this lecture we covered\npowers of a Jordan block\nintroduction to systems of ODEs\nAfter this lecture you should\nknow how to compute the powers of a Jordan block\nbe able to solve systems of linear homogeneous ODEs",
+        "src":  "text"
+    }
+]

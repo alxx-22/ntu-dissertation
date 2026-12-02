@@ -1,0 +1,97 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 18\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L18\nIntroduction to linear stability\nRouth-Hurwitz criteria",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Introduction to stability\nSystem stability is important for many reasons\nIn engineering, we need to know whether a structure will remain standing if it is hit by a\nstrong gust of wind.\nIn physics, we need to know whether a laser will continue to lase if it is perturbed by a\nsmall amount of noise\nAnd in biology, we need to know whether a population will remain stable or become\nextinct if it is subjected to a change in its environment",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Let us place the previously discussed ideas of stability on firmer ground\nWe call the unforced (or homogeneous) system the free system\ndx = Ax : t ≥ 0\ndt ​ ​\nThe obvious equilibrium point for the free system is the point x∗ = 0 and in fact\nthis is the only one we need consider",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Definition 18.1 (stability)\nWe say that the equilibrium solution x∗ = 0 of the free system is stable if\ngiven ϵ \u003e 0 there exists a δ \u003e 0 such that\n∣∣x(t)∣∣ \u003c ϵ ∀t ≥ 0\nProvided ∣∣x(0)∣∣ \u003c δ",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "There is a stronger form of stability\nStability in the sense of Lyapunov\nAsymptotic stability",
+        "src":  "ocr"
+    },
+    {
+        "page":  7,
+        "text":  "Example 18.1\nLet\nA = 0 1\n[−1​ 0]​\nThen clearly x∗ = 0 is an equilibrium solution",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "It follows that\n2 2\n∣∣x(t)∣∣22​ = (x(1) cos t + x(2) sin t) + (−x(1) sin t + x(2) cos t)\n​ = (x(2))2 + (x(1))2 ​\n= ∣∣x(0)∣∣22​",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Considerations of stability can be related to the eigenvalues of the matrix A\nTo see this recall that the solution of the system\ndx\n= Ax : x(0) = x0​\ndt ​\nis given by\nx(t) = eAtx0​ = H eJtH −1x0​ (here A = HJ H−1)\nNow for the Jordan matrix",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "eJ t n1 ​ 0 ⋯ 0\n​\neJt = eJ t n2 ​ ⋱⋮\n​ ​\n​ ​ ​ ​ ​\n⋱0\neJ t nk ​\n​\nWith eJ t ni ​ being either\n​",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "k\nx(t) = H eJ t H −1 = ∑ Pi (t)eλi t\n​ ​\n​ ​\ni=1\nFrom the above result we can deduce the following:",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 18.2\nSuppose that A = HJH−1 where J is one of either\n−1 0 0 i −1 0 0\n0 −1 1 −i 0 11\n​ ​ ​ ​ ​ ​ ​ −2 ​ ​ ​ ​ ​ ​\n0 0 −1 −1 0 01\nDetermine the stability properties of a system of the form",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Next\ni eit 0 0 0\n−i ⟶ eJt = 0 e−it 0 0 ⟹ stable but not a. stable\n0​ e−2t ​ 0​\n​ ​ −2 ​ ​ ​ ​ 0​ ​ ​\n−1 0 0 0 e−t\nThis follows since the e±it = cos t ± i sin t terms are bounded (i.e. they do not\ngrow (or shrink))",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Linear Systems L18\nIntroduction to linear stability\nRouth-Hurwitz criteria",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Routh-Hurwitz criteria\nA useful test for determining whether a matrix has all eigenvalues with\nnegative real part is the Routh-Hurwitz stability criteria\nSuppose the characteristic polynomial is given by\nχA (t) = tn + a1 tn−1 + a2 tn−2 + ⋯ + an−1 t + an ​\n​ ​ ​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Importantly, the system with characteristic polynomial χA (t) is asymptotically\n​\nstable if and only if all the leading principal minors of H are positive:",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Example 18.3\nIf a matrix has characteristic polynomial\nχA (t) = t4 + 8t3 + 19t2 + 33t + 36\n​\nThen",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "In fact, the characteristic polynomial can be factorised as\nχA (t) = (t + 3)(t + 4)(t2 + t + 3)\n​\nWhich leads to\nλ1​ = −3 λ2​ = −4 and λ3,4​ = −1 ± 11i ​\n2 ​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Lecture 18 Review\nIn this lecture we covered\nintroduction to stability\nRouth-Hurwitz stability criteria\nAfter this lecture you should\nbe able to determine stability properties of both discrete and continuous\nsystems\nbe able to use the Routh-Hurwitz criteria to determine whether a matrix",
+        "src":  "text"
+    }
+]

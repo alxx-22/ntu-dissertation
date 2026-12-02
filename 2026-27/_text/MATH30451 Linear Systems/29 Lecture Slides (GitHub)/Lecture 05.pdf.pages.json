@@ -1,0 +1,87 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 5\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L5\nJordan normal forms (Ctd)\nThe 3 by 3 case\nExample",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Jordan normal forms (Ctd)\nJust as for the 2 by 2 case there are several cases to work through\nCase 1\nχA (t) = (t − λ1 )(t − λ2 )(t − λ3 )\n​ ​ ​ ​\nIn this case we have 3 distinct eigenvalues and so A is diagonalisable",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Case 2\nχA (t) = (t − λ1 )(t − λ2 )2\n​ ​ ​\n1. Start by finding an eigenvector u1 ​ such that Au1 ​ = λ u 1 1 ​ ​\n2. Next we need to find eigenvectors corresponding to λ2​\n3. There are 2 cases\nsub-case a",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "sub-case b\ndim (Ker [A − λ2 I3 ​ ]) = 1\n​\nIn this case the GM=1\u003c2=AM and so the matrix is not diagonalisable\nIts Jordan form is",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Note\nAs noted on the previous slide the order of the vectors\n​P = [u u v] 1​​​\nis important",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Case 3\nχA (t) = (t − λ)3\n​\n1. Start by finding as many eigenvectors as possible\n2. There are 3 cases\nsub-case a",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "sub-case b\ndim (Ker [A − λI3 ]) = 2\n​\nIn this instance we know that J will take the form\nλ00\nJ= 0 λ 1 ​ ​ ​ ​ ​\n00λ",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "To find the generalised eigenvector v we simultaneously solve\n(A − λI3 )u = 0\n​\n​ ​\n(A − λI3 )v = u\n​\nRecall u is a related eigenvector",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "sub-case c\ndim (Ker [A − λI3 ]) = 1\n​\nTo start compute\nKer [(A − λI3 )2 ]\n​\nAnd recall by the CH theorem that",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Linear Systems L5\nJordan normal forms (Ctd)\nThe 3 by 3 case\nExample",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 5.1\nCompute the JNF of the matrix −3 −1 1\nA = −1 −3 1 ​ ​ ​ ​ ​\n−2 −2 0\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "This is case 3\nWe start by computing the eigenspace\nKer [(A + 2I3 )]\n​\nThat is we solve\n(A + 2I3 )u = 0\n​\nSince",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Setting u(3) = α and u(2) = β gives u(1) = α − β so that\nα−β\nu= β ​ ​\n​\nα\nAnd so the eigenspace is given by",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Recalling that a generalised eigenvector v must come with a related\neigenvector u, i.e.\n(A + 2I3 )u = 0\n​\n(A + 2I3 )v ​ = ​\n​ u\nAnd that v must not be an eigenvector, we choose v ∈ R3 such that it does not\nlie in our eigenspace",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Finally, we need another eigenvector which is linearly independent of u (not a\nmultiple)\nThe easiest way to do this is to just choose one of the basis vectors from our\neigenspace, say\nw = [1​ 0 1]​ T\n​\nSo that P becomes",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Lecture 5 Review\nIn this lecture we covered\nJNFs: the 3 by 3 case\nAfter this lecture you should be\nable to compute the Jordan normal form of a 3 by 3 matrix",
+        "src":  "text"
+    }
+]

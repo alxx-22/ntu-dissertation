@@ -1,0 +1,105 @@
+Linear Systems
+
+         Lecture 20
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L20
+
+   System and transfer functions
+   Examples
+System and transfer functions
+
+Consider an input-output system of the form
+
+dx       = Ax + Bu
+
+dt ​  ​                                      ​
+
+y = Cx
+
+Then assuming x(0) = 0 we can take Laplace transforms to obtain
+Thus by transforming the original system we have a system of linear equations
+to solve for the state vector x and output y (after inverting the LT!)
+
+                    [sI−n​ C−  A                                                                    B          xˉ                                                                   =     0
+                                                                                                       ]     [−uˉ ]​                                                                   [−yˉ  ]
+                                                                                                 ​  0     ​                                                                                     ​
+
+                                                                                                                                                                                             ​
+
+We call the matrix
+
+                    P  (s)     =                                                                    [sI−n​ C−  A                                                                    B
+                                                                                                                                                                                    0 ]​
+                                                                                                                                                                                 ​        ​
+The function
+                                      G(s) = C(sIn​ − A)−1B ​
+
+is called the transfer function
+Linear Systems L20
+
+   System and transfer functions
+   Examples
+Example 20.1
+
+Derive the state-space system matrix and transfer function of the following system
+
+              d    x(1)             6     −2                                                                                           −5           x(1)        2
+                   x(2)        = −1       −1                                                                                           1
+              dt​  ​     ​  ​  ​       ​                                                                                         ​         ​  ​     x(2) + 0 u​​​​ ​  ​
+
+                   x(3)           8       −2                                                                                           −7           x(3)        3
+
+                            ​                                                                                                          x(1)                              ​
+
+                            y = [1 −2 0] x(2)​​                                                                                     ​  ​         ​     ​
+
+                                                                                                                                       x(3)
+To compute                  G(s) = C(sI3​ − A)−1B
+we need to invert sI3​ − A
+Thus
+We can rewrite using partial fractions (exercise) as
+
+                                  4s + 2
+                     yˉ =
+
+                      ​ (s + 1)(s + 2)(s + 3)​
+
+                     ​     −1     6     5​
+
+                        =      +     −
+                           s + 1​ s + 2​ s + 3​
+
+Inverting we obtain
+
+                     y(t) = −e−t + 6e−2t − 5e−3t
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ​
+Example 20.2
+
+Suppose we have the discrete time system
+
+      xk+1​ = Axk ​ + Buk ​
+
+      ​                                   ​
+
+      yk ​ = C xk ​
+
+with
+Solution
+
+As in the continuous case
+Recalling  z [b(a)k]  =   bz     ⟹  z [2(−3)k]  =   2z
+So that                  z − a​                    z + 3​
+            Lecture 20 Review
+
+In this lecture we covered
+    system and transfer functions for continuous systems
+    examples (cts systems)
+
+After this lecture you should
+    be able to construct system matrices and transfer functions
+    know how to use properties of the Laplace transform to solve
+    controllability problems via the transfer function
+

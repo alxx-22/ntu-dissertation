@@ -1,0 +1,155 @@
+Linear Systems
+
+         Lecture 19
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L19
+
+   BIBO stability
+   Stabilising via feedback
+BIBO stability
+
+Let us now return to controlled systems of the form
+
+                dx
+                    = Ax + Bu :  x(0) = x0​
+                dt ​
+
+We say that such a system is stable for bounded inputs if for a given initial
+condition x0​ and nonnegative constant L for which
+
+                    ∣∣u(t)∣∣ ≤ L ∀t ≥ 0
+Recalling that the solution to such a system is given by
+
+                      t
+
+x(t) = eAtx0​ + ∫        eAτ f (t − τ )dτ
+
+                         ​
+
+                   0
+
+​                     t                                   ​
+
+   = eAtx0​ + ∫          eAτ Bu(t − τ )dτ
+
+                         ​
+
+                   0
+
+We can make the following observations:
+Now suppose that in addition we consider the output
+                                               y = Cx
+
+then we say the system is bounded input bounded output (BIBO) stable if x(t) in
+the defintion of bounded input stability can be replaced by y(t)
+
+Again since
+
+                                            t
+
+             y(t) = Cx(t) = CeAtx0​ + ∫        CeAτ Bu(t − τ )dτ
+
+                                               ​
+
+                                         0
+Example 19.1
+
+Discuss the BIBO stability of the system
+
+when the matrix A is similar to the following Jordan normal forms
+
+−1 0 0 0                   −1 1 0            0        01 0
+
+0 −3i 0 0                  0 −1 0            0        00                 0
+
+0​  ​  0 3i ​  ​  0  ​  ​  ​0 0 2i − 3 ​​ ​  0  ​  ​  ​            ​  ​     ​  ​
+
+0 0 0 −10                  0 0 0 −2i − 3              0 0 −2
+Next
+
+       e−t te−t    0             0
+
+eJt =  0      e−t       0              0        →0  as  t→∞  ⟹        BIBO stabl
+              0​   e−3t cos 2t​  −e−3t sin 2t​
+       0​  ​                                    ​
+
+       0 0 e−3t sin 2t e−3t cos 2t
+
+Since the free system is a. stable the control system is BIBO stable
+Example 19.2
+
+Discuss the BIBO stability of a controllable and observable system of the form
+
+                              dx       = Ax + Bu
+
+                              dt ​  ​             ​
+
+                                 y = Cx
+
+when A has characteristic polynomial
+
+              χA  (t)  =  t4  +  αt3   +  (α  +  1)t2  +  αt  +  1
+
+                  ​
+Thus  H1​ =  α>0                                                                                                                                                                                                                                    H = α1 2​                                                                                                                                                                                                 ​     ​  1     α     ​  =  α2     +  α  −  α  =  α2  >  0  ​
+And                                                                                                                                                                                                                                              ​                                                                                                                                                                                                                           + α​
+
+             α                                                                                                                                                                                                                                        α                                                                                                                                                                                                 0                 α+1            11                 1
+                                                                                                                                                                                                                                                    α+1                                                                                                                                                                                                 1
+      H = 1 3​​ ​                                                                                                                                                                                                                                                                                                                                                                                                                                          ​     ​  =α    ​  α        ​  α − α 0 ​​   ​  ​  α​  ​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                     ​
+             0                                                                                                                                                                                                                                                                                                                                                                                                                                          α​                                                         ​
+                                                                                                                                                                                                                                                      α
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    = α(α2) − α2 = α2(α − 1) > 0
+Linear Systems L19
+
+   BIBO stability
+   Stabilising via feedback
+Stabilising via feedback
+
+When a system is not BIBO stable we can sometimes stabilise it by applying
+feedback of the form
+
+                                            u = Kx + v
+
+Then we obtain
+Example 19.3                  dx
+                                 Ax + Bu
+Determine whether the system
+                              dt ​
+with
+Example 19.4
+
+Determine a range of α values for which the system in Example 19.3 can be
+stabilised using feedback of the form
+
+       u = Kx + v
+
+where
+
+       K = [α​  0                                                      −4]​
+                                                                    ​
+Thus the free system is
+
+                         dx 1 + α 0 0
+                               = −1 −1 −2 x
+                         dt ​  ​     ​     ​     ​  ​
+
+                                  1        2 −1
+
+The characteristic polynomial is given by
+            Lecture 19 Review
+
+In this lecture we covered
+    BIBO stability
+    stabilising via feedback
+
+After this lecture you should
+    be able to determine whether a system is bounded-input, bounded-
+    output (BIBO) stable
+    under stand the difference between open and closed loop systems
+

@@ -1,0 +1,25 @@
+Numerical Analysis & Dynamical Systems
+Lecture 1 Handout
+Example 2.1 revisited …
+We wish to fit a cubic through four data points, (xi , sin(xi)), where x0 = 0.5, x1 = 1, x2 = 1.5, x3 = 2. So y0 = sin(x0) etc …
+We have:P3(x) = y0 L0(x) + y1 L1(x) + y2 L2(x) + y3 L3(x) 
+So here:P3(x) = sin(x0) L0(x) + sin(x1) L1(x) + sin(x2) L2(x) + sin(x3) L3(x)
+= sin(0.5) L0(x) + sin(1) L1(x) + sin(1.5) L2(x) + sin(2) L3(x)
+Where 
+[Check the result for L1(x) yourself!]
+[Find L2(x) and L3(x). See the very end of this document – below the Figure – for a way of checking your answers in MATLAB.]
+Now substitute your functions L0(x), L1(x), L2(x) and L3(x) into the formula in red above and simplify to get an expression for P3(x). Remember to use radians mode if using a calculator! Alternatively, if it seems a bit daunting to do this ‘by hand’, then you can quickly find out what P3(x) is by using the following MATLAB commands:
+x = [0.5 1 1.5 2]
+y = sin(x)
+help lipdata
+c = lipdata(x,y)
+The output is as follows: c = -0.0509   -0.2592    1.2021   -0.0504
+Note that lipdata is one of my commands, so you’ll need to have ‘Set Path’ appropriately. (See the ‘Week 1 activities’ document for how to do this.)
+This tells us that P3(x) = -0.05x3 - 0.25x2 + 1.2x - 0.05. (Where I’ve done a little bit of rounding of the coefficients.)
+The Figure below shows this cubic as a red dashed line and the function sin(x) as a solid blue line. Note again that the cubic and the function sin(x) both go through all the four data points – which is the whole point. [Can you reproduce this Figure, or something like it, in MATLAB?]
+It’s obvious from the Figure that P3(x) gives a generally good approximation to sin(x) on the range shown. However, there is an error in this approximation (this is visually obvious near the ends of the range). For example, we know that sin(/2) = 1, so how close to this is P3(/2)? Check this using polyval(c, pi/2). You should find that P3(/2) = 1.0007 (ish).
+Finally, if you want to check your answers for L2(x) and L3(x) above, try something like
+x0 = 0.5; x1 = 1; x2 = 1.5; x3 = 2;
+syms x
+L2 = (x - x0)*(x - x1)*(x - x3)/((x2 - x0)*(x2 - x1)*(x2 - x3))
+expand(L2)

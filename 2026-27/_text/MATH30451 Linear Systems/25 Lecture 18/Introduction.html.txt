@@ -1,0 +1,5 @@
+Lecture 18 Overview
+This week we will cover:
+Introduction to stability
+Routh-Hurwitz stability criteria
+Go to top

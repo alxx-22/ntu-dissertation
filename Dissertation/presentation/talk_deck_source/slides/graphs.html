@@ -1,0 +1,77 @@
+<section id="graphs" class="content" data-transition="fade">
+<div class="head">
+<p class="eyebrow">METHOD</p>
+<h2>How does a timetable become a graph?</h2>
+</div>
+<p class="body">Each trip is a list of stops; stops with the same name within 200 m merge into one node (2,414 → 1,496). Toy example: routes A (orange) and B (blue) share one stop (navy).</p>
+<div class="row">
+<div class="gcard">
+<h3>L-space</h3>
+<div class="toy">
+<svg aria-label="L-space toy graph: route A runs through four stops in a chain and route B through three, crossing at the shared stop" width="400" height="200" viewBox="0 0 400 200">
+<g stroke-width="6" stroke-linecap="round">
+<line x1="40" y1="150" x2="120" y2="70" stroke="#EB6834"/>
+<line x1="120" y1="70" x2="210" y2="110" stroke="#EB6834"/>
+<line x1="210" y1="110" x2="340" y2="30" stroke="#EB6834"/>
+<line x1="150" y1="178" x2="210" y2="110" stroke="#2A78D6"/>
+<line x1="210" y1="110" x2="330" y2="170" stroke="#2A78D6"/>
+</g>
+<g stroke="#FCFCFA" stroke-width="4">
+<circle cx="40" cy="150" r="13" fill="#EB6834"/>
+<circle cx="120" cy="70" r="13" fill="#EB6834"/>
+<circle cx="340" cy="30" r="13" fill="#EB6834"/>
+<circle cx="150" cy="178" r="13" fill="#2A78D6"/>
+<circle cx="330" cy="170" r="13" fill="#2A78D6"/>
+<circle cx="210" cy="110" r="17" fill="#14213D"/>
+</g>
+</svg>
+</div>
+<p class="body">Consecutive stops on a trip are linked</p>
+<p class="tag">1,496 stops · 1,911 links</p>
+</div>
+<div class="gcard">
+<h3>P-space</h3>
+<div class="toy">
+<svg aria-label="P-space toy graph: every pair of stops on route A is linked, and every pair on route B, so the two routes form two overlapping cliques" width="400" height="200" viewBox="0 0 400 200">
+<g stroke-width="5" stroke-linecap="round">
+<line x1="40" y1="150" x2="120" y2="70" stroke="#EB6834"/>
+<line x1="40" y1="150" x2="210" y2="110" stroke="#EB6834"/>
+<line x1="40" y1="150" x2="340" y2="30" stroke="#EB6834"/>
+<line x1="120" y1="70" x2="210" y2="110" stroke="#EB6834"/>
+<line x1="120" y1="70" x2="340" y2="30" stroke="#EB6834"/>
+<line x1="210" y1="110" x2="340" y2="30" stroke="#EB6834"/>
+<line x1="150" y1="178" x2="210" y2="110" stroke="#2A78D6"/>
+<line x1="210" y1="110" x2="330" y2="170" stroke="#2A78D6"/>
+<line x1="150" y1="178" x2="330" y2="170" stroke="#2A78D6"/>
+</g>
+<g stroke="#FCFCFA" stroke-width="4">
+<circle cx="40" cy="150" r="13" fill="#EB6834"/>
+<circle cx="120" cy="70" r="13" fill="#EB6834"/>
+<circle cx="340" cy="30" r="13" fill="#EB6834"/>
+<circle cx="150" cy="178" r="13" fill="#2A78D6"/>
+<circle cx="330" cy="170" r="13" fill="#2A78D6"/>
+<circle cx="210" cy="110" r="17" fill="#14213D"/>
+</g>
+</svg>
+</div>
+<p class="body">Stops on the same route are all linked</p>
+<p class="tag">1,496 stops · 60,116 links</p>
+</div>
+<div class="gcard">
+<h3>C-space</h3>
+<div class="toy">
+<svg aria-label="C-space toy graph: route A and route B are two nodes joined by one link because they share a stop" width="400" height="200" viewBox="0 0 400 200">
+<line x1="120" y1="100" x2="280" y2="100" stroke="#14213D" stroke-width="6"/>
+<circle cx="120" cy="100" r="44" fill="#EB6834"/>
+<circle cx="280" cy="100" r="44" fill="#2A78D6"/>
+</svg>
+<p class="toylabel" style="left:96px">A</p>
+<p class="toylabel" style="left:256px">B</p>
+</div>
+<p class="body">Routes are linked if they share a stop</p>
+<p class="tag">95 routes · 1,295 links</p>
+</div>
+</div>
+<div class="pagenum"></div>
+<aside>About 70 seconds. First, stop points with the same name within 200 metres are merged, because the two sides of a road are the same place for a passenger. That takes 2,414 stop points down to 1,496 nodes. Then there are three standard ways to draw a transport network, shown here on a toy example of two routes that share one stop. In L-space, consecutive stops on a trip are linked: this is the physical network. In P-space, all the stops on the same route are linked, so a shortest path counts buses, and path length minus one is the number of changes. In C-space the routes themselves are the nodes, linked when they share a stop.</aside>
+</section>

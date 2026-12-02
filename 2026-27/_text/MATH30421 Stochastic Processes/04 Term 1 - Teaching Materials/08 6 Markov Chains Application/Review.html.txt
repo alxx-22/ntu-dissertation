@@ -1,0 +1,10 @@
+Markov Chains: Application - Review
+This week we covered:
+Stirling’s Approximation
+Classification of States in a Random Walk
+Available Materials:
+Lecture Notes : Chapter 3 - Introduction to Probability (pages 43 to 44)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 18– 20.
+Go to top

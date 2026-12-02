@@ -1,0 +1,12 @@
+,degree,buses_per_day,betweenness_hops,betweenness_road,betweenness_time,harmonic_road,eigenvector,betweenness_directed_road,pagerank_directed,betweenness_directed_time_bus,betweenness_directed_time_bus_walk
+degree,1.0,0.352,0.38,0.358,0.374,0.255,0.167,0.322,0.543,0.342,0.317
+buses_per_day,0.352,1.0,0.348,0.366,0.369,0.51,0.305,0.371,0.635,0.34,0.355
+betweenness_hops,0.38,0.348,1.0,0.778,0.786,0.212,0.046,0.759,0.465,0.781,0.725
+betweenness_road,0.358,0.366,0.778,1.0,0.781,0.234,0.027,0.777,0.507,0.739,0.685
+betweenness_time,0.374,0.369,0.786,0.781,1.0,0.207,0.033,0.73,0.515,0.75,0.71
+harmonic_road,0.255,0.51,0.212,0.234,0.207,1.0,0.602,0.325,0.052,0.304,0.253
+eigenvector,0.167,0.305,0.046,0.027,0.033,0.602,1.0,0.044,-0.021,0.052,0.113
+betweenness_directed_road,0.322,0.371,0.759,0.777,0.73,0.325,0.044,1.0,0.41,0.905,0.802
+pagerank_directed,0.543,0.635,0.465,0.507,0.515,0.052,-0.021,0.41,1.0,0.409,0.406
+betweenness_directed_time_bus,0.342,0.34,0.781,0.739,0.75,0.304,0.052,0.905,0.409,1.0,0.848
+betweenness_directed_time_bus_walk,0.317,0.355,0.725,0.685,0.71,0.253,0.113,0.802,0.406,0.848,1.0

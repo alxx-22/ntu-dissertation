@@ -1,0 +1,92 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\nDr. Martin Nelson\nLecture 4: Fourier Series",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\nToday’s lecture\nUsing Fourier series to apply initial conditions to our PDEs.\nAlso useful in the solution of inhomogeneous PDEs (another\nday).",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series\nLast lecture we saw that the heat equation\nut = Duxx, (1)\nwith boundary/initial conditions of the form\nu(0, t) = 0, u(L, t) = 0, u(x, 0) = f (x),\nfor some L \u003e 0 and some f (x), has solution\n∞ nπx e− n2 π2 Dt .\nL L2\nu(x, t) = Bn sin\nn=1\nWe now need to determine the constant Bn by applying the initial\ncondition u(x, 0) = f (x).\nThis is easy if f (x) is a combination of sin terms (or cos, more\ngenerally), but hard otherwise.",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Partial Diﬀerential Equations\n2.1 Fourier series\nApplying boundary conditions is easy if they are trigonometric, as\nwe can simply match up constants with those in the general\nsolution directly.\nBut if f (x) is not trigonometric, this task is much harder.\nSolution: use Fourier series to write some general function f (x) as\nan inﬁnite sum of sines and cosines.",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\n2.2 Fourier series\nIf a function f (x) is periodic with period T , and satisﬁes certain\nother conditions that we omit here, it may be represented by a\nFourier series of the following form:\n1 ∞ 2nπx 2nπx\n2 T T\nf (x) ∼ a0 + an cos + bn sin , (2)\nn=1\nwhere the coeﬃcients an and bn are given by\nan = 2 T /2 2nπx dx, (3)\nT T\nf (x) cos\n−T /2\nbn = 2 T /2 2nπx dx. (4)\nT T\nf (x) sin\n−T /2",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nOften our function f (x) will not be periodic in the true sense, but\nwe can construct a periodic equivalent by using the fact that we\nare only interested in some ﬁnite domain, say x ∈ [0, L].\nWe do this by constructing (or imagining) a suitable extension of\nthe function over e.g. the domain x = [−L, 0].\nOften we will choose either an even or an odd extension, for\nconvenience.",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nConsider an f (x) that is neither odd nor even, and assume we are\ninterested in the domain x ∈ [0, L].\n2\n1\n0\n-1\n-2 0 L 5\n-5\nOdd extension (fo)\nEven extension (fe)\n2\n2\nT = 2L\nT = 2L\n1\n1\n0 0\n-1 -1\n-2 -2\n-5 0 5 -5 0 5\nIn both extensions, the period is T = 2L.",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nUsing the even extension (for x ∈ [0, L])\n1 ∞ 2nπx 2nπx\n2 T T\nf (x) ∼ fe(x) ∼ a0 + an cos + bn sin\nn=1\nOur extension is even, so immediately we know that bn = 0 ∀ n.\nOur solution would contain only cosines.\nFor an note:\nan = 2 T /2 2nπx dx,\nT T\nfe(x) cos\n−T /2\n=1 L nπx dx,\nL L\nfe(x) cos\n−L\n=2 L nπx dx.\nL\nf (x) cos L\n0",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nUsing the odd extension (for x ∈ [0, L])\n1 ∞ 2nπx 2nπx\n2 T T\nf (x) ∼ fo(x) ∼ a0 + an cos + bn sin\nn=1\nOur extension is odd, so immediately we know that an = 0 ∀ n.\nOur solution would contain only sines.\nFor bn note:\nbn = 2 T /2 2nπx dx,\nT T\nfo(x) sin\n−T /2\n=1 L nπx dx,\nL L\nfo(x) sin\n−L\n=2 L nπx dx.\nL\nf (x) sin L\n0",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nSo which extension should we use?\nWell, we know whether our general solution contains sines or\ncosines or both having already applied spatial boundary conditions.\nWe choose an even or odd extension such that the Fourier form\nmatches the form of our general solution.\nIn general:\nIf BCs are zero Dirichlet, we will end up with sines in the\ngeneral solution. Use the odd extension to obtain a Fourier\nsine series.\nIf BCs are zero Neumann, we will end up with cosines in the\ngeneral solution. Use the even extension to obtain a Fourier\ncosine series.\nIf BCs are anything else, we could end up with both sines\nand cosines. Use the full Fourier form.\nNote: this is not a rule, it’s a guide!",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nA word of warning...\nThe simpliﬁed results given over the last few slides assume that the\ndomain of interest is x ∈ [0, L].\nIf your domain is something diﬀerent, for example x ∈ [−L, L], you\nmight end up with formulae for an and bn that are slightly\ndiﬀerent.\nIf in doubt, use the standard formulae given in (3) and (4). These\nare correct in every case!",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nExample 2.1: Solve the heat equation\nut = Duxx,\non the domain x ∈ [0, 1] subject to the boundary/initial conditions\nu(0, t) = 0, u(1, t) = 0, u(x, 0) = f (x) = x − x2.\nWe already know from Lecture 1 that the solution is of the form\n∞\nu(x, t) = Bn sin (nπx) e−n2π2Dt.\nn=1\n(We have set L = 1 here.)\nWe need to write f (x) as a Fourier sine series.",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nWrite\n∞\nf (x) = bn sin(nπx),\nn=1\nwhere 1\nbn = 2 f (x) sin(nπx)dx.\n0\nIntegration by parts...",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nSo, we know that our general solution is\n∞\nu(x, t) = Bn sin (nπx) e−n2π2Dt,\nn=1\nand at t = 0 we have\n∞\nu(x, 0) = Bn sin (nπx) ,\nn=1\nwhich must equal\n∞ bn = 4 [1 − (−1)n] .\nn3π3\nf (x) = bn sin (nπx) , with\nn=1\nSo, clearly we choose Bn = bn.",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nOur particular solution is\n∞ 4\nn3π3\nu(x, t) = [1 − (−1)n] sin (nπx) e−n2π2Dt.\nn=1",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Partial Diﬀerential Equations\n2.2 Fourier Series\nNext lecture:\nProblems with harder boundary conditions.\nLaplace’s equation.\nSeminar this week:\nPractise Fourier series and applying initial conditions to our\nPDEs.",
+        "src":  "text"
+    }
+]

@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Differential Equations\nExample sheet 5: Laplace’s Equation\n1. Solve ∂2T ∂2T\n∂x2 ∂y2\n+ =0 (1)\nin the rectangular geometry 0 \u003c x \u003c a, 0 \u003c y \u003c b, subject to the boundary conditions\nT (x, 0) = 0, T (0, y) = 0, T (x, b) = sin 2πx , T (a, y) = sin 2πy .\na b\n2. Consider the task of solving\n∂2u + ∂2u = 0 (2)\n∂x2 ∂y2\nin the rectangular geometry 0 \u003c x \u003c a, 0 \u003c y \u003c b, subject to the boundary conditions\nu(x, 0) = 0, u(0, y) = y(y − b), u(x, b) = x(x − a), u(a, y) = y(y − b).\n(a) Show that approximating the function f (y) = y(y − b) by an odd function that\nis periodic on the interval y ∈ [−b, b] (i.e. with period T = 2b) allows us to write\nf (y) as a Fourier sine series with coeﬃcients\nbn = 4b2 [(−1)n − 1] .\nn3π3\n(b) Hence, write down the coeﬃcients for the Fourier sine series of the function\ng(x) = x(x − a), which is periodic on the interval x ∈ [−a, a] (with period\nT = 2a).\n(c) By solving the following three sub-problems in turn, construct the solution to\n(2) subject to the initial conditions given:\n• ∇2u1 = 0 with u1(x, 0) = u1(x, b) = u1(a, y) = 0 and u1(0, y) = y(y − b).\n• ∇2u2 = 0 with u2(x, 0) = u2(0, y) = u2(a, y) = 0 and u2(x, b) = x(x − a).\n• ∇2u3 = 0 with u3(x, 0) = u3(x, b) = u3(0, y) = 0 and u3(a, y) = y(y − b).",
+        "src":  "text"
+    }
+]

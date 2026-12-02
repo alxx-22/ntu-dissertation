@@ -1,0 +1,9 @@
+Lecture 8 Review
+This week we covered:
+matrix exponentials
+properties of the matrix exponential
+examples
+After completing this weeks activities you should:
+know how to compute the exponential of a matrix
+understand the main properties of the matrix exponential
+Go to top

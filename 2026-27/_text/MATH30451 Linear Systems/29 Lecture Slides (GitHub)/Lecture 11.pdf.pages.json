@@ -1,0 +1,82 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 11\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L11\nFurther examples of Markov processes\nLong-term behaviour of Markov processes\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Markov processes (ctd)\nRecall that a Markov process on n states\n{S1 , S2 , … , Sn }\n​ ​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Recall from Lecture 10 the simple Markov process given by\nP = 0 1\n[1​ 0]​\nSo that the state diagram is",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "There is a condition on the transition matrix that ensures that λ = 1 is the\ndominant eigenvalue and so ensures convergence of the sequence\nxk+1​ = P T xk ​",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "From the previous slide it should be clear that\nPr = 1 0 = I2 ​ r even\n[0​ 1]​\n​\n​\nr odd\nPr = 0 1 = P\n[1​ 0]​\nProving that P is not regular",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Linear Systems L11\nFurther examples of Markov processes\nLong-term behaviour of Markov processes\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Example 11.1\nLet\nP = 0.2 0.8\n[0.6​ 0.4]​\nThen P is clearly regular, just choose r = 1",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "To find the equilibrium solution of our problem we solve\n(P T − I2 )u = 0\n​\nOr\n−0.8 0.6\n[ 0.8 ​ −0.6]​ u = 0\nWhich solves to give",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Example 11.2\nWhich of the following matrices are regular?\n2 0 3 0 1 3 0\n5​ 5​ 4​ 4​\n1 0 0 4 0 5\n[1​ ] 1 ​ 9​ 1 2\nP1 ​ = P2​ = 1​ 1​ 9​ P3​ = 0\n0​ 2​ 0​ 3​ ​ 3​\n​ ​ ​ ​ ​ ​\n2​ 2​ 2​ 1 0 2 0 4 3\n0 3​ 3​ 7​ 7​\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "P2​ :",
+        "src":  "image"
+    },
+    {
+        "page":  12,
+        "text":  "P2​ :",
+        "src":  "image"
+    },
+    {
+        "page":  13,
+        "text":  "Example 11.3\nA certain Markov process is governed by the transistion matrix\n0.8 0 0.2 0\nP= 0.2 0.6 0 0.2\n0​\n0​ ​ 1​ 0​ ​\n0 0 0.4 0.6\n(a) If there are initially 200 elements in each of the four states, how many\nelements will be in each state after one transition?",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Solution\n(a)\n0.8 0.2 0 0 200 200\nx1​ = P T x0​ = 0 0.6 0 0 200 120\n0​ 1​ 0.4​ 200 = ​\n0.2 ​ ​ ​ ​ 320 ​ ​ ​ ​\n0 0.2 0 0.6 200 160",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "(c)   For i = 1, 2 there is zero probability of an element moving from state 4 to\nstate i, because state 3 is absorbing\nFor i = 4 the only way to stay in state 4 after n transtions is for the element to\nstay in state 4 for each individual transition. This occurs with probability (0.6)n\nFor i = 3 note that the probabilities must add up to 1 over all 4 states giving a\nprobability of 1 − (0.6)n",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Lecture 11 Review\nIn this lecture we covered\nfurther examples of Markov processes\nregular matrices\nLong-term behaviour of Markov processes and equilibrium solutions\nAfter this lecture you should\nbe confident in applying the taught methods to solve problems\nconcerning Markov processes",
+        "src":  "text"
+    }
+]

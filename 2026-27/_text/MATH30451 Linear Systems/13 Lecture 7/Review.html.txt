@@ -1,0 +1,8 @@
+Lecture 7 Review
+This week we covered:
+powers of a Jordan block
+introduction to systems of ODEs
+After completing this weeks activities you should:
+learn how to compute the powers of a Jordan block
+be able to solve systems of linear homogeneous ODEs
+Go to top

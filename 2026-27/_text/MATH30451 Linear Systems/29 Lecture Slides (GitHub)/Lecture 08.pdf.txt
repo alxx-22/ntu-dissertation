@@ -1,0 +1,202 @@
+Linear Systems
+
+          Lecture 8
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L8
+
+   The matrix exponential
+   Examples
+   Properties of the matrix exponential
+The matrix exponential
+
+Recall from last week that if A is diagonalisable (i.e. A = HDH−1) then
+
+eλ1                                                                                                                                                                                                                                                                                                                                                                     t
+
+                                                                                                                                                                                                                                                                                                                                                                        ​
+
+eAt = H                                                                                                                                                                                                                                                                                                                                                                       eλ2  t                       H −1
+                                                                                                                                                                                                                                                                                                                                                                     ​
+                                                                                                                                                                                                                                                                                                                                                                                   ​
+
+                                                                                                                                                                                                                                                                                                                                                                           ​          ​  ⋱​          ​  ​
+
+                                                                                                                                                                                                                                                                                                                                                                                             eλn  t
+
+                                                                                                                                                                                                                                                                                                                                                                                                  ​
+
+Where H is an invertible matrix and D is the diagonal matrix given by
+In the case were A is not diagonalisable we can use the eigendecomposition to
+write
+
+                                                                                                                                                     eJ (λ )t n1 ​1​
+                                                                                                                                                                                                                                                                                   ​
+          ∞
+eAt                                                                                                                                     Ar tr                                                                                                                                            2​eJ (λ )t n2 ​                                                                                                                                                                                                                                                               H −1
+        ∑                                                                                                                                r! ​                                                                                                                                                                                                                                                                          ​
+     =                                                                                                                               ​         =  H
+                                                                                                                                                     ​                                                                                                                                ​                                                                                                                                   ​  ⋱​                                                                                                                                  ​  ​        ​
+
+        r=0                                                                                                                                                                                                                                                                                                                                                                                                                      eJ (λ )t nk ​k​
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              ​
+
+This follows since
+It follows that if we can compute the matrix exponential of a Jordan block then
+we can compute the matrix exponential of any matrix
+
+To do this we need to use the fact that for commutative matrices A, B (i.e. AB =
+BA) we have
+
+                         eAteBt = e(A+B)t
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ​
+
+Let us start by writing
+Then using the result on the previous slide
+
+             e = e( ) J (λ )t ni ​
+                                                                                                                                 ​
+             i​     λ I +K t i ni ​             ​                                                 ni ​
+                                                                                                                                              ​
+                                             ​
+
+                 ​                                                                                                                               ​
+
+                    = e e λ t K t i​               ni ​
+                                                                                               ​
+
+Noting that
+Thus
+Putting this all together
+Linear Systems L8
+
+   The matrix exponential
+   Examples
+   Properties of the matrix exponential
+Example 8.1
+
+If
+
+        1
+
+              −1                                J1  (1)
+
+                                                    ​
+
+    J=               −1                      =              J1  (−1)
+
+                                                                ​
+
+        ​  ​      ​      −2 ​  ​  1​  0​  ​     ​        ​            J (−1) ​  ​            ​  ​
+
+                                                                      1​
+
+                         0 −2 1                                                    J3  (−2)
+
+                                                                                       ​
+
+                         0 0 −2
+And, using the formula derived for the matrix exponential of a Jordan block
+
+             (−2)t     e−2t     te−2t                                                                                                                                                                     e t2 −2t
+                                e−2t
+        eJ3  ​                                                                                                                                                                                            2! ​
+                    =  0 ​                                                                                                                                                                             ​  te−2t
+                             ​                                                                                                                                                                                      ​  ​
+                                  0
+                       0                                                                                                                                                                                  e−2t
+
+And so
+Example 8.2
+
+Suppose that A is given by
+
+                            −2 1 −1
+
+                            ​A = 0 0 −2​​​ ​
+
+                            −4 2 0
+
+And that A = HJH−1, where
+Solution            e−2t               e−2t
+                   [
+To start  eJ t  =            e ] = J2           1                                                      t
+                          ​  (0)t  ​   ​     ​                                                      ​     ​  ​
+So that
+                             ​                  0
+
+                                                                                                       1
+Linear Systems L8
+
+   The matrix exponential
+   Examples
+   Properties of the matrix exponential
+Properties of the matrix exponential
+
+Recall that the matrix exponential is given by
+
+eAt = I + At + A2t2 + A3t3 + ⋯
+                                                                                                                                                                                                                  2! ​  3! ​
+   ∞ Artr
+​                                                                                                                                                                                                                             ​
+
+   =∑                                                                                                                                                                                                       r! ​
+                                                                                                                                                                                                         ​
+
+   r=0
+
+Some important properties of the matrix exponential are:
+Proof of property 3
+(a) To show that eAtx0​ is a solution note that
+To prove uniqueness let y(t) = e−Atx(t) where x(t) is any solution of our system.
+
+Then
+
+                          dy(t) = −Ae−Atx(t) + e−At dx(t)
+                          dt ​  dt ​
+
+                                ​ = −Ae−Atx(t) + Ae−Atx(t)​
+
+                                = (−A + A) e−Atx(t) = 0
+
+Thus y(t) is a constant.
+Calculating the matrix exponential using Cayley-Hamilton
+
+Let us consider the matrix from Example 8.2, that is
+
+−2 1 −1
+
+A = 0 0 −2​​​​ ​
+
+−4 2 0
+
+It can be shown that the characteristic polynomial of A is given by
+Now, since A3 = −2A2 we have that
+
+      A4 = −2A3 = 4A2, A5 = 4A3 = −8A2,
+
+      A6 ​ = −8A3 = 16A2,          A7  =  16A3  =  −32A2,                                                       ​
+
+                                                           ...
+
+Thus
+Thus       eAt  =  In ​  +  At  +  A2    (  1  ​  e−2t     −  1   +  t
+And since                                   4                 4​     2​)
+
+                                   8 −4 0
+
+                         A2 = 8 −4 0​ ​           ​     ​  ​
+
+                                   8 −4 0
+        Lecture 8 Review
+
+In this lecture we covered
+    matrix exponentials
+    properties of the matrix exponential
+
+After this lecture you should
+    know how to compute the exponential of a matrix
+    understand the main properties of the matrix exponential
+

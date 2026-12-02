@@ -1,0 +1,12 @@
+Renewal Processes: Introduction - Review
+This week we covered:
+Introduction to Renewal Processes
+Distribution of Renewals
+Expected Number of Renewals
+Poisson Process
+Available Materials:
+Lecture Notes : Chapter 4 – Renewal Process (pages 45 to 48)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 1– 4
+Go to top

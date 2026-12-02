@@ -1,0 +1,64 @@
+         Linear Systems Problem Sheet 5
+Homogeneous systems of diﬀerence equations
+
+     The unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are
+optional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want
+a challenge!
+
+1. Diagonal Matrices – Consider the homogeneous system of diﬀerence equations:
+
+xn+1 = Axn : x0 = 1/3, 2, −1/4 T .                                                         (1)
+
+(i) Find the solution to system (1) in each of the following cases:
+
+2 0 0 2/3 0 0  −1 0 0 
+
+A = 0 −1/3 0 ,  0 −1/5 0  ,  0 2/7 0  .
+
+000                                    0 0 2/5                    0 0 3/8
+
+(ii) We say that the solution xn to the system in (1) decays if, for any value of x0, xn → 0 as n
+     becomes large. For which of the matrices A in part (i) will the system (1) decay, and why?
+
+2. Diagonalisable Matrices – Consider the homogeneous system of diﬀerence equations:
+
+xn+1 = Axn : x0 = 1, 0, 0 T .                                                              (2)
+
+(i) In each of the following cases, ﬁnd a matrix P such that P −1AP is diagonal, then use the
+    change of coordinates yn = P −1xn to compute the solution xn to system (2):
+
+ 1/2 −3/4 3/4  1 2 1
+
+A = −1/4 1/2 −1/4 , 0 2 2 .
+
+−1/4 3/4 −1/2                                           0 0 −1
+
+(ii) Describe the long-term behaviour of the solution xn in each case.
+
+                                       λr r(λ)r−1                    λr  r(λ)r−1  r(r−1)  (λ)r−2
+                                       0 λr                       = 0       λr        2
+3. Jordan Matrices – Prove [J2(λ)]r =              and  [J3(λ)]r                   r(λ)r−1 
+
+                                                                        00         λr
+
+for positive integers r. Using this result, ﬁnd the solution to the systems of diﬀerence equations:
+
+xn+1 = J2(5)xn :                       x0 = 2, 4 T ,
+xn+1 = J3(5)xn :                       x0 = 2, 4, 1 T .
+
+4. General Matrices – Consider the homogeneous system of diﬀerence equations:
+
+xn+1 = Axn : x0 = 0, −1, 1 T .                                                             (3)
+
+(i) In each of the following cases, ﬁnd a matrix P such that P −1AP is in Jordan canonical
+    form. Using the formula for powers of a Jordan block, compute Ar for positive integers r
+
+    and hence ﬁnd the solution to system (3) when:
+
+      1 2 4                                      1/2 3 3 
+A = 0 1 2  ,                                      0 1/2 2  .
+
+        0 0 1/2                                       0 0 1/2
+
+(ii) Describe the long-term behaviour of the solution xn in each case.
+

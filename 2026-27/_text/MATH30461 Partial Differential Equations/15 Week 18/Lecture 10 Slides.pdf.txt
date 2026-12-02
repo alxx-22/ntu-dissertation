@@ -1,0 +1,370 @@
+ Partial Diﬀerential Equations
+
+              Dr. Martin Nelson
+Lecture 10: Burger’s Equation & Shocks
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+3.4 Shocks
+
+Consider the problem
+
+                               ∂u  +  u  ∂u  =  0,  u(x, 0) = f (x).
+                               ∂t        ∂x
+
+This equation is known as Burger’s equation.
+
+Note: we have switched from (x, y) to (x, t) for convenience here,
+but this doesn’t change our method.
+
+Burger’s equation is quasilinear, so we can apply our usual
+characteristic methods...
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+                               ∂u  +  u  ∂u  =  0,     u(x, 0) = f (x).
+                               ∂t        ∂x
+
+The characteristics problem is governed by:
+
+                               dt  =  1,        dx  =  u,  du   =  0,
+                               ds               ds         ds
+
+t = 0, x = τ, u = f (τ ) on s = 0.
+
+Integrating gives:
+
+                               t = s, x = us + τ, u = f (τ ).
+
+So, u is given implicitly by
+
+                                         u(x, t) = f (x − ut).
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Compare this to the transport equation:
+
+                               ∂u  +  c  ∂u  =  0,  u(x, 0) = f (x).
+                               ∂t        ∂x
+
+Solution is a travelling wave: u = f (x − ct).
+All parts of the wave travel with constant speed c.
+The shape of the wave does not change.
+
+For Burger’s equation:
+
+                               ∂u  +  u  ∂u  =  0,  u(x, 0) = f (x).
+                               ∂t        ∂x
+
+Solution is: u = f (x − ut).
+The parts of the wave with u large travel quickly.
+The parts of the wave with u small travel slowly.
+The parts of the wave with u negative travel backwards.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+     For an initial wave shape with f (x) increasing:
+
+0.4
+
+0.2                    The front of the wave moves for-
+
+u0                     ward faster than the back, and the
+
+-0.2                   wave ﬂattens out.
+
+-0.4
+
+-0.6
+
+-20   -10  x0  10  20
+
+For an initial wave shape with f (x) decreasing:
+
+                                    The back of the wave overtakes
+
+0.4
+
+                                    the front.
+
+0.2
+
+u0
+
+                                     Solution becomes multivalued.
+
+ -0.2
+
+-0.4
+
+                                     We expect the wave to ‘break’.
+-0.6
+
+-20   -10  x0  10  20
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Back to the characteristics...
+
+We had:
+
+                               t = s, x = us + τ, u = f (τ ),
+
+so characteristic projections are given by
+
+                               x = f (τ ) t + τ,
+
+or equivalently have gradient
+
+                               dt  =  f  1   )  .
+                               dx        (τ
+
+On each characteristic, u is constant and given by f (τ ).
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Characteristic projections are straight lines with gradient
+
+                                   dt  =  f  1     =                                                1  0)  .
+                                   dx        (τ )                                                u(x,
+
+For an initial wave shape with f (x) increasing:
+
+                                                      10
+
+0.4                                                   8
+
+0.2
+                                                                                             6
+
+u0                                                 t
+
+                                                                                              4
+-0.2
+
+-0.4                                                  2
+
+-0.6                                                  0
+
+-20   -10                      x0  10        20       -5                                                      x0  5
+
+Characteristic projections fan out — wave ﬂattens.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Characteristic projections are straight lines with gradient
+
+                                   dt  =  f  1     =                                                1  0)  .
+                                   dx        (τ )                                                u(x,
+
+For an initial wave shape with f (x) decreasing:
+
+                                                      10
+
+0.4                                                   8
+
+0.2
+                                                                                             6
+
+u0                                                 t
+
+                                                                                              4
+-0.2
+
+-0.4                                                  2
+
+-0.6                                                  0
+
+-20   -10                      x0  10        20       -5                                                      x0  5
+
+Characteristic projections cross — solution multivalued, wave
+breaks.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+     The points when two characteristic projections cross are referred to
+     as shocks.
+     At a shock, we have conﬂicting information about the value of u
+     coming from each of the crossing characteristic projections. The
+     solution u is therefore multivalued.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+When do the shocks occur?
+Consider two characteristic projections originating at τ1 and τ2:
+
+     CP1: x = f (τ1) t + τ1, CP2: x = f (τ2) t + τ2.
+When these cross, we have:
+
+                               f (τ1) t + τ1 = f (τ2) t + τ2,
+
+so
+                        (f (τ1) − f (τ2)) t = τ2 − τ1,
+
+and                            f (τ1) − f (τ2)
+                                   τ1 − τ2
+                                                t = −1.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+                               f (τ1) − f (τ2) t = −1.
+                                   τ1 − τ2
+
+We expect neighbouring characteristic projections to cross ﬁrst, so
+we take the limit τ1, τ2 → τ , in which
+
+                               f  (τ1)  −  f (τ2)  →  f ′ (τ ) .
+                                    τ1  −  τ2
+
+So, shocks occur at times t∗ given by
+                                 t∗ = − 1 ,
+                                          f ′ (τ )
+
+for some τ , provided that this equation has positive solutions.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Shock times are given by:
+
+                               t∗  =       1      >  0.  (1)
+                                      −
+
+                                        f ′ (τ )
+
+For an initial wave shape with f (x) increasing, we have
+f ′ (τ ) > 0 for all τ , (1) has no positive solutions and shocks
+do not occur.
+
+For an initial wave shape with f (x) decreasing (at least
+somewhere), we have f ′ (τ ) < 0 for some τ , (1) has positive
+solutions and shocks occur.
+
+We are usually mainly interested in the ﬁrst shock to occur.
+This corresponds to the choice of τ that makes f ′ (τ ) most
+negative.
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+How to ﬁnd the shock location...
+
+Say that we know that a shock exists at some time
+                                 t∗ = − 1 ,
+                                          f ′ (τ ∗)
+
+for some τ ∗.
+
+We know that the characteristic projections are given by
+
+                                   x = f (τ ) t + τ,
+
+so at time t = t∗ the shock location is:
+
+                               x∗  =     f (τ ∗)   +  τ∗.
+                                      −
+
+                                        f ′ (τ ∗)
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+What happens to the wave at the shock?
+The wave shape is given implicitly by
+
+                                      u = f (x − ut).
+
+Diﬀerentiate (using chain rule) to ﬁnd the slope of the wave:
+
+                               ∂u  =  ∂   f  (x  −  ut)
+                               ∂x     ∂x
+
+                                   =  1   −  ∂u  t  f ′(x − ut)
+                                             ∂x
+
+                                   =  1   −  ∂u  t  f ′(τ ).
+                                             ∂x
+
+Rearranging gives
+
+                                   ∂u = f ′ (τ ) .
+                                   ∂x 1 + tf ′ (τ )
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+So the slope of the wave front is given by
+
+                               ∂u      =  1   f  ′ (τ  )   )  .
+                               ∂x             +  tf ′  (τ
+
+So,                            ∂u                                   1
+                                   →∞                               ′(τ
+                                          as     t     →      −  f       )  .
+                               ∂x
+
+As we approach the shock, the wave front becomes vertical and
+the solution becomes multivalued.
+
+At the shock, we expect the wave to break and the solution
+becomes discontinuous.
+
+After the shock, our usual characteristic methods break down, and
+we need another approach to understand what happens to the
+discontinuous solution. (Next lecture!)
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Example 3.11: Use characteristic methods to analyse the problem
+
+                               ∂u  +  u  ∂u  =  0,  u(x, 0) = −x,
+                               ∂t        ∂x
+
+giving the time and location of any shocks that occur.
+Partial Diﬀerential Equations
+   3.4 Shocks
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+Characteristic projections are the lines x = τ (1 − t).
+
+1.2
+
+1
+
+0.8                                      All characteristics go through the
+
+t 0.6                                    point (x, t) = (0, 1), so we have a
+
+0.4                                      shock at time t∗ = 1 and location
+
+                                    x∗ = 0.
+
+0.2
+
+0
+
+-2     -1                      x0  1  2
+
+The solution to the PDE is u = x/ (t − 1).
+
+2
+
+1
+
+                                   Wave gets steeper as t increases.
+
+u0
+
+-1                                       Wave front is vertical when t = 1.
+
+-2
+
+-2     -1                      x0  1  2
+Partial Diﬀerential Equations
+   3.4 Shocks
+
+     Seminar this week:
+           Start Example Sheet 9 (Shocks). (We will spend two weeks
+           on this.)
+
+     Next lecture:
+           How to construct discontinuous solutions once a shock has
+           occurred.
+

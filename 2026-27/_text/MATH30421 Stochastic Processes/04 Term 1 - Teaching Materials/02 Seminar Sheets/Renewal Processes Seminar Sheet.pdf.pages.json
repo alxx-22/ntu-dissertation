@@ -1,0 +1,22 @@
+[
+    {
+        "page":  1,
+        "text":  "BSc (Hons) Mathematics Year 3 : STOCHASTIC PROCESSES\nProblem Sheet 3: RENEWAL THEORY\n1. Which of the following are true statements ?\nN (t) \u003c k if and only if Sk \u003e t\nN(t) k if and only if Sk 2 t\nN (t) \u003e k if and only if Sk \u003c t\n2. Suppose that the interarrival distribution of a renewal process is exponential with\nmean —\n(a) Find the distribution of Sn,\n(b) Calculate P (N (t) = n)\nSuppose that the interarrival distribution of a renewal process is Poisson with\n3.\n5.\n6.\n7.\n8.\n10.\nmean so that\nP(Xn = k)\n(a) Find the distribution of Sa,\n(b) Calculate P (N (t) = n)\nfor k = 0 1\n(Nl (t), t 0) and (N2(t), t 2 0) be independent renewal processes and define\n4. Let\nN(t) = Nl(t) + N2(t).\n(a) Are the interarrival times of (N t 2 0) independent?\n(b) Are they identically distributed?\n(c) Is (N (t), t 2 0) a renewal process?\nIf the renewal function m(t) of a renewal process (N(t), t 0) is given by m(t)\nt\nt 0, then what is P(N(5) = O)?\nA renewal process has associated renewal function m(t) = after t seconds. Find\nthe probability that at most 2 renewals has occurred by t 8 seconds.\nSolve the renewal equation to find the renewal function m(t) when each Xn is\nuniformly distributed on [0; 10].\nDebbie works on a temporary basis. The mean length of every job she gets is\nthree months. If the amount of time she spends between jobs is exponentially\ndistributed with mean 2, then at what rate does Debbie get new jobs ?\nA renewal process has a lifetime density\n— 2c for O \u003c \u003c 1.\nWhat is the asymptotic average renewal rate?\nThe lifetime (in months) of a component in a computing system is found to be\ndescribed quite accurately as a random variable with probability density function\nwhere 6 12. At what rate would you expect to replace\n4860\ncomponents in a typical year ?\n1",
+        "src":  "ocr"
+    },
+    {
+        "page":  2,
+        "text":  "11. Let N (t), t \u003e 0) be a renewal process with interarrival distribution given by the\ntriangular lifetime density f (c) = 2c for 0 \u003c c \u003c I. Use the central limit theorem\nto estimate\n100\n(a) The mean number of renewals by time t\n(b) The standard deviation of the number of renewals by time t — 100\n(c) 160)\n(d) P(148 \u003c N(100) \u003c 155)\n= 2a; as above. Determine\n12. Consider the triangular lifetime density function f@)\nthe optilnal replacement age in an age replacement model with replacement cost\nK = 1 and failure penalty c = 4.\n13. Show that the optimal age replacement policy is to replace upon failure alone\nwhen the lifetimes are exponentially distributed with parameter X\nI.\n2.\n3.\n6.\n7.\nS.\n10.\nSolutions\n(a) true, b) and (c) are both false.\n(a) Sn has a gamma distribution with pdf\nfn(t)\n(b) N (t) has a Poisson distribution with intensity X. To see this use\n= n) Fn(t) - Fn+l(t)\nand apply integration by parts in the second integral.\n(a) Sn has a Poisson distribution with mean nu (use convolution or moment\ngenerating function arguments to see this).\n(b) Argue as in 2(b) above to show that\nI (nv)r\n4. (a) Yes (b) No (c) No\n5. 0.0821\n0.5018\nm(t) = ( It\n1)\n1\nMean time between renewals is 5 months therefore rate is\n1\n9.92\n11. (a) 150 (b) 4.33 (c) 0.99 (d) 0.55\n2",
+        "src":  "ocr"
+    },
+    {
+        "page":  3,
+        "text":  "",
+        "src":  "image"
+    },
+    {
+        "page":  4,
+        "text":  "",
+        "src":  "image"
+    }
+]

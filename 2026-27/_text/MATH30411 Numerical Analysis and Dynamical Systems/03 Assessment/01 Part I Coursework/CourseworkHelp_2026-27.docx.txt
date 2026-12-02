@@ -1,0 +1,68 @@
+Numerical Analysis & Dynamical Systems
+Coursework Assignment: Help & Guidance
+You will not do well in this Coursework Assignment by: 
+leaving it all to the last minute;
+expecting to be able to do all of the work in the NA&DS seminars.
+In terms of how to approach these questions, the best advice I can give is to attempt them as they are released (and not at the last minute in January), attend the seminars and ask questions. You can attempt these questions in the seminars if you choose to; I will give general help and advice, but I won’t do the work for you.  Indeed, I’d prefer that you don’t use the seminars to do the coursework; in my opinion it’s far more sensible to do the seminar work in the seminars and the coursework questions in your own time afterwards, once your understanding has been consolidated by doing the seminar work. But the choice is yours …
+Some hints and tips for some of the Questions have been provided on the Coursework Assignment document. Make sure you read these carefully. Some additional tips are provided below. Good luck!
+General hints and guidance:
+This is a very ‘traditional’ Mathematics coursework assignment. Simply answer the questions thoroughly and submit a single PDF file to the module Dropbox by the deadline of 14:30 on Monday 1st February 2027. Use the following filename convention for your PDF file: NADS_N0xxxxxx.pdf, where N0xxxxxx is your University username. [In addition, you may choose to submit an AI Usage Declaration Form.]
+One of the questions (Question 4) has some explicit marks for word-processed presentation. The other questions can be word-processed or hand-written (neatly please!) – the choice is yours. With the exception of Question 4, there are no extra marks for word-processed answers; however, I know that some of you would rather produce your work in this way. If you choose to handwrite your solutions and scan them into a PDF file for submission, then it is your responsibility to ensure that your PDF submission is clearly legible and no work is omitted.
+Working: it is safest to err on the side of including thorough working. You cannot lose marks for giving too much working, but you can lose marks for not providing enough! This is because some answers can be obtained (or checked) fairly easily in MATLAB. In addition, if mistakes are made then I can’t tell where you’ve gone wrong if you leave large gaps in working. The same applies to MATLAB commands and output – it’s best to include these so that any mistakes can be more easily spotted and I can provide feedback accordingly.
+In general, calculations should be carried out to at least 4 decimal places and presented to 4 decimal places.
+Relevant MATLAB figures and/or output should be printed out and included with (scanned) hand-written answers or copy/pasted into word-processed answers.
+There is no need to produce extensive original MATLAB codes for this assignment. All the MATLAB work required can be achieved using the codes provided, or by adapting these to solve the problems you have been set. If you do choose to produce your own MATLAB codes, note that listing your code and the answer will not get you full marks (as you’ll lose out on ‘working’ marks). So, if you choose to produce your own code, please make sure that you show detailed intermediate output and not just the code and the answers. This intermediate output, i.e. the ‘working’, can easily be obtained via your MATLAB code, of course. Questions 2 and 3 are perhaps where this is most likely to happen.
+Note the comments on the use of Generative AI in the Coursework Cover Sheet. Also note that, for many years, students have completed this assignment and achieved good grades without the use of AI! Finally on this subject, although the generation of MATLAB code using AI is permitted, you are strongly advised not to do this – see the bullet point immediately above.
+I think that’s all you need to know, but if anything isn’t clear, just ask.
+A final general hint: please attend and use the seminars! You can ask general questions about the coursework in seminars and – obviously – asking questions does not cost you any marks.
+Coursework Assignment Question 1:
+I’m not sure I can add anything much for this question – I hope it’s fairly self-explanatory! Obviously – as with all the questions – if anything isn’t clear to you, then do ask. One specific hint: your answers to several parts of Question 1 can easily be checked using MATLAB (either numerically or symbolically); however, make sure you include your working in the work you submit – in general, very few marks are available for the answer only! 
+The Lecture 2 Handout may help with the part about the general error bound, and the Week 2 activities document may help with the MATLAB plot.
+For Question 1(b)(i), the data points are “(x0, f(x0)) and (x1, f(x1)) where f(x) is a general function”. This means that you leave the two y values as f(x0) and f(x1), so your answer to part (i) and (ii) will involve f(x0) and f(x1) – which means these answers apply to any function, f(x). Then, in part (iii), you are told which specific function, f(x), to use for parts (iii) and (iv).
+Finally for Question 1(b), note that I will be looking out for pairs of identical answers. Answers will inevitably be similar, but should not be identical; in other words, write your answer in your own way, with your own explanation! Being accused of collusion in the final year is not much fun …
+Extra hints for Coursework Assignment Question 2:
+For part (a) of the question (worth 15/25 marks) there is a very similar example in the notes: Example 3.5 on pages 37-38. This shows exactly the kind of working that is required / recommended. In addition, the Lecture 7 Handout acts as excellent preparation for tackling this question. Finally, to check your answers and get some useful graphical output, you should carry out the following MATLAB commands:
+r=0.4; % Obviously, you should use your value of r here.
+nlshoot('fnm3b1', A, B, C, D, 0.001); % I’ll let you decide what A-D should be.
+At the prompt, enter an initial slope of 0 and then your value of s1. After that the process is automatic – MATLAB will calculate s2, s3, … until two consecutive values are within 0.001 of each other.
+In your own calculations, make sure you calculate s2, s3, … until the values have converged to three decimal places.
+Part (b), concerning the modified boundary conditions, deliberately throws you a bit of a ‘curve ball’ and is worth 10/25 marks for the question. The first bit (finding and illustrating a solution) should be fairly easy by trial and error using MATLAB. In particular, try the command
+nlshoot_int('fnm3b1', A, B, C); % Where A-C are the same as above.
+This works in exactly the same way as lshoot (but for a nonlinear problem), so you need to enter ‘guesses’ for the initial slope until you ‘hit the target’. However, in this case you’ll need to think carefully about what the ‘target’ is and how you know you’ve hit it!
+The second bit will involve some thought and – possibly – some wider reading, although I think you have all the knowledge you need to tackle this. I’m not after a particularly detailed solution; a descriptive answer will do, although there is scope to impress here if you really know what you’re doing.
+Extra hints for Coursework Assignment Question 3:
+Again, there are similar examples in the notes: Example 3.7 shows how to obtain the nonlinear equations using the finite difference method and Examples 3.8 and 3.9 show how to solve these equations using Newton’s method (for n=3 and n=4 respectively; that is, two and three equations respectively).
+The best piece of advice I can offer is that, once you have your four nonlinear equations, make sure you simplify them as much as possible before you apply Newton’s method. This will make finding the partial derivatives much easier.
+You will need to use MATLAB to actually carry out Newton’s method – making sure you include full evidence / output for full marks. For similar examples, look at the M-files newt2ex1.m and newt3ex1.m. These were created to help with Examples 3.8 and 3.9 respectively. For example:
+Example 3.8
+Example 3.9
+y1=0.3, y2=0.6
+sets the initial guess, then:
+newt2ex1
+y1=y1+h(1), y2=y2+h(2)
+newt2ex1
+y1=y1+h(1), y2=y2+h(2)
+newt2ex1 ... until convergence.
+y1=0.2, y2=0.4, y3=0.6
+sets the initial guess, then:
+newt3ex1
+y1=y1+h(1), y2=y2+h(2), y3=y3+h(3)
+newt3ex1
+y1=y1+h(1), y2=y2+h(2), y3=y3+h(3)
+newt3ex1 … until convergence
+For Coursework Question 3, you may wish to adapt newt3ex1.m.
+Extra hints for Coursework Assignment Question 4:
+This is the only question where some marks are available for word processed presentation. This can be achieved via either Word or LaTeX – the choice is yours and there is no advantage to using one or the other.
+Part (a)
+This is all about solving the following system of two nonlinear equations:
+0 = x − x2 / k – xy / (1+x);
+0 = y − Jy2 / x.
+For part (i) you are given a simple rearrangement of the above equations (one for x and one for y) that leads to a G-J iterative scheme that fails – you just need to demonstrate that it fails. The easiest way to do this is probably by using MATLAB to carry out the iteration for a few example start guesses. For part (ii) you need to search for a pair of re-arrangements of the above equations (one for x and one for y) that result in simple G-J iterations that converge to a non-trivial solution. The material on page 52 of the notes will help with using MATLAB to implement the iterations in G-J form). If a re-arrangement fails - or converges to the trivial solution of x = y = 0 - then you’ll need to try another. Several re-arrangements are possible! (You just need to re-arrange one equation for x and one for y.)
+Exercises 3.7, Question 1 is good preparation for this question.
+Part (b) …
+This is all about solving the following system of two nonlinear equations:
+0 = Ax − 3x2 – 4xy;
+0 = By − 2xy – y2.
+As with part (a), I hope everything is pretty self-explanatory. Again, your answers to several parts can easily be checked using MATLAB (but again, note the earlier comment about working).
+Extra hints for Coursework Assignment Question 5:
+As with Question 1, I’m not sure I can add anything much here. Again, your answers to some parts of Question 5 can easily be checked using MATLAB (but note the earlier comment about including your working). For the last part you’ll need to see plenty of decimal places in the MATLAB output in order to get meaningful answers.

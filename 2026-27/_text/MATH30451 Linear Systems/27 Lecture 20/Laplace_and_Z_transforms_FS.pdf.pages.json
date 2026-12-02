@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Laplace and Z-transforms of common functions\nLaplace transforms Z-transforms\ny (t) ˆy (s) xk ˆx (z )\na\n1 a s 1 1 z\nn! z −1\n3 tn 2 k\ns n+1 z\n1 (z − 1)2\n4 e −αt (s + α) 3 k(k + 1) 2z 2\n(z − 1)3\n5 t e −αt 1 4 ak\n(s + α)2 z\n6 sin ωt 5 kak (z − a)\nω\n7 cos ωt s2 + ω2 6 u(k − n) az\n(z − a)2\ns z −n z\ns2 + ω2\n(z − 1)\ne −as\n8 u(t − a) s 7 δk ,n z −n\n9 δ(t − a) e −as 8 fk−nu(k − n) z−nˆf (z)\n10 y (t − a)u(t − a) e−asˆy (s) 9 fk +1 zˆf − zf0\n11 y (t) sˆy (s) − y (0) 10 fk +2 z2ˆf − z2f0 − zf1\n12 y (t) s2ˆy (s) − sy (0) − y (0)\n*** End of paper ***",
+        "src":  "text"
+    }
+]

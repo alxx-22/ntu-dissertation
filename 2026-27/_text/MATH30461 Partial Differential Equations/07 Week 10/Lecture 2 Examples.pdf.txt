@@ -1,0 +1,92 @@
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+     Example 1.1: Verify that the function
+
+                  u(x, t) = e−t sin (3x)
+
+satisﬁes the PDE         1
+                         9
+                  ut  =     uxx  .
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+     Example 1.2: Assuming a solution of the form
+     u(x, t) = f (x) cos (kt), ﬁnd the general solution of the PDE
+
+                                    utt = uxx + 2kux.
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+Example 1.3: Use direct integration to solve the PDE
+
+                               ∂u  =  x sin(t),
+                               ∂t
+
+subject to the initial condition u = 3x at t = 0.
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+     Example 1.4: Use direct integration to solve the PDE
+
+                                          ∂2u
+                                                 = 1,
+
+                                         ∂x∂y
+
+     subject to the boundary conditions u(0, y) = y and u(x, 0) = 3x.
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+     Example 1.5: Find the general solution of the PDE
+
+                                      utx + ut = e2x.
+
+     Note: the PDE is inhomogeneous.
+
+     Method 1: we could try integrating with respect to t. This would
+     give:
+
+                                 ux + u = te2x + f (x),
+
+     which is just an ODE in x.
+
+     However, this equation is inhomogeneous and contains an unknown
+     function of x on the RHS, which would make identifying a
+     particular integral harder.
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+                                      utx + ut = e2x.
+     Method 2: use the substitution v = ut to obtain
+
+                                       vx + v = e2x,
+
+     which is still an inhomogeneous ODE in x, but now with a known
+     RHS.
+     We can solve via complementary function (CF) and particular
+     integral (PI) as usual...
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+Partial Diﬀerential Equations
+   1. Introduction to PDEs
+      1.1 Basic Examples
+
+                               v   =  A(t)e−x  +  1  e2x.
+                                                  3
+
+Now return to the original variable u, recalling that v = ut:
+
+                               ut  =  A(t)e−x  +  1  e2x.
+                                                  3
+

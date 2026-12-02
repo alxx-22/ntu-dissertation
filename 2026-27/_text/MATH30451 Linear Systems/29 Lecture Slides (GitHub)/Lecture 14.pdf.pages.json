@@ -1,0 +1,77 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 14\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L14\nInhomogeneous systems of difference equations\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Inhomogeneous systems of difference\nequations\nRecall that the homogeneous system of difference equations\nxk+1​ = Axk​ : x0​ = c\nHas solution",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Similarly, for an inhomogeneous system of the form\nxk+1​ = Axk​ + fk​ : x0​ = c\nWe can proceed inductively as follows",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Thus giving us the solution\nk−1\nxk ​ = Ak x0​ + ∑ A fr​ k−1−r ​\nr=0\n​ k−1 ​ ​\n= Ak x0​ + ∑ A f k−1−r​ r​\nr=0\nNote",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "z-transforms may be considered a \u0027discrete\u0027 version of the Laplace transform\nApplying z-transforms to the equation\nxk+1​ = Axk​ + fk​ : x0​ = c\nWe obtain\nzxˉ − zx0​ = Axˉ + ˉf\nHere the bars denotes z-transforms i.e. xˉ = z[x] and ˉf = z[f ]",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Let us look at the two terms on the right independently\nStarting with the first term:\n(zIn​ − A)−1 = 1 (In​ − 1 −1\nz​ A)\nz​\n​ 1∞ 1 r ​\n= ∑ ( A)​ ​ ​\nz r=0 z\nTherefore",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "The second term can be written\n(zIn​ − A)−1 ˉf = ∞ z 1 ​ Ar ˉf\n∑ r+1\n​\nr=0\n​ ∞ ​\n1 ˉ r\n= ∑ A z f ​\nr+1 ​\nr=0\nWhose inverse transform is",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Putting this all together we obtain our earlier result\nWe can take inverse z-transforms of the equation\nxˉ = (zIn​ − A)−1 zx0​ + (zIn​ − A)−1 ˉf\nTo get",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Linear Systems L14\nInhomogeneous systems of difference equations\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Example 14.1 211\nConsider A = −1 0 −1 = HJ H−1​​​​​\nWhere 354",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Solution\nWe need to start by computing Ak:",
+        "src":  "image"
+    },
+    {
+        "page":  13,
+        "text":  "Now",
+        "src":  "image"
+    },
+    {
+        "page":  14,
+        "text":  "We are now in a position to put this all together",
+        "src":  "image"
+    },
+    {
+        "page":  15,
+        "text":  "Lecture 14 Review\nIn this lecture we covered\ninhomogeneous systems of difference equations\nexamples\nAfter this lecture you should\nbe able to solve systems of inhomogeneous difference equations",
+        "src":  "text"
+    }
+]

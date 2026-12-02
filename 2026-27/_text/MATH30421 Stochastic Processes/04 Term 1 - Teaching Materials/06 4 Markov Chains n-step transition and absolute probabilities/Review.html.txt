@@ -1,0 +1,12 @@
+Markov Chains: n-step transition probabilities: Review
+This week we covered:
+Chapman-Kolmogorov Equation
+n-step Transition Matrix
+n-step Transition Probability
+n-step Absolute Probability
+You can find further reading and materials:
+Lecture Notes : Chapter 3 - Introduction to Probability ( pages 35 to 38)
+Live Lecture – recorded lectures available on NOW
+and seminar questions are:
+Random Walks and Markov Chain Seminar Sheet: Questions 8 – 16.
+Go to top

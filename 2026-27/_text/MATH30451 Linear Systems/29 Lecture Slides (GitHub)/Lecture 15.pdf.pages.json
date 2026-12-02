@@ -1,0 +1,77 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 15\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L15\nIntroduction to controllability theory\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Introduction to controllability theory\nRecall that we previously found that the equation\ndx\n= Ax + f (t) : x(0) = x0​\ndt ​\nHas solution",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "...The system of ODEs becomes x(0) = x0​\ndx\n= Ax + Bu(t) :\ndt ​\nAnd the solution",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Real-world controllability problems\ninclude, for example:\nautonomous vehicles\naltitude control in satelite\ncommunication\nseizure termination in epilepsy\nother computer systems",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Definition 15.1 (controllability)\nGiven tf ​ ∈ R and x0 , xf ​ ∈ Rn a system of the form\n​\ndx\n= Ax + Bu(t) : x(0) = x0​\ndt ​\nis said to be controllable on the interval [0, tf ] if there exists a control u(t)\n​\ndefined on [0, tf ] such that if x(0) = x0 ​ then x(tf ) = xf ​\n​ ​",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "It can be shown that a system is controllable on [0, tf ] iff the following matrix is\n​\nnonsingular\nW (0, tf ) = ∫ tf ​ eAτ BBT eAT τ dτ\n​\n​\n0\nTo see this suppose that W is nonsingular and set\nu(t) = BT e W AT(tf −t) −1(0, tf ) [xf ​ − e x ] Atf ​\n​ ​ 0​",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Let ξ = tf ​ − τ\nThen we can rewrite the integral\ne BB e dτ tf ​ AT (tf ) tf ​ eAξ BBT eAT ξ dξ\n∫ A(tf −τ ) T −τ =∫ ​ = W (0, tf )\n​ ​ ​\n​\n0 0\nThis means we can write the RHS of the last equation on the previous slide as",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "To show controllability implies nonsingularity of W (0, tf ) we suppose instead\n​\nthat W (0, tf ) is singular\n​\nFor a singular matrix we can always find non-zero solutions to the equation\nx1T W (0, tf ) = 0\n​ ​\nSo that",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Now since\ntf ​ eAT ∣∣2\n∫ ∣∣B T τ x1 ​ dτ = 0\n​\n0\nWe deduce that\nBT eAT τ x1​ = xT1 eAτ B = 0\n​\nNow if a system is controllable we can take it from 0 at time t = 0 to x1​ at time\nt = tf ​ so that",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Linear Systems L15\nIntroduction to controllability theory\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 15.1\nShow that the system\nd x(1) = 1 −1 x(1) + 1 u\ndt​ [x(2) ] [1​ −1]​ [x(2) ] [0]​\n​ ​\nIs controllable\nSolution",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "The characteristic polynomial of A is\nχA (t) = 1−t −1 = (1 − t)(−1 + −t) + 1 = t2\n−1 −\n​ 1 ​ ​ t​ ​\nTo find the eigenvectors we solve\n1 −1 1 −1\nAu = 0 ⟹ [1​ −1]​ u = 0 or [0​ ] u = 0\n0 ​",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "It follows that\neAt = H eJ t H −1 = 1 01 t1 0\n[1​ −1]​ [0​ 1]​ [1​ −1]​\n​ ​\n1 0 1+t −t = 1+t −t\n= [1​ −1]​ [ 1 ​ −1]​ [t​ 1 − t]​ ​\nNow",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Lecture 15 Review\nIn this lecture we covered\nintroduction to controllability\nexamples\nAfter this lecture you should\nhave an awareness of mathematical control theory and its applications\nbe able to solve simple controllability problems",
+        "src":  "text"
+    }
+]

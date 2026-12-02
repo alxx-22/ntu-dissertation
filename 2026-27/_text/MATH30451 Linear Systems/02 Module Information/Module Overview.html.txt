@@ -1,0 +1,29 @@
+Module Overview
+Module Aims
+This course will provide standard results and techniques for solving systems of linear autonomous differential and difference equations, including Laplace transform and matrix methods. Based on this material an introduction to the ideas of mathematical control theory will be given, with emphasis on stability and feedback. After taking this module, you will be able to employ techniques from the theory of linear autonomous differential and difference equations to solve linear control problems for both discrete and continuous systems.
+Delivery Mode
+The teaching in this module shall be delivered via a combination of lectures and seminars all of which will take the form of traditional timetabled, on-campus sessions. Both the weekly lecture material and each weekly seminar session will be of roughly 50 minutes duration.
+Schedule
+Term 1 (NTU Teaching Weeks 9-20): All teaching is on-campus, face to face. Each student should attend the weekly lecture and seminar. More detailed information in lectures and seminars can be found on your timetable. (There will be no classes in Weeks 25 and 26 due to the January exams.)
+Term 2 (NTU Teaching Weeks 27-34, 37-40): All teaching is on-campus, face to face. Each student should attend the weekly lecture and seminar. More detailed information in lectures and seminars can be found on your timetable. (Weeks 38, 39 and 40 shall be used for revision for the summer exam.)
+Module Content
+Particular examples of linear systems of differential or difference equations.
+Solution of constant systems of first or second order differential or difference equations by reduction of the matrix to canonical form or by means of a standard formula.
+Limiting behaviour of systems of homogeneous, first order difference equations, with particular reference to ones involving Markov Chains.
+Further work on Laplace and z-transforms and their application in the solution of linear systems of differential or difference equations.
+Conditions for controllability, observability and stability shall be discussed for various real-world systems, both discrete and continuous.
+System and Transfer Function Matrices of continuous and discrete systems.
+Assessment
+Element number
+Weighting
+Type
+Description
+1
+40%
+Assignment (ASS)
+Assignment (ASS)
+2
+60%
+Examination (EXM)
+Examination (EXM)
+Go to top

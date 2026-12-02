@@ -1,0 +1,23 @@
+<section id="smallworld" class="content" data-transition="fade">
+<div class="head">
+<p class="eyebrow">RESULT 1 · STRUCTURE</p>
+<h2>Is it a small world?</h2>
+</div>
+<div class="row">
+<div class="card">
+<h3>Stop to stop: long chains</h3>
+<div class="figrow"><p class="num">33.5</p><p class="note">stops on an average shortest path, against 7.5 in a random graph of the same size</p></div>
+<img src="/_blob/ff23c83be5194dea8a99167aef1e6fdc" alt="Bar chart of stops by number of neighbours: 63% have exactly 2, 24% have 3, 8% have 4, and very few have more" style="width:736px; height:270px">
+<p class="note">63% of stops have exactly two neighbours; in a random graph it would be 25%.</p>
+</div>
+<div class="card">
+<h3>Route to route: a small world</h3>
+<div class="figrow"><p class="num">1.67</p><p class="note">changes of bus on an average journey, and never more than 4</p></div>
+<img src="/_blob/b56e7c6d758e6ef41531cb3b95ea4aad" alt="Bar chart of stop pairs by changes of bus needed: 5% need none, 34% one, 49% two, 11% three and almost none four" style="width:736px; height:270px">
+<p class="note">39% of stop pairs need at most one change. Clustering 0.86: routes overlap in tight groups.</p>
+</div>
+</div>
+<div class="pagenum"></div>
+<p class="source">Random graph: Erdős–Rényi with the same numbers of stops and links. NCT timetable, Wed 25 Nov 2026.</p>
+<aside>About 75 seconds. Is it a small world? It depends how you look. Stop to stop, no. 63% of stops have exactly two neighbours, against 25% in a random graph, so the network is mostly long chains. The average shortest path is 33.5 stops, four and a half times the 7.5 of a random graph with the same numbers of stops and links. The small-world coefficient sigma comes out at 26, but that’s misleading: it’s large only because random graphs have almost no clustering. Route to route, yes. In P-space an average journey needs 1.67 changes, about half of all stop pairs need two, and none need more than four. Clustering is 0.86 because routes overlap in tight groups. So the stop network is spatial, and the route network is a small world.</aside>
+</section>

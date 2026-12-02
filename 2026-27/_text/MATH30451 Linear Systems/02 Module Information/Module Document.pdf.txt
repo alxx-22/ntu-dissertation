@@ -1,0 +1,141 @@
+                                            Module Information
+
+                                            2026.01, Approved
+
+Summary Information                         Linear Systems
+
+  Module title                              MATH30451
+  Module code
+  School                                    School of Science and Technology
+  Department
+                                            Physics and Maths
+Details
+                                            01-Sep-2026
+  Date effective from
+  Date effective to (if applicable)         Overview and Aims
+
+  Module description                        The module is ideally suited to you if you wish to continue your previous studies in the fields of
+                                            linear algebra and differential and difference equations. It is intended to make you familiar with
+                                            situations in which linear systems of ordinary differential or difference equations can be used
+                                            to describe various physical processes. You should then be able to solve them by various
+                                            means and to understand the significance of the solutions obtained.
+
+                                            Module Content
+
+                                            Particular examples of linear systems of differential or difference equations
+                                            Solution of constant systems of first or second order differential or difference equations by
+                                            reduction of the matrix to canonical form or by means of a standard formula
+                                            Limiting behaviour of systems of homogeneous, first order difference equations, with particular
+                                            reference to ones involving Markov Chains
+                                            Further work on Laplace and z-transforms and their application in the solution of linear
+                                            systems of differential or difference equations
+                                            Conditions for controllability, observability and stability shall be discussed for various real-
+                                            world systems, both discrete and continuous
+                                            System and Transfer Function Matrices of continuous and discrete systems
+
+Module level                                FHEQ Level 6
+                                            Classroom-based
+Module type                                 20
+                                            This module does not include any of these approaches
+Credit points (CP)
+
+Contribution to course mandatory learning,
+teaching and assessment approaches
+
+Module pre-requisites (where applicable)
+
+  Prerequisite
+. MATH20442 Differential Equations Approved 2025.01
+
+Offerings
+
+Offering               MATH30451
+Offering code          September
+Cohort start month     Clifton campus
+Main site of delivery  Active
+Status                 Full year
+Module length          MATH30451-September-Clifton campus
+Name
+Duration (weeks)       English
+Language of study
+Offering notes
+
+Module Learning Outcomes
+
+  Learning outcomes
+
+Code                   MLO1
+Description
+                       Demonstrate a knowledge and understanding of advanced methods of solution of linear systems of differential and
+                       difference equations
+
+Code                   MLO2
+Description            Show an understanding of the way that such systems can be applied
+
+Code                   MLO3
+Description            Demonstrate knowledge of the techniques used to design and analyse the performance of control systems
+
+Code                   MLO4
+Description            Analyse mathematical models of real world phenomena which involve linear systems
+
+Code                   MLO5
+Description            Apply appropriate mathematical techniques to various problems
+Code                MLO6
+Description         Formulate, analyse and solve a range of problems
+
+Code                MLO7
+Description
+                    Use professional mathematical software packages to implement appropriate techniques across a range of problems, and
+                    reflect on the skills learnt
+
+Code                MLO8
+Description         Present mathematically rigorous arguments and conclusions accurately and clearly
+
+Learning activities
+
+Learning activities                    Learning activity Number of hours  Type of Work-Like           Delivery
+Pedagogical approach Learning type                                        Experience (if
+                                                                          applicable)                 Synchronous
+                                                                                                      Synchronous
+Directed Learning       Lecture        Subject lecture  24                                            Asynchronous
+
+Directed Learning       Seminar        Subject seminar  24
+
+Guided Independent      Guided and     Research         152
+Learning                wider reading
+
+Specific Operational Requirements
+
+Assessment              Formative
+                        Set exercises
+  Assessments           Set exercises
+                        Set exercises in seminars
+  Summative/Formative
+  Type                  Individual
+  Activity
+  Element description)
+  Element grade
+  Module Learning
+  Outcome(s) Assessed
+Summative/Formative   Summative
+Element number        1
+Type                  Set exercises
+Activity              Set exercises
+Weighting %           40
+Sub-elements          No
+Element description)  The coursework will assess the ability to analyse biological networks using appropriate Python software packages.
+Element grade
+Module Learning       Individual
+Outcome(s) Assessed   MLO1, MLO2, MLO4, MLO5, MLO7, MLO8
+
+Summative/Formative   Summative
+Element number        2
+Type                  Exam
+Activity              Exam
+Weighting %           60
+Sub-elements          No
+Element description)  End exam
+Element grade
+Module Learning       Individual
+Outcome(s) Assessed   MLO1, MLO2, MLO3, MLO5, MLO6
+

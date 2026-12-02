@@ -1,0 +1,82 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 16\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L16\nThe controllability matrix\nIntroduction to observability theory",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "The Controllability Matrix\nRecall from Lecture 15 that a system of the form\ndx\n= Ax + Bu(t) : x(0) = x0​\ndt ​\nIs controllable if and only if no non-zero solutions of the equation\nxT eAtB = 0",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "If G has rank less than n then we can find a non-zero vector x1T ​ such that\nx1T G = x1T ​ [B ​ AB A2B … An−1B]​ = 0\n​ ​ ​\n​\nClearly xT1 eAtB = 0 and the system under consideration is not controllable\n​\nNote\nThis follows since by Cayley-Hamilton we have that",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Alternatively, suppose the system is not controllable\nThen there exists a non-zero vector x1​ ∈ Rn such that\n∞ tr ArB\nr!​\nxT1 eAt B = x ∑ T = 0\n1​ ​\n​\nr=0\nLooking at individual powers of t we see that",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Example 16.1\nBy computing the controllability matrix G deduce whether the system\ndx\n= Ax + Bu(t)\ndt ​\nWith",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "To deduce controllability we compute ∣G∣\n01 3\n∣G∣ = 1 −2 −2​ ​ ​ ​ ​\n​ 05 3 ​\n13\n= −1 3​ ​ = 12\n5​ ​\nTherefore the system is controllable",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Example 16.2\nBy computing the controllability matrix G deduce whether the system\ndx\n= Ax + Bu(t)\ndt ​\nWith\n010 0\nA= 0 0 1​​​​ ​ B= ​1 ​ ​\n010 1",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Linear Systems L16\nThe controllability matrix\nIntroduction to observability theory",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Related to the idea of controllability is that of observability\nSuppose that for a given system of ODEs\ndx\n= Ax + Bu(t) : x(0) = x0​ (∗)\ndt ​\nWe cannot observe x directly, but instead can observe the vector y = Cx for\nsome matrix C ∈ Rq×n",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Importantly, it can be shown that the system (*) is observable if and only if the\nobservability matrix\nC\nCA ∈ Rnq×n\nθ= ​ ​ ​ ​\n⋮\nC An−1\nis of full rank",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 16.3\nLet\n011\n​A = −1 −2 −1​​​ ​ C = [1​ 0 0]​\n​\n352",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Example 16.4\nShow that a system of the form\ndx = Ax + Bu\ndt ​ ​ ​\ny = Cx\nFor which",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "It is straightforward to see that\n0 0 −1 0 1\n1 k\n​G= 0 ​ = −1 1​ ​ k​ ​\n​ ​\n1 ​ ​\nk 1 + k2 ​\n= −1(0 − 1) = 1\nThe system is controllable independent of k",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Finally, we need to compute the determinant of θ to check for what values of k\nthe system is observable\n−1 1 0 1 10 1\n1 1\n∣θ∣ = 0​ ​ = −1 1​ ​ 1 + k − 1 ​​​​ 1 + k​ ​\n​ ​\n​\n1 1+k\n1\n​ ​\n= −(k) − (−1)\n= 1−k\n​",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Lecture 16 Review\nIn this lecture we covered\nthe controllability matrix\nintroduction to observability\nAfter this lecture you should\nbe able to compute the controllability matrix for a system and use it to\ndetermine whether the system is controllable\nbe aware of the concept of Observability and how it relates to",
+        "src":  "text"
+    }
+]

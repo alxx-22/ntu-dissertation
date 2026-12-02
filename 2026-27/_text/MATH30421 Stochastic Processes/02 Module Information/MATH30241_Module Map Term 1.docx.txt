@@ -1,0 +1,116 @@
+Week
+Session
+Week 1
+Introduction to Probability 1
+Topics: 
+Introduction to Probability
+Union, intersection and complement sets
+Probability Axioms
+Conditional Probability
+Available Materials: 
+Lecture Notes : Chapter 1 - Introduction to Probability ( pages 1 to 11)
+Live Lecture – recorded lectures available on NOW
+Seminar: 
+Probability seminar sheet: Questions 1 – 4. 
+Week 2
+Introduction to Probability 2
+Topics:
+Law of Total Probability
+Discrete Random variables
+Discrete Probability Distributions
+Expected Value and Variance of a Discrete Random Variable
+Available Materials: 
+Lecture Notes : Chapter 1 - Introduction to Probability ( pages 12 to 22)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Probability seminar sheet: Questions 5 – 8.
+Week 3
+Introduction to Random Walks
+Topics:
+Introduction to Stochastic Processes
+Introduction to Random Walks
+Expected value and variance of a random walk process
+Available Materials: 
+Lecture Notes : Chapter 2 - Introduction to Probability ( pages 23 to 26)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 1 – 4.
+Week 4
+Markov Chains: Introduction Joint Probabilities
+Topics:
+Introduction to Markov Chains
+Transition Probability and Transition Matrix
+Joint Probabilities
+Available Materials: 
+Lecture Notes : Chapter 3 - Introduction to Probability ( pages 27 to 31)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 5 – 7.
+Week 5
+Markov Chains: n-step transition and absolute probabilities
+Topics:
+Chapman-Kolmogorov Equation 
+n-step Transition Matrix
+n-step Transition Probability
+n-step Absolute Probability
+Available Materials: 
+Lecture Notes : Chapter 3 - Introduction to Probability ( pages 35 to 38)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 8 – 16.
+Week 6
+Markov Chains: Classification of States
+Topics:
+Communicating States
+Equivalence Relation
+Classification of States
+Types of States
+Available Materials: 
+Lecture Notes : Chapter 3 - Introduction to Probability ( pages 38 to 43)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 17.
+Week 7
+Markov Chains: Application
+Topics:
+Stirling’s Approximation
+Classification of States in a Random Walk
+Available Materials: 
+Lecture Notes : Chapter 3 - Introduction to Probability (pages 43 to 44)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 18– 20.
+Week 8
+Renewal Processes: Introduction
+Topics:
+Introduction to Renewal Processes
+Distribution of Renewals
+Expected Number of Renewals
+Poisson Process
+Available Materials: 
+Lecture Notes : Chapter 4 – Renewal Process (pages 45 to 48)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 1– 4.
+Week 9
+Renewal Processes: Renewal Equation
+Topics:
+Renewal Equation
+Worked Example
+Available Materials: 
+Lecture Notes : Chapter 4 – Renewal Process (pages 48 to 50)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 5– 8.
+Week 10
+Renewal Processes: The elementary renewal theorem
+Topics:
+The elementary renewal theorem
+Application: Age Policy
+Available Materials: 
+Lecture Notes : Chapter 4 – Renewal Process (pages 51 to 56)
+Live Lecture – recorded lectures available on NOW
+Seminar:
+Random Walks and Markov Chain Seminar Sheet: Questions 9 – 13.
+Final Week
+Revision

@@ -1,0 +1,8 @@
+Lecture 18 Review
+This week we covered:
+Introduction to stability
+Routh-Hurwitz stability criteria
+After completing this weeks activities you should:
+Determine stability properties for both discrete and continuous systems
+Use the Routh-Hurwitz criteria to determine whether a matrix has all eigenvalues with strictly negative real parts
+Go to top

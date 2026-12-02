@@ -1,0 +1,7 @@
+Lecture 4 Review
+This week we covered:
+Computing the Jordan Normal Form of a matrix
+After completing this weeks activities you should:
+understand what a generalised eigenspace is
+be able to compute the JNF of a 2 by 2 matrix
+Go to top

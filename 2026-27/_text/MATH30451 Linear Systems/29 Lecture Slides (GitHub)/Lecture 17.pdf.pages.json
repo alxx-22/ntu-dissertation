@@ -1,0 +1,72 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 17\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L17\nControllability and observability of discrete systems\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Controllability and observability for\ndiscrete systems\nNext, we briefly discuss controllability/observability for discrete systems of the form\nxk+1​ = Axk ​ + Buk ​\n​ ​\nyk+1​ = C xk ​",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Now we can rearrange this to obtain\nun−1 ​\nu ~ n\nn−1 n−2 ​\nx − A x = [B AB … A B] = Gu f ​\n0​ ​ ​ ​ ​ ​ ​ ​\n⋮\nu0 ​\nWhere",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Example 17.1 011 0\nLet A = −1 −2 −1​​​​ ​ B= ​1 ​ ​\nShow that the system 352 0\nxk+1​ = Axk ​ + Buk ​",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "01 3\nG = 1 −2 −2​​​ ​ ​ ​\n05 3\nComputing the determinant\n∣G∣ = −1 1 3 ​ = 12 ⟹ the system is controllable\n5​ 3​\nTo show the system can be controlled in three steps we must solve",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Using row operations\n01 3∣5 1 −2 −2 ∣ −1\n1 −2 −2 ∣ −1 ⟶ 0 1 3 ∣ 5​​​​​​​​​​ ​ ​ ​ ​\n05 3∣1 00 1∣2\nThus\nu0​ = 2 u1​ = 5 − 3u0​ = −1 u2 = −1 + 2u1​ + 2u0​ = 1",
+        "src":  "text"
+    },
+    {
+        "page":  8,
+        "text":  "Linear Systems L17\nControllability and observability of discrete systems\nExamples",
+        "src":  "text"
+    },
+    {
+        "page":  9,
+        "text":  "Example 17.2\nDetermine the general form of u0 , u1 ​ and u2 ​ if a system of difference equations\n​\nof the form xk+1​ = Axk​ + Buk​ where\n111 00\nA = −1 0 −1​ ​ ​ ​ ​ B= 1 1 ​ ​ ​ ​\n001 10\nis to be controlled from x0​ = 0 to x3​ = [1​ 1 1]​ T\n​",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Thus\n00 2 1 2 1\n​G = 1 1 −1 0 −3 −1​​​​​​​​\n10 1 0 1 0\nUsing row operations",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "Thus we need to solve",
+        "src":  "image"
+    },
+    {
+        "page":  12,
+        "text":  "u(2) = 2α u(1) = β u(2) = 2γ ​\n0​ 0​ 1​\nSo that",
+        "src":  "image"
+    },
+    {
+        "page":  13,
+        "text":  "Our controls are given by\nu0 ​ = β u1 ​ = 1 − α−β − γ u2 ​ = 1 +α + γ\n[2α ] 2γ ] [1 2​ 2β − ]\n​ [ 2​ 2γ ​\n​ +\nLets test this",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Lecture 17 Review\nIn this lecture we covered\nthe observability matrix\ncontrollability and observability in discrete systems\nAfter this lecture you should\nbe able to solve simple problems in controllability and observability\nbe able to use the observability matrix to determine observability\nproperties of a system",
+        "src":  "text"
+    }
+]

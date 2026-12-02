@@ -1,0 +1,126 @@
+# Handover: final-year maths work with Claude (NTU, 2026–27)
+
+**Start here.** This repo holds everything that Claude Code sessions on the student's PC produced for their university work between 23 and 30 November 2026: the dissertation workspace, all the 2026–27 module material, and the notes and conversation log behind them. It was packed on 2 December 2026 so the work can continue in Claude Code cloud sessions without the PC.
+
+Read `CLAUDE.md` first (who the student is, how they like to work, how to run the code), then this file, then `Dissertation/Meeting follow-up - graph computations (2026-11-29).md` for the latest analysis.
+
+## 1. Status
+
+Add a dated line at the end of every work session: what changed, which files, and what is next.
+
+- **30 Nov 2026 (PC):** teaching doc finished and reordered so it reads top to bottom (graph, what it shows, why, the maths, then a link to the code). Word and PDF copies re-exported. Walking-coverage and per-stop bus-count bugs fixed (section 3).
+- **2 Dec 2026 (PC):** everything packed into this repo for cloud sessions. Added `CLAUDE.md`, this file, `Dissertation/requirements-linux.txt`, Markdown versions of the two docs in `Dissertation/docs/`, and `_context/`. No analysis has changed since 30 Nov. **Next:** the oral presentation in the week of 7–11 December (section 5).
+
+## 2. Key files
+
+| File | What it is |
+| --- | --- |
+| `Dissertation/Dissertation plan - transport networks.md` | The original plan (23 Nov): datasets, research questions, literature, maths menu, analyses, timeline, references |
+| `Dissertation/docs/Nottingham transport networks - research guide.md` | Research guide built around the marking grid (24 Nov): dataset audit, layer tests, hypotheses H1–H10, maths topics, algorithms, about 110 references, plan to April |
+| `Dissertation/Meeting follow-up - graph computations (2026-11-29).md` | Results of the supervisor's requests, what to focus on in the talk, next steps (section 4) and the step-1 result (section 7) |
+| `Dissertation/docs/Teaching doc - the graphs and the maths behind them.md` | The 30 Nov teaching doc: 14 figures explained with their maths, every dataset with example rows, a quick reference with likely questions, and a code appendix (A1–A9). The student learned the material from this, so keep its notation |
+| `Dissertation/presentation/` | Talk notes and the source of the 23 Nov slide deck (now out of date, see section 5) |
+| `Dissertation/outputs/` | Every figure and table, one folder per script |
+| `Dissertation/code/` | `nottnet.py` (shared library) and one script per analysis. Run order is in `Dissertation/README.md` |
+| `2026-27/*/_question-map.md` | For each module, every seminar or exercise question mapped to the lecture-note pages that answer it |
+
+## 3. What has been done
+
+| Date | Work | Where |
+| --- | --- | --- |
+| 23 Nov | Downloaded every 2026–27 NOW module file and the Linear Systems lecture slides; extracted the text and indexed each module | `2026-27/` |
+| 23 Nov | Built a question map for each module: seminar or exercise question to the lecture-note pages to read | `2026-27/*/_question-map.md` |
+| 23 Nov | Dissertation plan: Nottingham public transport as a complex network | `Dissertation/Dissertation plan - transport networks.md` |
+| 23 Nov | Python 3.12 set up; NCT's open GTFS timetable downloaded; first-look analysis (L-, P- and C-space, small world, centrality, robustness) | `code/first_look.py`, `outputs/first_look/` |
+| 23 Nov | A 10-slide deck for the December talk. The student later said they hadn't wanted slides made | `presentation/` |
+| 24 Nov | Research guide; data audit; tests of four candidate second datasets (NET tram recommended) | `docs/`, `code/data_audit.py`, `code/layer_tests.py` |
+| 29 Nov | Supervisor-meeting follow-up: directed and undirected graphs weighted by road distance, 10-minute walking links over OpenStreetMap, edge betweenness, diameters, strongly connected components, modularity, centralities | `code/network_metrics.py`, `code/network_figures.py`, `outputs/network_metrics/` |
+| 29 Nov | Next step 1: full, NCT-only and core networks compared, with a sweep of the buses-a-day cut-off | `code/service_sensitivity.py`, `outputs/service_sensitivity/`, follow-up note section 7 |
+| 30 Nov | Teaching doc with code appendix. Fixed a walking-snap bug (coverage now 98.9%, 10,088 walking pairs) and the first look's doubled per-stop bus counts (busiest stops 1,140 buses a day, not 2,280; Figure 8 redrawn) | `docs/`, `code/first_look.py`, `code/talk_figures.py` |
+
+## 4. The dissertation in numbers
+
+- **Data:** NCT GTFS downloaded 23 Nov 2026. The weekday studied is Wednesday 25 November 2026: 4,966 trips on 95 routes. Stop points with the same name within 200 m are merged, giving 1,496 stops, 1,911 undirected links and 2,670 directed links.
+- **First look:**
+  - Mean degree 2.55, and 63% of stops have degree 2.
+  - The average shortest path is 33.5 stops, against 7.5 in a random graph, so it is not a small world.
+  - Route to route, a journey needs 1.67 changes on average and never more than 4.
+  - The highest betweenness is on the corridor from the centre to Trent Bridge. The busiest stops are not the most central (Spearman 0.29).
+  - Random failures halve the giant component at 11% of stops removed, against 29% predicted by configuration-model theory (a rewired copy matches the theory at 28.7%). A targeted attack on high-degree stops does it at 3%.
+- **Data audit:**
+  - Every timing-point flag is 0, so times between timing points are interpolated.
+  - Morning-peak trips are scheduled 22% longer than evening ones.
+  - There are 260 vehicle blocks.
+  - Chains of degree-2 stops are no longer than in rewired copies, so they do not explain the fragility.
+- **Layer tests:**
+  - Adding the NET tram (from OpenStreetMap) raises the 50% breakdown point from 10.8% to 12.6–14.7%. It is the recommended second layer.
+  - DfT traffic counts agree with timetable bus numbers (Spearman 0.75) but not with slow-downs (about 0). Studying traffic needs live bus positions from the Bus Open Data Service (BODS).
+  - Census 2011 bus commuting predicts frequency only weakly (0.24 against 0.20 for betweenness).
+  - IMD 2025: no daytime gradient, but in deprived areas more of the weekday service survives on Sunday (Spearman 0.27).
+- **Meeting follow-up (29 Nov):**
+  - Reciprocity is 0.57 (43% of links are one-way).
+  - The largest strongly connected component holds 1,494 of 1,496 stops. The other two are departure stands at Parliament Street (P3 and P5).
+  - The diameter is 102 stops, 61.6 km by road or 88 minutes (route 1 at Loughborough to route 747).
+  - About a quarter of all shortest paths (edge betweenness 0.25–0.27) use the Victoria Centre and Meadows to Trent Bridge links.
+  - 98.9% of residents live within a 10-minute walk of a stop (81.1% within 5 minutes). Walking links barely change centrality (Spearman 0.87 between bus-only and bus-plus-walk betweenness).
+  - Leiden finds 32 communities. Modularity Q is 0.93 unweighted, against 0.78 for rewired copies, and the communities agree with NCT's colour corridors at NMI 0.65.
+  - Eigenvector centrality localises on the city centre (most scores are near zero; IPR 0.11), so it is not used. Its rank correlations change slightly from run to run for the same reason.
+- **Step 1 (which services count):**
+  - The full network (1,496 stops), NCT only (1,411; drops routes 747 and 833) and the core network (NCT links with at least 10 buses a day, 1,311 stops) all have the same four corridor links at the top of edge betweenness.
+  - Trent Bridge stays in the top 3, Q stays at 0.93 (rewired 0.78–0.79), NMI with the colours rises to 0.68 in the core, and coverage stays at 98.4–98.9%.
+  - Only the diameter is fragile: 102 stops in the full network, 121 without the two county routes.
+  - Above about 40 buses a day the network breaks apart.
+  - Suggested main network: the core, with the full network as a sensitivity check. This has not yet been agreed with the supervisor.
+  - `network_metrics.py` has the flags `--operators` and `--min-link-buses` to build each version.
+
+## 5. Deadlines and open questions
+
+| When | What |
+| --- | --- |
+| **7–11 Dec 2026 (week 20)** | Oral presentation. The latest supervisor meeting set it at 10 minutes plus 2–3 minutes of questions (the handbook says 10 plus 5), structured as background, progress and next stages |
+| 14:30 Fri 5 Mar 2027 | Poster (showcase Wednesday 10 March) |
+| 14:30 Wed 14 Apr 2027 | Dissertation: 60% of the module is mathematical content, 10% report quality. Typically 40–50 pages, with 3–6 pages of conclusions |
+| 14:30 Tue 20 Apr 2027 | Portfolio |
+
+- **For the talk:** section 3 of the follow-up note has a timed running order, the two focus graphs (`outputs/network_metrics/fig_edge_betweenness.png` and `fig_communities.png`), what to say and likely questions. The teaching doc's section 11 has short answers. The 23 Nov deck predates all this and still shows the old doubled Figure 8, so don't reuse it as is. The student said they hadn't wanted slides generated, so ask what they need before making any.
+- **Open question:** the student mentioned a 60-page dissertation, but the handbook suggests 40–50 pages. A comment asking about this is waiting in the online research guide.
+- **Open question:** whether to keep county routes and school-time extensions. They set the diameter and the periphery.
+- **Marking:** learning outcome MLO6 needs synthesis across modules, plus ethics, sustainability and EDI. The other modules' material is in `2026-27/`.
+
+## 6. Next steps (suggested, not started)
+
+From section 4 of the follow-up note, with step 1 done:
+
+1. Add waiting time to bus and walking journeys (half the headway, or E[H²]/(2E[H]) at each boarding).
+2. Build networks by time of day and for Sunday (Sunday has 42% of weekday trips).
+3. Find the Trent minimum cut (max-flow min-cut) to back the corridor finding with a theorem.
+4. Check the communities are stable: repeated Leiden runs, a resolution sweep and a stochastic block model.
+5. Build a null-model ladder for robustness (hypothesis H1): rewire keeping degrees, then degree pairs, then geography.
+6. Add the NET tram as a second layer, with its frequencies.
+7. Compare edge betweenness with demand (census commuting flows or live bus data).
+8. Register for BODS and record live bus positions. The student has to create that account.
+9. Write up the definitions and proofs: diameter, strongly connected components (Tarjan's algorithm), modularity and its null model, Brandes' algorithm for edge betweenness.
+
+New ideas from step 1: treat the buses-a-day cut-off as a percolation control parameter (needs a finer sweep from 20 to 80), and explain eigenvector localisation (Martin, Zhang and Newman 2014, *Physical Review E* 90, 052808; check the reference before citing). The research guide's plan to April (its section 8) sets the longer timetable.
+
+## 7. Online items (private to the original Claude account)
+
+- Research guide (Claude Doc): https://claude.ai/artifact/S1HACj9mywj7YHVv299ddS
+- Teaching doc (Claude Doc), "Nottingham bus network: the graphs and the maths behind them": https://claude.ai/artifact/B6qusERsBVQKFS9ifoBcKi
+- First-look slide deck (Claude Slides): https://claude.ai/artifact/6igpMMiMjd4dLfVax92mTU. Its slide source is in `Dissertation/presentation/talk_deck_source/`, and `presentation/README.md` maps its image IDs to files.
+
+Other accounts cannot open these links unless the owner shares them. The copies in `Dissertation/docs/` match the 30 Nov versions; the `.md` files are the working copies.
+
+## 8. Not in this repo
+
+- `Dissertation/.venv/`: the Windows Python environment. Rebuild it from the requirements files.
+- The raw Claude Code transcript (62 MB of JSON lines, session `97147852`). It stays on the PC, and a 30 Nov copy is in the NTU OneDrive. `_context/session-log-2026-11-23-to-30.md` has the conversation text from it.
+- The student's NTU OneDrive has the same material in `Claude University workspace/` and `Dissertation - Transport networks/` (synced on 30 Nov).
+
+## 9. Lessons that save time
+
+- igraph 1.0: use `community_leiden(objective_function=...)`, and `eigenvector_centrality()` takes no `directed` argument on undirected graphs.
+- The public Overpass API was often overloaded. Geofabrik extracts read with `osmium` were reliable (the Nottinghamshire extract is in `data/raw/osm_geofabrik/`).
+- ONS's ArcGIS map services need a token. Get the centroid files through data.gov.uk instead, which links to CSV downloads on `alpha-ons-geoportal.hub.arcgis.com`.
+- Exporting a Claude Doc to Word drops its in-page links. They were restored by adding bookmarks at the target headings and `w:hyperlink w:anchor` runs in `word/document.xml`; the PDF export keeps them.
+- NTU's AI guidance says not to upload NTU documents to AI tools other than Copilot and Adobe's. The student was advised to check with the module leader how that applies; keep this repo private.

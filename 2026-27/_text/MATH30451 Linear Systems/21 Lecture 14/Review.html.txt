@@ -1,0 +1,7 @@
+Lecture 14 Review
+This week we covered:
+Inhomogeneous systems of difference equations
+Examples
+After completing this weeks activities you should:
+Be able to solve systems of inhomogeneous difference equations
+Go to top

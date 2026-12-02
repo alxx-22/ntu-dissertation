@@ -1,0 +1,165 @@
+Linear Systems
+
+         Lecture 15
+
+         Jonathan Crofts
+
+              Nottingham Trent University
+Linear Systems L15
+
+   Introduction to controllability theory
+   Examples
+Introduction to controllability theory
+
+Recall that we previously found that the equation
+
+              dx
+                  = Ax + f (t) :  x(0) = x0​
+              dt ​
+
+Has solution
+...The system of ODEs becomes                        x(0) = x0​
+                                dx
+                                     = Ax + Bu(t) :
+                                dt ​
+
+And the solution
+Real-world controllability problems
+include, for example:
+
+   autonomous vehicles
+
+   altitude control in satelite
+   communication
+
+   seizure termination in epilepsy
+
+   other computer systems
+Definition 15.1 (controllability)
+
+Given     tf  ​  ∈  R  and      x0  ,  xf  ​  ∈  Rn   a  system      of  the     form
+
+                                    ​
+
+                                           dx
+                                                  = Ax + Bu(t) :              x(0) = x0​
+                                              dt ​
+
+is  said  to     be  controllable             on  the    interval    [0,  tf  ]  if  there  exists  a  control  u(t)
+
+                                                                              ​
+
+defined       on    [0,  tf  ]  such   that       if  x(0)  =  x0 ​  then  x(tf      )  =  xf  ​
+
+                             ​                                                       ​
+It  can  be  shown  that  a  system  is  controllable        on     [0,    tf  ]  iff                           the  following  matrix  is
+
+                                                                               ​
+
+nonsingular
+
+                             W  (0,  tf  )  =  ∫      tf ​ eAτ BBT eAT τ dτ
+                                                                                                             ​
+                                         ​
+
+                                                   0
+
+To see this suppose that W is nonsingular and set
+
+                    u(t)     =  BT  e W AT(tf −t)     −1(0,  tf  )  [xf ​  −   e x ] Atf ​
+
+                                              ​                  ​                      0​
+Let ξ = tf ​ − τ
+
+Then we can rewrite the integral
+
+                  e BB e dτ tf ​     AT  (tf      )         tf ​ eAξ BBT eAT ξ dξ
+∫                    A(tf  −τ  )  T           −τ     =∫                                                            ​  =  W  (0,  tf  )
+
+                           ​                  ​                                                                                      ​
+
+                  ​
+
+   0                                                     0
+
+This means we can write the RHS of the last equation on the previous slide as
+To  show  controllability          implies  nonsingularity         of  W  (0,  tf  )  we  suppose  instead
+
+                                                                                   ​
+
+that  W  (0,  tf  )  is  singular
+
+                  ​
+
+For a singular matrix we can always find non-zero solutions to the equation
+
+                                            x1T  W  (0,  tf  )  =  0
+
+                                                 ​           ​
+
+So that
+Now since
+
+                      tf ​             eAT         ∣∣2
+
+                ∫              ∣∣B  T       τ  x1  ​    dτ  =  0
+
+                            ​
+
+                   0
+
+We deduce that
+
+                BT eAT τ x1​           =    xT1  eAτ    B   =  0
+
+                                                 ​
+
+Now if a system is controllable we can take it from 0 at time t = 0 to x1​ at time
+t = tf ​ so that
+Linear Systems L15
+
+   Introduction to controllability theory
+   Examples
+Example 15.1
+
+Show that the system
+
+                      d    x(1)         =   1   −1    x(1)         +   1    u
+                      dt​  [x(2)  ]        [1​  −1]​  [x(2)  ]        [0]​
+                                     ​                          ​
+
+Is controllable
+
+Solution
+The characteristic polynomial of A is
+
+χA  (t)  =  1−t       −1                  =  (1  −  t)(−1  +  −t)  +  1     =  t2
+                    −1 −
+    ​       1 ​  ​                 t​  ​
+
+To find the eigenvectors we solve
+
+                 1 −1                                      1 −1
+Au = 0 ⟹ [1​ −1]​ u = 0 or                          [0​               ]     u  =  0
+                                                              0          ​
+It follows that
+
+     eAt         =  H eJ t H −1     =   1   01        t1       0
+                                       [1​  −1]​ [0​  1]​ [1​  −1]​
+
+                                 ​                                      ​
+
+                                        1   0 1+t       −t     =   1+t   −t
+                                    = [1​   −1]​ [ 1 ​  −1]​      [t​   1 − t]​ ​
+
+Now
+           Lecture 15 Review
+
+In this lecture we covered
+    introduction to controllability
+    examples
+
+After this lecture you should
+    have an awareness of mathematical control theory and its applications
+    be able to solve simple controllability problems
+

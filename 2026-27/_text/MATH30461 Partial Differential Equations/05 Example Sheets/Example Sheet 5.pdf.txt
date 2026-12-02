@@ -1,0 +1,40 @@
+Partial Differential Equations
+
+Example sheet 5: Laplace’s Equation
+
+1. Solve                         ∂2T       ∂2T
+                                 ∂x2       ∂y2
+                                        +        =0                                     (1)
+
+in the rectangular geometry 0 < x < a, 0 < y < b, subject to the boundary conditions
+
+T (x, 0) = 0,  T (0, y) = 0,     T (x, b) = sin     2πx   ,     T (a, y) = sin  2πy  .
+                                                     a                           b
+
+2. Consider the task of solving
+
+                                 ∂2u    +  ∂2u   =  0                                   (2)
+                                 ∂x2       ∂y2
+
+in the rectangular geometry 0 < x < a, 0 < y < b, subject to the boundary conditions
+
+          u(x, 0) = 0, u(0, y) = y(y − b), u(x, b) = x(x − a), u(a, y) = y(y − b).
+
+(a) Show that approximating the function f (y) = y(y − b) by an odd function that
+     is periodic on the interval y ∈ [−b, b] (i.e. with period T = 2b) allows us to write
+     f (y) as a Fourier sine series with coeﬃcients
+
+                                 bn  =   4b2  [(−1)n   −  1] .
+                                        n3π3
+
+(b) Hence, write down the coeﬃcients for the Fourier sine series of the function
+     g(x) = x(x − a), which is periodic on the interval x ∈ [−a, a] (with period
+     T = 2a).
+
+(c) By solving the following three sub-problems in turn, construct the solution to
+     (2) subject to the initial conditions given:
+
+        • ∇2u1 = 0 with u1(x, 0) = u1(x, b) = u1(a, y) = 0 and u1(0, y) = y(y − b).
+        • ∇2u2 = 0 with u2(x, 0) = u2(0, y) = u2(a, y) = 0 and u2(x, b) = x(x − a).
+        • ∇2u3 = 0 with u3(x, 0) = u3(x, b) = u3(0, y) = 0 and u3(a, y) = y(y − b).
+

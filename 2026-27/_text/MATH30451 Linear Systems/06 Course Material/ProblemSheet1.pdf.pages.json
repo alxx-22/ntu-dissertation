@@ -1,0 +1,7 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems Problem Sheet 1\nRevision of differential and difference equations\nThe unstarred questions cover the content you may be assessed on in this part of the course. Starred questions are\noptional and non-examinable: they should be attempted only if you are comfortable with the rest of the material and want\na challenge!\ndx\n1. Write the following systems of differential equations in the form = Ax + b.\ndt\n(a) dx1 = 3x1; dx2 = x3 − x2; dx3 = 1\ndt dt dt 2 x2.\nd2x dx\n(b) +3 − 4x − 4 = 0.\ndt2 dt\ndx d2y\n(c) = x − y; dt2 = x + y + sin 2t.\ndt\n(d)∗ d3x = x + et.\ndt3\n2. Write the following systems of difference equations in the form xn+1 = Axn + bn.\n(a) xn+1 = xn − yn; yn+1 = yn − zn; zn+1 = zn − xn.\n1 + en) ; 1 xn − e−n\n(b) xn+1 = 2 (yn yn+1 = −\n2\n(c)∗ xn+2 = −2xn.\n3. Find the solutions to the following differential equations.\ndx 2 x(0) = 3. (b) dx = 3x + et; x(0) = 0\n(a) = − x; dx dt dx\nd2x\ndt 3 x(0) = 1, (0) = 0. x(0) = (0) = 1.\nd2x dt (d) dt2 = −4x; dt\n(c) dt2 = 4x;\n4. Find the solutions to the following difference equations.\n(a) xn+1 = − 2 xn ; x1 = 3. (b) xn+1 = 3xn + 4; x1 = 0.\n3\n(c)∗ xn+2 = −2xn; x1 = 0, x2 = 1.",
+        "src":  "text"
+    }
+]

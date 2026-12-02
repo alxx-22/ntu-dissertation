@@ -1,0 +1,32 @@
+[
+    {
+        "page":  1,
+        "text":  "Creating a Mathworks account and installing MATLAB",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Creating a Mathworks account\n1. Go to http://uk.mathworks.com\n2. Click here.",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "Creating a Mathworks account\n3. Click here.\nYou will get to a form where you can enter your details.\nIMPORTANT: When asked for your email address, you must use your NTU email in the form N0123456@my.ntu.ac.uk.\nYou can click all the obvious options, including selecting “student use”.\nYou will then need to go to your NTU email, find the verification email and click the link to activate your account.",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "Downloading Matlab\nWhen you log in to your Mathworks account you will see something like this:\nClick (one of) the downward pointing arrow(s) to download Matlab to your computer",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "Downloading Matlab\nSelect a version to download.\nThe version on the University software hub is R2019a, but any of the newer versions should be fine too. They’re all basically the same.",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Downloading Matlab\nDownload and run the installer for your operating system (Windows, Linux, MacOS).\nYou can just accept all the defaults until you get to the page where it asks you to select the products you want.\nI wouldn’t recommend downloading everythingas this takes up an enormous amount of space onyour computer!\nYou need to select “Matlab” (already selected)and then scroll down and also make sure that“Symbolic Math Toolbox” is also ticked. Anythingelse is optional.\nFollow all the rest of the options through and allowMatlab to install. (This may take some time!)",
+        "src":  "text"
+    }
+]

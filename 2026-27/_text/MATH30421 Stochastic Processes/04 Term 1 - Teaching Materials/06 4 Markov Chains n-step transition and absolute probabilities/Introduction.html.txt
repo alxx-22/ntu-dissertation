@@ -1,0 +1,7 @@
+Markov Chains: n-step transition probabilities
+This week we will cover:
+Chapman-Kolmogorov Equation
+n-step Transition Matrix
+n-step Transition Probability
+n-step Absolute Probability
+Go to top

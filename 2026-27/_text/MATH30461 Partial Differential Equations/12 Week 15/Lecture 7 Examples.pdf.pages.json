@@ -1,0 +1,12 @@
+[
+    {
+        "page":  1,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nExample 3.4: Solve the PDE below using characteristic methods.\nux + 2xuy = 0, u(0, y) = sin(y).",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Partial Diﬀerential Equations\n3.2 Characteristics for Quasilinear PDEs\nIn this example, we had x = s, y = s2 + τ , u = sin y − x2 .\nCharacteristic projections are the lines y = x2 + τ .\nCauchy data was given on the line x = 0.\nu(x, y) was constant along characteristics.\n3\n2\n1\ny 0\n-1\n-2\n-3\n-3 -2 -1 0 1 2 3\nx",
+        "src":  "text"
+    }
+]

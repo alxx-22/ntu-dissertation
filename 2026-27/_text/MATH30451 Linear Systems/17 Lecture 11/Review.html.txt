@@ -1,0 +1,10 @@
+Lecture 11 Review
+This week we covered:
+Further examples of Markov processes
+Regular matrices
+Long-term behaviour of Markov processes and equilibrium solutions
+After completing this weeks activities you should:
+Be confident in applying the taught methods to solve problems concerning Markov processes
+Be able to determine whether a matrix is regular or not
+Be able to comment on the long-term behaviour of a Markov model
+Go to top

@@ -1,0 +1,14 @@
+Learning Outcomes
+Knowledge and Understanding
+By the end of this module, you should be able to:
+K1. Demonstrate knowledge and understanding of a range of stochastic models and their application.
+K2. Identify the effects of assumptions of a range of stochastic processes.
+K3. Follow the development of rigorous proof in the context of applied probability theory.
+K4. Analyse and evaluate models of a range of stochastic processes.
+Skills, Qualities and Attributes
+By the end of this module, you should be able to:
+S1. Select and apply appropriate stochastic models to a variety of problems.
+S2. Use a range of techniques to investigate and assess the behaviour of a stochastic process.
+S3. Interpret and critically assess the results from the application of a stochastic model to a problem.
+S4. Select and adapt appropriate stochastic processes to a range of problems.
+Go to top

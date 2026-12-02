@@ -1,0 +1,107 @@
+[
+    {
+        "page":  1,
+        "text":  "Linear Systems\nLecture 8\nJonathan Crofts\nNottingham Trent University",
+        "src":  "text"
+    },
+    {
+        "page":  2,
+        "text":  "Linear Systems L8\nThe matrix exponential\nExamples\nProperties of the matrix exponential",
+        "src":  "text"
+    },
+    {
+        "page":  3,
+        "text":  "The matrix exponential\nRecall from last week that if A is diagonalisable (i.e. A = HDH−1) then\neλ1 t\n​\neAt = H eλ2 t H −1\n​\n​\n​ ​ ⋱​ ​ ​\neλn t\n​\nWhere H is an invertible matrix and D is the diagonal matrix given by",
+        "src":  "text"
+    },
+    {
+        "page":  4,
+        "text":  "In the case were A is not diagonalisable we can use the eigendecomposition to\nwrite\neJ (λ )t n1 ​1​\n​\n∞\neAt Ar tr 2​eJ (λ )t n2 ​ H −1\n∑ r! ​ ​\n= ​ = H\n​ ​ ​ ⋱​ ​ ​ ​\nr=0 eJ (λ )t nk ​k​\n​\nThis follows since",
+        "src":  "text"
+    },
+    {
+        "page":  5,
+        "text":  "It follows that if we can compute the matrix exponential of a Jordan block then\nwe can compute the matrix exponential of any matrix\nTo do this we need to use the fact that for commutative matrices A, B (i.e. AB =\nBA) we have\neAteBt = e(A+B)t\n​\nLet us start by writing",
+        "src":  "text"
+    },
+    {
+        "page":  6,
+        "text":  "Then using the result on the previous slide\ne = e( ) J (λ )t ni ​\n​\ni​ λ I +K t i ni ​ ​ ni ​\n​\n​\n​ ​\n= e e λ t K t i​ ni ​\n​\nNoting that",
+        "src":  "text"
+    },
+    {
+        "page":  7,
+        "text":  "Thus",
+        "src":  "image"
+    },
+    {
+        "page":  8,
+        "text":  "Putting this all together",
+        "src":  "image"
+    },
+    {
+        "page":  9,
+        "text":  "Linear Systems L8\nThe matrix exponential\nExamples\nProperties of the matrix exponential",
+        "src":  "text"
+    },
+    {
+        "page":  10,
+        "text":  "Example 8.1\nIf\n1\n−1 J1 (1)\n​\nJ= −1 = J1 (−1)\n​\n​ ​ ​ −2 ​ ​ 1​ 0​ ​ ​ ​ J (−1) ​ ​ ​ ​\n1​\n0 −2 1 J3 (−2)\n​\n0 0 −2",
+        "src":  "text"
+    },
+    {
+        "page":  11,
+        "text":  "And, using the formula derived for the matrix exponential of a Jordan block\n(−2)t e−2t te−2t e t2 −2t\ne−2t\neJ3 ​ 2! ​\n= 0 ​ ​ te−2t\n​ ​ ​\n0\n0 e−2t\nAnd so",
+        "src":  "text"
+    },
+    {
+        "page":  12,
+        "text":  "Example 8.2\nSuppose that A is given by\n−2 1 −1\n​A = 0 0 −2​​​ ​\n−4 2 0\nAnd that A = HJH−1, where",
+        "src":  "text"
+    },
+    {
+        "page":  13,
+        "text":  "Solution e−2t e−2t\n[\nTo start eJ t = e ] = J2 1 t\n​ (0)t ​ ​ ​ ​ ​ ​\nSo that\n​ 0\n1",
+        "src":  "text"
+    },
+    {
+        "page":  14,
+        "text":  "Linear Systems L8\nThe matrix exponential\nExamples\nProperties of the matrix exponential",
+        "src":  "text"
+    },
+    {
+        "page":  15,
+        "text":  "Properties of the matrix exponential\nRecall that the matrix exponential is given by\neAt = I + At + A2t2 + A3t3 + ⋯\n2! ​ 3! ​\n∞ Artr\n​ ​\n=∑ r! ​\n​\nr=0\nSome important properties of the matrix exponential are:",
+        "src":  "text"
+    },
+    {
+        "page":  16,
+        "text":  "Proof of property 3\n(a) To show that eAtx0​ is a solution note that",
+        "src":  "text"
+    },
+    {
+        "page":  17,
+        "text":  "To prove uniqueness let y(t) = e−Atx(t) where x(t) is any solution of our system.\nThen\ndy(t) = −Ae−Atx(t) + e−At dx(t)\ndt ​ dt ​\n​ = −Ae−Atx(t) + Ae−Atx(t)​\n= (−A + A) e−Atx(t) = 0\nThus y(t) is a constant.",
+        "src":  "text"
+    },
+    {
+        "page":  18,
+        "text":  "Calculating the matrix exponential using Cayley-Hamilton\nLet us consider the matrix from Example 8.2, that is\n−2 1 −1\nA = 0 0 −2​​​​ ​\n−4 2 0\nIt can be shown that the characteristic polynomial of A is given by",
+        "src":  "text"
+    },
+    {
+        "page":  19,
+        "text":  "Now, since A3 = −2A2 we have that\nA4 = −2A3 = 4A2, A5 = 4A3 = −8A2,\nA6 ​ = −8A3 = 16A2, A7 = 16A3 = −32A2, ​\n...\nThus",
+        "src":  "text"
+    },
+    {
+        "page":  20,
+        "text":  "Thus eAt = In ​ + At + A2 ( 1 ​ e−2t − 1 + t\nAnd since 4 4​ 2​)\n8 −4 0\nA2 = 8 −4 0​ ​ ​ ​ ​\n8 −4 0",
+        "src":  "text"
+    },
+    {
+        "page":  21,
+        "text":  "Lecture 8 Review\nIn this lecture we covered\nmatrix exponentials\nproperties of the matrix exponential\nAfter this lecture you should\nknow how to compute the exponential of a matrix\nunderstand the main properties of the matrix exponential",
+        "src":  "text"
+    }
+]

@@ -1,0 +1,889 @@
+                                                                                           MMath Mathematics
+
+Level of study Core/Option           Module code Module title                                             Assessment type  Assessment description                Submission deadline Feedback given by
+
+                               Core   MATH00011 Introductory Mathematics                                  SEC              MATH 00011 Set Exercises              13/11/2026           04/12/2026
+                                                                                                          EXM
+                                                                                                          SEC              Exam                                  January exam period  12/02/2027
+                                                                                                          EXM
+   Core                              MATH00021 Intermediate Mathematics                                   SEC              MATH 00021 Set Exercises              24/03/2027           14/04/2027
+                                                                                                          SEC
+                                                                                                          CLT              Exam                                  May exam period      After Exam Board
+                                                                                                          REP
+3  Core                              MATH00031 Computational Mathematics                                  PRS              MATH 00031 Set Exercises 1            17/03/2027           07/04/2027
+                                                                                                          POR
+                                                                                                                           MATH 00031 Set Exercises 2            14/05/2027 After Exam Board
+                                                                                                          SEC
+   Core                              MATH00041 Introduction to Programming                                EXM              MATH 00041 Class Test                 29/10/2026           19/11/2026
+                                                                                                          POR
+                                                                                                          EXM              MATH 00041 Report                     09/12/2026           30/12/2026
+                                                                                                          POR
+   Core                              ENGG00031 Practical & Professional Skills                            ARC              ENGG 00031 Presentation               05/03/2027           26/03/2027
+                                                                                                          EXM
+                                                                                                          SEC              ENGG 00031 Portfolio                  28/04/2027 After Exam Board
+                                                                                                          CLT
+   Core                              MATH10272 Foundations of Pure Mathematics                            SEC              MATH 10272 Set exercise 1 40%         10/02/2027           03/03/2027
+                                                                                                          EXM
+                                                                                                          REP              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH10482 Calculus                                                   EXM              MATH 10482 Portfolio 1                16/04/2027 After Exam Board
+                                                                                                          EXM
+                                                                                                          ARC              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH10491 Data Analysis                                              POR              MATH 10491 Portfolio                  04/12/2026           25/12/2026
+                                                                                                          EXM
+                                                                                                          EXM              MATH 10491 Article                    22/04/2027 After Exam Board
+                                                                                                          PPS
+4  Core                              MATH10502 Introduction to Linear Algebra and Computation             POR              Exam                                  January exam period  12/02/2027
+                                                                                                          ARC
+                                                                                                          EXM              MATH 10502 Set exercise 2             12/04/2027           03/05/2027
+                                                                                                          OPR
+                                                                                                          PRS              MATH 10511 Class Test 15% Subelement  26/11/2026           17/12/2026
+                                                                                                          REV
+   Core                              MATH10511 Investigations in Analysis                                 POR              MATH 10511 Set Exercises 25%          18/03/2027           08/04/2027
+                                                                                                          SEC
+                                                                                                          EXM              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH10541 Introduction to Discrete Mathematics and its Applications  EXM              MATH 10541 Lab Report 40%             11/11/2026           02/12/2026
+                                                                                                          SEC
+                                                                                                          EXM              Exam                                  May exam period      After Exam Board
+                                                                                                          PRS
+   Core                              MATH20301 Linear Algebra and its Applications                        EXM              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH20442 Differential Equations                                     ARC              Exam                                  January exam period  12/02/2027
+                                                                                                          SEC
+                                                                                                          SEC              MATH 20442 Article 2                  30/04/2027 After Exam Board
+                                                                                                          SEC
+   Core                              MATH20461 Probability and Statistical Inference                      EXM              Exam                                  January exam period  12/02/2027
+                                                                                                          ARC
+                                                                                                          ARC              MATH20461 Portfolio                   23/04/2027 After Exam Board
+                                                                                                          EXM
+5  Core                              MATH20472 Advanced Calculus                                          EXM              Exam                                  January exam period  12/02/2027
+                                                                                                          PRS
+                                                                                                          POS              Exam                                  May exam period      After Exam Board
+                                                                                                          DIS
+   Core                              MATH20482 Mathematical Enterprise                                    SEC              MATH 20482 Proposal 1                 30/10/2026           20/11/2026
+                                                                                                          EXM
+                                                                                                          EXM              MATH 20482 Portfolio 2                09/04/2027           30/04/2027
+                                                                                                          SEC
+   Core                              MATH20512 Cryptography & Computational Complexity                    EXM              MATH 20512 Assignment 1               10/12/2026           31/12/2026
+                                                                                                          EXM
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+                                                                                                                           MATH 30521 Presentation 1             30/04/2027 After Exam Board
+
+   Core                              MATH30521 Report and Professional Skills                                              MATH 30521 Poster 2                   05/03/2027           26/03/2027
+
+                                                                                                                           MATH 30521 Review 3                   14/04/2027 After Exam Board
+
+                                                                                                                           MATH 30521 Portfolio 4                20/04/2027 After Exam Board
+
+   Core                              MATH30411 Numerical Analysis & Dynamical Systems                                      MATH 30411 Assignment                 01/02/2027           22/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Core                              MATH30421 Stochastic Processes                                                        Exam                                  January exam period  12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Core                              MATH30451 Linear Systems                                                              MATH 30451 Assignment                 12/02/2027           05/03/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+6  Option A                          MATH30261 Differential & Integral Equations                                           MATH 30261 Presentation               22/01/2027           12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Option A                          MATH30511 Optimisation                                                                Exam                                  January exam period  12/02/2027
+
+                                                                                                                           MATH 30511 Coursework                 30/04/2027 After Exam Board
+
+   Option B                          MATH30301 Experimental Design and Machine Learning                                    MATH 30301 Set Exercises 1            08/01/2027           29/01/2027
+
+                                                                                                                           MATH 30301 Set Exercises 2            23/04/2027 After Exam Board
+
+   Option B                          MATH30461 Partial Differential Equations                                              MATH30461 Set Exercises 1             28/01/2027           18/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Option B                          MATH30471 Medical Statistics and Financial Modelling                                  MATH 30471 Assignment 1               04/12/2026           25/12/2026
+
+                                                                                                                           MATH 30471 Project                    05/05/2027 After Exam Board
+
+   Option B                          MATH30481 Graph Theory and Combinatorics                                              Exam                                  January exam period  12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+                                                                                                                           Presentation                          30/04/2027 After Exam Board
+
+   Core                              MATH44011 Research Project                                                            Poster                                05/03/2027           26/03/2027
+
+                                                                                                                           MATH 44011 Dissertation 2             14/04/2027 After Exam Board
+
+   Option A                          MATH44022 Quantum Computing and Cryptography                                          MATH 44022 Set Exercises              11/01/2027           01/02/2027
+
+7                                                                                                                          Exam                                  May exam period      After Exam Board
+
+   Option A                          MATH44041 Topics in Mathematical Biology                                              Exam                                  January exam period  12/02/2027
+
+                                                                                                                           MATH 44041 Set Exercises              30/04/2027 After Exam Board
+
+   Option A                          MATH44051 Mathematical Recipes                                                        Exam                                  January exam period  12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+                                                                                           BSc Mathematics
+
+Level of study Core/Option           Module code Module title                                             Assessment type  Assessment description                Submission deadline Feedback given by
+
+                               Core   MATH00011 Introductory Mathematics                                  SEC              MATH 00011 Set Exercises              13/11/2026           04/12/2026
+                                                                                                          EXM
+                                                                                                          SEC              Exam                                  January exam period  12/02/2027
+                                                                                                          EXM
+   Core                              MATH00021 Intermediate Mathematics                                   SEC              MATH 00021 Set Exercises              24/03/2027           14/04/2027
+                                                                                                          SEC
+                                                                                                          CLT              Exam                                  May exam period      After Exam Board
+                                                                                                          REP
+3  Core                              MATH00031 Computational Mathematics                                  PRS              MATH 00031 Set Exercises 1            17/03/2027           07/04/2027
+                                                                                                          POR
+                                                                                                                           MATH 00031 Set Exercises 2            14/05/2027 After Exam Board
+                                                                                                          SEC
+   Core                              MATH00041 Introduction to Programming                                EXM              MATH 00041 Class Test                 29/10/2026           19/11/2026
+                                                                                                          POR
+                                                                                                          EXM              MATH 00041 Report                     09/12/2026           30/12/2026
+                                                                                                          POR
+   Core                              ENGG00031 Practical & Professional Skills                            ARC              ENGG 00031 Presentation               05/03/2027           26/03/2027
+                                                                                                          EXM
+                                                                                                          SEC              ENGG 00031 Portfolio                  28/04/2027 After Exam Board
+                                                                                                          CLT
+   Core                              MATH10272 Foundations of Pure Mathematics                            SEC              MATH 10272 Set exercise 1 40%         10/02/2027           03/03/2027
+                                                                                                          EXM
+                                                                                                          REP              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH10482 Calculus                                                   EXM              MATH 10482 Portfolio 1                16/04/2027 After Exam Board
+                                                                                                          EXM
+                                                                                                          ARC              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH10491 Data Analysis                                              POR              MATH 10491 Portfolio                  04/12/2026           25/12/2026
+                                                                                                          EXM
+                                                                                                          EXM              MATH 10491 Article                    22/04/2027 After Exam Board
+                                                                                                          PPS
+4  Core                              MATH10502 Introduction to Linear Algebra and Computation             POR              Exam                                  January exam period  12/02/2027
+                                                                                                          ARC
+                                                                                                          EXM              MATH 10502 Set exercise 2             12/04/2027           03/05/2027
+                                                                                                          OPR
+                                                                                                          PRS              MATH 10511 Class Test 15% Subelement  26/11/2026           17/12/2026
+                                                                                                          DIS
+   Core                              MATH10511 Investigations in Analysis                                 POR              MATH 10511 Set Exercises 25%          18/03/2027           08/04/2027
+                                                                                                          SEC
+                                                                                                          EXM              Exam                                  May exam period      After Exam Board
+                                                                                                          SEC
+   Core                              MATH10541 Introduction to Discrete Mathematics and its Applications  EXM              MATH 10541 Lab Report 40%             11/11/2026           02/12/2026
+                                                                                                          PRS
+                                                                                                          EXM              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH20301 Linear Algebra and its Applications                        EXM              Exam                                  May exam period      After Exam Board
+                                                                                                          EXM
+   Core                              MATH20442 Differential Equations                                     ARC              Exam                                  January exam period  12/02/2027
+                                                                                                          SEC
+                                                                                                          SEC              MATH 20442 Article 2                  30/04/2027 After Exam Board
+                                                                                                          SEC
+   Core                              MATH20461 Probability and Statistical Inference                      EXM              Exam                                  January exam period  12/02/2027
+                                                                                                          ARC
+                                                                                                          ARC              MATH20461 Portfolio                   23/04/2027 After Exam Board
+                                                                                                          EXM
+5  Core                              MATH20472 Advanced Calculus                                          EXM              Exam                                  January exam period  12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Core                              MATH20482 Mathematical Enterprise                                                     MATH 20482 Proposal 1                 30/10/2026           20/11/2026
+
+                                                                                                                           MATH 20482 Portfolio 2                09/04/2027           30/04/2027
+
+   Core                              MATH20512 Cryptography & Computational Complexity                                     MATH 20512 Assignment 1               10/12/2026           31/12/2026
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+                                                                                                                           MATH 30324 Oral Presentation 1        11/12/2026           01/01/2027
+
+   Core                              MATH30324 Project and Professional Skills                                             MATH 30324 Poster 2                   05/03/2027           26/03/2027
+
+                                                                                                                           MATH 30324 Dissertation 3             14/04/2027 After Exam Board
+
+                                                                                                                           MATH 30324 Portfolio 4                20/04/2027 After Exam Board
+
+   Core                              MATH30411 Numerical Analysis & Dynamical Systems                                      MATH 30411 Assignment                 01/02/2027           22/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Core                              MATH30451 Linear Systems                                                              MATH 30451 Assignment                 12/02/2027           05/03/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Option A                          MATH30261 Differential & Integral Equations                                           MATH 30261 Presentation               22/01/2027           12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+6  Option A                          MATH30421 Stochastic Processes                                                        Exam                                  January exam period  12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Option A                          MATH30511 Optimisation                                                                Exam                                  May exam period      After Exam Board
+
+                                                                                                                           MATH 30511 Coursework                 30/04/2027 After Exam Board
+
+   Option B                          MATH30301 Experimental Design and Machine Learning                                    MATH 30301 Set Exercises 1            08/01/2027           29/01/2027
+
+                                                                                                                           MATH 30301 Set Exercises 2            23/04/2027 After Exam Board
+
+   Option B                          MATH30461 Partial Differential Equations                                              MATH30461 Set Exercises 1             28/01/2027           18/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+
+   Option B                          MATH30471 Medical Statistics and Financial Modelling                                  MATH 30471 Assignment 1               04/12/2026           25/12/2026
+
+                                                                                                                           MATH 30471 Project                    05/05/2027 After Exam Board
+
+   Option B                          MATH30481 Graph Theory and Combinatorics                                              Exam                                  January exam period  12/02/2027
+
+                                                                                                                           Exam                                  May exam period      After Exam Board
+                                                                               BSc Mathematics with Statistics
+
+Level of study Core/Option          Module code Module title                                             Assessment type  Assessment description                Submission deadline Feedback given by
+
+                              Core   MATH00011 Introductory Mathematics                                  SEC              MATH 00011 Set Exercises              13/11/2026           04/12/2026
+                                                                                                         EXM
+                                                                                                         SEC              Exam                                  January exam period  12/02/2027
+                                                                                                         EXM
+   Core                             MATH00021 Intermediate Mathematics                                   SEC              MATH 00021 Set Exercises              24/03/2027           14/04/2027
+                                                                                                         SEC
+                                                                                                         CLT              Exam                                  May exam period      After Exam Board
+                                                                                                         REP
+3  Core                             MATH00031 Computational Mathematics                                  PRS              MATH 00031 Set Exercises 1            17/03/2027           07/04/2027
+                                                                                                         POR
+                                                                                                                          MATH 00031 Set Exercises 2            14/05/2027 After Exam Board
+                                                                                                         SEC
+   Core                             MATH00041 Introduction to Programming                                EXM              MATH 00041 Class Test                 29/10/2026           19/11/2026
+                                                                                                         POR
+                                                                                                         EXM              MATH 00041 Report                     09/12/2026           30/12/2026
+                                                                                                         POR
+   Core                             ENGG00031 Practical & Professional Skills                            ARC              ENGG 00031 Presentation               05/03/2027           26/03/2027
+                                                                                                         EXM
+                                                                                                         SEC              ENGG 00031 Portfolio                  28/04/2027 After Exam Board
+                                                                                                         CLT
+   Core                             MATH10272 Foundations of Pure Mathematics                            SEC              MATH 10272 Set exercise 1 40%         10/02/2027           03/03/2027
+                                                                                                         EXM
+                                                                                                         REP              Exam                                  May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH10482 Calculus                                                   EXM              MATH 10482 Portfolio 1                16/04/2027 After Exam Board
+                                                                                                         EXM
+                                                                                                         ARC              Exam                                  May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH10491 Data Analysis                                              POR              MATH 10491 Portfolio                  04/12/2026           25/12/2026
+                                                                                                         EXM
+                                                                                                         EXM              MATH 10491 Article                    22/04/2027 After Exam Board
+                                                                                                         PPS
+4  Core                             MATH10502 Introduction to Linear Algebra and Computation             POR              Exam                                  January exam period  12/02/2027
+                                                                                                         ARC
+                                                                                                         EXM              MATH 10502 Set exercise 2             12/04/2027           03/05/2027
+                                                                                                         OPR
+                                                                                                         PRS              MATH 10511 Class Test 15% Subelement  26/11/2026           17/12/2026
+                                                                                                         DIS
+   Core                             MATH10511 Investigations in Analysis                                 POR              MATH 10511 Set Exercises 25%          18/03/2027           08/04/2027
+                                                                                                         SEC
+                                                                                                         SEC              Exam                                  May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH10541 Introduction to Discrete Mathematics and its Applications  EXM              MATH 10541 Lab Report 40%             11/11/2026           02/12/2026
+                                                                                                         ARC
+                                                                                                         ARC              Exam                                  May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH20301 Linear Algebra and its Applications                        ARC              Exam                                  May exam period      After Exam Board
+
+   Core                             MATH20442 Differential Equations                                                      Exam                                  January exam period  12/02/2027
+
+                                                                                                                          MATH 20442 Article 2                  30/04/2027 After Exam Board
+
+   Core                             MATH20461 Probability and Statistical Inference                                       Exam                                  January exam period  12/02/2027
+
+                                                                                                                          MATH20461 Portfolio                   23/04/2027 After Exam Board
+
+5  Core                             MATH20472 Advanced Calculus                                                           Exam                                  January exam period  12/02/2027
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+   Core                             MATH20482 Mathematical Enterprise                                                     MATH 20482 Proposal 1                 30/10/2026           20/11/2026
+
+                                                                                                                          MATH 20482 Portfolio 2                09/04/2027           30/04/2027
+
+   Core                             MATH20512 Cryptography & Computational Complexity                                     MATH 20512 Assignment 1               10/12/2026           31/12/2026
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+                                                                                                                          MATH 30324 Oral Presentation 1        11/12/2026           01/01/2027
+
+   Core                             MATH30324 Project and Professional Skills                                             MATH 30324 Poster 2                   05/03/2027           26/03/2027
+
+                                                                                                                          MATH 30324 Dissertation 3             14/04/2027 After Exam Board
+
+                                                                                                                          MATH 30324 Portfolio 4                20/04/2027 After Exam Board
+
+   Core                             MATH30301 Experimental Design and Machine Learning                                    MATH 30301 Set Exercises 1            08/01/2027           29/01/2027
+
+6                                                                                                                         MATH 30301 Set Exercises 2            23/04/2027 After Exam Board
+
+   Core                             MATH30421 Stochastic Processes                                                        Exam                                  January exam period  12/02/2027
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+   Core                             MATH30471 Medical Statistics and Financial Modelling                                  MATH 30471 Assignment 1               04/12/2026           25/12/2026
+
+                                                                                                                          MATH 30471 Project                    05/05/2027 After Exam Board
+
+   Core                             MATH30511 Optimisation                                                                Exam                                  January exam period  12/02/2027
+
+                                                                                                                          MATH 30511 Coursework                 30/04/2027 After Exam Board
+                                                                                     BSc Financial Mathematics
+
+Level of study Core/Option          Module code Module title                                             Assessment type  Assessment description                   Submission deadline Feedback given by
+
+                              Core   MATH00011 Introductory Mathematics                                  SEC              MATH 00011 Set Exercises                   13/11/2026         04/12/2026
+                                                                                                         EXM
+                                                                                                         SEC              Exam                                     January exam period  12/02/2027
+                                                                                                         EXM
+   Core                             MATH00021 Intermediate Mathematics                                   SEC              MATH 00021 Set Exercises                   24/03/2027         14/04/2027
+                                                                                                         SEC
+                                                                                                         CLT              Exam                                     May exam period      After Exam Board
+                                                                                                         REP
+3  Core                             MATH00031 Computational Mathematics                                  PRS              MATH 00031 Set Exercises 1                 17/03/2027         07/04/2027
+                                                                                                         POR
+                                                                                                                          MATH 00031 Set Exercises 2                 14/05/2027 After Exam Board
+                                                                                                         POR
+   Core                             MATH00041 Introduction to Programming                                EXM              MATH 00041 Class Test                      29/10/2026         19/11/2026
+                                                                                                         POR
+                                                                                                         ARC              MATH 00041 Report                          09/12/2026         30/12/2026
+                                                                                                         EXM
+   Core                             ENGG00031 Practical & Professional Skills                            SEC              ENGG 00031 Presentation                    05/03/2027         26/03/2027
+                                                                                                         REP
+                                                                                                         EXM              ENGG 00031 Portfolio                       28/04/2027 After Exam Board
+                                                                                                         POR
+   Core                             MATH10482 Calculus                                                   ESY              MATH 10482 Portfolio 1                     16/04/2027 After Exam Board
+                                                                                                         ESY
+                                                                                                         SEP              Exam                                     May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH10491 Data Analysis                                              EXM              MATH 10491 Portfolio                       04/12/2026         25/12/2026
+                                                                                                         ARC
+                                                                                                         EXM              MATH 10491 Article                         22/04/2027 After Exam Board
+                                                                                                         POR
+   Core                             MATH10502 Introduction to Linear Algebra and Computation             PPS              Exam                                     January exam period  12/02/2027
+                                                                                                         POR
+                                                                                                         EXM              MATH 10502 Set exercise 2                  12/04/2027         03/05/2027
+                                                                                                         CST
+4  Core                             MATH10541 Introduction to Discrete Mathematics and its Applications  EXM              MATH 10541 Lab Report 40%                  11/11/2026         02/12/2026
+                                                                                                         ARC
+                                                                                                         EXM              Exam                                     May exam period      After Exam Board
+                                                                                                         PRS
+   Core                             MATH10531 Introduction to Economics & Finance                        SEP              MATH 10531 Portfolio1 50%                  18/01/2027         08/02/2027
+                                                                                                         EXM
+                                                                                                         SEP              MATH 10531 Essay-Written Assessment2 5     20/04/2027 After Exam Board
+                                                                                                         SEC
+                                                                                                         EXM              AFM Essay                                  14/05/2027 After Exam Board
+                                                                                                         OPR
+   Core                             BUSI11002 Accounting & Finance for Managers                          PRS              AFM Seminar participation                  23/04/2027 After Exam Board
+                                                                                                         DIS
+                                                                                                         POR              Exam                                     May exam period      After Exam Board
+                                                                                                         CST
+   Core                             MATH20442 Differential Equations                                     EXM              Exam                                     January exam period  12/02/2027
+                                                                                                         ARC
+                                                                                                         ARC              MATH 20442 Article 2                       30/04/2027 After Exam Board
+                                                                                                         SEC
+   Core                             MATH20461 Probability and Statistical Inference                      SEC              Exam                                     January exam period  12/02/2027
+                                                                                                         EXM
+                                                                                                         EXM              MATH20461 Portfolio                        23/04/2027 After Exam Board
+                                                                                                         SEC
+   Core                             MATH20482 Mathematical Enterprise                                    EXM              MATH 20482 Proposal 1                      30/10/2026         20/11/2026
+                                                                                                         EXM
+                                                                                                         ARC              MATH 20482 Portfolio 2                     09/04/2027         30/04/2027
+                                                                                                         EXM
+   Core                             MATH20493 Discrete-Time Financial Mathematics                        SEC              Exam                                     January exam period  12/02/2027
+                                                                                                         EXM
+                                                                                                                          MATH20493 Case Study                       20/04/2027 After Exam Board
+
+5  Option A                         MATH20301 Linear Algebra and its Applications                                         Exam                                     May exam period      After Exam Board
+
+   Option A                         MATH20512 Cryptography & Computational Complexity                                     MATH 20512 Assignment 1                    10/12/2026         31/12/2026
+
+                                                                                                                          Exam                                     May exam period      After Exam Board
+
+                                                                                                                          CFA Presentation                           27/11/2026         18/12/2026
+
+   Option B                         ACCA20535 Corporate Financial Analysis                                                CFA Seminar participation                  04/12/2026         25/12/2026
+
+                                                                                                                          Exam                                     January exam period  12/02/2027
+
+                                                                                                                          Intro Financial Management Seminar partic  04/12/2026         25/12/2026
+
+   Option B                         ACCA20400 Introductory Financial Management                                           Intro Financial Management Set exercies    13/11/2026         04/12/2026
+
+                                                                                                                          Exam                                     January exam period  12/02/2027
+
+                                                                                                                          MATH 30324 Oral Presentation 1             11/12/2026         01/01/2027
+
+   Core                             MATH30324 Project and Professional Skills                                             MATH 30324 Poster 2                        05/03/2027         26/03/2027
+
+                                                                                                                          MATH 30324 Dissertation 3                  14/04/2027 After Exam Board
+
+                                                                                                                          MATH 30324 Portfolio 4                     20/04/2027 After Exam Board
+
+   Core                             MATH30431 Continuous-Time Financial Mathematics                                       MATH30431 Coursework                       30/11/2026         21/12/2026
+
+                                                                                                                          Exam                                     May exam period      After Exam Board
+
+   Core                             MATH30471 Medical Statistics and Financial Modelling                                  MATH 30471 Assignment 1                    04/12/2026         25/12/2026
+
+                                                                                                                          MATH 30471 Project                         05/05/2027 After Exam Board
+
+   Option A                         MATH30301 Experimental Design and Machine Learning                                    MATH 30301 Set Exercises 1                 08/01/2027         29/01/2027
+
+6                                                                                                                         MATH 30301 Set Exercises 2                 23/04/2027 After Exam Board
+
+   Option A MATH30421 Stochastic Processes                                                                                Exam                                     January exam period  12/02/2027
+
+                                                                                                                          Exam                                     May exam period      After Exam Board
+
+   Option A                         MATH30451 Linear Systems                                                              MATH 30451 Assignment                      12/02/2027         05/03/2027
+
+                                                                                                                          Exam                                     May exam period      After Exam Board
+
+   Option A                         MATH30511 Optimisation                                                                Exam                                     January exam period  12/02/2027
+
+                                                                                                                          MATH 30511 Coursework                      30/04/2027 After Exam Board
+
+   Option B                         ACCA33325 Corporate Finance                                                           Exam                                     January exam period  12/02/2027
+   Option B                         FINS30121 Investment and Portfolio Management
+                                                                                                                          Corporate Finance Set exercises            20/11/2026         11/12/2026
+
+                                                                                                                          Exam                                     May exam period      After Exam Board
+                                                                       BSc Sport Science and Mathematics
+
+Level of study Core/Option          Module code Module title                                         Assessment type  Assessment description          Submission deadline Feedback given by
+                                                                                                                      MATH 00011 Set Exercises
+                              Core   MATH00011 Introductory Mathematics                              SEC              Exam                            13/11/2026           04/12/2026
+                                                                                                     EXM              MATH 00021 Set Exercises
+                                                                                                     SEC              Exam                            January exam period  12/02/2027
+                                                                                                     EXM              MATH 00031 Set Exercises 1
+   Core                             MATH00021 Intermediate Mathematics                               SEC              MATH 00031 Set Exercises 2      24/03/2027           14/04/2027
+                                                                                                     SEC              ENGG 00011 Portfolio
+                                                                                                     POR              Exam                            May exam period      After Exam Board
+                                                                                                     EXM              ENGG 00031 Presentation
+3  Core                             MATH00031 Computational Mathematics                              PRS              ENGG 00031 Portfolio            17/03/2027           07/04/2027
+                                                                                                     POR              MATH 10482 Portfolio 1
+                                                                                                                      Exam                            14/05/2027 After Exam Board
+                                                                                                     POR              MATH 10491 Portfolio
+   Core                             ENGG00011 Foundation Science                                     EXM              MATH 10491 Article              08/12/2026           29/12/2026
+                                                                                                     POR              Exam
+                                                                                                     ARC              MATH 10502 Set exercise 2       January exam period  12/02/2027
+                                                                                                     EXM              SPOR 10022 Class Test
+   Core                             ENGG00031 Practical & Professional Skills                        SEC              SPOR 10022 Practical / Lab      05/03/2027           26/03/2027
+                                                                                                     CLT              SPOR 10032 Presentation
+                                                                                                     LAB              SPOR 10042 Class Test           28/04/2027 After Exam Board
+                                                                                                     PRS              Exam
+   Core                             MATH10482 Calculus                                               CLT              MATH 20442 Article 2            16/04/2027 After Exam Board
+                                                                                                     EXM              Exam
+                                                                                                     ARC              MATH20461 Portfolio             May exam period      After Exam Board
+                                                                                                     EXM              MATH 20482 Proposal 1
+   Core                             MATH10491 Data Analysis                                          POR              MATH 20482 Portfolio 2          04/12/2026           25/12/2026
+                                                                                                     PPS              SPOR 20022 Presentation
+                                                                                                     POR              SPOR 20022 Report 1             22/04/2027 After Exam Board
+                                                                                                     PRS              SPOR 20032 Case Study
+4  Core                             MATH10502 Introduction to Linear Algebra and Computation         REP              SPOR 20032 Practical / Lab      January exam period  12/02/2027
+                                                                                                     CST              SPOR 20042 Report
+                                                                                                     LAB              MATH 30324 Oral Presentation 1  12/04/2027           03/05/2027
+                                                                                                     REP              MATH 30324 Poster 2
+   Core                             SPOR10022 Introduction to Sport & Exercise Physiology            OPR              MATH 30324 Dissertation 3       18/11/2026           09/12/2026
+                                                                                                     PRS              MATH 30324 Portfolio 4
+                                                                                                     DIS              MATH 30301 Set Exercises 1      19/01/2027           09/02/2027
+                                                                                                     POR              MATH 30301 Set Exercises 2
+   Core                             SPOR10032 Foundations in Sport & Exercise Psychology             SEC              SPOR 30042 Oral Presentation    11/05/2027 After Exam Board
+                                                                                                     SEC              SPOR 30042 Proposal
+   Core                             SPOR10042 Introduction to Human Movement Science                 OPR              MATH 30411 Assignment           17/05/2027 After Exam Board
+                                                                                                     PPS              Exam
+   Core                             MATH20442 Differential Equations                                 SEC              Exam                            May exam period      After Exam Board
+                                                                                                     EXM              Exam
+                                                                                                     EXM              MATH 30471 Assignment 1         30/04/2027 After Exam Board
+                                                                                                     EXM              MATH 30471 Project
+   Core                             MATH20461 Probability and Statistical Inference                  ARC              SPOR 30022 Case Study           January exam period  12/02/2027
+                                                                                                     ARC              SPOR 30032 Case Study
+                                                                                                     CST              SPOR 30001 Report               23/04/2027 After Exam Board
+                                                                                                     CST
+   Core                             MATH20482 Mathematical Enterprise                                REP                                              30/10/2026           20/11/2026
+
+5                                                                                                                                                     09/04/2027           30/04/2027
+
+   Core                             SPOR20022 Applied Sport & Exercise Physiology                                                                     21/05/2027 After Exam Board
+
+                                                                                                                                                      12/04/2027           03/05/2027
+
+   Core                             SPOR20032 Practical Applications in Sport & Exercise Psychology                                                   13/05/2027 After Exam Board
+
+                                                                                                                                                      12/03/2027           02/04/2027
+
+   Core                             SPOR20042 Analysis of Human Movement                                                                              12/01/2027           02/02/2027
+
+                                                                                                                                                      11/12/2026           01/01/2027
+
+   Core                             MATH30324 Project and Professional Skills                                                                         05/03/2027           26/03/2027
+
+                                                                                                                                                      14/04/2027 After Exam Board
+
+                                                                                                                                                      20/04/2027 After Exam Board
+
+   Core                             MATH30301 Experimental Design and Machine Learning                                                                08/01/2027           29/01/2027
+
+                                                                                                                                                      23/04/2027 After Exam Board
+
+   Core                             SPOR30042 Applied Human Movement Science for Sport                                                                13/01/2027           03/02/2027
+
+                                                                                                                                                      11/11/2026           02/12/2026
+
+6                                                                                                                                                     01/02/2027           22/02/2027
+                Option A MATH30411 Numerical Analysis & Dynamical Systems
+                                                                                                                                                      May exam period      After Exam Board
+
+   Option A MATH30421 Stochastic Processes                                                                                                            May exam period      After Exam Board
+
+                                                                                                                                                      May exam period      After Exam Board
+
+   Option A                         MATH30471 Medical Statistics and Financial Modelling                                                              04/12/2026           25/12/2026
+
+   Option B                         SPOR30022 Strength, Power & Endurance for Sport & Exercise                                                        05/05/2027 After Exam Board
+   Option B                         SPOR30032 Advanced Topics in Sport & Exercise Psychology
+   Option B                         SPOR30001 Performance Analysis                                                                                    10/05/2027 After Exam Board
+
+                                                                                                                                                      10/05/2027 After Exam Board
+
+                                                                                                                                                      10/05/2027 After Exam Board
+                                                                          BSc Mathematics with Data Science
+
+Level of study Core/Option          Module code Module title                                             Assessment type  Assessment description                Submission deadline Feedback given by
+
+                              Core   MATH00011 Introductory Mathematics                                  SEC              MATH 00011 Set Exercises              13/11/2026           04/12/2026
+                                                                                                         EXM
+                                                                                                         SEC              Exam                                  January exam period  12/02/2027
+                                                                                                         EXM
+   Core                             MATH00021 Intermediate Mathematics                                   SEC              MATH 00021 Set Exercises              24/03/2027           14/04/2027
+                                                                                                         SEC
+                                                                                                         CLT              Exam                                  May exam period      After Exam Board
+                                                                                                         REP
+3  Core                             MATH00031 Computational Mathematics                                  PRS              MATH 00031 Set Exercises 1            17/03/2027           07/04/2027
+                                                                                                         POR
+                                                                                                                          MATH 00031 Set Exercises 2            14/05/2027 After Exam Board
+                                                                                                         SEC
+   Core                             MATH00041 Introduction to Programming                                EXM              MATH 00041 Class Test                 29/10/2026           19/11/2026
+                                                                                                         POR
+                                                                                                         EXM              MATH 00041 Report                     09/12/2026           30/12/2026
+                                                                                                         POR
+   Core                             ENGG00031 Practical & Professional Skills                            ARC              ENGG 00031 Presentation               05/03/2027           26/03/2027
+                                                                                                         EXM
+                                                                                                         SEC              ENGG 00031 Portfolio                  28/04/2027 After Exam Board
+                                                                                                         CLT
+   Core                             MATH10272 Foundations of Pure Mathematics                            SEC              MATH 10272 Set exercise 1 40%         10/02/2027           03/03/2027
+                                                                                                         EXM
+                                                                                                         REP              Exam                                  May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH10482 Calculus                                                   EXM              MATH 10482 Portfolio 1                16/04/2027 After Exam Board
+                                                                                                         EXM
+                                                                                                         POR              Exam                                  May exam period      After Exam Board
+                                                                                                         PPS
+   Core                             MATH10491 Data Analysis                                              POR              MATH 10491 Portfolio                  04/12/2026           25/12/2026
+                                                                                                         ARC
+                                                                                                         EXM              MATH 10491 Article                    22/04/2027 After Exam Board
+                                                                                                         CLT
+4  Core                             MATH10502 Introduction to Linear Algebra and Computation             EXM              Exam                                  January exam period  12/02/2027
+                                                                                                         PRS
+                                                                                                         LAB              MATH 10502 Set exercise 2             12/04/2027           03/05/2027
+                                                                                                         OPR
+                                                                                                         PRS              MATH 10511 Class Test 15% Subelement  26/11/2026           17/12/2026
+                                                                                                         DIS
+   Core                             MATH10511 Investigations in Analysis                                 POR              MATH 10511 Set Exercises 25%          18/03/2027           08/04/2027
+                                                                                                         EXM
+                                                                                                         ARC              Exam                                  May exam period      After Exam Board
+                                                                                                         REP
+   Core                             MATH10541 Introduction to Discrete Mathematics and its Applications  EXM              MATH 10541 Lab Report 40%             11/11/2026           02/12/2026
+                                                                                                         ESY
+                                                                                                         LAB              Exam                                  May exam period      After Exam Board
+                                                                                                         SEC
+   Core                             MATH20301 Linear Algebra and its Applications                        SEC              Exam                                  May exam period      After Exam Board
+                                                                                                         EXM
+   Core                             MATH20461 Probability and Statistical Inference                      EXM              Exam                                  January exam period  12/02/2027
+                                                                                                         ARC
+                                                                                                         ARC              MATH20461 Portfolio                   23/04/2027 After Exam Board
+                                                                                                         EXM
+   Core                             MATH20482 Mathematical Enterprise                                    EXM              MATH 20482 Proposal 1                 30/10/2026           20/11/2026
+
+                                                                                                                          MATH 20482 Portfolio 2                09/04/2027           30/04/2027
+
+5  Core                             MATH20512 Cryptography & Computational Complexity                                     MATH 20512 Assignment 1               10/12/2026           31/12/2026
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+   Core                             SOFT20101 Information and Database Engineering                                        SOFT 20101 Class Test                 15/01/2027           05/02/2027
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+   Core                             COMP20121 Foundations in AI and Machine Learning                                      COMP 20121 Review                     18/01/2027           08/02/2027
+
+                                                                                                                          COMP 20121 Report                     12/04/2027           03/05/2027
+
+                                                                                                                          MATH 30324 Oral Presentation 1        11/12/2026           01/01/2027
+
+   Core                             MATH30324 Project and Professional Skills                                             MATH 30324 Poster 2                   05/03/2027           26/03/2027
+
+                                                                                                                          MATH 30324 Dissertation 3             14/04/2027 After Exam Board
+
+                                                                                                                          MATH 30324 Portfolio 4                20/04/2027 After Exam Board
+
+   Core                             MATH30511 Optimisation                                                                Exam                                  May exam period      After Exam Board
+
+                                                                                                                          MATH 30511 Coursework                 30/04/2027 After Exam Board
+
+   Core                             ISYS30221 Artificial Intelligence                                                     ISYS 30221 Report                     12/04/2027           03/05/2027
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+6  Core                             COMP30261 Distributed Database Engineering                                            COMP 30261 Essay                      01/03/2027           22/03/2027
+
+                                                                                                                          COMP 30261 Practical Test             11/01/2027           01/02/2027
+
+   Option A                         MATH30301 Experimental Design and Machine Learning                                    MATH 30301 Set Exercises 1            08/01/2027           29/01/2027
+
+                                                                                                                          MATH 30301 Set Exercises 2            23/04/2027 After Exam Board
+
+   Option A MATH30421 Stochastic Processes                                                                                Exam                                  May exam period      After Exam Board
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+
+   Option A                         MATH30471 Medical Statistics and Financial Modelling                                  MATH 30471 Assignment 1               04/12/2026           25/12/2026
+
+                                                                                                                          MATH 30471 Project                    05/05/2027 After Exam Board
+
+   Option A                         MATH30481 Graph Theory and Combinatorics                                              Exam                                  May exam period      After Exam Board
+
+                                                                                                                          Exam                                  May exam period      After Exam Board
+                                                                       BSc Computer Science and Mathematics
+
+Level of study Core/Option          Module code Module title                                  Assessment type  Assessment description          Submission deadline Feedback given by
+                                                                                                               MATH 00011 Set Exercises
+                              Core   MATH00011 Introductory Mathematics                       SEC              Exam                            13/11/2026           04/12/2026
+                                                                                              EXM              MATH 00021 Set Exercises
+                                                                                              SEC              Exam                            January exam period  12/02/2027
+                                                                                              EXM              MATH 00031 Set Exercises 1
+   Core                             MATH00021 Intermediate Mathematics                        SEC              MATH 00031 Set Exercises 2      24/03/2027           14/04/2027
+                                                                                              SEC              MATH 00041 Class Test
+                                                                                              CLT              MATH 00041 Report               May exam period      After Exam Board
+                                                                                              REP              ENGG 00031 Presentation
+3  Core                             MATH00031 Computational Mathematics                       PRS              ENGG 00031 Portfolio            17/03/2027           07/04/2027
+                                                                                              POR              MATH 10482 Portfolio 1
+                                                                                                               Exam                            14/05/2027 After Exam Board
+                                                                                              POR              MATH 10491 Portfolio
+   Core                             MATH00041 Introduction to Programming                     EXM              MATH 10491 Article              29/10/2026           19/11/2026
+                                                                                              POR              Exam
+                                                                                              ARC              MATH 10502 Set exercise 2       09/12/2026           30/12/2026
+                                                                                              EXM              ISYS 10242 Proposal
+   Core                             ENGG00031 Practical & Professional Skills                 SEC              Exam                            05/03/2027           26/03/2027
+                                                                                              PPS              SOFT 10101 Case Study
+                                                                                              EXM              SOFT 10101 Class Test           28/04/2027 After Exam Board
+                                                                                              CST              COMP 10121 Class Test
+   Core                             MATH10482 Calculus                                        CLT              COMP 10121 Report               16/04/2027 After Exam Board
+                                                                                              CLT              Exam
+                                                                                              LAB              MATH20461 Portfolio             May exam period      After Exam Board
+                                                                                              EXM              MATH 20482 Proposal 1
+   Core                             MATH10491 Data Analysis                                   POR              MATH 20482 Portfolio 2          04/12/2026           25/12/2026
+                                                                                              PPS              COMP20081 Class Test
+                                                                                              POR              COMP 20081 Report               22/04/2027 After Exam Board
+                                                                                              CLT              COMP 20121 Review
+   Core                             MATH10502 Introduction to Linear Algebra and Computation  CWK              COMP 20121 Report               January exam period  12/02/2027
+                                                                                              PRS              SOFT 20091 Class Test
+4                                                                                             REP              SOFT 20091 Case Study           12/04/2027           03/05/2027
+                                                                                              CLT              Exam
+   Core                             ISYS10242 Introduction to Systems Analysis & Design       CWK              MATH 20512 Assignment 1         23/04/2027 After Exam Board
+                                                                                              EXM              Exam
+                                                                                              ARC              MATH 30324 Oral Presentation 1  May exam period      After Exam Board
+                                                                                              EXM              MATH 30324 Poster 2
+   Core                             SOFT10101 Computer Science Programming                    OPR              MATH 30324 Dissertation 3       19/04/2027 After Exam Board
+                                                                                              PRS              MATH 30324 Portfolio 4
+                                                                                              DIS              Exam                            26/02/2027           19/03/2027
+                                                                                              POR              Exam
+   Core                             COMP10121 Foundations of Computer Programming             EXM              ISYS 30221 Report               06/11/2026           27/11/2026
+                                                                                              EXM              Exam
+                                                                                              REP              MATH 30301 Set Exercises 1      11/01/2027           01/02/2027
+                                                                                              EXM              MATH 30301 Set Exercises 2
+   Core                             MATH20461 Probability and Statistical Inference           SEC              Exam                            January exam period  12/02/2027
+                                                                                              SEC              Exam
+                                                                                              EXM              Exam                            23/04/2027 After Exam Board
+                                                                                              EXM              MATH 30511 Coursework
+   Core                             MATH20482 Mathematical Enterprise                         EXM              COMP 30231 Report               30/10/2026           20/11/2026
+                                                                                              ARC              Exam
+                                                                                              LAB              ITEC 31041 Artefact             09/04/2027           30/04/2027
+                                                                                              EXM              ITEC 31041 Report
+   Core                             COMP20081 Systems Software                                ARF              COMP 30261 Essay                05/03/2027           26/03/2027
+                                                                                              LAB              COMP 30261 Practical Test
+                                                                                              ESY              SOFT 30161 Report               08/02/2027           01/03/2027
+                                                                                              LAB              Exam
+5  Core                             COMP20121 Foundations in AI and Machine Learning          REP                                              18/01/2027           08/02/2027
+                                                                                              EXM
+                                                                                                                                               12/04/2027           03/05/2027
+
+     Core                           SOFT20091 Software Design & Implementation                                                                 27/11/2026           18/12/2026
+   Option A                         MATH20301 Linear Algebra and its Applications
+   Option A                         MATH20512 Cryptography & Computational Complexity                                                          05/04/2027           26/04/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+                                                                                                                                               10/12/2026           31/12/2026
+
+                                                                                                                                               May exam period      After Exam Board
+
+                                                                                                                                               11/12/2026           01/01/2027
+
+   Core                             MATH30324 Project and Professional Skills                                                                  05/03/2027           26/03/2027
+
+                                                                                                                                               14/04/2027 After Exam Board
+
+                                                                                                                                               20/04/2027 After Exam Board
+
+   Core                             MATH30481 Graph Theory and Combinatorics                                                                   May exam period      After Exam Board
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Core                             ISYS30221 Artificial Intelligence                                                                          12/04/2027           03/05/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Option A                         MATH30301 Experimental Design and Machine Learning                                                         08/01/2027           29/01/2027
+
+                                                                                                                                               23/04/2027 After Exam Board
+
+6  Option A MATH30421 Stochastic Processes                                                                                                     May exam period      After Exam Board
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Option A                         MATH30511 Optimisation                                                                                     May exam period      After Exam Board
+
+                                                                                                                                               30/04/2027 After Exam Board
+
+   Option B COMP30231 Service-Centric & Cloud Computing                                                                                        22/01/2027           12/02/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Option B                         ITEC31041 Mobile Platform Applications                                                                     05/04/2027           26/04/2027
+
+                                                                                                                                               23/11/2026           14/12/2026
+
+   Option B COMP30261 Distributed Database Engineering                                                                                         01/03/2027           22/03/2027
+
+                                                                                                                                               11/01/2027           01/02/2027
+
+   Option B                         SOFT30161 Advanced Software Engineering                                                                    15/02/2027           08/03/2027
+
+                                                                                                                                               May exam period      After Exam Board
+                                                                                 BSc Mathematics and Physics
+
+Level of study Core/Option          Module code Module title                                  Assessment type  Assessment description          Submission deadline Feedback given by
+                                                                                                               MATH 00011 Set Exercises
+                              Core   MATH00011 Introductory Mathematics                       SEC              Exam                            13/11/2026           04/12/2026
+                                                                                              EXM              MATH 00021 Set Exercises
+                                                                                              SEC              Exam                            January exam period  12/02/2027
+                                                                                              EXM              ENGG 00011 Portfolio
+   Core                             MATH00021 Intermediate Mathematics                        POR              Exam                            24/03/2027           14/04/2027
+                                                                                              EXM              ENGG 00021 Report
+                                                                                              REP              Exam                            May exam period      After Exam Board
+                                                                                              EXM              ENGG 00031 Presentation
+3  Core                             ENGG00011 Foundation Science                              PRS              ENGG 00031 Portfolio            08/12/2026           29/12/2026
+                                                                                              POR              MATH 10482 Portfolio 1
+                                                                                                               Exam                            January exam period  12/02/2027
+                                                                                              POR              MATH 10491 Portfolio
+   Core                             ENGG00021 Foundation Engineering                          EXM              MATH 10491 Article              22/04/2027 After Exam Board
+                                                                                              POR              Exam
+                                                                                              ARC              MATH 10502 Set exercise 2       May exam period      After Exam Board
+                                                                                              EXM              PHYS 18210 Portfolio
+   Core                             ENGG00031 Practical & Professional Skills                 SEC              Exam                            05/03/2027           26/03/2027
+                                                                                              POR              PHYS 18410 Portfolio
+                                                                                              EXM              PHYS 18610 Portfolio 1          28/04/2027 After Exam Board
+                                                                                              POR              Exam
+   Core                             MATH10482 Calculus                                        POR              MATH 20442 Article 2            16/04/2027 After Exam Board
+                                                                                              EXM              Exam
+                                                                                              ARC              Exam                            May exam period      After Exam Board
+                                                                                              EXM              MATH 20482 Proposal 1
+   Core                             MATH10491 Data Analysis                                   EXM              MATH 20482 Portfolio 2          04/12/2026           25/12/2026
+                                                                                              PPS              PHYS 28110 Portfolio
+                                                                                              POR              Exam                            22/04/2027 After Exam Board
+                                                                                              POR              PHYS28210 Set Exercises 1
+4  Core                             MATH10502 Introduction to Linear Algebra and Computation  EXM              PHYS28210 Set Exercises 2       January exam period  12/02/2027
+                                                                                              SEC              PHYS28210 Presentation
+                                                                                              SEC              Exam                            12/04/2027           03/05/2027
+                                                                                              PRS              MATH 30324 Oral Presentation 1
+   Core                             PHYS18210 Classical and Quantum Mechanics                 EXM              MATH 30324 Poster 2             12/03/2027           02/04/2027
+                                                                                              OPR              MATH 30324 Dissertation 3
+                                                                                              PRS              MATH 30324 Portfolio 4          May exam period      After Exam Board
+                                                                                              DIS              MATH30461 Set Exercises 1
+   Core                             PHYS18410 Properties of Matter                            POR              Exam                            09/04/2027           30/04/2027
+                                                                                              SEC              PHYS 38110 Portfolio
+   Core                             PHYS18610 Instrumentation and Physics Skills              EXM              Exam                            29/01/2027           19/02/2027
+                                                                                              POR              MATH 30261 Presentation
+   Core                             MATH20442 Differential Equations                          EXM              Exam                            January exam period  12/02/2027
+                                                                                              PRS              MATH 30411 Assignment
+                                                                                              EXM              Exam                            30/04/2027 After Exam Board
+                                                                                              SEC              MATH 30451 Assignment
+   Core                             MATH20472 Advanced Calculus                               EXM              Exam                            January exam period  12/02/2027
+                                                                                              SEC              Exam
+                                                                                              EXM              PHYS38210 Report                May exam period      After Exam Board
+                                                                                              EXM              Exam
+   Core                             MATH20482 Mathematical Enterprise                         REP                                              30/10/2026           20/11/2026
+                                                                                              EXM
+5                                                                                                                                              09/04/2027           30/04/2027
+
+   Core                             PHYS28110 Thermodynamics and Statistical Physics                                                           12/03/2027           02/04/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+                                                                                                                                               30/10/2026           20/11/2026
+
+   Core                             PHYS28210 Fundamental Forces                                                                               16/04/2027 After Exam Board
+
+                                                                                                                                               16/04/2027 After Exam Board
+
+   Core                             PHYS28310 The Quantum World                                                                                May exam period      After Exam Board
+
+                                                                                                                                               11/12/2026           01/01/2027
+
+   Core                             MATH30324 Project and Professional Skills                                                                  05/03/2027           26/03/2027
+
+                                                                                                                                               14/04/2027 After Exam Board
+
+                                                                                                                                               20/04/2027 After Exam Board
+
+   Core                             MATH30461 Partial Differential Equations                                                                   28/01/2027           18/02/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Core                             PHYS38110 Applied Fluid Dynamics                                                                           23/04/2027 After Exam Board
+
+                                                                                                                                               May exam period      After Exam Board
+
+6  Option A                         MATH30261 Differential & Integral Equations                                                                22/01/2027           12/02/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Option A MATH30411 Numerical Analysis & Dynamical Systems                                                                                   01/02/2027           22/02/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
+   Option A                         MATH30451 Linear Systems                                                                                   12/02/2027           05/03/2027
+   Option B                         PHYS38120 Cosmology and General Relativity
+   Option B                         PHYS38210 Solid State Physics                                                                              May exam period      After Exam Board
+
+                                                                                                                                               May exam period      After Exam Board
+
+                                                                                                                                               09/04/2027           30/04/2027
+
+                                                                                                                                               May exam period      After Exam Board
+
