@@ -1,0 +1,1497 @@
+node,name,lat,lon,pspace_louvain,louvain,district,colour_corridor
+0,Loughborough Endowed Schs,52.766194,-1.199423,0,0,Charnwood,002663
+1,Gordon Road,52.780753000000004,-1.1993635,0,0,Charnwood,002663
+2,Thomas Cook Place,52.780102,-1.198204,0,0,Charnwood,002663
+3,Aumberry Gap,52.770387,-1.202563,0,0,Charnwood,002663
+4,Sparrow Hill,52.773514,-1.2023869999999999,0,0,Charnwood,002663
+5,The Greyhound,52.775478,-1.199653,0,0,Charnwood,002663
+6,"Loughborough Station, stand A",52.7791812,-1.1965369,0,0,Charnwood,002663
+7,"Loughborough Station, stand C",52.777552,-1.196285,0,0,Charnwood,002663
+8,"Loughborough, Baxter Gate BA",52.772176,-1.205272,0,0,Charnwood,002663
+9,"Loughborough Station, stand D",52.7799298,-1.1982133,0,0,Charnwood,002663
+10,Meadow Lane,52.7811,-1.200899,0,0,Charnwood,002663
+11,"Kegworth, Market Place",52.835371,-1.277978,1,1,North West Leicestershire,005581
+12,Hollands Way,52.837516,-1.281839,1,1,North West Leicestershire,005581
+13,Borough Street,52.83821,-1.277686,1,1,North West Leicestershire,005581
+14,Nottingham Road,52.839639,-1.279057,1,1,North West Leicestershire,005581
+15,Frederick Avenue,52.839644,-1.282932,1,1,North West Leicestershire,005581
+16,Mill Lane,52.8400645,-1.2744555,1,1,North West Leicestershire,005581
+17,Anchor Inn,52.840414499999994,-1.2706345,1,1,North West Leicestershire,005581
+18,Valmont Road,52.9340795,-1.2570385000000002,1,2,Broxtowe,FFFFFF
+19,Cator Lane Top,52.924516499999996,-1.2333425,1,3,Broxtowe,E37222
+20,Mottram Road,52.924615,-1.236747,1,3,Broxtowe,E37222
+21,Windermere Road,52.93761,-1.2319360000000001,1,4,Broxtowe,FFFFFF
+22,"Derby Rd, Coniston Rd",52.937802,-1.229566,1,4,Broxtowe,FFFFFF
+23,Nurseryman,52.937659,-1.226643,1,4,Broxtowe,FFFFFF
+24,Wollaton Road,52.9353325,-1.2244695,1,4,Broxtowe,FFFFFF
+25,Farfield Avenue,52.93382,-1.223433,1,5,Broxtowe,FFFFFF
+26,Fellows Road,52.932186,-1.221699,1,5,Broxtowe,FFFFFF
+27,Leisure Centre,52.937312000000006,-1.245727,1,3,Broxtowe,FFFFFF
+28,Cyprus Avenue,52.9304595,-1.2196470000000001,1,5,Broxtowe,FFFFFF
+29,The Poplars,52.929286,-1.218336,1,5,Broxtowe,FFFFFF
+30,"Ilkeston Rd, Hickings La",52.94126,-1.260605,1,2,Broxtowe,FFFFFF
+31,Cator Lane,52.919765,-1.2270159999999999,1,3,Broxtowe,E37222
+32,"High Road, Bridge Avenue",52.9210365,-1.22351,1,5,Broxtowe,E37222
+33,Rowan Avenue,52.942842,-1.266148,1,2,Broxtowe,FFFFFF
+34,Cow Lane,52.9379815,-1.2379255,1,4,Broxtowe,FFFFFF
+35,"Thoresby Rd, Sandringham Dr",52.9399005,-1.2400790000000002,1,4,Broxtowe,FFFFFF
+36,Burnside Drive,52.942207499999995,-1.238826,1,4,Broxtowe,FFFFFF
+37,Recreation Ground,52.942082,-1.26246,1,2,Broxtowe,FFFFFF
+38,Washington Drive,52.940896,-1.2653,1,2,Broxtowe,FFFFFF
+39,Collin Street,52.924252,-1.218249,1,5,Broxtowe,E37222
+40,Ellis Grove,52.923093,-1.219796,1,5,Broxtowe,E37222
+41,Wilmot Lane,52.922398,-1.220737,1,5,Broxtowe,E37222
+42,Thoresby Road,52.93796075,-1.2417767,1,3,Broxtowe,FFFFFF
+43,"Derby Rd, Bembridge Ct",52.9357845,-1.2522185,1,3,Broxtowe,FFFFFF
+44,Albert Street,52.93032,-1.27198,1,2,Broxtowe,FFFFFF
+45,"Stapleford, Chequers Inn",52.929658,-1.274059,1,2,Broxtowe,FFFFFF
+46,Stanley Drive,52.9370115,-1.2579185,1,2,Broxtowe,FFFFFF
+47,"Ewe Lamb La, Derby Rd",52.9341188,-1.2583027,1,2,Broxtowe,FFFFFF
+48,"Nottingham Rd, Ryecroft St",52.932331500000004,-1.2621565000000001,1,2,Broxtowe,FFFFFF
+49,Ewe Lamb Close,52.9393945,-1.2609875,1,2,Broxtowe,FFFFFF
+50,Braddon Avenue,52.937647999999996,-1.2656079999999998,1,2,Broxtowe,FFFFFF
+51,"Hickings La, West Av",52.936025,-1.26779275,1,2,Broxtowe,FFFFFF
+52,Pasture Road,52.9343255,-1.2721140000000002,1,2,Broxtowe,FFFFFF
+53,West Avenue,52.9322285,-1.2652014999999999,1,2,Broxtowe,FFFFFF
+54,Cemetery Road,52.931734500000005,-1.2696209999999999,1,2,Broxtowe,FFFFFF
+55,"Bramcote La, Hallams Lane",52.918893,-1.236398,1,3,Broxtowe,E37222
+56,Sandby Court,52.922108,-1.236993,1,3,Broxtowe,E37222
+57,Oak Acre,52.9226778,-1.2501833,1,3,Broxtowe,E37222
+58,Gt Hogget Drive,52.923167,-1.24656,1,3,Broxtowe,E37222
+59,"Cator La, Greenwood Court",52.923331,-1.231483,1,3,Broxtowe,E37222
+60,"Chilwell, Blandford Rd",52.922492,-1.239298,1,3,Broxtowe,E37222
+61,Wentworth Road,52.923044,-1.242769,1,3,Broxtowe,E37222
+62,"Chilwell La, Alderman White Sch",52.927718999999996,-1.242078,1,3,Broxtowe,FFFFFF
+63,Valley Road,52.920092,-1.252117,1,3,Broxtowe,E37222
+64,Eskdale Drive,52.9183394,-1.2521769,1,3,Broxtowe,E37222
+65,Caldbeck Court,52.916721,-1.24923,1,3,Broxtowe,E37222
+66,Kirkbride Court,52.917329,-1.247271,1,3,Broxtowe,E37222
+67,"Field La, Burton Drive",52.918136,-1.241361,1,3,Broxtowe,E37222
+68,Jessamine Court,52.925893,-1.212204,1,5,Broxtowe,E37222
+69,Common Lane,52.92941715,-1.2440494,1,3,Broxtowe,FFFFFF
+70,"Field Lane, School Lane",52.9184593,-1.2371083,1,3,Broxtowe,E37222
+71,Roy Avenue,52.917517000000004,-1.202404,1,5,Broxtowe,FFFFFF
+72,Resource Centre,52.927998,-1.208328,1,5,Broxtowe,E37222
+73,Mill Road,52.932819,-1.273456,1,2,Broxtowe,FFFFFF
+74,Arthur Mee Centre,52.931508,-1.273701,1,2,Broxtowe,FFFFFF
+75,City Road,52.927304,-1.21075,1,5,Broxtowe,E37222
+76,Middleton Crescent,52.93841585,-1.2217583,1,4,Broxtowe,FFFFFF
+77,Chapel Street,52.9353225,-1.2481495,1,3,Broxtowe,FFFFFF
+78,The Nurseryman,52.938,-1.225471,1,4,Broxtowe,FFFFFF
+79,Padge Road,52.92681815,-1.2019431,1,6,Broxtowe,FFFFFF
+80,"Lilac Gr, Humber Rd Sth",52.924643,-1.1979965,1,5,Broxtowe,FFFFFF
+81,The Parrs,52.9233305,-1.200654,1,5,Broxtowe,FFFFFF
+82,Lilac Crescent,52.921869650000005,-1.2033504000000002,1,5,Broxtowe,FFFFFF
+83,Beech Avenue,52.921307,-1.203053,1,5,Broxtowe,FFFFFF
+84,West Crescent,52.9180835,-1.1998060000000002,1,5,Broxtowe,FFFFFF
+85,St Michaels Square,52.93386,-1.24572,1,3,Broxtowe,FFFFFF
+86,Hassocks Lane,52.928532,-1.202209,1,6,Broxtowe,FFFFFF
+87,Queens Road,52.9235045,-1.210602,1,5,Broxtowe,FFFFFF
+88,Marina,52.913749,-1.20834,1,5,Broxtowe,FFFFFF
+89,Trent Vale Road,52.916122,-1.205575,1,5,Broxtowe,FFFFFF
+90,"Meadow Rd, Rylands Shops",52.9170136,-1.1997588000000001,1,5,Broxtowe,FFFFFF
+91,Boundary Road,52.938809500000005,-1.2180309999999999,1,4,Broxtowe,FFFFFF
+92,Moss Drive,52.9328445,-1.2450535,1,3,Broxtowe,FFFFFF
+93,The Green,52.936058,-1.222768,1,4,Broxtowe,FFFFFF
+94,"Dennis Av, Central Av",52.9360975,-1.22052055,1,4,Broxtowe,FFFFFF
+95,Salisbury Street,52.9301355,-1.2025890000000001,1,6,Broxtowe,FFFFFF
+96,"Stapleford, Arthur Mee Ctr",52.9305212,-1.2740448,1,2,Broxtowe,FFFFFF
+97,Trafalgar Road,52.919253,-1.204641,1,5,Broxtowe,FFFFFF
+98,Laburnum Grove,52.920095,-1.205458,1,5,Broxtowe,FFFFFF
+99,Wilkinson Avenue,52.9278585,-1.2164955000000002,1,5,Broxtowe,FFFFFF
+100,Wimbledon Drive,52.98580200000001,-1.2263555,2,7,Broxtowe,3FCFD5
+101,Colindale Gardens,52.98448,-1.2265695,2,7,Broxtowe,3FCFD5
+102,Northolt Drive,52.984035,-1.228348,2,7,Broxtowe,3FCFD5
+103,"Assarts Fm, Willesden Grn",52.982693,-1.231698,2,7,Broxtowe,3FCFD5
+104,"Assarts Fm, Canterbury Close",52.986189499999995,-1.2283335,2,7,Broxtowe,3FCFD5
+105,"Dennis Av, Brook Road",52.935994,-1.218439,1,4,Broxtowe,FFFFFF
+106,Rivergreen Crescent,52.944753,-1.235478,1,4,Nottingham,DA487E
+107,Deddington Lane,52.9441035,-1.2391800000000002,1,4,Broxtowe,DA487E
+108,Eyam Close,52.945904,-1.2425709999999999,1,4,Broxtowe,DA487E
+109,East Crescent,52.91931035,-1.20106265,1,5,Broxtowe,FFFFFF
+110,Linden Grove,52.922064000000006,-1.2088505,1,5,Broxtowe,FFFFFF
+111,Hall Drive,52.92065,-1.236668,1,3,Broxtowe,E37222
+112,"Brook Rd, Boundary Rd",52.936472,-1.217285,1,4,Broxtowe,FFFFFF
+113,Trowell Road,52.956372849999994,-1.2454844999999999,1,7,Nottingham,E37222
+114,Nether Street,52.925048,-1.212195,1,5,Broxtowe,FFFFFF
+115,"Melbourne Rd, Ramsey Cl",52.942479,-1.268353,1,2,Broxtowe,FFFFFF
+116,"Melbourne Rd, Brisbane Dr",52.939109,-1.265448,1,2,Broxtowe,FFFFFF
+117,Willesden Green,52.982645,-1.231526,2,7,Broxtowe,3FCFD5
+118,Greenwood Court,52.923414,-1.231839,1,3,Broxtowe,E37222
+119,Bramcote Avenue,52.924425,-1.237911,1,3,Broxtowe,E37222
+120,Church Street,52.924669,-1.216025,1,5,Broxtowe,FFFFFF
+121,Humber Road,52.929944500000005,-1.2096230000000001,1,5,Broxtowe,E37222
+122,Salthouse Lane,52.9320958,-1.2067484,1,6,Broxtowe,E37222
+123,Marlborough Road,52.929424,-1.21107,1,5,Broxtowe,E37222
+124,Trent Road,52.914723,-1.203311,1,5,Broxtowe,FFFFFF
+125,"Riverside Rd, South Rd",52.913348,-1.204764,1,5,Broxtowe,FFFFFF
+126,Suffolk Avenue,52.9163825,-1.1975470000000001,1,5,Broxtowe,FFFFFF
+127,Appleton Road,52.91481385,-1.1988699999999999,1,5,Broxtowe,FFFFFF
+128,"Hickings La, Ewe Lamb La",52.9397158,-1.262061,1,2,Broxtowe,FFFFFF
+129,Trenton Close,52.9384685,-1.2581095,1,2,Broxtowe,FFFFFF
+130,Beeston Interchange bay 1,52.92499,-1.214333,1,5,Broxtowe,E37222
+131,Beeston Interchange bay 2,52.925141,-1.214523,1,5,Broxtowe,FFFFFF
+132,Beeston Interchange bay 4,52.925838,-1.215401,1,5,Broxtowe,E37222
+133,Beeston Interchange bay 5,52.925722,-1.215223,1,5,Broxtowe,FFFFFF
+134,Lower Road,52.931881,-1.203135,1,6,Broxtowe,FFFFFF
+135,Severals,52.932729,-1.260043,1,2,Broxtowe,FFFFFF
+136,Norman Close,52.923667,-1.237545,1,3,Broxtowe,E37222
+137,Marwood Road,52.975513500000005,-1.1056655,3,8,Gedling,C1AFE5
+138,Carlton Square,52.967397,-1.08782725,3,8,Gedling,C1AFE5
+139,Belper Avenue,52.971954499999995,-1.0967440000000002,3,8,Gedling,C1AFE5
+140,Alpine Crescent,52.970076000000006,-1.0939465,3,8,Gedling,C1AFE5
+141,Cemetery,52.968880999999996,-1.091686,3,8,Gedling,C1AFE5
+142,Manor Green Walk,52.968161,-1.0831295,3,8,Gedling,C1AFE5
+143,Manor Crescent,52.9689805,-1.079548,3,8,Gedling,C1AFE5
+144,"Burton Road, Ousebridge Drive",52.9701525,-1.0776914999999998,3,8,Gedling,C1AFE5
+145,Burton Close,52.970997,-1.0758045,3,9,Gedling,C1AFE5
+146,Huckerby's Field,52.974424,-1.1030739999999999,3,8,Gedling,C1AFE5
+147,Coningswath Rd Bottom,52.973386,-1.0989330000000002,3,8,Gedling,C1AFE5
+148,Fraser Crescent,52.9761342,-1.1123319,4,10,Gedling,00A1DE
+149,Florence Road,52.9722715,-1.0709300000000002,3,9,Gedling,C1AFE5
+150,Chesterfield Street,52.966413,-1.0945665,3,8,Gedling,C1AFE5
+151,Southcliffe Road,52.966275,-1.092388,3,8,Gedling,C1AFE5
+152,"Carlton, Tesco",52.966329,-1.09127,3,8,Gedling,C1AFE5
+153,Tesco,52.966202,-1.091094,3,8,Gedling,C1AFE5
+154,Burton Avenue,52.971726,-1.109489,4,10,Gedling,00A1DE
+155,Hillview Road,52.972995,-1.115762,4,10,Gedling,00A1DE
+156,Prospect Road,52.972468,-1.111409,4,10,Gedling,00A1DE
+157,Foxhill Road West,52.97196,-1.110794,4,10,Gedling,00A1DE
+158,Ernest Road,52.97484645,-1.10961805,4,10,Gedling,00A1DE
+159,"Fraser Rd, Marshall Hill Dr",52.976567,-1.113768,4,10,Gedling,00A1DE
+160,"Arnold Lane, Wykes Avenue",52.978025,-1.0825725,3,11,Gedling,CD202C
+161,Knight Street,52.963036,-1.0798009999999998,3,9,Gedling,CD202C
+162,Marshall Road,52.976012,-1.117711,4,10,Gedling,00A1DE
+163,Lees Road,52.976789,-1.119393,4,10,Gedling,00A1DE
+164,Fraser Road,52.972924,-1.1074238,4,10,Gedling,00A1DE
+165,"Valley Rd, Foxhill Rd Central",52.971273,-1.105504,4,10,Gedling,00A1DE
+166,Arnold La Cemetery,52.9804145,-1.0864095,3,11,Gedling,CD202C
+167,Ploughman Avenue,53.0234265,-1.052581,5,12,Gedling,FFFFFF
+168,Bakewell Avenue,52.975128,-1.0904525,3,11,Gedling,C1AFE5
+169,"Westdale La E, Ramsdale Rd",52.9738515,-1.0875085,3,11,Gedling,C1AFE5
+170,Victoria Street,52.9724055,-1.083305,3,11,Gedling,C1AFE5
+171,"Westdale La, Digby Av",52.979607,-1.1007625,3,11,Gedling,C1AFE5
+172,Lascelles Avenue,52.97867,-1.096932,3,11,Gedling,C1AFE5
+173,Hartington Avenue,52.976599,-1.0929389999999999,3,11,Gedling,C1AFE5
+174,Redland Grove,52.969256,-1.081969,3,11,Gedling,CD202C
+175,"Gedling Rd, Westdale La E",52.971553,-1.082092,3,11,Gedling,CD202C
+176,"Main Rd, Westdale La E",52.972573,-1.081355,3,11,Gedling,CD202C
+177,Tennyson Avenue,52.974004,-1.080975,3,11,Gedling,CD202C
+178,Church View,52.9754,-1.0802085,3,11,Gedling,CD202C
+179,"Vale Rd, New Vale Road",52.955868,-1.091728,3,9,Gedling,CD202C
+180,St John School,52.957868500000004,-1.0887905,3,9,Gedling,CD202C
+181,Verona Avenue,52.959568,-1.0847425,3,9,Gedling,CD202C
+182,Chaworth Road,52.9602655,-1.081287,3,9,Gedling,CD202C
+183,Private Road No. 8,52.959075,-1.080806,3,9,Gedling,CD202C
+184,"Burton Joyce, Wheatsheaf Ct",52.988299,-1.0363075,3,9,Gedling,C1AFE5
+185,Lambley Lane,52.986394000000004,-1.039739,3,9,Gedling,C1AFE5
+186,Besecar Avenue,52.9815605,-1.088157,3,11,Gedling,CD202C
+187,"Burton Road, Linden Grove",52.975378500000005,-1.0653455,3,9,Gedling,C1AFE5
+188,"Carlton-le-Willows School, Turnround",52.976043,-1.064001,3,9,Gedling,FFFFFF
+189,Nottingham Road (2),52.978812000000005,-1.057303,3,9,Gedling,C1AFE5
+190,Woodside Road,52.981559000000004,-1.0512035000000002,3,9,Gedling,C1AFE5
+191,Cragmoor Road,52.983431,-1.044735,3,9,Gedling,C1AFE5
+192,Westfields Lane,53.024620999999996,-1.0706255,5,12,Gedling,FFFFFF
+193,Church Meadow,53.034834000000004,-1.077669,5,12,Gedling,FFFFFF
+194,Hooton Road,52.966359499999996,-1.104797,3,8,Gedling,C1AFE5
+195,Buntings Lane,52.966371,-1.102109,3,8,Gedling,C1AFE5
+196,Forester Grove,52.966390000000004,-1.0992575,3,8,Gedling,C1AFE5
+197,Main Street,53.024139000000005,-1.068213,5,12,Gedling,FFFFFF
+198,Park Avenue,53.023720499999996,-1.0653145,5,12,Gedling,FFFFFF
+199,Paddock Close,53.037922,-1.0753805,5,12,Gedling,FFFFFF
+200,Orchard Drive,53.0357919,-1.0748521,5,12,Gedling,FFFFFF
+201,St Wilfrids Church,53.036228,-1.081226,5,12,Gedling,FFFFFF
+202,Newton Road,52.9839505,-1.092792,3,11,Gedling,FFFFFF
+203,Brentcliffe Avenue,52.9649711,-1.11501715,3,8,Gedling,C1AFE5
+204,"Carlton Hill, Standhill Rd",52.965809,-1.1111065,3,8,Gedling,C1AFE5
+205,Second Avenue,52.9661335,-1.1075935000000001,3,8,Gedling,C1AFE5
+206,Smalls Croft,53.023157999999995,-1.0555465,5,12,Gedling,FFFFFF
+207,St Swithuns Church,53.023168999999996,-1.0603695000000002,5,12,Gedling,FFFFFF
+208,69 Green Lane,53.007868,-1.061916,5,12,Gedling,FFFFFF
+209,43 Green Lane,53.005864,-1.062109,5,12,Gedling,FFFFFF
+210,42 Green Lane,53.005639,-1.062084,5,12,Gedling,FFFFFF
+211,"Lambley, The Dumbles",53.003416,-1.062296,5,12,Gedling,FFFFFF
+212,Holy Trinity Church,53.002694500000004,-1.060263,5,12,Gedling,FFFFFF
+213,"Greenwood Rd, Douglas Av",52.959273,-1.091403,3,13,Gedling,CD202C
+214,Colwick Manor Farm,52.954261,-1.087266,3,9,Gedling,6AADE4
+215,Trentdale Road,52.960412,-1.098079,3,13,Gedling,CD202C
+216,Seely Avenue,53.042896,-1.092629,5,12,Gedling,FFFFFF
+217,St Wilfrids Square,53.037489550000004,-1.082228,5,12,Gedling,FFFFFF
+218,Nabarro Court,53.039375,-1.087095,5,12,Gedling,FFFFFF
+219,Chesterfield Drive,52.9905835,-1.03315,3,9,Gedling,C1AFE5
+220,Iona Gardens,53.010718999999995,-1.16659175,2,14,Nottingham,522398
+221,Poplars Avenue,52.993047000000004,-1.0293109999999999,3,9,Gedling,C1AFE5
+222,Hillarys,52.955155500000004,-1.0831835,3,9,Gedling,6AADE4
+223,"Netherfield, Victoria Rd Shops",52.96416335,-1.0785483999999999,3,11,Gedling,CD202C
+224,Labray Road,53.04289,-1.088289,5,12,Gedling,FFFFFF
+225,"Private Rd no. 2, Private Rd no. 1",52.956709000000004,-1.07893,3,9,Gedling,6AADE4
+226,"Oakdale Rd, Avondale Rd",52.961776,-1.094314,3,13,Gedling,CD202C
+227,"Private Rd no. 1, Private Rd no. 2",52.957585,-1.07877,3,9,Gedling,CD202C
+228,"Arnold, Front Street stand 2",53.004144,-1.127402,2,15,Gedling,3FCFD5
+229,"Arnold, Front Street stand 5",53.005296,-1.127136,6,15,Gedling,92D400
+230,"Arnold, Front Street stand 6",53.005694,-1.127055,6,15,Gedling,92D400
+231,"Arnold, Front Street stand 7",53.005867,-1.127023,3,15,Gedling,C1AFE5
+232,"Arnold, High Street, ASDA",53.005588,-1.128664,7,15,Gedling,92D400
+233,High Street Avenue,53.0025749,-1.12962015,7,15,Gedling,92D400
+234,Charles Street,53.000753,-1.131303,7,15,Gedling,92D400
+235,"Nottingham Rd, Sainsbury's",52.999472499999996,-1.1331544999999998,7,15,Gedling,92D400
+236,Portland Street,52.997727499999996,-1.1349255,7,15,Gedling,92D400
+237,Daybrook Square,52.996208499999995,-1.1374885,7,16,Gedling,92D400
+238,Brackendale Avenue,53.007026,-1.127332,6,15,Gedling,92D400
+239,Mellors Road,53.007809,-1.1271170000000001,6,15,Gedling,92D400
+240,St Mary's Close,53.0098725,-1.1250689999999999,6,15,Gedling,92D400
+241,Albion Rise,53.010931,-1.1223275,6,15,Gedling,92D400
+242,Patricia Drive,53.0127365,-1.1179085,6,15,Gedling,92D400
+243,Surgeys Lane,53.0143875,-1.1162505,6,15,Gedling,92D400
+244,Karen Rise,53.011848,-1.115646,6,15,Gedling,92D400
+245,Walton Road,53.0092835,-1.1177035,6,15,Gedling,92D400
+246,Ashdale Road,53.006915500000005,-1.1166114999999999,6,15,Gedling,92D400
+247,Cedar Grove,53.006716,-1.112778,6,15,Gedling,92D400
+248,Spinningdale,53.008984,-1.1107565,6,15,Gedling,92D400
+249,"Killisick, Gleneagles Dr",53.010065,-1.110369,6,15,Gedling,92D400
+250,Canonbie Close,53.008970500000004,-1.1077385,6,15,Gedling,92D400
+251,"Arnold, Croft Rd",53.003943,-1.128661,7,15,Gedling,92D400
+252,Oakdale Road,53.006417,-1.1142,6,15,Gedling,92D400
+253,"Church St, Brackendale Ave",53.006773,-1.127144,6,15,Gedling,92D400
+254,Cornell Drive,53.006232499999996,-1.1082125,6,15,Gedling,92D400
+255,Coppice Road,53.004934500000005,-1.1106980000000002,6,16,Gedling,92D400
+256,"Rolleston Dr, Kiddier Ave",53.002855,-1.114542,6,16,Gedling,92D400
+257,Rolleston Drive Shops,53.001791499999996,-1.1166269999999998,6,16,Gedling,92D400
+258,"Gedling Rd, Rolleston Dr",52.999567,-1.121582,6,16,Gedling,92D400
+259,Arnold View School,53.0009545,-1.1238335,6,16,Gedling,92D400
+260,Friar Tuck,53.00217615,-1.1260594,6,16,Gedling,92D400
+261,Arnold Market,53.001642000000004,-1.128633,6,16,Gedling,92D400
+262,Eaton Avenue,52.999827,-1.12025,6,16,Gedling,92D400
+263,Kiddier Avenue,53.003322,-1.113876,6,16,Gedling,92D400
+264,Berriedale Close,53.0078015,-1.1058625,6,15,Gedling,92D400
+265,Gedling Road Shops,52.9945165,-1.113081,6,16,Gedling,92D400
+266,Flowers Close,52.995499,-1.113708,6,16,Gedling,92D400
+267,Banks Close,52.995188,-1.1110845,6,16,Gedling,92D400
+268,Trueman Gardens,52.9965845,-1.10856,6,16,Gedling,92D400
+269,Hunter Road,52.997702000000004,-1.106373,6,16,Gedling,92D400
+270,"Ramsey Dr, Newcombe Dr",52.99946,-1.1047905,6,16,Gedling,92D400
+271,Edison Way,53.00223,-1.1049645,6,16,Gedling,92D400
+272,Mapperley Orchard,53.003203,-1.1082075,6,16,Gedling,92D400
+273,Hinsley Close,53.0040165,-1.11062,6,16,Gedling,92D400
+274,Beechwood Road,53.005846500000004,-1.1161265,6,16,Gedling,92D400
+275,Catton Road,53.006389,-1.118351,6,15,Gedling,92D400
+276,Runswick Drive,53.0060645,-1.1206079999999998,6,15,Gedling,92D400
+277,Leivers Avenue,53.004255,-1.1233425000000001,6,15,Gedling,92D400
+278,Galway Road,53.005491250000006,-1.13461555,2,14,Gedling,3FCFD5
+279,Cross Street,53.004656,-1.138885,6,14,Gedling,522398
+280,Redhill Cemetery,53.0071955,-1.1375975,6,14,Gedling,522398
+281,Redhill Lodge Drive,53.009598,-1.1357905000000001,6,15,Gedling,522398
+282,Mansfield Road,53.0114795,-1.1333315000000002,6,15,Gedling,522398
+283,Lodge Farm Lane,53.010911,-1.131234,6,15,Gedling,522398
+284,"Mellors Rd, Churchmoor La",53.009567,-1.129383,6,15,Gedling,522398
+285,"Redhill Rd, Churchmoor La",53.009769,-1.129975,6,15,Gedling,522398
+286,Newcombe Drive,52.999409,-1.105253,6,16,Gedling,FFFFFF
+287,"Newcombe Dr, Darlton Dr",53.000508,-1.107883,6,16,Gedling,92D400
+288,Davidson Drive,52.999825,-1.106705,6,16,Gedling,FFFFFF
+289,Furlong Avenue,53.00433595,-1.13812395,2,14,Gedling,3FCFD5
+290,James Street,53.006362499999994,-1.1318614,2,15,Gedling,3FCFD5
+291,Conway Gardens,52.996157999999994,-1.130479,6,16,Gedling,92D400
+292,Carmel Gardens,52.9990535,-1.129959,6,16,Gedling,92D400
+293,Lynton Gardens,53.005229,-1.11406,6,16,Gedling,92D400
+294,Homefield Avenue,53.013521,-1.114561,6,15,Gedling,92D400
+295,"Oxclose Lane, Mansfield Rd",53.003073,-1.140653,2,14,Gedling,522398
+296,Queens Bower Road,53.001783,-1.1431445,2,14,Gedling,522398
+297,Byron Street,53.000163,-1.145352,6,14,Gedling,522398
+298,Burford School,52.998159,-1.1481865,6,14,Gedling,522398
+299,Florimel Court,53.000848,-1.145345,6,14,Gedling,522398
+300,Bestwood Lodge Drive,53.003937,-1.145219,2,14,Gedling,3FCFD5
+301,Roundwood Road,53.002678,-1.1437754999999998,2,14,Gedling,3FCFD5
+302,Manor Road,52.967689,-1.081027,3,11,Gedling,CD202C
+303,Elm Drive,52.966815,-1.079616,3,11,Gedling,CD202C
+304,Valley Road (2),52.975731,-1.114976,4,10,Gedling,00A1DE
+305,Hickling Road,52.977736,-1.121057,4,10,Gedling,00A1DE
+306,Kent Road,52.9840215,-1.114628,3,11,Gedling,FFFFFF
+307,Kenrick Road,52.983194999999995,-1.1116959999999998,3,11,Gedling,FFFFFF
+308,Fernleigh Avenue,52.9820455,-1.108137,3,11,Gedling,FFFFFF
+309,Elmhurst Avenue,52.9805145,-1.1042285,3,11,Gedling,C1AFE5
+310,Holyoake Road,52.981122,-1.1043805,5,11,Gedling,FFFFFF
+311,Keyworth Road,52.983243200000004,-1.0993408,5,11,Gedling,FFFFFF
+312,"Gedling, Wollaton Ave",52.98161,-1.093946,3,11,Gedling,CD202C
+313,County Road,52.982055,-1.0975485,5,11,Gedling,FFFFFF
+314,Turpin Avenue,52.983174000000005,-1.09426,3,11,Gedling,FFFFFF
+315,"Porchester Rd, Morley Rd",52.97126,-1.119967,4,10,Gedling,00A1DE
+316,Mapperley Shops,52.984462,-1.1212475,5,17,Gedling,FFFFFF
+317,Robinson Road,52.98258195,-1.1241534999999998,5,17,Gedling,FFFFFF
+318,"Mapperley, Steedman Avenue",52.986305,-1.1181865,5,17,Gedling,FFFFFF
+319,Newbury Close,52.9877495,-1.1159745,5,17,Gedling,FFFFFF
+320,Moore Road,52.976868,-1.122772,4,10,Gedling,00A1DE
+321,Lees Road Top,52.975548,-1.121727,4,10,Gedling,00A1DE
+322,"Porchester Rd, Longbeck Ave",52.973649,-1.120306,4,10,Gedling,00A1DE
+323,Podder Lane,52.995765,-1.103526,5,17,Gedling,FFFFFF
+324,Plains Farm Close,52.994331,-1.104417,5,17,Gedling,FFFFFF
+325,"Mapperley Plains, Spring La",52.99796,-1.102616,5,17,Gedling,FFFFFF
+326,Bailey Drive,52.99148735,-1.1097226,5,17,Gedling,FFFFFF
+327,Tree Tops,52.9897964,-1.1126626000000002,5,17,Gedling,FFFFFF
+328,Morrisons,52.960628,-1.066765,3,9,Gedling,6AADE4
+329,"Victoria Pk, Morrisons",52.960522,-1.067006,3,9,Gedling,6AADE4
+330,Foster Drive,52.98964305,-1.14009245,6,16,Gedling,92D400
+331,Woodthorpe Drive,52.9873837,-1.1415600499999998,6,18,Nottingham,92D400
+332,Muirfield Road,53.0128665,-1.159381,2,14,Gedling,522398
+333,Stockdale Close,53.0146095,-1.1618065,2,14,Gedling,522398
+334,Ruthwell Gardens,53.013853999999995,-1.1647575,2,14,Gedling,522398
+335,"Bewcastle Rd, Tithe Gdns",53.012523,-1.16491,2,14,Gedling,522398
+336,Emmanuel Avenue,53.012236,-1.159155,2,14,Gedling,522398
+337,Breck Hill Top,52.984219499999995,-1.1224595,3,17,Gedling,C1AFE5
+338,Coronation Road,52.98564,-1.124411,3,17,Gedling,C1AFE5
+339,Maitland Road,52.98752855,-1.1268615,3,17,Gedling,C1AFE5
+340,Littlegreen Road,52.98859,-1.128754,3,16,Gedling,C1AFE5
+341,The Crescent,52.990002000000004,-1.1313330000000001,3,16,Gedling,C1AFE5
+342,Calstock Road,52.992282,-1.134587,6,16,Gedling,C1AFE5
+343,"Thackeray's La, Knighton Rd",52.9931825,-1.137877,6,16,Gedling,C1AFE5
+344,"Thackeray's La, Calstock Rd",52.99274,-1.136105,6,16,Gedling,C1AFE5
+345,Raibank Gardens,52.991750999999994,-1.133272,3,16,Gedling,C1AFE5
+346,"Somersby Rd, Nordean Rd",52.991341,-1.120244,6,16,Gedling,92D400
+347,Weaverthorpe Road,52.992774999999995,-1.1191495,6,16,Gedling,92D400
+348,Walsingham Road,52.9930635,-1.1137505,6,16,Gedling,92D400
+349,Thackerays Lane,52.992241500000006,-1.1320855,6,16,Gedling,92D400
+350,Saville Road,52.993522999999996,-1.128815,6,16,Gedling,92D400
+351,Somersby Road,52.993486,-1.12464,6,16,Gedling,92D400
+352,Littlegreen Road (2),52.992497,-1.1223195000000001,6,16,Gedling,92D400
+353,Worcester Road,52.99254045,-1.1324291,6,16,Gedling,92D400
+354,"Vale Rd, New Vale Rd",52.955403,-1.093182,3,9,Gedling,CD202C
+355,The Good Shepherd School,52.993879,-1.1219055,6,16,Gedling,FFFFFF
+356,Ash Close,52.984318,-1.042078,3,9,Gedling,C1AFE5
+357,Mays Avenue,52.957669,-1.094444,3,13,Gedling,CD202C
+358,"Arnold, Front Street stand 1",53.003949,-1.127466,6,15,Gedling,522398
+359,Spring Lane Top,52.99827,-1.101939,5,17,Gedling,FFFFFF
+360,Cheddington Avenue,52.9966735,-1.097696,5,17,Gedling,FFFFFF
+361,"Spring La, Bradstone Dr",52.9954185,-1.0930955,5,17,Gedling,FFFFFF
+362,Gedling Country Park,52.994371,-1.084124,5,17,Gedling,FFFFFF
+363,Sunrise Farm,52.995006000000004,-1.0696824999999999,5,17,Gedling,FFFFFF
+364,Spring Lane End,52.999072999999996,-1.0661675000000002,5,12,Gedling,FFFFFF
+365,"Lambley, Catfoot Lane",53.000502,-1.0655405,5,12,Gedling,FFFFFF
+366,Ross Lane,53.001095500000005,-1.0598878,5,12,Gedling,FFFFFF
+367,"Woodboro', Lingwood La, Church",53.022858,-1.060249,5,12,Gedling,FFFFFF
+368,Cromwell Crescent,52.9979865,-1.0652,5,17,Gedling,FFFFFF
+369,Lambley Lane (2),52.993344,-1.0738599999999998,5,17,Gedling,FFFFFF
+370,Spring Lane Cattery,52.993677,-1.078596,5,17,Gedling,FFFFFF
+371,Dover Beck Drive,53.025447,-1.053454,5,12,Gedling,FFFFFF
+372,Sunningdale Drive,53.026159,-1.053662,5,12,Gedling,FFFFFF
+373,Chapel Lane,53.0006405,-1.0625944999999999,5,12,Gedling,FFFFFF
+374,Oakland Grove,53.0382227,-1.07820075,5,12,Gedling,FFFFFF
+375,Springwater,53.034512,-1.056119,5,12,Gedling,FFFFFF
+376,66 Green Lane,53.007803,-1.061769,5,12,Gedling,FFFFFF
+377,"Arnold, Front Street stand 4",53.004587,-1.127292,7,15,Gedling,B5B6B3
+378,"Carlton, Elmhurst Avenue",52.977524,-1.107017,3,8,Gedling,C1AFE5
+379,West End,53.040282,-1.099992,5,12,Gedling,FFFFFF
+380,Jumelles Drive,53.039044,-1.095663,5,12,Gedling,FFFFFF
+381,Doveys Orchard,53.037878,-1.091766,5,12,Gedling,FFFFFF
+383,Private Road No. 2,52.957271,-1.078544,3,9,Gedling,CD202C
+384,Beaumaris Drive,52.974464,-1.067897,3,9,Gedling,C1AFE5
+385,Miners Welfare,53.042996,-1.099951,5,12,Gedling,FFFFFF
+386,Hollinwood Lane,53.041017,-1.10211,5,12,Gedling,FFFFFF
+387,"Mansfield Rd, The Vale",52.9935285,-1.1390755,7,16,Nottingham,92D400
+388,Mews Lane,53.037948,-1.089765,5,12,Gedling,FFFFFF
+389,Foxwood Allotments,53.029787,-1.0771950000000001,5,12,Gedling,FFFFFF
+390,Lingwood Lane,53.014835000000005,-1.067139,5,12,Gedling,FFFFFF
+391,Shelt Hill,53.0251475,-1.0513875,5,12,Gedling,FFFFFF
+392,Golf Club,53.034152,-1.058259,5,12,Gedling,FFFFFF
+393,Bonner Lane,53.035754,-1.074702,5,12,Gedling,FFFFFF
+394,Sainsburys,52.958361499999995,-1.076408,3,9,Gedling,6AADE4
+395,Pond Hills Lane,53.006903,-1.123692,6,15,Gedling,FFFFFF
+396,Rivendell Academy,52.96602195,-1.06224655,3,9,Gedling,6AADE4
+397,"Chase Farm, Harviston Ave",52.985409000000004,-1.0896895,5,11,Gedling,FFFFFF
+398,Wollaton Avenue,52.981714,-1.09589,5,11,Gedling,FFFFFF
+399,Cherry Blossom Road,52.9653875,-1.0585965,3,9,Gedling,6AADE4
+400,"Rivendell, Cherry Blossom Rd",52.965271,-1.057488,3,9,Gedling,6AADE4
+401,Spindle Lane,53.032562,-1.07792565,5,12,Gedling,FFFFFF
+402,NTU Brackenhurst Campus,53.0642357,-0.9652111,3,19,Newark and Sherwood,C1AFE5
+403,Belvoir Road,53.053709999999995,-0.783324,8,20,Newark and Sherwood,FFFFFF
+404,Sibcy Lane,53.0521155,-0.7808795,8,20,Newark and Sherwood,FFFFFF
+405,Staple Lane,53.050461,-0.7786735,8,20,Newark and Sherwood,FFFFFF
+406,Baines Avenue,53.058479500000004,-0.7856385,8,20,Newark and Sherwood,FFFFFF
+407,Greengate,53.022515,-0.8954145,8,20,Newark and Sherwood,FFFFFF
+408,Eden Hall,53.028417,-0.888828,8,20,Newark and Sherwood,FFFFFF
+409,Mount Road,53.055795,-0.7842,8,20,Newark and Sherwood,FFFFFF
+410,"East Stoke, Moor Lane",53.0385175,-0.8776355,8,20,Newark and Sherwood,FFFFFF
+411,"Balderton, Smith Street",53.061689,-0.7878765000000001,8,20,Newark and Sherwood,FFFFFF
+412,Park Terrace,53.0748035,-0.9580165,3,19,Newark and Sherwood,C1AFE5
+413,Landseer Road,53.075249,-0.964798,3,19,Newark and Sherwood,C1AFE5
+414,Lowes Wong,53.076339,-0.95686,3,19,Newark and Sherwood,C1AFE5
+415,Easthorpe,53.077384,-0.942772,3,19,Newark and Sherwood,C1AFE5
+416,Long Lane,53.0616845,-0.8410839999999999,8,20,Newark and Sherwood,FFFFFF
+417,The Ropewalk,53.0829915,-0.953295,3,19,Newark and Sherwood,C1AFE5
+418,Norwood Gardens Turning Circle,53.08484,-0.957746,3,19,Newark and Sherwood,C1AFE5
+419,Chimes Meadow,53.078066,-0.942681,3,19,Newark and Sherwood,C1AFE5
+421,"Farndon, Church Street",53.058209000000005,-0.8535524999999999,8,20,Newark and Sherwood,FFFFFF
+422,"Newark Bus Station, Bay A",53.075024,-0.8126625000000001,8,20,Newark and Sherwood,FFFFFF
+423,Grays Court,53.057613,-0.8518325,8,20,Newark and Sherwood,FFFFFF
+424,Marsh Lane,53.063093499999994,-0.8436285,8,20,Newark and Sherwood,FFFFFF
+425,Village Way,53.0620465,-0.8468875,8,20,Newark and Sherwood,FFFFFF
+426,Memorial Hall,53.0611255,-0.8487775,8,20,Newark and Sherwood,FFFFFF
+427,Holy Trinity Church (2),52.996329,-1.0223015,3,9,Gedling,C1AFE5
+428,Hobsons Acre,52.99199605,-0.98764275,5,19,Newark and Sherwood,FFFFFF
+429,"Church Street, Fiskerton Road",53.075772,-0.945257,3,19,Newark and Sherwood,C1AFE5
+430,Co-op,53.0112815,-1.004129,5,19,Newark and Sherwood,FFFFFF
+431,The Leys,53.015521,-1.0069385,5,19,Newark and Sherwood,FFFFFF
+432,Health Centre,53.0131225,-1.005555,5,19,Newark and Sherwood,FFFFFF
+433,"Church Street, Farthingate",53.076103,-0.948417,3,19,Newark and Sherwood,C1AFE5
+434,Magna Charta,53.0094765,-1.001734,5,19,Newark and Sherwood,FFFFFF
+435,"Church Street, The Minster",53.077621,-0.954396,3,19,Newark and Sherwood,C1AFE5
+436,New Road,53.055383500000005,-1.0626229999999999,5,12,Gedling,FFFFFF
+437,Village Hall,53.0578,-1.0618094999999999,5,12,Gedling,FFFFFF
+438,Ye Olde Bridge Inn,53.0531535,-1.064872,5,12,Gedling,FFFFFF
+439,Wash Bridge,53.0243565,-1.0285335,5,19,Newark and Sherwood,FFFFFF
+440,Chapel Lane (2),53.029490499999994,-1.0292165,5,19,Newark and Sherwood,FFFFFF
+441,Old Hall,52.992701999999994,-0.9895309999999999,5,19,Newark and Sherwood,FFFFFF
+442,Nottingham Road for Halloughton,53.0593145,-0.968955,3,19,Newark and Sherwood,C1AFE5
+443,Dorner Avenue,53.068428499999996,-0.8274705,8,20,Newark and Sherwood,FFFFFF
+444,"Victoria St, Boundary Rd",53.071378499999994,-0.81945,8,20,Newark and Sherwood,FFFFFF
+445,Grange Farm,52.9970035,-0.9942880000000001,5,19,Newark and Sherwood,FFFFFF
+446,Winchilsea Avenue,53.070963,-0.801583,8,20,Newark and Sherwood,FFFFFF
+447,Lime Grove,53.072628,-0.806802,8,20,Newark and Sherwood,FFFFFF
+448,Polish Cemetery,53.069554499999995,-0.7990075,8,20,Newark and Sherwood,FFFFFF
+449,The Paddocks,53.067649,-0.7957765,8,20,Newark and Sherwood,FFFFFF
+450,The Woodwards,53.0654775,-0.792077,8,20,Newark and Sherwood,FFFFFF
+451,Brakes Farm,53.006015500000004,-1.0054875,3,9,Newark and Sherwood,C1AFE5
+452,Skithorne Rise,53.004511,-1.0077945000000001,3,9,Newark and Sherwood,C1AFE5
+453,Tall Trees,52.998452,-1.0180955,3,9,Gedling,C1AFE5
+454,Nottingham Road (3),52.9944415,-1.0249935,3,9,Gedling,C1AFE5
+455,Beaumond Gardens,53.073211,-0.808488,8,20,Newark and Sherwood,FFFFFF
+456,The Ivies,53.066001,-0.8320135,8,20,Newark and Sherwood,FFFFFF
+457,War Memorial,53.0087425,-1.0015494999999999,5,19,Newark and Sherwood,C1AFE5
+458,Old Main Road,52.993768,-1.026762,3,9,Gedling,C1AFE5
+459,"Thurgarton, Corner Croft",53.03654865,-0.9647271,3,19,Newark and Sherwood,C1AFE5
+460,Unicorn Hotel,52.987004,-0.98553,5,19,Rushcliffe,FFFFFF
+461,Davids Lane,52.9895585,-0.9868060000000001,5,19,Newark and Sherwood,FFFFFF
+462,"Southwell, Hillside Drive",53.074933,-0.961551,3,19,Newark and Sherwood,C1AFE5
+463,The Dumbles,53.07555,-0.967358,3,19,Newark and Sherwood,C1AFE5
+464,"Southwell, Vicarage Road",53.077424,-0.96894,3,19,Newark and Sherwood,C1AFE5
+465,Woodland View,53.079551,-0.962702,3,19,Newark and Sherwood,C1AFE5
+466,Co-op (2),53.08033,-0.956266,3,19,Newark and Sherwood,C1AFE5
+467,Queen Street,53.079095,-0.957405,3,19,Newark and Sherwood,C1AFE5
+468,Health Centre (2),53.073874,-0.8113995,8,20,Newark and Sherwood,FFFFFF
+469,Princes Street,53.072412,-0.8153465,8,20,Newark and Sherwood,FFFFFF
+470,"Fosse Way, Stoke Wharf Farm",53.0438005,-0.8715915000000001,8,20,Newark and Sherwood,FFFFFF
+471,Glebe Park,53.064103,-0.7900769999999999,8,20,Newark and Sherwood,FFFFFF
+472,"Fernwood, Great North Rd",53.0447035,-0.7732209999999999,8,20,Newark and Sherwood,FFFFFF
+473,Station Road,53.08119,-0.949278,3,19,Newark and Sherwood,C1AFE5
+474,Meadow View,53.079242,-0.945489,3,19,Newark and Sherwood,C1AFE5
+475,"Southwell, Minster School",53.072456,-0.957909,3,19,Newark and Sherwood,C1AFE5
+476,Gonalston Farm,53.0134215,-0.9935415,3,19,Newark and Sherwood,C1AFE5
+477,Southwell Leisure Centre,53.07278,-0.958939,3,19,Newark and Sherwood,C1AFE5
+478,"Thurgarton, Station Road",53.029546499999995,-0.969673,3,19,Newark and Sherwood,C1AFE5
+479,The Maltsters,53.067333500000004,-0.829455,8,20,Newark and Sherwood,FFFFFF
+480,"Thurgarton, Orchard View",53.038651,-0.964228,3,19,Newark and Sherwood,C1AFE5
+481,Cottage Pasture Lane,53.002366,-0.9969655,5,19,Newark and Sherwood,FFFFFF
+482,Chestnut Grove,53.0596435,-0.852238,8,20,Newark and Sherwood,FFFFFF
+483,Gonalston Crossroads,53.018480999999994,-0.985811,3,19,Newark and Sherwood,C1AFE5
+484,"Fernwood, Suthers School",53.043264,-0.775514,8,20,Newark and Sherwood,FFFFFF
+485,County Hall,52.93637633333333,-1.1344703333333335,0,21,Rushcliffe,002663
+486,Balmoral Avenue,52.933583999999996,-1.1365325,0,21,Rushcliffe,007A4D
+487,"Wilford Lane, ROKO",52.926059,-1.152733,0,21,Rushcliffe,002663
+488,Foxfield Way,52.927445,-1.1490835000000001,0,21,Rushcliffe,002663
+489,Little Bounds,52.931757000000005,-1.1392989999999998,0,21,Rushcliffe,002663
+490,Bruce Drive,52.9307315,-1.142369,0,21,Rushcliffe,002663
+491,Gresham Close,52.9294655,-1.1456965000000001,0,21,Rushcliffe,002663
+492,Queensbury Avenue,52.9137665,-1.1452825,8,22,Rushcliffe,007A4D
+493,The Poplars (2),52.930505049999994,-1.1279423,8,23,Rushcliffe,007A4D
+494,Saxondale Island,52.950914,-0.989158,8,24,Rushcliffe,FFFFFF
+495,Greythorn Drive Top,52.9118605,-1.1446675,8,22,Rushcliffe,007A4D
+496,Laughton Avenue,52.91635,-1.1451295,8,22,Rushcliffe,007A4D
+497,Stowe Avenue,52.9219645,-1.1414565,8,21,Rushcliffe,007A4D
+498,Burnside Road,52.9221785,-1.1381645,8,21,Rushcliffe,007A4D
+499,Machins Lane,52.911744999999996,-1.11785,8,21,Rushcliffe,007A4D
+500,Saxondale Island (2),52.950169,-0.986184,8,24,Rushcliffe,FFFFFF
+501,Highfield Road,52.9294685,-1.1312365,8,21,Rushcliffe,007A4D
+502,"Musters Rd, Kingston Rd",52.9243225,-1.1319415,8,21,Rushcliffe,007A4D
+503,South Road,52.926815000000005,-1.1321895,8,21,Rushcliffe,007A4D
+504,"Boundary Rd, Selby Rd",52.916628,-1.126578,8,21,Rushcliffe,007A4D
+505,"Barnstone, Main Rd East",52.91143,-0.909804,5,24,Rushcliffe,FFFFFF
+506,Bosworth Close,52.9696595,-1.0155245,5,19,Rushcliffe,FFFFFF
+507,Burden Lane,52.973296500000004,-1.0142120000000001,5,19,Rushcliffe,FFFFFF
+508,Valley Road (3),52.954811,-1.0285075,5,19,Rushcliffe,FFFFFF
+509,"Loughborough Rd, ASDA",52.923595500000005,-1.136441,8,21,Rushcliffe,007A4D
+510,Chaworth Road (2),52.925963499999995,-1.1381904999999999,8,21,Rushcliffe,007A4D
+511,Musters Road,52.915780999999996,-1.12993355,8,21,Rushcliffe,007A4D
+512,Ellesmere Road,52.9169095,-1.1311825,8,21,Rushcliffe,007A4D
+513,Malvern Road,52.919850999999994,-1.131488,8,21,Rushcliffe,007A4D
+514,Sherborne Road,52.921651,-1.131675,8,21,Rushcliffe,007A4D
+515,Baptist Church,52.928244,-1.131581,8,21,Rushcliffe,007A4D
+516,Melton Rd Shops,52.926564,-1.1288675,8,21,Rushcliffe,007A4D
+517,Turning Circle,52.947505,-1.000471,5,24,Rushcliffe,FFFFFF
+519,Rail Station,52.948891,-1.0379125,5,19,Rushcliffe,FFFFFF
+520,Victoria Road,52.9312345,-1.1373525,8,21,Rushcliffe,007A4D
+521,Chestnut Grove (2),52.928617,-1.1377545,8,21,Rushcliffe,007A4D
+522,"Gamston, Morrisons",52.923859,-1.101635,8,23,Rushcliffe,007A4D
+523,Woodview,52.914577,-1.108323,8,23,Rushcliffe,007A4D
+524,"Compton Acres, Mickleboro' Way",52.913505,-1.152026,8,22,Rushcliffe,007A4D
+525,Cranford Gardens,52.915178,-1.1515845,8,22,Rushcliffe,007A4D
+526,Lings Bar Hospital,52.923052,-1.1019045,8,23,Rushcliffe,007A4D
+527,Beckside,52.922935,-1.099866,8,23,Rushcliffe,FFFFFF
+528,Hickoryâs Smokehouse,52.9236816,-1.0995637,8,23,Rushcliffe,FFFFFF
+529,Borrowdale Close,52.9266935,-1.1008325,8,23,Rushcliffe,FFFFFF
+530,Elterwater Drive,52.927653,-1.1046585,8,23,Rushcliffe,FFFFFF
+531,Kirkstone Drive,52.929688,-1.1069225,8,23,Rushcliffe,FFFFFF
+532,"Radcliffe Road, Cyril Road",52.933406500000004,-1.117298,8,23,Rushcliffe,FFFFFF
+533,"Edwalton, Wellin La terminus",52.912573,-1.111922,8,23,Rushcliffe,007A4D
+534,Kingfishers Court,52.916607,-1.108017,8,23,Rushcliffe,007A4D
+535,Herons Court,52.917171499999995,-1.1053060000000001,8,23,Rushcliffe,007A4D
+536,Rosthwaite Close,52.9180025,-1.1029555,8,23,Rushcliffe,007A4D
+537,Mickleborough Way,52.913601,-1.151653,8,22,Rushcliffe,007A4D
+538,New Road (2),52.9470065,-1.0376634999999998,5,19,Rushcliffe,FFFFFF
+539,Watendlath Close,52.919163499999996,-1.101844,8,23,Rushcliffe,007A4D
+540,Yewdale Close,52.920593,-1.102499,8,23,Rushcliffe,007A4D
+541,Claremont Drive,52.912664,-1.152593,8,22,Rushcliffe,007A4D
+542,"Kirk Lane, Sycamore Close",52.891690800000006,-1.1451464,8,22,Rushcliffe,007A4D
+543,"Loughboro' Rd, Ashworth Av",52.897646,-1.141491,8,22,Rushcliffe,007A4D
+544,Ashworth Avenue,52.896896,-1.141469,8,22,Rushcliffe,FFFFFF
+545,Flawforth Lane,52.8913225,-1.142716,8,22,Rushcliffe,007A4D
+546,"A52 Radcliffe, Cropwell Road",52.9435135,-1.0331869999999999,8,23,Rushcliffe,FFFFFF
+547,St James Business Park,52.949874,-1.010854,5,24,Rushcliffe,FFFFFF
+548,Rushcliffe Country Park,52.8843594,-1.1444955,8,22,Rushcliffe,007A4D
+549,Scout Hut,52.887768,-1.141545,8,22,Rushcliffe,007A4D
+550,Butt Lane,52.975598,-0.94852,8,20,Rushcliffe,FFFFFF
+551,Coney Grey Spinney,53.015271,-0.910602,8,20,Newark and Sherwood,FFFFFF
+552,Landmere Lane,52.9034815,-1.1439925,8,22,Rushcliffe,007A4D
+553,Walcote Drive,52.919889,-1.1441075,8,22,Rushcliffe,007A4D
+554,Rushcliffe Arena,52.921844500000006,-1.1435265000000001,8,22,Rushcliffe,007A4D
+555,Cartbridge,52.905911,-1.036821,8,23,Rushcliffe,FFFFFF
+556,Syon Park Close,52.921395000000004,-1.145952,8,22,Rushcliffe,007A4D
+557,Exeter Road,52.9244325,-1.126651,8,21,Rushcliffe,007A4D
+558,Firs Road,52.915096500000004,-1.1193505,8,21,Rushcliffe,007A4D
+559,Valley Road (4),52.918178,-1.1215345,8,21,Rushcliffe,007A4D
+560,Dovedale Road,52.9208795,-1.1239415,8,21,Rushcliffe,007A4D
+561,Mellors Road (2),52.9228895,-1.125314,8,21,Rushcliffe,007A4D
+562,Taunton Road,52.92551,-1.127782,8,21,Rushcliffe,007A4D
+563,"Alford Rd, Spinney Close",52.91736,-1.110136,8,23,Rushcliffe,007A4D
+564,Charlecote Park Drive,52.917069999999995,-1.152217,8,22,Rushcliffe,007A4D
+565,Leahurst Road,52.9211665,-1.112951,8,23,Rushcliffe,007A4D
+566,St Luke's Close,52.9201814,-1.1122868,8,23,Rushcliffe,007A4D
+567,Recreation Ground (2),52.919038,-1.111281,8,23,Rushcliffe,007A4D
+568,Parkstone Close,52.91905199999999,-1.152788,8,22,Rushcliffe,007A4D
+569,Compton Acres Shops,52.917910500000005,-1.153368,8,22,Rushcliffe,007A4D
+570,Burleigh Road,52.925079,-1.1223835,8,23,Rushcliffe,007A4D
+571,Dorset Gardens,52.920154499999995,-1.1497325,8,22,Rushcliffe,007A4D
+572,Moorbridge Road,52.956274,-0.956618,8,24,Rushcliffe,FFFFFF
+573,"Trevor Road, Stamford Road",52.923105,-1.121077,8,23,Rushcliffe,007A4D
+574,Butlers Field,52.905763,-0.92428,5,24,Rushcliffe,FFFFFF
+575,Test Match,52.92957815,-1.1253799,8,23,Rushcliffe,007A4D
+576,Ethel Road,52.927836,-1.123749,8,23,Rushcliffe,007A4D
+577,"Adbolton Lane, opposite terminus",52.938382,-1.111766,8,23,Rushcliffe,007A4D
+578,"Wychwood Road, Grizedale Grove",52.9516865,-0.9733769999999999,5,24,Rushcliffe,FFFFFF
+579,"Buckfast Way, Bisham Drive",52.927889,-1.1115325,8,23,Rushcliffe,007A4D
+580,Eltham Road,52.92982000000001,-1.1125135,8,23,Rushcliffe,007A4D
+581,"Buckfast Way, Turning Circle",52.927662,-1.114346,8,23,Rushcliffe,FFFFFF
+582,Mountsorrel Drive,52.926766,-1.1122565,8,23,Rushcliffe,007A4D
+583,Nearsby Drive,52.9250055,-1.1112065,8,23,Rushcliffe,007A4D
+584,Covert Road,52.923954,-1.113102,8,23,Rushcliffe,007A4D
+585,East Acres,52.912133999999995,-1.03872,8,23,Rushcliffe,FFFFFF
+586,Tudor Square,52.931152,-1.1246075,8,23,Rushcliffe,007A4D
+587,The Maltings,52.914705,-0.982067,5,24,Rushcliffe,FFFFFF
+588,Glenmore Road,52.9235695,-1.1157355,8,23,Rushcliffe,007A4D
+589,Stackyard Close,52.913262,-0.983582,5,24,Rushcliffe,FFFFFF
+590,"Cropwell Bishop, Church St",52.91318,-0.983508,8,24,Rushcliffe,FFFFFF
+591,Church Street (2),52.912704,-0.984635,5,24,Rushcliffe,FFFFFF
+592,Etheldene,52.916771,-0.9813345,5,24,Rushcliffe,FFFFFF
+593,HMP Whatton,52.945556,-0.911789,5,24,Rushcliffe,FFFFFF
+594,Main Street (2),52.925368500000005,-0.9826634999999999,5,24,Rushcliffe,FFFFFF
+595,The Green (2),52.928217000000004,-0.9847255,5,24,Rushcliffe,FFFFFF
+596,Kinoulton Road,52.912645499999996,-0.9904139999999999,8,24,Rushcliffe,FFFFFF
+597,Conery Lane,52.944021,-0.895427,5,24,Rushcliffe,FFFFFF
+598,"Bingham, Market Place",52.952606,-0.953052,8,24,Rushcliffe,FFFFFF
+600,"Cotgrave, White Furrows",52.9084315,-1.0416945000000002,8,23,Rushcliffe,FFFFFF
+601,The Old School House,52.798655499999995,-1.1962005,0,0,Charnwood,002663
+602,Rodney Road,52.9231851,-1.1184728000000002,8,23,Rushcliffe,007A4D
+603,"Stamford Rd, Trevor Rd",52.922982,-1.120158,8,23,Rushcliffe,007A4D
+604,Woodview (2),52.905899000000005,-1.034769,8,23,Rushcliffe,FFFFFF
+605,Little Meadow,52.907197499999995,-1.034748,8,23,Rushcliffe,FFFFFF
+606,Daleside,52.9063275,-1.0399785000000001,8,23,Rushcliffe,FFFFFF
+607,Nottingham Road (4),52.912552,-0.983642,5,24,Rushcliffe,FFFFFF
+608,Tithby Road,52.924448,-0.979719,5,24,Rushcliffe,FFFFFF
+609,Dawns Lane,52.953016500000004,-0.8970585,5,24,Rushcliffe,FFFFFF
+610,"Cotgrave, Candleby Lane School",52.9096477,-1.03646285,8,23,Rushcliffe,FFFFFF
+611,"E.Leake, Lantern La",52.8363582,-1.17829165,0,0,Rushcliffe,002663
+612,Gypsum Way,52.859393499999996,-1.201755,0,0,Rushcliffe,002663
+613,Ridgeway Plantation,52.8512445,-1.189282,0,0,Rushcliffe,002663
+614,Highthorn Farm,52.84855725,-1.18672565,0,0,Rushcliffe,002663
+615,Bunny Lane,52.8468255,-1.1838775,0,0,Rushcliffe,002663
+616,Gypsum Works,52.842978,-1.1807425,0,0,Rushcliffe,002663
+617,St.Mary's Cres,52.8396175,-1.179024,0,0,Rushcliffe,002663
+618,Mensing Avenue,52.9098885,-1.0462495,8,23,Rushcliffe,FFFFFF
+619,Stonebridge Drive,52.834282,-1.177752,0,0,Rushcliffe,002663
+620,"Abbey Road, Davies Road",52.9313641,-1.1206722,8,23,Rushcliffe,FFFFFF
+621,Eyres Lane,52.862283,-1.2050960000000002,0,0,Rushcliffe,002663
+622,Nottingham Road (5),52.8745175,-1.2015885,0,0,Rushcliffe,002663
+623,Bidwell Crescent,52.87139375,-1.2022525499999999,0,0,Rushcliffe,002663
+624,Wallace Street,52.869912,-1.2038865,0,0,Rushcliffe,002663
+625,Curzon Street,52.867038300000004,-1.20564795,0,0,Rushcliffe,002663
+626,Violet Road,52.933746,-1.119374,8,23,Rushcliffe,FFFFFF
+627,"Gotham, Leake Rd (Garage)",52.864363499999996,-1.205578,0,0,Rushcliffe,002663
+628,Cotgrave Lane End,52.9040065,-1.0717385,8,23,Rushcliffe,FFFFFF
+629,Cotgrave Road,52.9042825,-1.067642,8,23,Rushcliffe,FFFFFF
+630,Brockley Road,52.930989499999995,-1.113219,8,23,Rushcliffe,007A4D
+631,Cyril Road,52.931134,-1.1175375,8,23,Rushcliffe,007A4D
+632,Abbey Road,52.931182,-1.120334,8,23,Rushcliffe,007A4D
+633,Davies Road,52.93115735,-1.1218889,8,23,Rushcliffe,007A4D
+634,Tollerton Park,52.921814999999995,-1.0911095,8,23,Rushcliffe,FFFFFF
+635,"Tollerton, Chestnut Mews",52.9110705,-1.0845535,8,23,Rushcliffe,FFFFFF
+636,School Green,52.8305305,-1.1818819999999999,0,0,Rushcliffe,002663
+637,"Loughboro' Rd, Melton Rd",52.8144977,-1.1800095,0,0,Rushcliffe,002663
+638,Leake Lane,52.8089315,-1.1868615,0,0,Rushcliffe,002663
+639,Nottingham Airport,52.917191,-1.0860675,8,23,Rushcliffe,FFFFFF
+640,Woodgate Road,52.826884,-1.1850155,0,0,Rushcliffe,002663
+641,East Leake Shops,52.8317285,-1.177346,0,0,Rushcliffe,002663
+642,"East Leake, Kirk Ley Rd Top",52.823932,-1.1871334999999998,0,0,Rushcliffe,002663
+643,Stanford on Soar Church,52.793605,-1.195095,0,0,Charnwood,002663
+644,Windsor Court,52.951271500000004,-0.9698065,5,24,Rushcliffe,FFFFFF
+645,"Ruddington, Clifton La, Nth Rd",52.8962535,-1.1615345,8,22,Rushcliffe,007A4D
+646,Repton Road,52.922602999999995,-1.1353155,8,21,Rushcliffe,007A4D
+647,"Landmere La, Cloverlands layby",52.910545,-1.150493,8,22,Rushcliffe,007A4D
+648,"Landmere La, Cloverlands",52.910411,-1.15057,8,22,Rushcliffe,007A4D
+649,Maythorn Close,52.9117695,-1.1520380000000001,8,22,Rushcliffe,007A4D
+650,Fox Road,52.938089500000004,-1.1312125000000002,8,23,Rushcliffe,007A4D
+651,St James’ Business Park,52.949797,-1.012433,5,24,Rushcliffe,FFFFFF
+652,Henson Lane,52.9517795,-1.001671,8,24,Rushcliffe,FFFFFF
+653,Primary School,52.9384235,-1.120425,8,23,Rushcliffe,007A4D
+654,Oakham Road,52.908892,-1.1450385,8,22,Rushcliffe,007A4D
+657,Wilford Road,52.8947785,-1.1507865,8,22,Rushcliffe,007A4D
+658,Cricket Ground,52.936865000000004,-1.1336151,8,23,Rushcliffe,007A4D
+659,Skylarks,52.93853,-1.1075439999999999,8,23,Rushcliffe,007A4D
+660,Adbolton Lane Terminus,52.938625,-1.11179,8,23,Rushcliffe,007A4D
+661,Seymour Road,52.938047499999996,-1.1139225,8,23,Rushcliffe,007A4D
+662,Gertrude Road,52.938187,-1.1164420000000002,8,23,Rushcliffe,007A4D
+663,Woodland Road,52.9387095,-1.1256344999999999,8,23,Rushcliffe,007A4D
+664,Balmoral Road,52.949597,-0.9729355,8,24,Rushcliffe,FFFFFF
+665,Trevelyan Road,52.936713,-1.123748,8,23,Rushcliffe,FFFFFF
+666,Mabel Grove,52.934584,-1.1208295,8,23,Rushcliffe,FFFFFF
+667,Trent Boulevard,52.9381895,-1.126471,8,23,Rushcliffe,FFFFFF
+668,Priory Road,52.9315365,-1.113029,8,23,Rushcliffe,FFFFFF
+669,"Radcliffe Rd, Gamston Lock",52.931672500000005,-1.1041889999999999,8,23,Rushcliffe,FFFFFF
+670,Camelot Street,52.895354999999995,-1.1546775,8,22,Rushcliffe,007A4D
+671,Central Ave Shops,52.9318485,-1.126584,8,23,Rushcliffe,007A4D
+672,Hound Road,52.9354,-1.1315785,8,23,Rushcliffe,007A4D
+673,Co-Op,52.933848999999995,-1.1291475,8,23,Rushcliffe,007A4D
+674,Greenacres Park,52.9393652,-1.104295,8,23,Rushcliffe,007A4D
+675,National Water Sports Centre,52.9410015,-1.0902905,8,23,Gedling,007A4D
+676,Caravan Park,52.940323,-1.10032,8,23,Rushcliffe,007A4D
+677,Harvest Close,52.950303500000004,-0.9641595000000001,8,24,Rushcliffe,FFFFFF
+678,Meadowsweet Hill,52.94984475,-0.96884405,8,24,Rushcliffe,FFFFFF
+679,Grange Court,52.905328999999995,-1.1527509999999999,8,22,Rushcliffe,007A4D
+680,High Street,52.891891,-1.149208,8,22,Rushcliffe,007A4D
+681,Cumberland Close,52.892939,-1.14805005,8,22,Rushcliffe,007A4D
+682,Rufford Road,52.894442999999995,-1.1452855,8,22,Rushcliffe,007A4D
+683,Upper Canaan,52.896306,-1.146193,8,22,Rushcliffe,007A4D
+684,Lower Canaan,52.8979261,-1.1458934,8,22,Rushcliffe,007A4D
+685,Loughborough Road,52.8974131,-1.142068,8,22,Rushcliffe,007A4D
+686,Paget Crescent,52.8979425,-1.150665,8,22,Rushcliffe,007A4D
+687,Savages Road,52.896677,-1.1503480000000001,8,22,Rushcliffe,007A4D
+688,Clifton Road,52.8948235,-1.1501014999999999,8,22,Rushcliffe,007A4D
+689,Packman Drive,52.898165,-1.145279,8,22,Rushcliffe,007A4D
+690,Eastwood Road,52.9475065,-1.0334485,5,19,Rushcliffe,FFFFFF
+691,Ruddington Church,52.89242,-1.150327,8,22,Rushcliffe,007A4D
+692,Ruddington Green,52.89046,-1.150261,8,22,Rushcliffe,007A4D
+693,Golf Road,52.947951,-1.0300528500000001,5,23,Rushcliffe,FFFFFF
+694,Playing Fields,52.9484458,-1.0262615,5,23,Rushcliffe,FFFFFF
+695,Woodside Road (2),52.9491765,-1.0216085000000001,5,23,Rushcliffe,FFFFFF
+696,Northfield Avenue,52.949479499999995,-1.0174865,5,24,Rushcliffe,FFFFFF
+697,Regatta Way,52.931257,-1.109903,8,23,Rushcliffe,FFFFFF
+698,Hill Farm Court,52.907944,-1.1198455,8,21,Rushcliffe,007A4D
+699,Grantham Road,52.949744,-1.009309,5,24,Rushcliffe,FFFFFF
+700,Hallam Drive,52.955846,-1.0270555,5,19,Rushcliffe,FFFFFF
+701,Bowland Road,52.950055500000005,-0.9734160000000001,5,24,Rushcliffe,FFFFFF
+702,Hoe Nook,52.912789,-0.988202,5,24,Rushcliffe,FFFFFF
+703,Brownhill Close,52.914347,-0.988612,5,24,Rushcliffe,FFFFFF
+704,Parkin Close,52.916383,-0.988029,5,24,Rushcliffe,FFFFFF
+705,Hoe View Road,52.917124,-0.986302,5,24,Rushcliffe,FFFFFF
+706,Hoe View Road End,52.916565,-0.983043,5,24,Rushcliffe,FFFFFF
+707,Cotgrave Lane,52.9079685,-1.0768415,8,23,Rushcliffe,FFFFFF
+708,Welbeck Road,52.953711999999996,-1.0293215,5,19,Rushcliffe,FFFFFF
+709,Haddon Way,52.9514691,-1.0271311,5,19,Rushcliffe,FFFFFF
+710,Penrith Avenue,52.950078000000005,-1.0291365,5,19,Rushcliffe,FFFFFF
+711,Addington Court,52.949736,-1.0307285,5,19,Rushcliffe,FFFFFF
+712,Malkin Avenue,52.949369000000004,-1.033251,5,19,Rushcliffe,FFFFFF
+713,Queens Road (2),52.949963,-1.0342575,5,19,Rushcliffe,FFFFFF
+714,Newton Avenue,52.952073999999996,-0.964653,5,24,Rushcliffe,FFFFFF
+715,Chesterfield Avenue,52.952164499999995,-0.959017,5,24,Rushcliffe,FFFFFF
+716,Hill Drive,52.953056000000004,-0.9582065,5,24,Rushcliffe,FFFFFF
+717,Church,52.941443,-0.859629,5,24,Rushcliffe,FFFFFF
+718,Shelford Hill,52.9646005,-1.0104955,5,19,Rushcliffe,FFFFFF
+719,Wesminster Drive,52.947016,-1.002331,5,24,Rushcliffe,FFFFFF
+720,Sutton Bonington Campus,52.831706,-1.252345,1,1,Rushcliffe,005581
+721,Stavely Way,52.930766,-1.10735,8,23,Rushcliffe,FFFFFF
+722,"Aslockton, Dark Lane",52.9499805,-0.8983019999999999,5,24,Rushcliffe,FFFFFF
+723,Brendon Grove,52.9529685,-0.9714119999999999,5,24,Rushcliffe,FFFFFF
+724,Charnwood Grove,52.951055999999994,-0.9659575,5,24,Rushcliffe,FFFFFF
+725,Garden Road,52.9521575,-0.9618525,5,24,Rushcliffe,FFFFFF
+726,The Flats,52.953813,-0.9573695,5,24,Rushcliffe,FFFFFF
+727,Westminster Drive,52.947097,-1.00233,5,24,Rushcliffe,FFFFFF
+728,Melton Road,52.8145416,-1.1798603,0,0,Rushcliffe,002663
+729,"Orston, Church St",52.961769000000004,-0.855736,5,24,Rushcliffe,FFFFFF
+730,"Sutton Cum Granby, Sutton La",52.928503500000005,-0.8705309999999999,5,24,Rushcliffe,FFFFFF
+731,"Elton, Church",52.941364,-0.859646,5,24,Rushcliffe,FFFFFF
+732,Cliffhill Lane,52.955859000000004,-0.8928995,5,24,Rushcliffe,FFFFFF
+733,"Barnstone, Main Rd West",52.911511,-0.909846,5,24,Rushcliffe,FFFFFF
+734,Main Road,52.9145965,-0.9027115,5,24,Rushcliffe,FFFFFF
+735,East Leake Academy,52.835125,-1.174114,0,0,Rushcliffe,FFFFFF
+736,"Adbolton Lane, outside terminus",52.938498,-1.111659,8,23,Rushcliffe,007A4D
+737,Church Street (3),52.9754265,-1.0123229999999999,5,19,Rushcliffe,FFFFFF
+738,"Mere Way, The Avenue",52.8857687,-1.14108665,8,22,Rushcliffe,007A4D
+740,"Whatton, Old Grantham Rd",52.9459475,-0.8914415,5,24,Rushcliffe,FFFFFF
+741,"Granby, Old Forge La",52.918588,-0.8853725,5,24,Rushcliffe,FFFFFF
+742,Rushcliffe Country Park (out),52.884277,-1.14423,8,22,Rushcliffe,FFFFFF
+743,Welfare Park and Ride,52.908642,-1.0347125,8,23,Rushcliffe,FFFFFF
+744,High Hazles Road,52.914114999999995,-1.03359,8,24,Rushcliffe,FFFFFF
+745,Surgery,52.9125205,-0.980468,5,24,Rushcliffe,FFFFFF
+746,Tythby Lane,52.911606,-0.9621305,5,24,Rushcliffe,FFFFFF
+747,Blue Diamond Garden Centre,52.973441,-0.950927,8,20,Rushcliffe,FFFFFF
+748,Main Road (2),52.910304499999995,-0.914085,5,24,Rushcliffe,FFFFFF
+749,"Elton, Rectory Court",52.942625500000005,-0.8591530000000001,5,24,Rushcliffe,FFFFFF
+750,Langar Road,52.948087,-0.9574475,5,24,Rushcliffe,FFFFFF
+751,Rempstone Road,52.820161,-1.178952,0,0,Rushcliffe,002663
+752,"Bingham, Starnhill Way",52.945839,-0.9581215,5,24,Rushcliffe,FFFFFF
+753,Fieldfare Road,52.92153,-1.031669,8,24,Rushcliffe,FFFFFF
+754,"Hollygate Pk, Fieldfare Road",52.921314,-1.031614,8,24,Rushcliffe,FFFFFF
+755,Maygreen Avenue,52.919363,-1.0315755,8,24,Rushcliffe,FFFFFF
+756,Yew Tree Road,52.917841,-1.031201,8,24,Rushcliffe,FFFFFF
+757,"Hollygate Pk, Yew Tree Road",52.917422,-1.02941,8,24,Rushcliffe,FFFFFF
+758,"Langar, Main St",52.9035285,-0.9248255,5,24,Rushcliffe,FFFFFF
+759,Elizabeth Drive,52.821542,-1.1823815,0,0,Rushcliffe,002663
+760,Dunsmore Avenue,52.9588335,-0.957629,8,24,Rushcliffe,FFFFFF
+761,"Dunsmore Av, Primary School",52.95976,-0.9600925,8,20,Rushcliffe,FFFFFF
+762,Penson Gardens,52.960438,-0.961641,8,20,Rushcliffe,FFFFFF
+763,"Dunsmore Av, Fosse Way",52.9616875,-0.9639185,8,20,Rushcliffe,FFFFFF
+764,"Fairham Way, Nottingham Rd",52.8861115,-1.1978965000000001,0,1,Nottingham,002663
+765,"Rose Way, Lily Grove",52.9072934,-1.1235799,8,21,Rushcliffe,007A4D
+766,Jasmine Gardens,52.9059051,-1.12365995,8,21,Rushcliffe,007A4D
+767,Fairham Way,52.893,-1.194451,0,1,Nottingham,002663
+768,Fairham Way (North End),52.892957,-1.19436,0,1,Nottingham,002663
+769,White Lion,52.9512962,-0.9571889333333333,8,24,Rushcliffe,FFFFFF
+770,"City, Angel Row A1",52.953699,-1.152233,8,25,Nottingham,007A4D
+771,"City, Angel Row A2",52.953764,-1.15247,8,25,Nottingham,007A4D
+772,"City, Angel Row A3",52.9538751,-1.1529338,3,25,Nottingham,E37222
+773,"City, Angel Row A4",52.9539491,-1.1532151,1,25,Nottingham,E37222
+774,Nottingham Business Park,52.979523799999996,-1.23676735,2,7,Nottingham,3FCFD5
+775,"Bells Lane, Walbrook Close",52.985436,-1.20402125,2,26,Nottingham,E37222
+776,Harpenden Square,52.9840977,-1.2048651,2,26,Nottingham,E37222
+777,Dulverton Vale,52.983172100000004,-1.20558965,2,26,Nottingham,E37222
+778,Eltham Drive,52.981043850000006,-1.2066043,2,26,Nottingham,E37222
+779,Exbourne Road,52.9735014,-1.2133545,2,7,Nottingham,3FCFD5
+780,Ambleside Road,52.972732050000005,-1.20782875,2,7,Nottingham,3FCFD5
+781,Grannis Drive,52.97224735,-1.2052539,2,7,Nottingham,3FCFD5
+782,Aylestone Drive,52.97200025,-1.2025854,2,7,Nottingham,3FCFD5
+783,"Aspley La, Melbourne Rd",52.9713737,-1.19897085,2,7,Nottingham,3FCFD5
+784,St Margarets Church,52.9692362,-1.19461765,2,7,Nottingham,3FCFD5
+785,"Aspley La, Bluecoat Sch",52.968152599999996,-1.1919574499999999,2,7,Nottingham,3FCFD5
+786,Fitness Centre,52.967332049999996,-1.18891295,2,7,Nottingham,3FCFD5
+787,Ascot Road,52.9673801,-1.1847652000000002,2,7,Nottingham,3FCFD5
+788,Broxtowe Lane,52.9763004,-1.20977405,2,26,Nottingham,3FCFD5
+789,Minver Crescent,52.9762827,-1.2064457499999999,2,26,Nottingham,3FCFD5
+790,Nuthall Road,52.976855650000005,-1.19207075,2,26,Nottingham,3FCFD5
+791,Harwill Crescent,52.97629805,-1.19535015,2,26,Nottingham,3FCFD5
+792,Shepton Crescent,52.976284199999995,-1.1979567,2,26,Nottingham,3FCFD5
+793,"Minver Cres, Hilcot Drive",52.9768331,-1.2007018,2,26,Nottingham,3FCFD5
+794,Roslyn Drive,52.9776628,-1.2037769,2,26,Nottingham,3FCFD5
+795,Bells Lane,52.9806694,-1.20572495,2,26,Nottingham,3FCFD5
+796,The Green (3),52.981013000000004,-1.20267265,2,26,Nottingham,3FCFD5
+797,Dulverton Vale (2),52.98151945,-1.1997737499999999,2,26,Nottingham,3FCFD5
+798,"Broxtowe La, Broxtowe Ave",52.9818774,-1.19687005,2,26,Nottingham,3FCFD5
+799,Coleby Road,52.97770165,-1.20960695,2,26,Nottingham,3FCFD5
+800,Rosslyn Drive,52.9772649,-1.2047672,2,26,Nottingham,3FCFD5
+801,Nottingham Girls Academy,52.9675361,-1.2004638,2,7,Nottingham,B5B6B3
+802,"City, Beastmarket Hill B1",52.9532249,-1.1512496,1,25,Nottingham,FFFFFF
+803,"City, Beastmarket Hill B2",52.9532887,-1.1513823,0,25,Nottingham,002663
+804,"City, Beastmarket Hill B3",52.9533617,-1.1515297,8,25,Nottingham,002663
+805,Vernon Avenue,52.983125799999996,-1.1795756499999999,6,26,Nottingham,FED100
+806,"Vernon Rd, Basford Crossing",52.984639099999995,-1.18132705,6,26,Nottingham,FED100
+807,Nottingham Road (6),52.9819381,-1.1781236,6,26,Nottingham,FED100
+808,Hucknall Road,52.9865823,-1.1608894,7,18,Nottingham,B5B6B3
+809,Ventnor Rise,52.9856295,-1.1647362,7,18,Nottingham,B5B6B3
+810,Heatherley Drive,52.9845751,-1.1694935,7,18,Nottingham,B5B6B3
+811,"Valley Rd, Futurist",52.98144675,-1.173374,7,18,Nottingham,B5B6B3
+812,"Valley Road, Heatherley Drive",52.9847912,-1.1695489,7,18,Nottingham,B5B6B3
+813,"Valley Road, Ventnor Rise",52.9856861,-1.1651224,7,18,Nottingham,B5B6B3
+814,Beech Avenue (2),52.97177245,-1.159084,6,27,Nottingham,FED100
+815,Sherwood Rise Health Centre,52.9733398,-1.1608034,6,27,Nottingham,FED100
+816,Central Avenue,52.9747733,-1.162667,6,27,Nottingham,FED100
+817,Haydn Road,52.97664925,-1.1660859499999998,6,27,Nottingham,FED100
+818,"Nottingham Rd, Zulu Rd",52.9783046,-1.1694722,6,27,Nottingham,FED100
+819,Perry Road,52.97978215,-1.1724971499999999,6,26,Nottingham,FED100
+820,Basford Church,52.97959095,-1.178687,6,26,Nottingham,FED100
+821,Basford Road,52.98056665,-1.18130725,6,26,Nottingham,FED100
+822,Bar Lane,52.981667,-1.1831334,6,26,Nottingham,FED100
+823,"Percy Street, Coriander Dr",52.9831274,-1.1856901999999998,6,26,Nottingham,FED100
+824,Health Centre (3),52.9739187,-1.1612985,6,27,Nottingham,FED100
+825,Vernon Road,52.9811909,-1.1766632,6,26,Nottingham,FED100
+826,"Beechdale Rd, Beechdale Baths",52.9610161,-1.1921129,1,28,Nottingham,DA487E
+827,Redbourne Drive,52.961231749999996,-1.1954215000000001,1,28,Nottingham,DA487E
+828,Enthorpe Street,52.9613515,-1.19917845,1,7,Nottingham,DA487E
+829,Beechdale Baths,52.9611882,-1.1923033,1,28,Nottingham,DA487E
+830,"Western Blvd, Chalfont Drive",52.9636868,-1.19090185,7,28,Nottingham,B5B6B3
+831,Beechdale Road,52.9622381,-1.1907056,7,28,Nottingham,B5B6B3
+832,"Western Blvd, Beechdale Rd",52.9614865,-1.1912258,7,28,Nottingham,B5B6B3
+833,Aspley Gardens,52.967048250000005,-1.1908018500000002,7,28,Nottingham,B5B6B3
+834,Beechdale Rd Top,52.9735757,-1.2164358,2,7,Nottingham,B5B6B3
+835,Fircroft Avenue,52.9726633,-1.2171225,2,7,Nottingham,B5B6B3
+836,Highwood Avenue,52.9710808,-1.2157215,2,7,Nottingham,B5B6B3
+837,Denewood Crescent,52.9701505,-1.2136983,2,7,Nottingham,B5B6B3
+838,Kingsbury Drive,52.9693458,-1.2116431,2,7,Nottingham,B5B6B3
+842,"Beechdale Rd, Trinity Sch",52.9686687,-1.2098537,2,7,Nottingham,B5B6B3
+843,Parkdale Road,52.9597254,-1.1108071,3,13,Nottingham,CD202C
+844,Eastdale Road,52.959966,-1.106857,3,13,Nottingham,CD202C
+845,"Harrogate Rd, Langdale Rd",52.9584998,-1.1056069,3,13,Nottingham,CD202C
+846,Harrogate Road,52.9571071,-1.1033133,3,13,Nottingham,CD202C
+847,Greenwood Avenue,52.9573012,-1.0968932,3,13,Nottingham,CD202C
+848,The Bakersfield,52.9601322,-1.1027297,3,13,Nottingham,CD202C
+849,"Oakdale Rd, Eastdale Rd",52.959834,-1.107351,3,13,Nottingham,CD202C
+850,"Oakdale Rd, Parkdale Rd",52.9595445,-1.1118529,3,13,Nottingham,CD202C
+851,Langdale Road East,52.9578861,-1.0993373,3,13,Nottingham,CD202C
+852,"Cardale Road, Linton Rise",52.9597445,-1.11516875,3,8,Nottingham,6AADE4
+853,Langham Avenue,52.9611138,-1.11676355,3,8,Nottingham,6AADE4
+854,Felstead Road,52.9615134,-1.2038652,1,7,Nottingham,DA487E
+855,"Hollington Rd, Bathurst Dr",52.961624549999996,-1.20704915,1,7,Nottingham,DA487E
+856,Greetwell Close,52.962901450000004,-1.2118348,1,7,Nottingham,DA487E
+857,Glaisdale Drive,52.96392555,-1.2144293,1,7,Nottingham,DA487E
+858,Graylands Road,52.9651265,-1.2179733,1,7,Nottingham,DA487E
+859,Bracebridge Drive End,52.96657745,-1.2240072,1,7,Nottingham,E37222
+860,Darnhall Crescent,52.96530265,-1.2270377,1,7,Nottingham,DA487E
+861,Bracebridge Drive Shops,52.964578,-1.22896385,1,7,Nottingham,DA487E
+862,Burnside Green,52.9633121,-1.2320013,1,7,Nottingham,DA487E
+863,Tremayne Road,52.961256399999996,-1.23593835,1,7,Nottingham,DA487E
+864,Westwick Road,52.95956565,-1.23793325,1,7,Nottingham,DA487E
+865,Brindley Road,52.95823885,-1.23990675,1,7,Nottingham,DA487E
+866,Stotfield Road,52.959131150000005,-1.2416776,1,7,Nottingham,E37222
+867,Byley Road,52.9578815,-1.2430839,1,7,Nottingham,DA487E
+868,Stotfield Road Terminus,52.9569283,-1.2416268,1,7,Nottingham,DA487E
+869,"Bilborough, Burnside Grn",52.963096,-1.2333302,1,7,Nottingham,DA487E
+870,"Wigman Rd, Bracebridge Dr End",52.9665085,-1.2230853,1,7,Nottingham,DA487E
+871,Wigman Road Top,52.971742750000004,-1.2296479,1,7,Nottingham,E37222
+872,Fairnley Road,52.96984505,-1.2281255999999998,1,7,Nottingham,E37222
+873,Chingford Road,52.968260599999994,-1.2263967500000001,1,7,Nottingham,E37222
+874,Cockington Road,52.9592393,-1.2431346,1,7,Nottingham,E37222
+875,Boundary Road (2),52.9369472,-1.2157734,1,4,Broxtowe,FFFFFF
+876,Holmewood Crescent,52.996191249999995,-1.1581999500000002,6,29,Nottingham,935E3A
+877,Hartcroft Road,52.9981655,-1.16025505,2,14,Nottingham,522398
+878,Eastglade Road,53.000752,-1.163118,2,14,Nottingham,522398
+879,Belsay Road,53.0019948,-1.1615068000000002,2,14,Nottingham,522398
+880,"Beckhampton Rd, Elmbridge Shops",53.0030352,-1.15732915,2,14,Nottingham,522398
+881,Chediston Vale,53.0055797,-1.15611715,2,14,Nottingham,522398
+882,Belleville Drive,53.0080323,-1.1571647,2,14,Nottingham,522398
+883,Harkstead Road,53.008623099999994,-1.15808475,2,14,Nottingham,522398
+884,Eastglade Road (2),52.99842,-1.161912,2,14,Nottingham,522398
+885,Stevenholme Crescent,52.9977925,-1.1596289999999998,6,29,Nottingham,935E3A
+886,Oxclose Police Station,52.996875175,-1.15325455,6,14,Nottingham,522398
+887,Bembridge Drive,52.99824099999999,-1.15315345,2,14,Nottingham,3FCFD5
+888,Mosswood Crescent,53.0004112,-1.14988485,2,14,Nottingham,3FCFD5
+889,Hillington Rise,53.00276795,-1.15071775,2,14,Nottingham,3FCFD5
+890,"Chippenham Rd, Wendling Gdns",53.00433755,-1.1508509,2,14,Nottingham,3FCFD5
+891,Deer Park Drive,53.0068101,-1.152166,6,14,Nottingham,522398
+892,Mildenhall Crescent,53.0060764,-1.1513905,6,14,Nottingham,522398
+893,Tregarth Square,53.00799325,-1.15419965,6,14,Nottingham,522398
+894,"Queens Bower Rd, Mildenhall Cres",53.0057025,-1.1506378,6,14,Nottingham,522398
+895,Stevenholme Crescent (2),52.9986294,-1.1635764,6,14,Nottingham,935E3A
+896,Hillington Rise (2),53.0041302,-1.1470026,2,14,Nottingham,3FCFD5
+897,Hartcroft Road (2),52.994753,-1.157601,6,29,Nottingham,935E3A
+898,Coleby Rd Bottom,52.9786309,-1.20942615,2,26,Nottingham,E37222
+899,"Coleby Rd, Beckley Rd",52.97850325,-1.2125339,2,7,Nottingham,E37222
+900,Coleby Road Top,52.978375400000004,-1.21564155,2,7,Nottingham,E37222
+901,Whitwell Road,52.97710535,-1.21730285,1,7,Nottingham,E37222
+902,Withern Road,52.9743031,-1.2176885,1,7,Nottingham,E37222
+903,Denton Green,52.97819295,-1.21796825,2,7,Nottingham,3FCFD5
+904,Westleigh Road,52.97782685,-1.2252057,2,7,Nottingham,3FCFD5
+905,Frinton Road,52.9781225,-1.22161105,2,7,Nottingham,3FCFD5
+906,"Boots, D82 Green Stop C",52.9279281,-1.187329,7,30,Broxtowe,002663
+907,"Boots, B Road",52.9252827,-1.1896098,7,30,Broxtowe,002663
+908,"Boots, D90",52.9266533,-1.1849578,7,30,Broxtowe,002663
+909,"Boots, Fifth Avenue",52.9256324,-1.1855274,7,30,Broxtowe,002663
+910,Bulwell Bus Station stand A,52.999808,-1.197903,6,31,Nottingham,935E3A
+911,Bulwell Bus Station stand B,52.999799,-1.197661,2,31,Nottingham,3FCFD5
+912,Bulwell Bus Station stand C,52.999777,-1.197374,6,31,Nottingham,FED100
+913,Bulwell Bus Station stand D,52.999758,-1.197127,6,31,Nottingham,FED100
+914,Bulwell Bus Station stand E,52.999692,-1.197046,1,31,Nottingham,E37222
+915,Bulwell Bus Station stand F,52.999699,-1.197223,2,31,Nottingham,3FCFD5
+916,Bulwell Bus Station stand G,52.999726,-1.197463,2,31,Nottingham,FED100
+917,Bulwell Bus Station stand H,52.99974,-1.197761,6,31,Nottingham,FED100
+918,Bulwell Market,53.0006211,-1.1969022,6,31,Nottingham,FED100
+919,Winbourne Walk,53.0089359,-1.1954661,6,31,Nottingham,FED100
+920,Springhill Close,53.00969645,-1.1976057,6,31,Nottingham,FED100
+921,Wingbourne Walk,53.009024,-1.19534,6,31,Nottingham,FED100
+922,Acton Avenue,52.98750745,-1.18402875,6,31,Nottingham,FED100
+923,Catchems Corner,52.9896811,-1.1850679,6,31,Nottingham,FED100
+924,Bedford Grove,52.9920828,-1.18726465,6,31,Nottingham,FED100
+925,Highbury Hospital,52.9931998,-1.1888977,6,31,Nottingham,FED100
+926,Piccadilly,52.99469295,-1.19034475,6,31,Nottingham,FED100
+927,Deptford Crescent,52.996550150000004,-1.1924481999999998,6,31,Nottingham,FED100
+928,Cantrell Road,52.997946150000004,-1.19349495,6,31,Nottingham,FED100
+929,Bulwell Church,52.99986385,-1.1945917000000001,6,31,Nottingham,FED100
+930,Merchant Street,53.0035585,-1.19523825,2,29,Nottingham,935E3A
+931,Squires Avenue,53.0064456,-1.1928,2,29,Nottingham,3FCFD5
+932,Ludford Road,53.0078167,-1.1921634,2,29,Nottingham,3FCFD5
+933,"Hucknall La, Morrisons",53.0092503,-1.1914658999999999,2,29,Nottingham,3FCFD5
+934,Ventura Drive,53.01111415,-1.1905814499999998,2,29,Nottingham,3FCFD5
+935,"Hucknall La, Lawton Dr",53.0125483,-1.1899584,2,29,Nottingham,3FCFD5
+936,Bestwood Road,53.011382850000004,-1.1858217500000001,2,29,Nottingham,3FCFD5
+937,Lawton Drive,53.0123945,-1.1898271,2,29,Nottingham,3FCFD5
+938,Duke Street,53.0024636,-1.1972852999999999,2,31,Nottingham,935E3A
+939,"Vernon Rd, Catchems Corner",52.9907168,-1.1853463,6,31,Nottingham,FED100
+940,Gordon Street,52.9885708,-1.1844035,6,31,Nottingham,FED100
+941,"St Albans Rd, Kersall Drive",52.99601195,-1.18079905,6,29,Nottingham,935E3A
+942,Sellers Wood Drive,52.997469,-1.1973405,2,31,Nottingham,E37222
+943,Coventry Court,52.995635199999995,-1.19738955,2,26,Nottingham,E37222
+944,Glenn's,52.9940467,-1.1977841,2,26,Nottingham,E37222
+945,Leonard Street,52.9926144,-1.19801915,2,26,Nottingham,E37222
+946,Headstocks,52.989919549999996,-1.2003261,2,26,Nottingham,E37222
+947,Piccadilly (2),52.997939,-1.18258045,6,29,Nottingham,935E3A
+948,Logan Street,52.9998072,-1.1842961,6,29,Nottingham,935E3A
+949,Cantrell Road (2),53.00204165,-1.1863402,6,29,Nottingham,935E3A
+950,Bancroft Street,53.00355025,-1.18741465,6,29,Nottingham,935E3A
+951,Bestwood Road (2),53.0050357,-1.1897115999999999,6,29,Nottingham,935E3A
+952,Carey Road,53.0053132,-1.19283605,6,29,Nottingham,935E3A
+953,Hazel Street,53.0037636,-1.1976561000000001,6,31,Nottingham,FED100
+954,Latham Street,53.0046363,-1.1984222999999998,6,31,Nottingham,FED100
+955,Rock Street,53.00666205,-1.19888405,6,31,Nottingham,FED100
+956,Crabtree Rd East,52.99700545,-1.19996425,6,31,Nottingham,FED100
+957,Hoewood Road,53.0076917,-1.1989321,6,31,Nottingham,FED100
+958,Sandhurst Road,53.0084824,-1.1988727,6,31,Nottingham,FED100
+959,Norwich Gardens turning circle,53.0100975,-1.199752,6,31,Nottingham,FED100
+960,"Bulwell, Morrisons Car Pk",53.0089903,-1.1902486,6,31,Nottingham,FED100
+961,Gainsford Crescent,52.99247870000001,-1.17166605,6,29,Nottingham,935E3A
+962,Teviot Road,52.9942034,-1.1753578,6,29,Nottingham,935E3A
+963,Eardley Road,52.9963567,-1.17799135,6,29,Nottingham,935E3A
+964,Gala Bingo,52.997605899999996,-1.17664895,6,29,Nottingham,935E3A
+965,Southglade Leisure Centre,52.9985422,-1.1723099000000001,6,29,Nottingham,935E3A
+966,Morrell Bank,52.99901105,-1.1699317,6,29,Nottingham,935E3A
+967,Riber Crescent,52.9925284,-1.1736466,6,29,Nottingham,935E3A
+968,Gorse Court,52.9944062,-1.1773802999999998,6,29,Nottingham,935E3A
+969,Gainsford Close,52.99348325,-1.1700526500000001,6,29,Nottingham,935E3A
+970,Pavior Road,52.99501735,-1.16703585,6,29,Nottingham,935E3A
+971,Carnwood Road,52.994170499999996,-1.1622992499999998,6,29,Nottingham,935E3A
+972,"Arnold Rd, Landcroft Cres",52.99433955,-1.15886175,6,29,Nottingham,935E3A
+973,"Collin St, Broadmarsh C1",52.9497016,-1.150098,3,25,Nottingham,6AADE4
+974,"Canal St, Broadmarsh C2",52.94871,-1.149343,0,25,Nottingham,002663
+975,"Canal St, Broadmarsh C3",52.948745,-1.148932,8,25,Nottingham,007A4D
+976,"Canal St, Broadmarsh C4",52.948771,-1.14868,2,25,Nottingham,3FCFD5
+977,Comery Avenue,52.9635188,-1.11800245,3,8,Nottingham,C1AFE5
+978,Porchester Road,52.96223495,-1.12005335,3,8,Nottingham,C1AFE5
+979,"Derby Rd, Canning Circus",52.955278899999996,-1.16391445,1,25,Nottingham,E37222
+980,"Ilkeston Rd, Canning Circus",52.95597395,-1.16367775,1,25,Nottingham,DA487E
+981,"Alfreton Rd, Canning Circus",52.956762749999996,-1.1633499,2,25,Nottingham,3FCFD5
+982,"Cinderhill Rd, Phoenix Pk",52.9878776,-1.2028144,2,26,Nottingham,E37222
+983,Broxtowe Lane (2),52.9815929,-1.1951202333333333,2,26,Nottingham,3FCFD5
+984,Llanberis Grove,52.97943815,-1.1930949499999999,2,26,Nottingham,3FCFD5
+985,Bar Lane (2),52.9781578,-1.1918677,2,26,Nottingham,3FCFD5
+986,Mill Street,52.98378663333333,-1.1876663666666667,6,26,Nottingham,FED100
+987,Basford Hall College,52.98315325,-1.1907988500000002,6,26,Nottingham,FED100
+988,Nuthall Road (2),52.982242400000004,-1.1943385499999999,6,26,Nottingham,FED100
+989,Basford Hall College (2),52.98431305,-1.1981133499999999,6,26,Nottingham,FED100
+990,"Nuthall Rd, Cinderhill Island",52.9860775,-1.202,6,26,Nottingham,FED100
+991,Greenwich Avenue,52.9855534,-1.1907763500000001,6,26,Nottingham,FED100
+992,Christina Avenue,52.987076900000005,-1.1947104,6,26,Nottingham,FED100
+993,Sycamore Rise,52.98759595,-1.19712905,6,26,Nottingham,FED100
+994,"Bagnall Rd, Tricornia Dr",52.98866165,-1.19909055,6,26,Nottingham,FED100
+995,Phoenix Park and Ride,52.9887649,-1.2064479,2,26,Nottingham,3FCFD5
+996,Racecourse Road,52.95030745,-1.1154655500000001,3,32,Nottingham,CD202C
+997,Greyhound Stadium,52.950587049999996,-1.1089703000000002,3,32,Nottingham,CD202C
+998,Candle Meadow,52.954665199999994,-1.09701855,3,9,Nottingham,CD202C
+999,Rectory Road,52.954804,-1.0924348,3,9,Gedling,6AADE4
+1000,Racecourse Park and Ride,52.9497505,-1.114262,3,32,Nottingham,CD202C
+1001,"Clifton Lane, Fabis Drive",52.916176,-1.1758175,7,1,Nottingham,002663
+1002,Orford Avenue,52.914488,-1.1751145,7,1,Nottingham,002663
+1003,Farnborough Rd Co-op,52.9127015,-1.17195,7,1,Nottingham,002663
+1004,Dovenby Road,52.910221500000006,-1.1715214999999999,7,1,Nottingham,002663
+1005,Rivergreen,52.907048,-1.174667,7,1,Nottingham,002663
+1006,"Sthchurch Dr, Clifton Library",52.903134,-1.1774105000000001,7,1,Nottingham,002663
+1007,"Southchurch Dr, Peacock",52.901559500000005,-1.1785549999999998,7,1,Nottingham,002663
+1008,Dungannon Road,52.899739499999995,-1.1798899999999999,7,1,Nottingham,002663
+1009,"Southchurch Dr, Holy Trinity",52.897686,-1.1806575,7,1,Nottingham,002663
+1010,The Fairham,52.900576674999996,-1.169394875,7,1,Nottingham,007A4D
+1011,Dungannon Road (2),52.9012185,-1.1728155,7,1,Nottingham,B5B6B3
+1012,Wheatacre Road,52.9015897,-1.1758239,7,1,Nottingham,B5B6B3
+1013,"Green Lane, Peacock",52.9018995,-1.1770175,7,1,Nottingham,B5B6B3
+1014,Scafell Way,52.8939897,-1.1857342,7,1,Nottingham,FFFFFF
+1015,"Summerwood La, Manesty Cres",52.89295215,-1.1818319000000002,7,1,Nottingham,FFFFFF
+1016,Clifton Leisure Centre,52.90529,-1.1758674999999998,7,1,Nottingham,002663
+1017,Highbank Drive,52.896748,-1.182808,7,1,Nottingham,002663
+1018,Lark Hill Village,52.897899,-1.192108,7,1,Nottingham,FFFFFF
+1019,Pastures Avenue,52.89683305,-1.18543285,7,1,Nottingham,002663
+1020,Clifton Park and Ride,52.896431,-1.19429,1,1,Nottingham,005581
+1021,Bransdale Road,52.897195999999994,-1.189876,7,1,Nottingham,002663
+1022,The Crusader,52.9051056,-1.1916117499999999,7,1,Nottingham,B5B6B3
+1023,Myrtus Close,52.905567899999994,-1.1942201,7,1,Nottingham,B5B6B3
+1024,Lilac Court,52.9045195,-1.196014,7,1,Nottingham,B5B6B3
+1025,"Clifton, Hartness Rd",52.903323,-1.196586,7,1,Nottingham,B5B6B3
+1026,"Nobel Rd, Fleming Gdns",52.9028165,-1.1921495,7,1,Nottingham,002663
+1027,Krebs Close,52.9015495,-1.194158,7,1,Nottingham,002663
+1028,Todd Close,52.899888,-1.1943745,7,1,Nottingham,002663
+1029,Harden Court,52.8996974,-1.1921984,0,1,Nottingham,002663
+1030,Varney Road,52.9093635,-1.172906,7,1,Nottingham,002663
+1031,Southchurch Drive,52.9118,-1.170482,7,1,Nottingham,002663
+1032,Nobel Road Turn Round,52.8996019,-1.1913676,7,1,Nottingham,002663
+1033,Southchurch Drive (2),52.909707,-1.167933,8,1,Nottingham,007A4D
+1034,Farnborough School,52.908814050000004,-1.1675975,8,1,Nottingham,007A4D
+1035,Clifton Sports Centre,52.90631955,-1.1669762000000001,8,1,Nottingham,007A4D
+1036,"Farnboro' Rd, Sumburgh Rd",52.903033300000004,-1.1669128500000001,8,1,Nottingham,007A4D
+1037,"Farnborough Rd, Dunkery Rd",52.898039,-1.170698,7,1,Nottingham,B5B6B3
+1038,Fairham School,52.896755375,-1.173512425,7,1,Nottingham,B5B6B3
+1039,Glencoyne Road,52.8967711,-1.1764652999999998,7,1,Nottingham,B5B6B3
+1040,"Farnboro' Rd, Holy Trinity",52.896999,-1.180054,7,1,Nottingham,B5B6B3
+1041,Dunkery Road,52.8984951,-1.1703671,7,1,Nottingham,B5B6B3
+1042,Greencroft,52.9135084,-1.1749162499999999,7,1,Nottingham,FFFFFF
+1043,Brinkhill Crescent,52.9126807,-1.1741857,7,1,Nottingham,FFFFFF
+1044,Woodbridge Avenue,52.911911,-1.175891,7,1,Nottingham,FFFFFF
+1045,Sunninghill Drive,52.9109534,-1.1772052999999998,7,1,Nottingham,FFFFFF
+1046,Sunninghill Drive Shops,52.9103729,-1.17972175,7,1,Nottingham,FFFFFF
+1047,Rivergreen Roundabout,52.909458799999996,-1.1801405,7,1,Nottingham,FFFFFF
+1048,Woodsford Grove,52.9081798,-1.1771682,7,1,Nottingham,FFFFFF
+1049,"Green Lane, Dalehead Road",52.9065475,-1.186178,8,1,Nottingham,007A4D
+1050,Langstrath Road,52.9046904,-1.1834719,8,1,Nottingham,007A4D
+1051,Whitegate Vale,52.90326425,-1.18136525,8,1,Nottingham,007A4D
+1052,Morrisons (2),52.9023238,-1.1792741,8,1,Nottingham,007A4D
+1053,Winscombe Mount,52.89576975,-1.1857030499999999,7,1,Nottingham,FFFFFF
+1054,Pastures Avenue South,52.89346895,-1.18514685,7,1,Nottingham,FFFFFF
+1055,Thistledown Road,52.893210749999994,-1.1835068,7,1,Nottingham,FFFFFF
+1056,Clarewood Grove,52.89260255,-1.1794157,7,1,Nottingham,FFFFFF
+1057,Breckswood Drive,52.8940809,-1.17477965,7,1,Nottingham,FFFFFF
+1058,"Clifton Lane, Nottm Trent Uni",52.911201000000005,-1.181845,0,1,Nottingham,002663
+1059,Clifton Green,52.907972,-1.186136,0,1,Nottingham,002663
+1060,"Clifton La, Crusader Island",52.9055645,-1.1890360000000002,0,1,Nottingham,002663
+1061,"Clifton Lane, The Dip",52.9014009,-1.19085835,7,1,Nottingham,002663
+1062,Clifton Pastures,52.8972435,-1.1908565,7,1,Nottingham,002663
+1063,The Farm House,52.895121,-1.1921,0,1,Nottingham,002663
+1064,"Clifton Lane, Clifton Green",52.908189,-1.186281,0,1,Nottingham,002663
+1065,NTU Clifton Campus,52.912799,-1.183488,0,1,Nottingham,002663
+1066,"City, Elite E1",52.955021,-1.14977,8,25,Nottingham,007A4D
+1067,"City, Elite E2",52.954997,-1.150113,1,25,Nottingham,E37222
+1068,"Sherwood Rise, Gregory Blvd",52.96863055,-1.1559211999999999,6,27,Nottingham,FED100
+1069,Berridge Road,52.97059245,-1.15811665,6,27,Nottingham,FED100
+1070,"Mansfield Rd, Redcliffe Rd",52.9689683,-1.1538210666666666,6,18,Nottingham,92D400
+1071,Forest Recreation Ground,52.96665845,-1.15354745,6,27,Nottingham,92D400
+1072,Forest Road,52.96421785,-1.15229985,6,27,Nottingham,FED100
+1073,Huntingdon Street,52.96269543333333,-1.1514412333333333,6,27,Nottingham,92D400
+1074,Woodborough Road,52.960285366666675,-1.1500691666666667,6,27,Nottingham,92D400
+1075,Frogmore Street,52.9614202,-1.1507913,6,27,Nottingham,FED100
+1076,"City, S Sherwood St G1",52.9564526,-1.1513054,0,25,Nottingham,002663
+1077,"City, S Sherwood St G2",52.9568665,-1.1513569,1,25,Nottingham,DA487E
+1078,"City, S Sherwood St G3",52.9565588,-1.1510801,6,27,Nottingham,92D400
+1079,Thorneywood Mt Top,52.96890355,-1.1204168,4,10,Gedling,00A1DE
+1080,Wheatfields Road,52.96754265,-1.1223801,4,10,Nottingham,00A1DE
+1081,Thirlmere Close,52.96534155,-1.1243975499999999,4,10,Nottingham,00A1DE
+1082,Edginton Street,52.963754050000006,-1.1261195000000002,4,10,Nottingham,00A1DE
+1083,Dowson Street,52.9624355,-1.1283569999999998,4,10,Nottingham,00A1DE
+1084,Ridgway Street,52.96113565,-1.1306981999999999,4,10,Nottingham,00A1DE
+1085,"Beacon Hill Rise, Nugent Gdns",52.96101515,-1.1345119000000001,4,10,Nottingham,00A1DE
+1086,Hawkridge Gardens,52.957909,-1.13699285,4,10,Nottingham,00A1DE
+1087,Roden Street,52.95627305,-1.1375985499999999,4,10,Nottingham,00A1DE
+1088,Kelvedon Gardens,52.9593046,-1.1366452,4,10,Nottingham,00A1DE
+1089,Victoria Leisure Centre,52.9558142,-1.1387912999999998,4,10,Nottingham,00A1DE
+1090,Fletcher Gate H1,52.9525927,-1.1458289,2,25,Nottingham,3FCFD5
+1091,George Street H2,52.9538269,-1.1449413,2,25,Nottingham,3FCFD5
+1092,Pryzm,52.95556845,-1.14397655,3,32,Nottingham,00A1DE
+1093,"Lwr Parliament St, Boston St",52.9543864,-1.1402561,3,32,Nottingham,CD202C
+1094,Hockley,52.9536508,-1.1404642,3,32,Nottingham,CD202C
+1095,"City, George Street H8",52.9550544,-1.1456167,7,25,Nottingham,002663
+1096,"Hempshill Va, Armstrong Rd",52.9958366,-1.2154518,6,31,Nottingham,FED100
+1097,Meadow Rise,52.99673945,-1.2133196499999999,6,31,Nottingham,FED100
+1098,Irwin Drive,52.99767325,-1.2097563999999998,6,31,Nottingham,FED100
+1099,Northern Cemetery,52.9978642,-1.2067132,6,31,Nottingham,FED100
+1100,"Crabtree Rd, Clayfield Close",52.99689695,-1.2052334999999998,6,31,Nottingham,FED100
+1101,Courtleet Way,52.995489649999996,-1.20315845,6,31,Nottingham,FED100
+1102,"Hempshill La, Northern Cemetery",52.997706,-1.2072525,6,31,Nottingham,FED100
+1103,"Hempshill Vale, Armstrong Rd",52.9956746,-1.215425,6,31,Nottingham,FED100
+1104,"City, Victoria Centre J1",52.9576836,-1.1487059,6,27,Nottingham,FFFFFF
+1105,"City, Victoria Centre J3",52.9562241,-1.1482731,1,25,Nottingham,E37222
+1106,"City, Victoria Centre J4",52.956017,-1.1482177,1,25,Nottingham,E37222
+1107,"City, Victoria Centre J5",52.9557194,-1.1480895,1,25,Nottingham,DA487E
+1108,"City, Victoria Centre J6",52.9555571,-1.1480183,1,25,Nottingham,DA487E
+1109,"City, King Street K1",52.954821,-1.149417,3,32,Nottingham,C1AFE5
+1110,"City, King Street K2",52.954623,-1.149421,3,32,Nottingham,C1AFE5
+1111,"City, King Street K3",52.954471,-1.149454,3,32,Nottingham,CD202C
+1112,Hillside for Gatehouse Lodge,52.94716865,-1.1844085,1,6,Nottingham,E37222
+1113,Triumph Road,52.9478531,-1.1826245,1,6,Nottingham,E37222
+1114,Faraday Road,52.94966905,-1.17805815,1,6,Nottingham,E37222
+1115,Savoy Cinema,52.951760750000005,-1.1730991,1,6,Nottingham,E37222
+1116,Harrington Drive,52.9530732,-1.1705212999999999,1,6,Nottingham,E37222
+1117,Seely Road,52.954512699999995,-1.16746455,1,6,Nottingham,E37222
+1118,Lenton Boulevard,52.9507805,-1.1756333,1,6,Nottingham,E37222
+1119,Showcase Cinema,52.93461295,-1.1724812500000001,7,6,Nottingham,005581
+1120,"Clifton Blvd, Clifton Br North",52.9304568,-1.1701355,7,6,Nottingham,B5B6B3
+1121,"Queens Dr, Clifton Br North",52.929780449999996,-1.16662255,7,30,Nottingham,002663
+1122,Tottle Road,52.93356665,-1.161082,7,30,Nottingham,002663
+1123,Pork Farms,52.93523615,-1.1607148999999999,7,30,Nottingham,002663
+1124,Queens Drive P+R (in),52.9287039,-1.1656539,7,30,Nottingham,002663
+1125,Queens Drive P+R (out),52.9287304,-1.1655939,7,30,Nottingham,002663
+1126,"Electric Av, Experian",52.93337165,-1.16403165,7,30,Nottingham,002663
+1127,B & Q Warehouse,52.931798799999996,-1.1640842999999998,7,30,Nottingham,002663
+1128,Bull Close Road,52.927973699999995,-1.1730839,7,30,Nottingham,002663
+1129,Power League,52.92631435,-1.17751135,7,30,Nottingham,002663
+1130,Riverside Farm Restaurant,52.9339629,-1.1618183,7,30,Nottingham,002663
+1131,"City, Maid Marian Way M1",52.9529001,-1.1536078,8,25,Nottingham,007A4D
+1132,"City, Maid Marian Way M2",52.9522841,-1.15295,1,25,Nottingham,002663
+1133,"City, Maid Marian Way M3",52.9512793,-1.1519872,3,25,Nottingham,E37222
+1134,"City, Maid Marian Way M4",52.9511619,-1.1519002,2,25,Nottingham,3FCFD5
+1135,"City, Maid Marian Way M5",52.9501066,-1.1514148,0,25,Nottingham,002663
+1136,"City, Maid Marian Way M6",52.9528031,-1.1538776,0,25,Nottingham,002663
+1137,Huntingdon Street (2),52.96022845,-1.148187,5,27,Nottingham,FFFFFF
+1138,Shelton St,52.9616689,-1.14659545,5,27,Nottingham,FFFFFF
+1139,Peas Hill Road,52.9631301,-1.1454053499999999,5,27,Nottingham,FFFFFF
+1140,Cranmer Street,52.96533855,-1.1443493,5,17,Nottingham,FFFFFF
+1141,Bowers Avenue,52.9666927,-1.1438982,5,17,Nottingham,FFFFFF
+1142,"Woodboro'Rd, Hungerhill Road",52.96787435,-1.14319735,5,17,Nottingham,FFFFFF
+1143,Alexandra Court,52.9699053,-1.14185425,5,17,Nottingham,FFFFFF
+1144,Dagmar Grove,52.97281555,-1.1396521499999999,5,17,Nottingham,FFFFFF
+1145,Malvern Road (2),52.97474645,-1.1375289,5,17,Nottingham,FFFFFF
+1146,"Woodboro' Rd, Ransom Rd Top",52.977337000000006,-1.1358837,5,17,Nottingham,FFFFFF
+1147,Private Road,52.978480899999994,-1.1349448500000001,5,17,Nottingham,FFFFFF
+1148,Mapperley Rise,52.97979695,-1.1329674,5,17,Nottingham,FFFFFF
+1149,Belvoir Street,52.980864600000004,-1.1296022,5,17,Nottingham,FFFFFF
+1150,Porchester Road (2),52.981369,-1.12789405,5,17,Nottingham,FFFFFF
+1151,Maurice Drive,52.9805252,-1.13421145,4,33,Nottingham,00A1DE
+1152,Gordon Rise,52.9806637,-1.136562,4,33,Nottingham,00A1DE
+1153,Arkwright Street,52.9460449,-1.1466276,8,25,Nottingham,007A4D
+1154,Lammas Gardens,52.944670650000006,-1.1436708,8,25,Nottingham,007A4D
+1155,Eugene Gardens,52.94336135,-1.1403780000000001,8,25,Nottingham,007A4D
+1156,"Meadows Way, Ryehill St",52.9406842,-1.140007,8,25,Nottingham,007A4D
+1157,"Trent Bridge, Victoria Embknt",52.93942625,-1.1382313499999999,8,25,Nottingham,007A4D
+1158,Ryehill Street,52.9409288,-1.14027,8,25,Nottingham,007A4D
+1159,"Queens Drive, Crossgate Drive",52.9377896,-1.1601373,7,30,Nottingham,002663
+1160,Traffic Street,52.94512245,-1.1496297000000002,7,25,Nottingham,002663
+1161,Wilford Road (2),52.944574349999996,-1.1547003999999998,7,30,Nottingham,002663
+1162,Castle Bridge Road,52.9433024,-1.1578876,7,30,Nottingham,002663
+1163,NG2 Business Park,52.94148615,-1.16037825,7,30,Nottingham,002663
+1164,Bridgeway Centre,52.94329665,-1.1476193000000001,7,25,Nottingham,002663
+1165,Houseman Gardens,52.9418072,-1.14927055,7,25,Nottingham,002663
+1166,Queens Walk,52.9417621,-1.1523965,7,25,Nottingham,002663
+1167,"Robin Hood Way, Soudan Dr",52.939772149999996,-1.15446665,7,25,Nottingham,002663
+1168,Riverside Way,52.93829275,-1.1569209,7,30,Nottingham,002663
+1169,Thrumpton Drive,52.9414012,-1.1547399,7,25,Nottingham,002663
+1170,"Robin Hood Way, Queens Walk",52.9418379,-1.1516808,7,25,Nottingham,002663
+1171,Manifold Gardens,52.9420673,-1.1473012,7,25,Nottingham,002663
+1172,Crossgate Drive,52.938283,-1.1599864000000002,7,30,Nottingham,002663
+1173,Wilford Crescent,52.9408019,-1.1457338,8,25,Nottingham,007A4D
+1174,Holgate Road,52.9390833,-1.14551465,8,25,Nottingham,007A4D
+1175,Collygate Road,52.93821365,-1.1439693499999999,8,25,Nottingham,007A4D
+1176,"Bathley St, Bunbury St",52.9387101,-1.14175735,8,25,Nottingham,007A4D
+1177,Portal Business Park,52.9439731,-1.1561185,7,30,Nottingham,002663
+1178,Ainsworth Drive,52.9394299,-1.1601332,7,30,Nottingham,002663
+1179,NG2 Homebase,52.942349,-1.160347,7,30,Nottingham,002663
+1180,Canal Street,52.9496369,-1.1423448,3,32,Nottingham,E37222
+1181,"Belward Street, Ice Arena",52.9528999,-1.1410596,3,32,Nottingham,E37222
+1182,Popham Street,52.949149,-1.14464,3,25,Nottingham,E37222
+1183,"City, Parliament St P1",52.955114,-1.150171,5,27,Nottingham,FFFFFF
+1184,"City, Parliament St P2",52.955139,-1.149828,6,27,Nottingham,92D400
+1185,"City, Parliament St P3",52.955146,-1.149589,6,27,Nottingham,92D400
+1186,"City, Parliament St P4",52.955176,-1.148785,6,27,Nottingham,522398
+1187,"City, Parliament St P5",52.955191,-1.148413,6,27,Nottingham,522398
+1188,"City, Queen Street Q1",52.954394,-1.150036,5,27,Nottingham,FFFFFF
+1189,"City, Queen Street Q2",52.9546199,-1.1502249,4,32,Nottingham,00A1DE
+1190,"City, Queen Street Q3",52.954792,-1.1504,4,32,Nottingham,00A1DE
+1191,University East Entrance,52.9409983,-1.1845692,1,6,Nottingham,E37222
+1192,"Derby Rd, QMC Main Entrance",52.9450162,-1.18843005,1,6,Nottingham,E37222
+1193,QMC,52.9460757,-1.1869294,1,6,Nottingham,E37222
+1194,QMC Derby Road,52.9437642,-1.1893836,7,6,Nottingham,B5B6B3
+1195,Medical School,52.9427912,-1.1877648,1,6,Nottingham,B5B6B3
+1196,Dunkirk,52.9409514,-1.1829778,1,6,Nottingham,B5B6B3
+1197,QMC Forecourt (stop QM08),52.9448919,-1.1873385,7,6,Nottingham,B5B6B3
+1198,Highurst Street,52.9560665,-1.166616,1,25,Nottingham,DA487E
+1199,Albert Grove,52.9558808,-1.1702740500000002,1,25,Nottingham,DA487E
+1200,Rothesay Avenue,52.9557281,-1.1722196,1,25,Nottingham,DA487E
+1201,Radford Boulevard,52.9556411,-1.1756648666666667,1,25,Nottingham,DA487E
+1202,Middleton Street,52.9555081,-1.1793914,1,28,Nottingham,DA487E
+1203,Faraday Road (2),52.9554607,-1.18230245,1,28,Nottingham,DA487E
+1204,Jubilee Campus,52.9552967,-1.1878729,1,28,Nottingham,DA487E
+1205,Triumph Road (2),52.9554736,-1.1874528,1,28,Nottingham,DA487E
+1206,"Ilkeston Rd, Highurst St",52.9562001,-1.1677299,1,25,Nottingham,DA487E
+1207,Peveril Street,52.96014125,-1.1688824,2,25,Nottingham,3FCFD5
+1208,"Alfreton Rd, Bentinck Rd",52.961241,-1.1699556,2,25,Nottingham,3FCFD5
+1209,Boden Street,52.95848555,-1.1667332,2,25,Nottingham,3FCFD5
+1210,Newdigate Street,52.957838,-1.1654058,2,25,Nottingham,3FCFD5
+1211,Chadwick Road,52.96514689999999,-1.18095835,2,7,Nottingham,3FCFD5
+1212,"Alfreton Rd, Gregory Blvd",52.964238566666666,-1.1787322333333334,2,7,Nottingham,3FCFD5
+1213,Bridlington Street,52.963639,-1.1761033,2,7,Nottingham,3FCFD5
+1214,Player Street,52.96287755,-1.173892,2,7,Nottingham,3FCFD5
+1215,Hartley Road,52.961926899999995,-1.17163225,2,25,Nottingham,3FCFD5
+1216,"Triumph Road, Jubilee Campus",52.952821,-1.184749,1,6,Nottingham,FFFFFF
+1217,"Triumph Road, Triumph Road",52.94909925,-1.1827722,1,6,Nottingham,005581
+1218,"Jubilee Campus, The Exchange",52.9540181,-1.1875693,1,6,Nottingham,005581
+1219,Newark Hall,52.9530812,-1.1859793,1,6,Nottingham,005581
+1220,Innovation Park,52.950494,-1.183671,1,6,Nottingham,005581
+1221,Rise Park Bus Terminus,53.01027445,-1.174030525,2,14,Nottingham,3FCFD5
+1222,Rise Park Road East,53.0101598,-1.1772745,2,14,Nottingham,3FCFD5
+1223,Rise Park Road West,53.01037905,-1.1829938,2,14,Nottingham,3FCFD5
+1224,"Bestwd Pk Dr E, Rise Pk Rd E",53.0103028,-1.1784493,2,14,Nottingham,3FCFD5
+1225,Pine Hill Close,53.0099207,-1.1713172,2,14,Nottingham,522398
+1226,Nottingham Station S1,52.948067,-1.147545,7,25,Nottingham,002663
+1227,Nottingham Station S2,52.947978,-1.1475,0,25,Nottingham,002663
+1228,Nottingham Station S4,52.947021,-1.147025,8,25,Nottingham,FFFFFF
+1229,Nottingham Station S5,52.94776,-1.1476059,8,25,Nottingham,007A4D
+1230,Nottingham Station S6,52.9478592,-1.1476486,0,25,Nottingham,002663
+1231,Nottingham Station S7,52.947256,-1.147126,8,25,Nottingham,007A4D
+1232,"St Ann's, Kildare Road terminus",52.9704332,-1.1242574,4,33,Nottingham,00A1DE
+1233,Brewsters Road,52.96849745,-1.1256813499999998,4,33,Nottingham,00A1DE
+1234,Botany Avenue,52.96719425,-1.12756145,4,33,Nottingham,00A1DE
+1235,"St Ann's Well Rd, Ransom Road",52.9646933,-1.1309991,4,33,Nottingham,00A1DE
+1236,Luther Close,52.9638466,-1.1326166,4,33,Nottingham,00A1DE
+1237,"St Ann's Well Rd, Robin Hd Chase",52.9615689,-1.1371063000000001,4,33,Nottingham,00A1DE
+1238,Hedderley Walk,52.9592973,-1.14122315,4,33,Nottingham,00A1DE
+1239,Curzon Street (2),52.9571438,-1.14240465,4,33,Nottingham,00A1DE
+1240,Ransom Road,52.9649796,-1.1308147,4,33,Nottingham,00A1DE
+1241,Gilpet Avenue,52.9693459,-1.1261481500000001,4,33,Nottingham,00A1DE
+1242,Gedney Avenue,52.97114955,-1.12692335,4,33,Nottingham,00A1DE
+1243,Brewsters Road Top,52.97104725,-1.12829545,4,33,Nottingham,00A1DE
+1244,Blundell Close,52.96898205,-1.1304738,4,33,Nottingham,00A1DE
+1245,Ransom Road (2),52.967992800000005,-1.13103715,4,33,Nottingham,00A1DE
+1246,Lotus Close,52.96560015,-1.1339215500000002,4,33,Nottingham,00A1DE
+1247,Abbotsford Drive,52.96518145,-1.1381659,4,33,Nottingham,00A1DE
+1248,"Abbotsford Dr, Robin Hood Chase",52.96363615,-1.1413977499999999,4,33,Nottingham,00A1DE
+1249,Penrhyn Close,52.961235099999996,-1.14315745,4,33,Nottingham,00A1DE
+1250,Comyn Gardens,52.958744300000006,-1.14282595,4,33,Nottingham,00A1DE
+1251,"St Ann's, Kildare Road",52.970487000000006,-1.12397075,4,33,Nottingham,00A1DE
+1252,Landmere Gardens,52.9728322,-1.1240823,4,33,Nottingham,00A1DE
+1253,The Chestnuts,52.97432775,-1.1251318000000001,4,33,Nottingham,00A1DE
+1254,Boynton Drive,52.97588845,-1.1264927500000002,4,33,Nottingham,00A1DE
+1255,Elliott Durham Nature Area,52.97749635,-1.1281582,4,33,Nottingham,00A1DE
+1256,"The Wells Rd, Woodboro' Rd",52.97970235,-1.1304745500000002,4,33,Nottingham,00A1DE
+1257,Hucknall Road (2),52.97171415,-1.15277115,6,18,Nottingham,92D400
+1258,Tavistock Drive,52.9732039,-1.1517815,6,18,Nottingham,92D400
+1259,Church Drive,52.975239,-1.15037895,6,18,Nottingham,92D400
+1260,Bingham Road,52.977444399999996,-1.14889845,6,18,Nottingham,92D400
+1261,"Sherwood, Haydn Rd",52.9806396,-1.1469292,6,18,Nottingham,92D400
+1262,Sherwood Shops,52.9828718,-1.1452268333333333,6,18,Nottingham,92D400
+1263,Magnus Road,52.9845379,-1.1439774,6,18,Nottingham,92D400
+1264,Rushcliffe Rise,52.9907119,-1.139967,6,16,Gedling,92D400
+1265,"City Hospl, Main Entrance",52.9915908,-1.1572614,4,18,Nottingham,FFFFFF
+1266,Day Surgery Unit,52.9898462,-1.16099,4,18,Nottingham,FFFFFF
+1267,Five Ways,52.988614150000004,-1.1485895,7,18,Nottingham,522398
+1268,"City Hospital, Purple Car Park",52.991861,-1.153472,4,18,Nottingham,FFFFFF
+1269,"City Hospl, Radiotherapy",52.991962,-1.1550939,4,18,Nottingham,FFFFFF
+1270,Yellow Car Park,52.9900714,-1.1510151,4,18,Nottingham,FFFFFF
+1271,"Sherwood, Winchester St",52.9813533,-1.1461704,6,18,Nottingham,92D400
+1272,Haydn Road (2),52.9796267,-1.1473364,6,18,Nottingham,92D400
+1273,"Valley Rd, Mansfield Rd",52.9921943,-1.1410922000000001,7,16,Nottingham,B5B6B3
+1274,Linby Close,52.9912789,-1.1444252000000001,7,18,Nottingham,B5B6B3
+1275,"Valley Rd, Edwards La",52.9882158,-1.1503925000000002,7,18,Nottingham,B5B6B3
+1276,Whatton Rise,52.9878186,-1.1533126,7,18,Nottingham,B5B6B3
+1277,"Valley Rd, Hucknall Rd",52.987347650000004,-1.15725465,7,18,Nottingham,B5B6B3
+1278,Sherwood Manor,52.9840611,-1.1451785,6,18,Nottingham,522398
+1279,Perry Road (2),52.9854363,-1.1476539,6,18,Nottingham,522398
+1280,Ribblesdale Road,52.9912215,-1.15083255,6,18,Nottingham,522398
+1281,"Edwards La, City Hospital",52.99321175,-1.15196305,6,18,Nottingham,522398
+1282,Arnold Road,52.9955981,-1.1531679000000001,6,14,Nottingham,522398
+1283,"Magnus Rd, Perry Road",52.9848158,-1.1463702,6,18,Nottingham,522398
+1284,Mansfield Road (2),52.971574000000004,-1.1539205,6,18,Nottingham,935E3A
+1285,Ebury Road,52.97348705,-1.15493305,6,18,Nottingham,935E3A
+1286,Bernard Street,52.97581915,-1.1561013500000001,6,18,Nottingham,935E3A
+1287,Teesdale Road,52.97839075,-1.1568108000000001,6,18,Nottingham,935E3A
+1288,Leonard Avenue,52.980804649999996,-1.15747135,6,18,Nottingham,935E3A
+1289,Perry Road (3),52.98278185,-1.1580211999999999,6,18,Nottingham,935E3A
+1290,Valley Road (5),52.9863243,-1.1593675,6,18,Nottingham,935E3A
+1291,"Hucknall Rd, City Hospital",52.988474700000005,-1.1609593,6,18,Nottingham,935E3A
+1292,Heathfield Road,52.9897799,-1.1656170499999998,6,18,Nottingham,935E3A
+1293,Arnold Road (2),52.9908096,-1.16952285,6,29,Nottingham,935E3A
+1294,Sherwood Vale,52.98105525,-1.1391160999999999,4,33,Nottingham,00A1DE
+1295,Cavendish Vale,52.981061,-1.1417747,4,33,Nottingham,00A1DE
+1296,"Sherwood, Mansfield Street",52.9817591,-1.14446435,4,33,Nottingham,00A1DE
+1297,Briarwood Court,52.9822681,-1.1371556,4,33,Nottingham,00A1DE
+1298,"Winwood Hts, Winchester Ct",52.9827619,-1.1370564,4,33,Nottingham,00A1DE
+1299,Silverdale,52.920550399999996,-1.1663313,7,1,Nottingham,002663
+1300,Westerfield Way,52.916653350000004,-1.16569965,7,1,Nottingham,FFFFFF
+1301,"Silverdale, Monksway",52.9149425,-1.1633902,7,1,Nottingham,FFFFFF
+1302,The Hollows,52.9154063,-1.1641397,7,1,Nottingham,FFFFFF
+1303,Quinton Close,52.9190708,-1.1649467,7,1,Nottingham,FFFFFF
+1304,Alma Road,52.9591286,-1.12486545,3,8,Nottingham,C1AFE5
+1305,Randolph Street,52.95781395,-1.1282489999999998,3,8,Nottingham,C1AFE5
+1306,"Carlton Rd, St. Matthias Rd",52.95689635,-1.13061205,3,8,Nottingham,C1AFE5
+1307,St Chads Road,52.9559505,-1.1328118,3,8,Nottingham,C1AFE5
+1308,Handel Street,52.9553957,-1.13440085,3,8,Nottingham,C1AFE5
+1309,Marmion Road,52.9612356,-1.1216741,3,8,Nottingham,C1AFE5
+1310,Lower Eldon Street,52.95030355,-1.13447275,3,32,Nottingham,CD202C
+1311,Meadow Lane (2),52.949224,-1.128831,3,32,Nottingham,CD202C
+1312,"Colwick Road, Trent Lane",52.9501651,-1.1235505,3,32,Nottingham,CD202C
+1313,Lyndhurst Road,52.95064785,-1.12197045,3,32,Nottingham,CD202C
+1314,Colwick Crossing,52.95120705,-1.11858035,3,32,Nottingham,CD202C
+1315,Trent Lane,52.949707,-1.1248249,3,32,Nottingham,CD202C
+1316,Pennyfoot Street,52.95161446666666,-1.1369360000000002,3,32,Nottingham,CD202C
+1317,Eyre Street,52.95303225,-1.13575045,3,13,Nottingham,CD202C
+1318,"Sneinton Rd, Windmill Lane",52.95192,-1.132138,3,13,Nottingham,CD202C
+1319,Lord Nelson Street,52.9517597,-1.12707575,3,13,Nottingham,CD202C
+1320,Sandringham Road,52.9533498,-1.1238657,3,13,Nottingham,CD202C
+1321,Edale Road,52.9546581,-1.12147245,3,13,Nottingham,CD202C
+1322,Skipton Circus,52.956539649999996,-1.11819655,3,13,Nottingham,CD202C
+1323,"Sneinton Dale, Cardale Rd",52.95849375,-1.1156111000000002,3,13,Nottingham,CD202C
+1324,"Dale Street, Windmill Lane",52.9512997,-1.1311634,3,13,Nottingham,CD202C
+1325,Lees Hill Street,52.949008,-1.1300186,3,32,Nottingham,CD202C
+1326,Racecourse Road (2),52.9486838,-1.1177461,3,32,Nottingham,6AADE4
+1327,Virgin Media,52.94787715,-1.1205085000000001,3,32,Nottingham,6AADE4
+1328,"Daleside Rd, Trent La",52.94656675,-1.12444185,3,32,Nottingham,6AADE4
+1329,Poulton Drive,52.9463194,-1.1268653,3,32,Nottingham,6AADE4
+1330,Southwell Road,52.953367400000005,-1.1379543,3,32,Nottingham,CD202C
+1331,Lace Way,52.9496412,-1.1379799,3,32,Nottingham,6AADE4
+1332,City Link (east),52.9495687,-1.1354214,3,32,Nottingham,6AADE4
+1333,Lady Bay Retail Park,52.9473097,-1.1319764499999998,3,32,Nottingham,6AADE4
+1334,"Strelley Road, ASDA",52.97381465,-1.2185983500000002,1,7,Nottingham,3FCFD5
+1335,Helston Drive,52.973685,-1.22213005,1,7,Nottingham,3FCFD5
+1336,St Michaels Ave,52.9728075,-1.2281845,2,7,Nottingham,E37222
+1337,"Strelley Rd, Melbury Rd",52.9721424,-1.2309811,2,7,Nottingham,3FCFD5
+1338,"Moor Road, The Rose",52.97338875,-1.22701255,2,7,Nottingham,3FCFD5
+1339,Morris Road,52.97525245,-1.2295259,2,7,Nottingham,3FCFD5
+1340,"Strelley, Flamsteed Rd",52.97630825,-1.2287625,2,7,Nottingham,3FCFD5
+1341,Moor Road,52.9732485,-1.226881,1,7,Nottingham,E37222
+1342,"Princess Blvd, Greymede Av",52.97751945,-1.2368964,2,7,Nottingham,3FCFD5
+1343,Underwood Mews,52.9767492,-1.2366419,2,7,Nottingham,3FCFD5
+1344,"Hoewood Rd, Bacton Ave",53.0071321,-1.2012673999999999,6,31,Nottingham,FED100
+1345,"Hoewood Rd, Bardney Dr",53.0056091,-1.2047381,6,31,Nottingham,FED100
+1346,Catherine Close,53.00364545,-1.2075163,6,31,Nottingham,FED100
+1347,Aldi,53.00400655,-1.2097674,6,31,Nottingham,FED100
+1348,Camberley Road,53.005047,-1.2121254,6,31,Nottingham,FED100
+1349,Stoney Houghton Gardens,53.0050522,-1.2142713,6,31,Nottingham,FED100
+1350,Corben Gardens,53.003625,-1.216169,6,31,Nottingham,FED100
+1351,Rowan Gardens (out),53.002592,-1.2174454,6,31,Nottingham,FED100
+1352,"Snape Wood, Rowan Gdns (in)",53.0031286,-1.2170185,6,31,Nottingham,FED100
+1353,Stoney Houghton Gdns.,53.0049193,-1.2145718,6,31,Nottingham,FED100
+1354,"Sellers Wd Dr, Camberley Rd",53.0052093,-1.212197,6,31,Nottingham,FED100
+1355,Bardney Drive,53.0058506,-1.2045548,6,31,Nottingham,FED100
+1356,Dabell Avenue,53.0069315,-1.2129853,6,31,Nottingham,FED100
+1357,Coop Distribution Centre,53.0079709,-1.2138308,6,31,Nottingham,FED100
+1358,"Blenheim Ind Est, Widdowson Close",53.0080502,-1.2163034,6,31,Nottingham,FED100
+1359,Sellers Wood Drive (2),53.0029886,-1.21284095,6,31,Nottingham,FED100
+1360,Subway,53.000669599999995,-1.2147399499999998,6,31,Nottingham,FED100
+1361,Dabell Avenue (2),53.0073058,-1.2165703,6,31,Nottingham,FED100
+1362,"City, Victoria Centre T1",52.9560365,-1.1484406,6,27,Nottingham,935E3A
+1363,"City, Victoria Centre T2",52.9561986,-1.148482,6,27,Nottingham,935E3A
+1364,"City, Victoria Centre T3",52.9568111,-1.1486486,6,27,Nottingham,FED100
+1365,"City, Victoria Centre T4",52.9571354,-1.1487316,6,27,Nottingham,FED100
+1366,"Victoria Ctr, Rose of England T5",52.9583348,-1.1492589,5,27,Nottingham,FFFFFF
+1367,"Victoria Ctr, Rose of England T6",52.9586233,-1.1493723,6,27,Nottingham,92D400
+1368,"City, Cornerhouse T7",52.9562013,-1.1501046,0,25,Nottingham,002663
+1369,Duke Of St Albans,53.0096922,-1.1592489,2,14,Gedling,522398
+1370,Old Farm Road,53.00860243333333,-1.1696284666666668,6,14,Nottingham,935E3A
+1371,"Old Farm Rd, Knights Close",53.0055317,-1.1678096,6,14,Nottingham,522398
+1372,Stacey Avenue,53.0029109,-1.170982,6,14,Nottingham,935E3A
+1373,"Ridgeway, Tesco",53.003673750000004,-1.17661545,6,14,Nottingham,935E3A
+1374,Flaxton Way,53.0025304,-1.1737835,6,14,Nottingham,935E3A
+1375,Bradwell Drive West,53.00396055,-1.1681006,6,14,Nottingham,522398
+1376,"Bewcastle Rd, Duke Of St Albans",53.0097426,-1.158756,2,14,Gedling,522398
+1377,Edern Close,53.0004967,-1.16640885,6,14,Nottingham,935E3A
+1378,"Parkview Rd, Ridge Way",53.00281845,-1.1667589999999999,6,14,Nottingham,935E3A
+1379,Top Valley Social Club,53.00422455,-1.1647200999999998,6,14,Nottingham,522398
+1380,Bradwell Drive East,53.00504115,-1.16195475,6,14,Nottingham,522398
+1381,Verder Grove,53.00694955,-1.17591765,6,14,Nottingham,935E3A
+1382,Parkvale Academy,53.00841375,-1.1724340500000001,6,14,Nottingham,935E3A
+1383,Crossfield Drive,53.0078529,-1.1597615,6,14,Nottingham,522398
+1384,"Ridgeway, Crossfield Dr",53.0072142,-1.1596994,6,14,Nottingham,522398
+1385,Kyle View,53.00919795,-1.1618295,2,14,Nottingham,522398
+1386,Muirfield Road (2),53.0096214,-1.1664341999999999,2,14,Nottingham,522398
+1387,Stevenholme Cres,52.99864,-1.164805,6,14,Nottingham,935E3A
+1388,"City, Upper Parliament St U2",52.954659,-1.153201,1,25,Nottingham,DA487E
+1389,"City, Upper Parliament St U3",52.954529,-1.153799,2,25,Nottingham,3FCFD5
+1390,"City, Upper Parliament St U5",52.954921,-1.152065,0,25,Nottingham,002663
+1391,University Boulevard,52.9328708,-1.2003292,1,6,Broxtowe,FFFFFF
+1392,University South Entrance (UN04),52.937273,-1.188071,1,6,Nottingham,FFFFFF
+1393,"Dunkirk, Lace Street",52.93970215,-1.18301625,1,6,Nottingham,E37222
+1394,Uni S Entrance,52.937039,-1.188001,1,6,Nottingham,FFFFFF
+1395,Tennis Centre,52.93494025,-1.19328305,1,6,Broxtowe,FFFFFF
+1396,Paddling Pool,52.9326647,-1.2004222,1,6,Broxtowe,FFFFFF
+1398,"Derby Road, Charles Avenue",52.939679,-1.211759,1,4,Nottingham,E37222
+1399,Wollaton Park Gates,52.941806,-1.20565065,1,4,Nottingham,E37222
+1400,Lenton Hall,52.9435485,-1.20010275,1,4,Nottingham,E37222
+1401,Uni North Entrance,52.9444204,-1.1918551,1,4,Nottingham,E37222
+1402,Charles Avenue,52.9392218,-1.2130835,1,4,Nottingham,E37222
+1403,Winster Close,52.937031,-1.2148493,1,4,Broxtowe,E37222
+1404,Uni West Gate,52.93437025,-1.2060893,1,6,Nottingham,E37222
+1405,Manton Crescent,52.93519845,-1.2082837,1,6,Nottingham,E37222
+1406,"Woodside Rd, Hathern Green",52.9358945,-1.2115667,1,4,Nottingham,E37222
+1407,Derby Road,52.938075350000005,-1.21606125,1,4,Broxtowe,E37222
+1408,"Cut Through La, George Green Liby",52.9411143,-1.1923349,1,6,Nottingham,E37222
+1409,"Cut Through Lane, Library Rd",52.9389036,-1.1950991,1,6,Nottingham,005581
+1410,West Entrance,52.9348378,-1.2027478999999999,1,6,Nottingham,FFFFFF
+1411,Arts Centre,52.9390496,-1.1888021,1,6,Nottingham,E37222
+1412,"Univ Campus, Portland Hill",52.9394624,-1.1939876,1,6,Nottingham,E37222
+1413,"University Park Campus, East Dr",52.9387944,-1.1922591,1,6,Nottingham,E37222
+1414,"University Park, East Drive",52.9390247,-1.1917488,1,6,Nottingham,005581
+1415,"Beeston Lane, History",52.9363481,-1.204089,1,6,Nottingham,005581
+1416,"Beeston La, East Mids Conf Ctr",52.939861,-1.205185,1,6,Nottingham,005581
+1417,Derby Hall,52.9421624,-1.2024347,1,6,Nottingham,005581
+1418,Lenton and Wortley Hall,52.9423656,-1.1992315,1,6,Nottingham,005581
+1419,Greenfield Street,52.938489,-1.1857423,1,6,Nottingham,E37222
+1420,"City, Victoria Centre V1",52.9552736,-1.147354,3,32,Nottingham,CD202C
+1421,"City, Victoria Centre V2",52.95528,-1.146997,4,32,Nottingham,00A1DE
+1422,"City, Victoria Centre V3",52.955329,-1.146326,3,32,Nottingham,C1AFE5
+1423,"City, Victoria Centre V4",52.955325,-1.14579,3,32,Nottingham,C1AFE5
+1424,"City, Victoria Centre V5",52.9552224,-1.1452263,3,32,Nottingham,CD202C
+1425,"City, Victoria Centre W1",52.955165,-1.145957,3,25,Nottingham,E37222
+1426,"City, Victoria Centre W2",52.955185,-1.146254,2,25,Nottingham,3FCFD5
+1427,"City, Victoria Centre W3",52.955135,-1.146851,8,25,Nottingham,007A4D
+1428,"City, Victoria Centre W4",52.9551113,-1.1472828,8,25,Nottingham,007A4D
+1429,Wilford Green,52.9257006,-1.15918125,0,21,Nottingham,002663
+1430,Clifton Bridge South,52.921488249999996,-1.16675205,0,21,Nottingham,002663
+1431,Harvester PH,52.9256955,-1.1615864999999999,0,21,Nottingham,002663
+1432,Wilford Lane Tram Stop,52.9256013,-1.1552963,0,21,Nottingham,002663
+1433,Radford Road,52.97821285,-1.1789166,7,7,Nottingham,B5B6B3
+1434,Newport Drive,52.9755741,-1.1821313500000001,7,7,Nottingham,B5B6B3
+1435,"Western Blvd, Nuthall Rd",52.9733676,-1.1848238,7,7,Nottingham,B5B6B3
+1436,Newlyn Drive,52.970426,-1.1878127,7,7,Nottingham,B5B6B3
+1437,"Western Blvd, Bluecoat Sch",52.96858865,-1.18994665,7,7,Nottingham,B5B6B3
+1438,"Western Blvd, Newlyn Drive",52.9704199,-1.1882446,7,7,Nottingham,B5B6B3
+1439,Western Boulevard,52.97367535,-1.1864412500000001,2,26,Nottingham,3FCFD5
+1440,"Nuthall Rd, Basford Rd",52.9761254,-1.1891206,2,26,Nottingham,3FCFD5
+1441,"Nuthall Rd, Bar Lane",52.9771555,-1.1898907,2,26,Nottingham,3FCFD5
+1442,Basford Road (2),52.9755442,-1.1882677,2,26,Nottingham,3FCFD5
+1443,"Nuthall Rd, The Whitemoor",52.9706005,-1.1844142,2,26,Nottingham,3FCFD5
+1444,Aspley Lane,52.96798315,-1.18422525,2,26,Nottingham,3FCFD5
+1445,The Whitemoor,52.9705124,-1.1846839,2,26,Nottingham,3FCFD5
+1446,"Wollaton Rd, Ringwood Cres",52.9548468,-1.1957558,1,28,Nottingham,DA487E
+1447,Eton Grove,52.954763549999996,-1.19872705,1,28,Nottingham,DA487E
+1448,Brendon Road,52.955064,-1.20666305,1,28,Nottingham,DA487E
+1449,Wollaton Hall,52.9541418,-1.2119567999999998,1,28,Nottingham,DA487E
+1450,Rectory Gardens,52.9522912,-1.2169099,1,28,Nottingham,DA487E
+1451,"Wollaton, Admiral Rodney",52.9527714,-1.22159,1,28,Nottingham,DA487E
+1452,Parkside,52.9503536,-1.22578605,1,28,Nottingham,DA487E
+1453,Bramcote Drive,52.9492558,-1.2269963,1,28,Nottingham,DA487E
+1454,Arleston Drive,52.94949005,-1.2305494000000001,1,4,Nottingham,E37222
+1455,Humberston Road,52.94974305555556,-1.2357807,1,4,Nottingham,E37222
+1456,Wharfedale,52.949290500000004,-1.2407483,1,4,Nottingham,DA487E
+1457,Grangewood Road,52.9510128,-1.2387683,1,4,Nottingham,E37222
+1458,"Rosedale Dr, Wollaton Vale",52.9520209,-1.2417722,1,4,Nottingham,DA487E
+1459,"Wollaton Va, Rosedale Dr",52.95212205,-1.2414280500000001,1,4,Nottingham,E37222
+1460,"Wollaton Va, Grangewood Rd",52.9509538,-1.2379805,1,4,Nottingham,E37222
+1461,"Wollaton Rd, Rectory Gdns",52.9524,-1.2170568,1,28,Nottingham,DA487E
+1462,Old Coach Road,52.9547801,-1.2099282,1,28,Nottingham,DA487E
+1463,Ringwood Crescent,52.9550322,-1.1952463,1,28,Nottingham,DA487E
+1464,"Middleton Blvd, Jubilee Campus",52.9542587,-1.1925366,7,28,Nottingham,B5B6B3
+1465,Hawton Crescent,52.9511812,-1.190778,7,28,Nottingham,B5B6B3
+1466,Scalford Drive,52.94956395,-1.1909124,7,28,Nottingham,B5B6B3
+1467,Wollaton Hall Dr,52.94697805,-1.19070765,7,6,Nottingham,B5B6B3
+1468,"Middleton Blvd, Oundle Dr",52.9453037,-1.1910365,7,6,Nottingham,B5B6B3
+1469,Jubilee Campus (2),52.9543797,-1.1931446,7,28,Nottingham,B5B6B3
+1470,"Western Blvd, The Crown",52.9561638,-1.19110925,7,28,Nottingham,DA487E
+1471,"Wollaton Rd, Jubilee Campus",52.9553782,-1.1892855,1,28,Nottingham,DA487E
+1472,Marchwood Close,52.9551714,-1.1905993,1,28,Nottingham,DA487E
+1473,Firbeck Academy,52.95350935,-1.2439938,1,7,Nottingham,E37222
+1474,Bramcote Lane,52.9480298,-1.2278590999999999,1,4,Nottingham,E37222
+1475,Sheraton Drive,52.94626465,-1.2259929999999999,1,4,Nottingham,E37222
+1476,Wollaton Rise,52.944520499999996,-1.22459545,1,4,Nottingham,E37222
+1477,Parkside Rise,52.9423429,-1.2229007,1,4,Nottingham,E37222
+1478,Parkside (2),52.941034099999996,-1.21935275,1,4,Broxtowe,E37222
+1479,The Priory,52.9395245,-1.2167237,1,4,Broxtowe,E37222
+1480,"Wollaton Vale, The Priory",52.9395363,-1.2171402,1,4,Broxtowe,E37222
+1481,"Woodhall Rd, Hollinwell Ave",52.9553286,-1.1992004,1,28,Nottingham,FFFFFF
+1482,"Elvaston Rd, Lambourne Dr",52.956875,-1.2086247,1,28,Nottingham,FFFFFF
+1483,Woodyard Lane,52.9575178,-1.2093964,1,28,Nottingham,FFFFFF
+1484,Hallowell Drive,52.9588344,-1.2127219,1,28,Nottingham,FFFFFF
+1485,"Torvill Dr, Courtney Close",52.9583038,-1.2222589,1,28,Nottingham,FFFFFF
+1486,Dean Close,52.9569031,-1.2266456,1,28,Nottingham,FFFFFF
+1487,Bridge Road,52.9556763,-1.227382,1,28,Nottingham,FFFFFF
+1488,Brendon Road (2),52.9572724,-1.2062897,1,28,Nottingham,FFFFFF
+1489,Woodhall Road,52.9571641,-1.202198,1,28,Nottingham,FFFFFF
+1490,Sydney Road,52.9566562,-1.2001829,1,28,Nottingham,FFFFFF
+1491,Coventry Lane,52.9541553,-1.2452031,1,7,Nottingham,E37222
+1492,Hemlock Stone,52.948110549999996,-1.2292195000000001,1,28,Nottingham,DA487E
+1493,Bramcote Lane Shops,52.946513249999995,-1.2317556,1,4,Nottingham,DA487E
+1494,Grangewood Road (2),52.9477304,-1.24144215,1,4,Broxtowe,DA487E
+1495,Grangewood Court,52.9504914,-1.2387626,1,4,Nottingham,DA487E
+1496,"Middleton Blvd, Hawton Cres",52.952797,-1.19176,7,28,Nottingham,B5B6B3
+1497,Far Rye,52.9595518,-1.2165348,1,28,Nottingham,FFFFFF
+1498,Birdsall Avenue,52.95501,-1.2243632,1,28,Nottingham,FFFFFF
+1499,Kevin Road,52.9456722,-1.2344568,1,4,Nottingham,FFFFFF
+1500,Humberston Road (2),52.9469159,-1.2391379,1,4,Nottingham,FFFFFF
+1501,"City, Mount Street X2",52.9536113,-1.1537576,0,25,Nottingham,002663
+1502,Cathedral,52.955058,-1.1578824666666667,1,25,Nottingham,DA487E
+1503,Wollaton Street,52.9557182,-1.1580185,1,25,Nottingham,3FCFD5
+1504,Talbot Street,52.956104,-1.155317,1,25,Nottingham,DA487E
+1505,Tollhouse Hill,52.9548658,-1.1557129,1,25,Nottingham,3FCFD5
+1506,Clarendon Street,52.956119,-1.15746,1,25,Nottingham,DA487E

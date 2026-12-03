@@ -15,6 +15,7 @@
 | `code/service_sensitivity.py` | Next step 1: compares the full, NCT-only and core networks (NCT links with at least 10 buses a day) and sweeps the cut-off (writes to `outputs/service_sensitivity/`) |
 | `code/network_build.py` | Shared loader for the December analyses: reads the graphs `network_metrics.py` saved and smooths the timetable's whole-minute times along the road (26% of links showed 0 s) |
 | `code/null_models.py` | Latest supervisor meeting (Dec 2026): the real network against 10 Erdős–Rényi G(n, m), 10 edge-swap and 10 stub-matching configuration graphs on one battery of tests, plus theory checks (writes to `outputs/null_models/`, with `summary.md`) |
+| `code/null_models_pspace.py` | The same comparison in P-space (stops joined when a route serves both), for the "one space two space" note: ER, edge-swap and route-shuffle random graphs, stub matching's loops in both spaces, and the small-world test (writes to `outputs/null_models_pspace/`, with `summary.md`; needs `null_models.py` and `communities.py` run first) |
 | `code/communities.py` | Latest supervisor meeting: Louvain against Leiden, with and without walking links, directed communities, regions (districts, MSOAs, k-means) and 2011 census commuting communities (writes to `outputs/communities/`, with `summary.md`) |
 | `code/presentation_figures.py` | Two explanatory figures for the talk: the city centre as a weighted graph, and the three random-graph models (writes to `outputs/presentation_figures/`) |
 | `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 December |
@@ -44,6 +45,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe -I code\service_sensitivity.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --raw data\raw --out outputs\service_sensitivity
 .venv\Scripts\python.exe -I code\null_models.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\null_models
 .venv\Scripts\python.exe -I code\communities.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --raw data\raw --out outputs\communities
+.venv\Scripts\python.exe -I code\null_models_pspace.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --lspace outputs\null_models --partitions outputs\communities\stop_partitions.csv --out outputs\null_models_pspace
 .venv\Scripts\python.exe -I code\presentation_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\presentation_figures
 ```
 
