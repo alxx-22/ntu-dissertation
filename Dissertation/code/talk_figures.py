@@ -19,6 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))   # python -I does not 
 
 import matplotlib
 matplotlib.use("Agg")
+import matplotlib.font_manager
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -40,8 +41,10 @@ CENTRE = (52.9534, -1.1500)    # Old Market Square, approx.
 KM_PER_DEG = 111.32
 COS0 = np.cos(np.radians(CENTRE[0]))
 
+_FONTS = {f.name for f in matplotlib.font_manager.fontManager.ttflist}
 plt.rcParams.update({
-    "font.family": ["Arial", "DejaVu Sans"],
+    # Arial on Windows; on Linux its metric twin Liberation Sans (asking for a missing font floods the log)
+    "font.family": [f for f in ("Arial", "Liberation Sans", "DejaVu Sans") if f in _FONTS] or ["DejaVu Sans"],
     "font.size": 24 * PT,
     "text.color": INK2,
     "axes.labelcolor": INK2,
