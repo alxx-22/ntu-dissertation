@@ -13,6 +13,11 @@
 | `data/raw/dft_traffic/`, `census_od_2011/`, `imd2025/`, `ons_geography/`, `osm/` | Open data downloaded 24 Nov 2026 for the layer tests (Open Government Licence; OpenStreetMap data under ODbL) |
 | `code/network_metrics.py`, `code/network_figures.py` | Supervisor-meeting follow-up (29 Nov 2026): directed and undirected graphs weighted by road distance, 10-minute walking links over OpenStreetMap paths, edge betweenness, diameters, strongly connected components, modularity, centralities (writes to `outputs/network_metrics/`) |
 | `code/service_sensitivity.py` | Next step 1: compares the full, NCT-only and core networks (NCT links with at least 10 buses a day) and sweeps the cut-off (writes to `outputs/service_sensitivity/`) |
+| `code/network_build.py` | Shared loader for the December analyses: reads the graphs `network_metrics.py` saved and smooths the timetable's whole-minute times along the road (26% of links showed 0 s) |
+| `code/null_models.py` | Latest supervisor meeting (Dec 2026): the real network against 10 Erdős–Rényi G(n, m), 10 edge-swap and 10 stub-matching configuration graphs on one battery of tests, plus theory checks (writes to `outputs/null_models/`, with `summary.md`) |
+| `code/communities.py` | Latest supervisor meeting: Louvain against Leiden, with and without walking links, directed communities, regions (districts, MSOAs, k-means) and 2011 census commuting communities (writes to `outputs/communities/`, with `summary.md`) |
+| `code/presentation_figures.py` | Two explanatory figures for the talk: the city centre as a weighted graph, and the three random-graph models (writes to `outputs/presentation_figures/`) |
+| `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 December |
 | `Meeting follow-up - graph computations (2026-11-29).md` | Results of the follow-up, what to focus on in the presentation, suggested next steps, and the step-1 result (section 7) |
 | `docs/` | The research guide exported to Word and PDF (online version: see `LINKS.md` or `HANDOVER.md`) |
 | `presentation/` | Talk notes, the slide deck's source files (Claude Slides format) and PNG previews of the 10 slides |
@@ -37,7 +42,12 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe -I code\network_metrics.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --raw data\raw --out outputs\network_metrics
 .venv\Scripts\python.exe -I code\network_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics
 .venv\Scripts\python.exe -I code\service_sensitivity.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --raw data\raw --out outputs\service_sensitivity
+.venv\Scripts\python.exe -I code\null_models.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\null_models
+.venv\Scripts\python.exe -I code\communities.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --raw data\raw --out outputs\communities
+.venv\Scripts\python.exe -I code\presentation_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\presentation_figures
 ```
+
+The last three read the graphs that `network_metrics.py` saved, so run them after it. They take about 75 s, 15 s and 15 s.
 
 To measure one version of the network on its own, `network_metrics.py` also takes `--operators NCT` (keep only those operators) and `--min-link-buses 10` (drop links with fewer buses a day, both directions together).
 

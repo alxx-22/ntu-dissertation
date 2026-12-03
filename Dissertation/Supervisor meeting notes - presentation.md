@@ -57,3 +57,28 @@ Status as of 3 December 2026, before this week's new analyses. File paths are re
 - **Weights on random graphs.** ER and configuration graphs have no timetable. To compare time-weighted results, the real bus-link times are shuffled at random onto the random graph's edges. The same times are then placed at random.
 - **The Markov-chain method.** Each step picks two edges, a–b and c–d, and rewires them to a–d and c–b. The step is rejected if it would create a self-loop or a double edge. Every swap can be undone with the same probability, so the chain's long-run distribution is uniform over the simple graphs it can reach. The rule of thumb is about 10m swaps. A check: after that many, almost none of the original links survive.
 - **A second way to get exactly uniform samples**, as a check on the chain: use stub matching and keep only the samples with no loops. Each simple graph arises from the same number of stub matchings (the product of k_i! over the stops), so the kept graphs are exactly uniform. About 1 in 7 attempts succeeds here (task 3).
+
+## 5. Results of 3 December, and the new status of each task
+
+The scripts are `code/null_models.py`, `code/communities.py` and `code/presentation_figures.py`. Each output folder's `summary.md` has the full tables. Each random-graph value is the mean of 10 samples; the spread across samples is small (see the summaries).
+
+| # | Task | Now | Key numbers | Where |
+| --- | --- | --- | --- | --- |
+| 1 | Time weights | **Done** | The rounding is fixed: each trip's minutes are spread along the road distance. Links under 10 s fall from 26% to 0.3%; the median speed is 21 km/h. Mean journey time between all pairs of stops: 39.3 min by bus in the direction of travel, 34.4 min with walks of up to 10 minutes, and 29.9 min ignoring direction (no waiting time included) | `outputs/null_models/summary.md` |
+| 2, 4 | Every test on 10 ER and 10 configuration (Markov-chain) graphs | **Done** | Real against ER and configuration: mean path 33.5 against 7.5 and 9.9 stops, or 29.9 against 6.4 and 8.6 min; diameter 102 against 18 and 22 stops; clustering 0.107 against 0.001; Louvain Q 0.927 against 0.711 and 0.767; share of shortest paths on the busiest link 0.23 against 0.03 and 0.05; algebraic connectivity 0.0008 against 0.06 and 0.045; random failures needed to halve the network 0.11 against 0.31 and 0.29 (theory 0.29) | `outputs/null_models/` (`fig_battery.png`, `fig_robustness.png`) |
+| 3 | Stub matching | **Done** | 20,000 simulations against the theory: 0.969 self-loops (0.974), 0.948 double links (0.947), P(simple) 0.148 (0.146). Ten exactly uniform simple graphs, from stub matching with rejection, agree with the Markov chain on every measure. The chain loses the original links as e^(−2t) for t swaps per link | `fig_stub_matching.png`, `fig_swap_convergence.png` |
+| 6, 12 | Louvain against Leiden | **Done** | Unweighted: Louvain Q 0.927 with 34 communities, Leiden 0.929 with 37. They agree at NMI 0.89 on the real network but only 0.53–0.59 on random graphs: real communities are found whichever method is used. No community is disconnected under either method | `outputs/communities/` (`fig_louvain_vs_leiden.png`) |
+| 7 | Average shortest path | **Done** | See tasks 1 and 2 | — |
+| 8 | Regions | **Done; the choice of regions is still to confirm** | Districts keep 96.8% of links inside, but chance alone would put 33.1% inside because Nottingham city is half the network, so Q = 0.637 (the most possible with these sizes is 0.669). MSOAs: Q 0.758 (83 areas). 34 k-means regions: Q 0.872, 94% of the communities' 0.927. NMI with the communities: districts 0.49, MSOAs 0.75, k-means 0.75 | `fig_regions.png`, `district_contributions.csv` |
+| 9 | Walking | **Done** | With 10-minute walks: 22 communities (34 without), Q 0.853, NMI 0.79 with the bus-only communities. The city centre becomes one community. With 5-minute walks: 35 communities, NMI 0.84 | `fig_walking_communities.png` |
+| 10 | Directed | **Done** | Directed Louvain: Q 0.916 with 30 communities, NMI 0.85 with the undirected ones. The undirected communities score 0.913 on directed modularity, so direction changes little | `outputs/communities/summary.md` |
+| 11 | Quotient graph | **Waiting** for the weighting to be confirmed | — | — |
+| 13 | Commuting communities | **Done** | Bus commuters (2011, 32,899 journeys between 84 MSOAs): 5 communities, but weak (Q 0.11), because flows converge on the city centre. At the same scale (5 bus communities) the NMI is 0.52; 5 k-means regions give only 0.41, so bus commuting follows the bus network more than plain geography. All commuters: Q 0.22, NMI 0.49 against 0.55 for k-means | `fig_commuting.png`, `msoa_commuting_communities.csv` |
+| 5 | Slides | Outline updated with these numbers; waiting for the format | — | `presentation/outline - 7 slides.md` |
+
+Caveats to say out loud:
+
+- There is no waiting or transfer time, so changing buses is free.
+- The census flows are from 2011. The 2021 census was taken during lockdown.
+- Stops are placed in areas by the nearest population-weighted centre, not by boundaries.
+- Modularity is high for any sparse spatial graph, which is why every Q above is compared with random graphs or with geographic splits.
