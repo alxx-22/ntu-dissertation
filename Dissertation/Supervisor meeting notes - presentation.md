@@ -1,0 +1,59 @@
+# Supervisor meeting notes: the presentation
+
+These are the notes from the latest supervisor meeting, the one after the meeting covered by `Meeting follow-up - graph computations (2026-11-29).md`. They are the backbone of the presentation on **Monday 7 December 2026**: 7 slides, 10 minutes, then 2–3 minutes of questions. Typed up on 3 December 2026; the meeting date still needs adding.
+
+## 1. The notes, word for word
+
+> Weights context, 10 mins foot as we did, for buses, times between stops  
+> Erdos-rennyi graph, number of edges, not probability of edges, compare all analysis of normal graph vs ER graph Configuration graph will build same degrees but randomly connect again.
+>
+> Configuration cut ALL edges and random reconnection, possibility of loops, on one space two space, markov chain approach, or swap them, take 10 random graphs of conversational graph using markov chain approach and run all of same test,
+>
+> 7 slides
+>
+> What analysis do we actually want to do, modularity, average shortest path, modularity communities split out vs regions of cities, split city into different regions, to split graph, assign vertex to region, modularity score of each partition, then add in walking data, further connections via footpaths, directed case, quotient graph, treat each modula as a vertex basically higher level graph weighted by the lower level modularity score. Methods for computing communities, vains method? With and without walking network. Commute communities using vains and compare with communities of bus network.
+
+## 2. What the shorthand means
+
+Clarified by the student on 3 December:
+
+- **Weights:** weight edges by time. Walking links are the same as before (up to 10 minutes on foot, so 800 m at 80 m a minute). Bus links get the scheduled time between consecutive stops.
+- **"Number of edges, not probability of edges":** the Erdős–Rényi model G(n, m). It keeps exactly n = 1,496 stops and m = 1,911 links, and every graph with that n and m is equally likely. The other version, G(n, p), joins each pair with probability p, so the number of links varies.
+- **"Conversational graph":** the configuration graph (configuration model).
+- **"Modula":** a module, meaning a community.
+- **"Vains method":** the Louvain method. The existing results use Leiden, so compare the two.
+
+Still unclear. These are best readings to confirm, and the work that depends on them is on hold:
+
+| Note | Best reading | Other possible reading |
+| --- | --- | --- |
+| "possibility of loops, on one space two space" | The two kinds of loop that stub matching can create: a loop on **one** vertex (a self-loop) and a loop through **two** vertices (a double edge). This fits the sentence: cutting every edge and rejoining the ends at random can do both. | L-space and P-space. The supervisor would then want the null models in P-space (stops joined if one route serves both) as well as L-space |
+| "quotient graph … weighted by the lower level modularity score" | Louvain's aggregation step. Each community becomes one vertex. The edge between two communities is weighted by the bus links (or buses a day) between them, and a self-loop holds the links inside. Each vertex carries its community's share of the modularity, Q_c = l_c/m − (d_c/2m)², and these shares add up to Q. | Weight each edge between communities c and d by its modularity-matrix entry B_cd = e_cd − a_c a_d, meaning how much more the two are linked than chance. Merging c and d changes Q by 2B_cd. |
+| "regions of cities" | Official areas at two scales. Local authority districts (Nottingham, Rushcliffe, Gedling, Broxtowe and so on) cover the whole network, and census areas (MSOAs, about 7,000 residents each) give a finer split. The data for both is already in the repo. A third, purely geographic split as a baseline: k-means clusters of the stop positions, with as many clusters as there are communities. | City wards or postcode districts (NG1, NG2, …). These need a small download from the ONS. |
+
+## 3. The tasks and where each one stands
+
+Status as of 3 December 2026, before this week's new analyses. File paths are relative to `Dissertation/`.
+
+| # | Task | Status | What already exists | What is missing |
+| --- | --- | --- | --- | --- |
+| 1 | **Time weights.** Walking links up to 10 minutes on foot; bus links by scheduled time between stops | Partly done | `network_metrics.py` gives every bus link its median scheduled time and every walking link its walking time. The combined bus-and-walking graph is used for betweenness only: rankings barely move (Spearman 0.87) and walking carries 4.8% of the shortest-path load. Diameter by time: 88 min undirected, 128 min directed (`outputs/network_metrics/results.json`) | The mean shortest path in minutes, and time weights in the comparisons with random graphs. **New problem found on 3 Dec:** the timetable gives whole minutes, so 26% of bus links have a scheduled time of 0 s (the median is 60 s). They need fixing first |
+| 2 | **Erdős–Rényi G(n, m)**, and every analysis compared with it | Partly done | 20 samples in the first look, with hop statistics only (`outputs/first_look/network_statistics.csv`): mean path 7.5 stops (real 33.5), diameter 17.9 (real 102), 134 components (real 1), clustering 0.001 (real 0.107) | Modularity, betweenness, robustness and time-weighted paths, all on the same 10 samples |
+| 3 | **Configuration model by stub matching**: cut every edge into two half-edges and rejoin the ends at random. Every stop keeps its degree, but self-loops and double edges can appear | Not started | The theory is ready. With ν = Σk(k−1)/Σk = 1.95, expect ν/2 = 0.97 self-loops and ν²/4 = 0.95 double edges, and P(no loops at all) ≈ e^(−ν/2−ν²/4) = 0.15 | Simulate it and check the counts against the theory |
+| 4 | **Configuration model by the Markov-chain method**: swap the ends of two edges, many times. Take **10 samples and run every test** | Partly done | 20 swap samples in the first look, with hop statistics only: mean path 9.95, diameter 23.3. Modularity on 10 rewired copies: Q = 0.782 ± 0.003, against 0.929 for the real network (`outputs/network_metrics/results.json`). Robustness on 1 rewired copy: the network halves after removing 28.7% of stops at random, against 11.2% for the real network and 29.1% from theory (`outputs/first_look/results.json`) | One set of 10 swap samples through the full battery of tests |
+| 5 | **7 slides** | In progress | Outline in `presentation/outline - 7 slides.md` | The slides themselves, once the format is chosen |
+| 6 | **Modularity** | Done (Leiden) | Weighted by buses a day: 32 communities, Q = 0.904. Unweighted: 35 communities, Q = 0.929. NCT's 16 colour corridors used as a partition: Q = 0.803; their match with the communities is NMI 0.65, ARI 0.29 (`outputs/network_metrics/results.json`, `fig_communities.png`) | Louvain (task 12) and the random-graph comparison for ER (task 2) |
+| 7 | **Average shortest path** | Done in stops | 33.5 stops undirected, 38.2 directed (largest strongly connected part) | The mean shortest path in minutes, by bus and by bus plus walking |
+| 8 | **Communities against regions of the city**: put each stop in a region, then find the modularity of each partition and its match with the communities | Not started | Population-weighted centres for LSOAs (2021) and MSOAs (2011), and each LSOA's local authority from the 2025 deprivation file, all in `data/raw/` | Everything. The choice of regions needs confirming (section 2) |
+| 9 | **Add walking**: footpath links between stops, then redo the communities | Partly done | 10,088 walking links within 10 minutes, 8,301 of them not already bus links (`outputs/network_metrics/walking_links_10min.csv`) | Communities with walking links |
+| 10 | **Directed case** for communities | Not started | The directed graph exists: 2,670 links, reciprocity 0.57, 99.9% of stops in one strongly connected component | Directed modularity and communities |
+| 11 | **Quotient graph**: each community becomes one vertex of a higher-level graph | Not started | — | Waiting for the weighting to be confirmed (section 2) |
+| 12 | **Community methods**: Louvain and Leiden, with and without walking | Partly done | Leiden only (task 6) | Louvain, compared with Leiden on the same graphs |
+| 13 | **Commuting communities**: Louvain on census commuting flows, compared with the bus network's communities | Not started | 2011 census travel to work, MSOA to MSOA by mode (`data/raw/census_od_2011/wu03ew_msoa.zip`). `layer_tests.py` part B already reads it: 76 MSOAs near a stop, 31,905 bus commuters, bus 22% of commuting in that area | The commuting network, its communities and the comparison |
+
+## 4. Notes on method
+
+- **Time weights are for distances, not for modularity.** Shortest paths, diameter and betweenness need a length, so minutes are right for them. Modularity reads a weight as the strength of a tie: a link with weight 2 counts as two links. Weighting by minutes would make slow links look like strong ties. So the communities are found unweighted, which is the main result, with buses a day and 1/time as checks.
+- **Weights on random graphs.** ER and configuration graphs have no timetable. To compare time-weighted results, the real bus-link times are shuffled at random onto the random graph's edges. The same times are then placed at random.
+- **The Markov-chain method.** Each step picks two edges, a–b and c–d, and rewires them to a–d and c–b. The step is rejected if it would create a self-loop or a double edge. Every swap can be undone with the same probability, so the chain's long-run distribution is uniform over the simple graphs it can reach. The rule of thumb is about 10m swaps. A check: after that many, almost none of the original links survive.
+- **A second way to get exactly uniform samples**, as a check on the chain: use stub matching and keep only the samples with no loops. Each simple graph arises from the same number of stub matchings (the product of k_i! over the stops), so the kept graphs are exactly uniform. About 1 in 7 attempts succeeds here (task 3).
