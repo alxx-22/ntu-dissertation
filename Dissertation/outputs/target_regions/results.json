@@ -1,0 +1,251 @@
+{
+  "rules_min_area_ha": {
+    "university": 3.0,
+    "hospital": 5.0,
+    "shopping_centre": 1.0,
+    "retail_area": 2.5,
+    "commercial_area": 5.0,
+    "office": 0.2,
+    "college": 1.0
+  },
+  "named_points": [
+    "Lace Market"
+  ],
+  "access_m": 500.0,
+  "merge_m": 500.0,
+  "destinations": 64,
+  "zones": 41,
+  "not_served_by_a_stop_within_500m": [
+    {
+      "name": "Portland College",
+      "category": "college",
+      "area_ha": 10.535090962219238,
+      "nearest_stop_m": 8527.891132451015
+    },
+    {
+      "name": "Air and Space Institute",
+      "category": "college",
+      "area_ha": 1.1104369812011718,
+      "nearest_stop_m": 651.2799555389125
+    },
+    {
+      "name": "Sherwood Business Park",
+      "category": "commercial_area",
+      "area_ha": 79.82621637420654,
+      "nearest_stop_m": 7030.450477098122
+    },
+    {
+      "name": "British Geological Survey",
+      "category": "commercial_area",
+      "area_ha": 9.582629345703126,
+      "nearest_stop_m": 2598.06513492623
+    },
+    {
+      "name": "John Deere",
+      "category": "commercial_area",
+      "area_ha": 7.25844342956543,
+      "nearest_stop_m": 1091.142717784214
+    },
+    {
+      "name": "Nottinghamshire Police Headquarters",
+      "category": "commercial_area",
+      "area_ha": 7.052149263000488,
+      "nearest_stop_m": 2926.1848423908687
+    },
+    {
+      "name": "Newstead Court",
+      "category": "office",
+      "area_ha": 0.4180446090698242,
+      "nearest_stop_m": 7468.089199604919
+    },
+    {
+      "name": "Midland Aerospace",
+      "category": "office",
+      "area_ha": 0.40519065399169923,
+      "nearest_stop_m": 12468.434092342231
+    },
+    {
+      "name": "Loxley House",
+      "category": "office",
+      "area_ha": 0.32895827026367186,
+      "nearest_stop_m": 7340.02715878254
+    },
+    {
+      "name": "Oakstead Court",
+      "category": "office",
+      "area_ha": 0.29221066131591794,
+      "nearest_stop_m": 7396.401334699594
+    },
+    {
+      "name": "Bombardier",
+      "category": "office",
+      "area_ha": 0.24015922241210938,
+      "nearest_stop_m": 12494.602394046815
+    },
+    {
+      "name": "Pure Offices",
+      "category": "office",
+      "area_ha": 0.21387062225341796,
+      "nearest_stop_m": 7087.191264208503
+    },
+    {
+      "name": "Nationwide: Crash Repair Centre Ltd",
+      "category": "office",
+      "area_ha": 0.20177151641845703,
+      "nearest_stop_m": 1699.1121714865706
+    },
+    {
+      "name": "Giltbrook Retail Park",
+      "category": "retail_area",
+      "area_ha": 12.469046675109864,
+      "nearest_stop_m": 3749.579586178155
+    },
+    {
+      "name": "East Midlands Designer Outlet",
+      "category": "retail_area",
+      "area_ha": 9.055388919067383,
+      "nearest_stop_m": 12589.56714692409
+    },
+    {
+      "name": "Criftin Enterprise Centre",
+      "category": "retail_area",
+      "area_ha": 4.000642289733887,
+      "nearest_stop_m": 554.4537220513821
+    },
+    {
+      "name": "Chilwell Retail Park",
+      "category": "retail_area",
+      "area_ha": 3.7543024490356447,
+      "nearest_stop_m": 1448.5401600349173
+    },
+    {
+      "name": "Northgate Retail Park",
+      "category": "retail_area",
+      "area_ha": 2.691726013183594,
+      "nearest_stop_m": 973.0991035227631
+    },
+    {
+      "name": "Hucknall town centre",
+      "category": "town_centre",
+      "area_ha": 0.0,
+      "nearest_stop_m": 3013.0165429174845
+    },
+    {
+      "name": "Eastwood town centre",
+      "category": "town_centre",
+      "area_ha": 0.0,
+      "nearest_stop_m": 5958.7631466885805
+    },
+    {
+      "name": "Kirkby-in-Ashfield town centre",
+      "category": "town_centre",
+      "area_ha": 0.0,
+      "nearest_stop_m": 10395.218438233169
+    },
+    {
+      "name": "Kimberley town centre",
+      "category": "town_centre",
+      "area_ha": 0.0,
+      "nearest_stop_m": 2473.1016952450095
+    }
+  ],
+  "destinations_by_category": {
+    "office": 16,
+    "town_centre": 12,
+    "commercial_area": 9,
+    "retail_area": 9,
+    "university": 8,
+    "college": 5,
+    "hospital": 3,
+    "quarter": 1,
+    "shopping_centre": 1
+  },
+  "census_check": {
+    "msoas_near_network": 83,
+    "workers_in_them_2011": 274987,
+    "top_20_share_of_workers": 0.6318298683210479,
+    "top_20_with_destination_within_1km": 16,
+    "top_20_workers_covered_share": 0.8499640277418056,
+    "bus_commuters_to_msoas_with_destination_within_1km_share": 0.854825105432895,
+    "workers_in_msoas_with_destination_within_1km_share": 0.7399804354387662
+  },
+  "minutes_to_nearest_destination": {
+    "median": 5.218879059593007,
+    "p90": 11.765626362628431,
+    "max": 41.92097875526827,
+    "share_within_15": 0.9331550802139037,
+    "share_within_30": 0.9893048128342246
+  },
+  "partitions": {
+    "catchment_time": {
+      "label": "Catchments by travel time",
+      "parts": 40,
+      "Q_bus": 0.8622734445788943,
+      "Q_bus_plus_walk": 0.7236683801642546,
+      "nmi_with_catchments": 1.0,
+      "ari_with_catchments": 1.0,
+      "nmi_with_louvain_bus": 0.7410654699571338,
+      "nmi_with_louvain_bus_walk": 0.7471647949566727
+    },
+    "catchment_straight_line": {
+      "label": "Catchments by straight-line distance",
+      "parts": 41,
+      "Q_bus": 0.8316907731574702,
+      "Q_bus_plus_walk": 0.7258239310173094,
+      "nmi_with_catchments": 0.7923746267387143,
+      "ari_with_catchments": 0.6393852014076876,
+      "nmi_with_louvain_bus": 0.7156355259032905,
+      "nmi_with_louvain_bus_walk": 0.7384055111658628
+    },
+    "louvain": {
+      "label": "Louvain communities, bus",
+      "parts": 34,
+      "Q_bus": 0.9273731551148015,
+      "Q_bus_plus_walk": 0.6686895090052501,
+      "nmi_with_catchments": 0.7410654699571342,
+      "ari_with_catchments": 0.38946679504922,
+      "nmi_with_louvain_bus": 1.0,
+      "nmi_with_louvain_bus_walk": 0.7893508353392245
+    },
+    "louvain_walk800": {
+      "label": "Louvain communities, bus + walking",
+      "parts": 22,
+      "Q_bus": 0.895746512588854,
+      "Q_bus_plus_walk": 0.8530581749173687,
+      "nmi_with_catchments": 0.7471647949566731,
+      "ari_with_catchments": 0.44341865511063605,
+      "nmi_with_louvain_bus": 0.7893508353392239,
+      "nmi_with_louvain_bus_walk": 1.0
+    },
+    "kmeans_41": {
+      "label": "k-means, 41 regions",
+      "parts": 41,
+      "Q_bus": 0.8803179203493181,
+      "Q_bus_plus_walk": 0.8159759619758724,
+      "nmi_with_catchments": 0.7504433649169909,
+      "ari_with_catchments": 0.46157802861659153,
+      "nmi_with_louvain_bus": 0.753958865567491,
+      "nmi_with_louvain_bus_walk": 0.8295537846843909
+    },
+    "louvain_41_matched": {
+      "label": "Louvain with resolution 1.40",
+      "parts": 40,
+      "Q_bus": 0.9262070565053298,
+      "Q_bus_plus_walk": 0.6503796943113856,
+      "nmi_with_catchments": 0.7593792272823899,
+      "ari_with_catchments": 0.4001513365994181,
+      "nmi_with_louvain_bus": 0.907455925043509,
+      "nmi_with_louvain_bus_walk": 0.7665949716124882
+    }
+  },
+  "catchment_zones_used": {
+    "travel_time": 40,
+    "straight_line": 41
+  },
+  "matched_louvain_resolution": 1.396931564027633,
+  "city_centre_zone": {
+    "zone": 8,
+    "members": "City centre (Old Market Square); Lace Market; NTU City Campus; Castle Meadow Campus; Victoria Centre; Capital One; Agora House; Unity Square; Parexel; City Gate West; City Gate East; The Pod; York Place; College City Hub; Castle Marina",
+    "median_minutes_from_all_stops": 19.177312372082422
+  }
+}

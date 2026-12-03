@@ -1,0 +1,84 @@
+msoa,msoa_name,workers_2011,bus_commuters_2011,nearest_destination,distance_to_it_m,has_destination_within_1km
+E02006904,Nottingham 039,28914,8638,Capital One,100.89906393801446,True
+E02002898,Nottingham 031,16693,3062,Jubilee Campus,562.4262740151294,True
+E02005899,Newark and Sherwood 007,12519,360,Newark on Trent town centre,731.1329345993015,True
+E02005346,Charnwood 002,11774,460,Sutton Bonington Campus,6640.14519067226,False
+E02006905,Nottingham 040,10709,1731,Unity Square,619.6376679837444,True
+E02002890,Nottingham 023,9702,3492,Victoria Centre,192.35884888864365,True
+E02002889,Nottingham 022,9242,2689,NTU City Campus,234.61194840847747,True
+E02002874,Nottingham 007,8046,1155,City Hospital,142.5849241674651,True
+E02005910,Rushcliffe 005,7823,986,West Bridgford town centre,459.11121652405797,True
+E02002895,Nottingham 028,7814,2031,City Gate West,623.1234858521001,True
+E02002899,Nottingham 032,7798,1112,University Park,0.0,True
+E02005347,Charnwood 003,6690,526,Sutton Bonington Campus,6372.782766140135,False
+E02005879,Gedling 015,6020,610,Netherfield town centre,178.9777809345829,True
+E02005860,Broxtowe 011,6005,795,Beeston town centre,291.48450476056775,True
+E02002896,Nottingham 029,5383,942,Lady Bay RP,649.4346155905293,True
+E02002869,Nottingham 002,4001,478,Springfield RP,371.0928891350204,True
+E02005912,Rushcliffe 007,3845,469,Riverside RP,1776.6590587619164,False
+E02005398,North West Leicestershire 002,3759,200,Sutton Bonington Campus,1903.2837232564407,False
+E02002872,Nottingham 005,3538,355,Phoenix Business Park,829.2233012329082,True
+E02005916,Rushcliffe 011,3470,357,Ruddington Fields Business Park,993.4527668006112,True
+E02005353,Charnwood 009,3386,188,Sutton Bonington Campus,8201.186285486914,False
+E02002884,Nottingham 017,3310,487,NTU City Campus,1224.3990977095095,False
+E02002893,Nottingham 026,3190,481,Castle RP,262.94813135278116,True
+E02002879,Nottingham 012,3049,407,City Hospital,1072.3915019500262,False
+E02002887,Nottingham 020,2964,353,Bilborough College,1352.4625256718791,False
+E02005869,Gedling 005,2907,375,Arnold town centre,330.50974662099765,True
+E02002886,Nottingham 019,2865,315,Castle RP,744.2427254739073,True
+E02002881,Nottingham 014,2846,149,Nottingham Business Park,857.1790009309007,True
+E02005901,Newark and Sherwood 009,2806,57,Newark on Trent town centre,968.6091081488738,True
+E02005870,Gedling 006,2801,310,Arnold town centre,929.4686771112746,True
+E02005863,Broxtowe 014,2740,324,College Beeston Centre,566.4714521645607,True
+E02002885,Nottingham 018,2551,312,Castle RP,595.4477346334652,True
+E02005861,Broxtowe 012,2488,195,Waterfront House,623.6678396738115,True
+E02005859,Broxtowe 010,2488,181,Stapleford town centre,339.23232001424066,True
+E02002877,Nottingham 010,2485,342,City Hospital,936.7690088164446,True
+E02002892,Nottingham 025,2456,262,Bilborough College,629.9024420300519,True
+E02002902,Nottingham 035,2304,301,Clifton Shopping,435.2814199999254,True
+E02005900,Newark and Sherwood 008,2282,60,Southwell town centre,191.85760753591865,True
+E02005904,Newark and Sherwood 012,2195,61,Newark on Trent town centre,3230.3731610132213,False
+E02002876,Nottingham 009,2011,199,College Basford,459.6429929473113,True
+E02005907,Rushcliffe 002,1990,131,Bingham town centre,466.43980785655407,True
+E02005866,Gedling 002,1990,150,Arnold town centre,4705.456240543079,False
+E02005873,Gedling 009,1919,241,Arnold town centre,1539.4409197257116,False
+E02005905,Newark and Sherwood 013,1776,57,Lowdham Leisureworld,2343.7594236448704,False
+E02005878,Gedling 014,1774,208,Carlton town centre,488.5129074596695,True
+E02005915,Rushcliffe 010,1757,71,Cotgrave town centre,3831.665276375072,False
+E02002875,Nottingham 008,1601,126,City Hospital,778.9586351043057,True
+E02002888,Nottingham 021,1563,230,Victoria Centre,1174.1026029321945,False
+E02005906,Rushcliffe 001,1560,55,Bingham town centre,3167.2846820979157,False
+E02005911,Rushcliffe 006,1480,240,Gamston District Centre,333.109627319714,True
+E02002882,Nottingham 015,1463,336,NTU City Campus,1338.0706317118102,False
+E02005908,Rushcliffe 003,1381,93,Victoria Business Park,2121.33981332155,False
+E02005862,Broxtowe 013,1370,58,College Beeston Centre,1351.5610839031806,False
+E02005876,Gedling 012,1291,133,Carlton town centre,960.6951459774658,True
+E02005909,Rushcliffe 004,1247,193,West Bridgford town centre,579.9924891538378,True
+E02002871,Nottingham 004,1224,159,Highbury Hospital,457.2815909716484,True
+E02005913,Rushcliffe 008,1176,119,Gamston District Centre,1398.5364078956088,False
+E02005914,Rushcliffe 009,1168,72,Cotgrave town centre,432.9611102493276,True
+E02002883,Nottingham 016,1163,169,Victoria Centre,1903.0151417296254,False
+E02005903,Newark and Sherwood 011,1156,22,Newark on Trent town centre,2728.253279627295,False
+E02002894,Nottingham 027,1141,142,Jubilee Campus,894.6375326311643,True
+E02006835,Gedling 016,1083,90,Springfield RP,2078.6195937702623,False
+E02005874,Gedling 010,1054,126,Carlton town centre,2324.1193474099705,False
+E02002901,Nottingham 034,1047,99,NTU Clifton Campus,1237.5482625176783,False
+E02005920,Rushcliffe 015,1042,68,Sutton Bonington Campus,4384.431099579105,False
+E02002868,Nottingham 001,1037,120,Springfield RP,1011.3120345827322,False
+E02005856,Broxtowe 007,960,66,University Park,2131.550285674411,False
+E02002897,Nottingham 030,907,86,University Park,1675.7511852416258,False
+E02002891,Nottingham 024,883,87,G&M Gunn and Moore,1759.082086638553,False
+E02005872,Gedling 008,803,51,Teal Park,2512.1554720254003,False
+E02005871,Gedling 007,773,67,Arnold town centre,1224.9721708096024,False
+E02006834,Nottingham 038,767,92,City Hospital,1409.5026988856416,False
+E02005902,Newark and Sherwood 010,752,13,Newark on Trent town centre,1567.6973343334403,False
+E02005875,Gedling 011,621,61,Carlton town centre,1323.8032876679777,False
+E02005857,Broxtowe 008,584,40,Stapleford town centre,991.2156044254516,True
+E02005858,Broxtowe 009,564,58,University Park,778.5576673819803,True
+E02002878,Nottingham 011,560,68,Phoenix Business Park,896.470747802025,True
+E02005877,Gedling 013,527,74,Carlton town centre,1615.5642351277274,False
+E02005868,Gedling 004,493,45,Arnold town centre,638.8673134964563,True
+E02002873,Nottingham 006,487,77,City Hospital,479.5049273838959,True
+E02002904,Nottingham 037,420,33,Clifton Shopping,503.841326876585,True
+E02002880,Nottingham 013,289,42,College Basford,871.4294933719251,True
+E02002903,Nottingham 036,275,35,Clifton Shopping,731.3625663165383,True

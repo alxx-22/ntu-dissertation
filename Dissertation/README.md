@@ -17,6 +17,9 @@
 | `code/null_models.py` | Latest supervisor meeting (Dec 2026): the real network against 10 Erdős–Rényi G(n, m), 10 edge-swap and 10 stub-matching configuration graphs on one battery of tests, plus theory checks (writes to `outputs/null_models/`, with `summary.md`) |
 | `code/null_models_pspace.py` | The same comparison in P-space (stops joined when a route serves both), for the "one space two space" note: ER, edge-swap and route-shuffle random graphs, stub matching's loops in both spaces, and the small-world test (writes to `outputs/null_models_pspace/`, with `summary.md`; needs `null_models.py` and `communities.py` run first) |
 | `code/communities.py` | Latest supervisor meeting: Louvain against Leiden, with and without walking links, directed communities, regions (districts, MSOAs, k-means) and 2011 census commuting communities (writes to `outputs/communities/`, with `summary.md`) |
+| `code/quotient_graph.py` | The quotient graph of the communities (each community one vertex, links between communities as edge weights, a self-loop for internal links, Q_c on each vertex), with the check that Q is unchanged and the merge gains; bus only and with walking (writes to `outputs/quotient_graph/`, with `summary.md`) |
+| `code/osm_extract.py` | Places and candidate commuter destinations (campuses, hospitals, shopping, office and business areas, the Lace Market) from the OpenStreetMap extract (writes to `outputs/osm_extract/`) |
+| `code/target_regions.py` | Regions around commuter destinations: the chosen destinations, a check against 2011 census workplaces, travel-time catchments, and their modularity and match with the communities (writes to `outputs/target_regions/`, with `summary.md`; `commuter_targets.csv` is the list to check) |
 | `code/presentation_figures.py` | Two explanatory figures for the talk: the city centre as a weighted graph, and the three random-graph models (writes to `outputs/presentation_figures/`) |
 | `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 December |
 | `Meeting follow-up - graph computations (2026-11-29).md` | Results of the follow-up, what to focus on in the presentation, suggested next steps, and the step-1 result (section 7) |
@@ -46,6 +49,9 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe -I code\null_models.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\null_models
 .venv\Scripts\python.exe -I code\communities.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --raw data\raw --out outputs\communities
 .venv\Scripts\python.exe -I code\null_models_pspace.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --lspace outputs\null_models --partitions outputs\communities\stop_partitions.csv --out outputs\null_models_pspace
+.venv\Scripts\python.exe -I code\osm_extract.py --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --metrics outputs\network_metrics --out outputs\osm_extract
+.venv\Scripts\python.exe -I code\quotient_graph.py --metrics outputs\network_metrics --partitions outputs\communities\stop_partitions.csv --places outputs\osm_extract\osm_places.csv --out outputs\quotient_graph
+.venv\Scripts\python.exe -I code\target_regions.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --osm-extract outputs\osm_extract --partitions outputs\communities\stop_partitions.csv --raw data\raw --out outputs\target_regions
 .venv\Scripts\python.exe -I code\presentation_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\presentation_figures
 ```
 

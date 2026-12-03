@@ -1,0 +1,105 @@
+{
+  "bus": {
+    "links_m": 1911,
+    "communities": 34,
+    "Q_of_partition": 0.9273731551148015,
+    "Q_of_quotient_graph_singletons": 0.9273731551148015,
+    "difference": 0.0,
+    "share_of_links_inside_communities": 0.9623233908948194,
+    "quotient_edges": 54,
+    "quotient_density": 0.0962566844919786,
+    "quotient_cycle_rank_E_minus_V_plus_1": 21,
+    "quotient_diameter": 7,
+    "quotient_mean_path": 3.3262032085561497,
+    "quotient_mean_degree": 3.176470588235294,
+    "pairs_joined_by_one_link": 39,
+    "pairs_joined_by_two_links": 12,
+    "hub": {
+      "community": 25,
+      "name": "City centre",
+      "neighbours": 7,
+      "betweenness": 0.3907102682670865,
+      "stops": 80
+    },
+    "max_merge_gain": -2.8751991075381305e-06,
+    "pair_closest_to_merging": {
+      "a": "Stapleford / Bramcote",
+      "b": "Chilwell / Bramcote",
+      "links": 1,
+      "links_expected_by_chance": 1.0054945054945055
+    },
+    "typical_merge_threshold_links": 3.306228373702422,
+    "louvain_levels_one_run": [
+      {
+        "level": 1,
+        "communities": 576,
+        "Q": 0.5489298645835988
+      },
+      {
+        "level": 2,
+        "communities": 217,
+        "Q": 0.8106500660885051
+      },
+      {
+        "level": 3,
+        "communities": 74,
+        "Q": 0.9092362622302073
+      },
+      {
+        "level": 4,
+        "communities": 37,
+        "Q": 0.9254433488566702
+      }
+    ],
+    "label": "Bus links only"
+  },
+  "bus_plus_walk": {
+    "links_m": 10212,
+    "communities": 22,
+    "Q_of_partition": 0.8530581749173687,
+    "Q_of_quotient_graph_singletons": 0.8530581749173687,
+    "difference": 0.0,
+    "share_of_links_inside_communities": 0.9464355660007834,
+    "quotient_edges": 37,
+    "quotient_density": 0.16017316017316016,
+    "quotient_cycle_rank_E_minus_V_plus_1": 16,
+    "quotient_diameter": 6,
+    "quotient_mean_path": 2.787878787878788,
+    "quotient_mean_degree": 3.3636363636363638,
+    "pairs_joined_by_one_link": 11,
+    "pairs_joined_by_two_links": 3,
+    "hub": {
+      "community": 21,
+      "name": "Wollaton Park",
+      "neighbours": 6,
+      "betweenness": 0.26319727891156464,
+      "stops": 87
+    },
+    "max_merge_gain": -0.0001232248827788602,
+    "pair_closest_to_merging": {
+      "a": "Newark on Trent / Balderton",
+      "b": "Bingham",
+      "links": 1,
+      "links_expected_by_chance": 2.2583725029377204
+    },
+    "typical_merge_threshold_links": 42.19834710743802,
+    "louvain_levels_one_run": [
+      {
+        "level": 1,
+        "communities": 144,
+        "Q": 0.7552381578686947
+      },
+      {
+        "level": 2,
+        "communities": 43,
+        "Q": 0.8467022478335896
+      },
+      {
+        "level": 3,
+        "communities": 23,
+        "Q": 0.8508063014350374
+      }
+    ],
+    "label": "Bus links plus walks of up to 10 min"
+  }
+}

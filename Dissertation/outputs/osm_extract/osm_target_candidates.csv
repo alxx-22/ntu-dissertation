@@ -1,0 +1,1608 @@
+name,category,geometry,area_ha,lat,lon,osm,operator,tags
+Portland College,college,area,10.535090962219238,53.10578174004398,-1.1773450232818568,way/453820748,Nottinghamshire County Council,amenity=college
+Nottingham College - Basford,college,area,6.1301468627929685,52.98549570659266,-1.195745190683877,way/41426614,Nottingham College,amenity=college
+Bilborough College,college,area,6.015178153991699,52.966131800140126,-1.235141724095,way/92438012,Better Futures Multi-Academy Trust,amenity=college
+Nottingham College - Emtec,college,area,2.1236245208740234,52.882320605616776,-1.142640155325812,way/362322041,Nottingham College; Emtec Colleges Limited,amenity=college
+Nottingham College - Beeston Centre,college,area,1.2902685852050781,52.921951853637076,-1.2240571029756937,way/16512297,,amenity=college
+Air and Space Institute,college,area,1.1104369812011718,53.08152410871264,-0.8138001964522522,way/1348990586,,amenity=college
+Nottingham College - City Hub,college,area,1.0071456970214843,52.94971077955822,-1.1451402229635907,way/849338139,,amenity=college
+Nottingham College - Highfields,college,area,0.9988425994873047,52.93603952086302,-1.1859410889141904,way/37075812,,amenity=college
+Confetti Institute of Creative Technologies,college,area,0.5695579574584961,52.95569761781276,-1.1429635759767967,way/542028735,Nottingham Trent University,amenity=college
+Nottingham College - Adams Building,college,area,0.3321211410522461,52.95281223970747,-1.1438228007957216,way/791485055,Nottingham College,amenity=college
+Nottingham College - Duke Street,college,area,0.2663631546020508,52.97237082044821,-1.1693351961251273,way/338763970,,amenity=college
+Nottingham College - High Pavement Sixth Form,college,area,0.23290294647216797,52.95684734718338,-1.1562878247794075,way/791470436,Nottingham College,amenity=college
+Nottingham College 25 Stoney Street,college,area,0.0687600341796875,52.9527146098951,-1.1429677434784535,way/136688250,Nottingham College,amenity=college;building=yes
+Midlands Academy of Dance & Drama,college,area,0.026541404724121094,52.965226025411106,-1.1153054517092582,way/424419663,,amenity=college;building=yes
+Oxford Business College Nottingham,college,point,0.0,52.959895,-1.122697,node/1747590940,,amenity=college
+Babington Business College,college,point,0.0,52.9517069,-1.142734,node/2713380223,,amenity=college
+Central College Nottingham,college,point,0.0,52.9529885,-1.1498116,node/2939184704,,amenity=college;office=yes
+Vernon Community College,college,point,0.0,52.9526648,-1.1515355,node/2962920348,,amenity=college
+Cambridge Regional College,college,point,0.0,52.9724661,-1.1678646,node/3459030767,,amenity=college
+National Design Academy,college,point,0.0,52.9441602,-1.1164708,node/13945434053,,amenity=college
+Sherwood Business Park,commercial_area,area,79.82621637420654,53.07125021785786,-1.2549577176981443,way/241939783,,landuse=commercial
+Victoria Business Park,commercial_area,area,23.611788941955567,52.959424357003876,-1.0637385298596418,way/385932906,,landuse=commercial
+Ruddington Fields Business Park,commercial_area,area,22.28492422943115,52.88212907051726,-1.143553292653519,way/31481934,,landuse=commercial
+Lenton Lane Industrial Estate,commercial_area,area,21.749024377441405,52.93539296384775,-1.1696045544440319,way/40197998,,landuse=commercial
+Phoenix Business Park,commercial_area,area,17.230463249206544,52.98878930892081,-1.2072415469485107,way/95262318,,landuse=commercial
+ng2 Business Park,commercial_area,area,14.739683500671386,52.94144772855714,-1.1642480713488441,way/30885165,,landuse=commercial
+Nottingham Business Park,commercial_area,area,13.249107373046876,52.98074776792173,-1.2385738684217726,way/39222059,,landuse=commercial
+Nottingham Science and Technology Park,commercial_area,area,10.9318661819458,52.93650130238125,-1.1855029336988152,way/16550766,,landuse=commercial
+Power Park Nottingham,commercial_area,area,9.979406127929687,52.92820804621929,-1.1760488268613178,way/40198070,,landuse=commercial
+British Geological Survey,commercial_area,area,9.582629345703126,52.879178717804486,-1.0782332955850094,way/34061868,National Environment Research Council,landuse=commercial
+John Deere,commercial_area,area,7.25844342956543,52.89577804177199,-0.9110925954362985,way/116025015,,landuse=commercial
+Nottinghamshire Police Headquarters,commercial_area,area,7.052149263000488,53.04909194702243,-1.1458417382773798,way/363799674,,landuse=commercial;office=police
+Teal Park,commercial_area,area,5.35359776763916,52.96843700696002,-1.0599666113422694,way/971140092,,landuse=commercial
+Nottinghamshire Fire & Rescue Service Headquarters,commercial_area,area,4.958006796264648,53.014650728884625,-1.151439022376391,way/355827282,,landuse=commercial
+Easter Park,commercial_area,area,4.550104278564453,52.942744420338585,-1.17171237656286,way/23060436,Montagu Evans,landuse=commercial
+Riverside Business Park,commercial_area,area,4.1674869369506835,52.93394277895981,-1.1671638611559454,way/236483170,,landuse=commercial
+Chilwell Meadows Business Park,commercial_area,area,4.000079397583008,52.90328587360846,-1.2392898412932452,relation/2851209,,landuse=commercial
+Colwick Industrial Estate,commercial_area,area,3.8341741622924803,52.95054803417693,-1.1125917519870117,way/37418391,,landuse=commercial
+Chetwynd Business Park,commercial_area,area,3.108649920654297,52.90781769382908,-1.2479396467634416,way/35804000,,landuse=commercial
+Hardy's Business Park,commercial_area,area,2.849486863708496,53.056091167868736,-0.8467145491838658,way/111753983,,landuse=commercial
+Fernwood Business Park,commercial_area,area,2.6789670669555665,53.043674108388444,-0.7770185838009933,way/818996810,,landuse=commercial
+Games Workshop Headquarters,commercial_area,area,2.5709620346069335,52.94104021604801,-1.174027698612715,way/23060446,Games Workshop Group plc,landuse=commercial
+Castlebridge Office Village,commercial_area,area,2.2764851364135743,52.94404201026132,-1.163801052200374,way/34116966,,landuse=commercial
+Strelley Hall Business and Conference Centre,commercial_area,area,2.2101592330932616,52.974407542605285,-1.2471077946668465,way/56700506,,landuse=commercial
+Colliers Park,commercial_area,area,2.1064281387329102,52.92156411219229,-1.0294890039338003,way/579900332,,landuse=commercial
+Wheatcroft Business Park,commercial_area,area,1.9638042694091797,52.90378324099639,-1.1268029741663554,way/41593933,,landuse=commercial
+Aspect Business Park,commercial_area,area,1.8597535507202148,53.00582722905814,-1.2120313668614098,way/424441049,,landuse=commercial
+Environment Agency,commercial_area,area,1.7430266311645508,52.941183301288724,-1.1310712322014804,way/407193070,,landuse=commercial
+Nottingham Wholesale Fruit and Flower Market,commercial_area,area,1.6836311416625978,52.94481480604307,-1.1338747195163243,way/227120651,,landuse=commercial
+The Island Business Quarter,commercial_area,area,1.674592756652832,52.94942920239373,-1.1390001729132515,way/98194180,,landuse=commercial
+BT Arnold Road TEC,commercial_area,area,1.6696086288452148,52.9899157988414,-1.175628663378482,way/212429806,BT plc,landuse=commercial
+Queens Court,commercial_area,area,1.5719575469970704,52.93029427251277,-1.1676633821524012,way/93081375,,landuse=commercial
+ELK Motorsport,commercial_area,area,1.5251999603271484,53.10388998839025,-0.7671854573688383,way/200959044,,landuse=commercial
+Manvers Business Park,commercial_area,area,1.520978890991211,52.914434885930916,-1.034581826911704,way/219328749,,landuse=commercial
+Games Workshop Eurohub,commercial_area,area,1.4704144180297851,52.94111228148511,-1.1774191295773417,way/43078435,Games Workshop Group plc,landuse=commercial
+Brooks Bros (Midlands) Ltd,commercial_area,area,1.3998439086914063,52.94238209183635,-1.1750698785411984,way/43078454,,shop=trade;landuse=commercial
+East Bridgford Business Park,commercial_area,area,1.3991136154174804,52.9867493398812,-0.9648604534225811,way/416797884,,landuse=commercial
+Gold Ribbon Estate,commercial_area,area,1.356552313232422,52.94315915413666,-1.1732768312096864,way/61774125,,landuse=commercial
+Arthur Johnson & Sons,commercial_area,area,1.3323674392700195,52.94376154900758,-1.1347164845921118,way/360958933,,amenity=auction_house;landuse=commercial
+Nottingham City Homes Stores,commercial_area,area,1.263181510925293,52.968846616297576,-1.2131960998197286,way/38451180,,landuse=commercial
+Edwalton Business Park,commercial_area,area,1.220584017944336,52.902586212628165,-1.124005124267141,way/740156347,,landuse=commercial
+St James' Business Park,commercial_area,area,1.095202639770508,52.95305594427694,-1.0127619978934386,way/80280045,,landuse=commercial
+Smart,commercial_area,area,1.0358539627075196,52.94273025126965,-1.1626228463208481,way/61721207,,shop=car;landuse=commercial
+Mellors and Kirk Auctioneers,commercial_area,area,1.0282178924560548,52.94467536635281,-1.174593731162334,way/40199750,,amenity=auction_house;landuse=commercial
+Fullers Caravan & Motorhome Sales,commercial_area,area,1.0213300552368163,52.99365711424408,-0.9930054393413916,way/722224087,,landuse=commercial
+AvailableCar,commercial_area,area,0.9817335678100586,53.11437015525984,-1.279277982611678,way/302644468,,landuse=commercial
+Swancar Farm,commercial_area,area,0.973548681640625,52.949339382314456,-1.265243862652962,way/88070440,,landuse=commercial
+Nottingham Textile Group,commercial_area,area,0.9366039169311523,52.941816122039775,-1.1759113490060045,way/43078679,,landuse=commercial
+Stratstone,commercial_area,area,0.9335233901977539,52.94257220107609,-1.1638264037104937,way/31242340,,shop=car;landuse=commercial
+Beeston Business Park,commercial_area,area,0.8871381271362304,52.91990191851731,-1.2076138528476454,way/16203308,,landuse=commercial
+Railway Sleepers,commercial_area,area,0.8177364242553711,52.898431127758464,-1.0284461371083935,way/892722844,,landuse=commercial
+The Hardstaff Group: Head Office,commercial_area,area,0.7724698532104493,52.855557714509565,-1.230360568282768,way/208149840,,landuse=commercial
+Park Lane Business Centre,commercial_area,area,0.7254894241333008,52.99305699983327,-1.1794419411234423,way/332960229,,landuse=commercial
+A. W. Lymn The Family Funeral Service Ltd.,commercial_area,area,0.7242245132446289,52.9556902390304,-1.1370179105431846,way/681854324,,landuse=commercial
+Shipstones Business Centre,commercial_area,area,0.7072815017700196,52.97327555694267,-1.1736474605532496,way/367018630,,landuse=commercial
+Eldon Business Park,commercial_area,area,0.6643647079467774,52.904758999425205,-1.2387905027822617,way/54856182,,landuse=commercial
+Parkland Motors,commercial_area,area,0.6634587478637696,52.828775688726154,-1.1460519222322545,way/334087905,,shop=construction_machinery;landuse=commercial
+Viaduct Enterprise Park,commercial_area,area,0.6391067764282227,52.99267597452901,-1.2930223994916494,way/1507749815,,landuse=commercial
+Lambley Caravan Storage,commercial_area,area,0.6039381103515625,52.995803317823885,-1.074759708114388,way/840906067,,amenity=caravan_storage;landuse=commercial
+Bradmore Business Park,commercial_area,area,0.5998931625366211,52.869196316767805,-1.1318135869293435,way/330365532,,landuse=commercial
+Apex Business Park,commercial_area,area,0.5687580307006836,52.913398807628845,-1.1578964738850912,way/702070611,,landuse=commercial
+Poplars Court,commercial_area,area,0.49564332122802734,52.94346513305468,-1.174655005371387,way/23060442,,landuse=commercial
+Adco Business Centre,commercial_area,area,0.4910143814086914,52.966550537791704,-1.1804703316775844,way/653360366,,landuse=commercial
+Oddhouse Farm,commercial_area,area,0.4612410217285156,52.889590609826385,-0.9894163118229555,way/414874003,,landuse=commercial
+Kia,commercial_area,area,0.4499869293212891,52.980284498629885,-1.1763577564615426,way/284807414,Sandicliffe Motor Group Ltd,shop=car;landuse=commercial
+Castle Meadow Campus,commercial_area,area,0.4334129440307617,52.94741965157423,-1.1527469782031894,way/1188256672,Browne Jacobson,landuse=commercial
+Hucknall Business Centre,commercial_area,area,0.43027410430908203,53.03991567489946,-1.1967665163133678,way/343203513,,landuse=commercial
+The Litehouse Business Centre,commercial_area,area,0.399235205078125,52.94566143048336,-1.1430790826665196,way/231764125,,landuse=commercial
+Dawson Rentals,commercial_area,area,0.38369651641845703,53.11286634563394,-1.3019695875591748,way/388133083,,landuse=commercial
+Sherwood Observatory,commercial_area,area,0.3818082046508789,53.11407449442097,-1.222270623172615,way/1376476182,,landuse=commercial
+Chapel Quarter,commercial_area,area,0.37365887451171875,52.953874465183766,-1.1542625467402368,way/70437920,,landuse=commercial;building=office
+Farnsfield Auto Centre,commercial_area,area,0.3553394912719727,53.098033453252754,-1.0198261268694948,way/386774604,,shop=car_repair;landuse=commercial
+Cedars Office Park,commercial_area,area,0.34921355743408206,52.815515313557874,-1.2169714561609126,way/489956551,,landuse=commercial
+Lowdham Cars,commercial_area,area,0.33333524169921874,52.99429294969411,-0.9923238175835877,way/1366060631,,landuse=commercial
+Bexon Court,commercial_area,area,0.2727011245727539,52.96724481144924,-1.0929943829302502,way/427132773,,landuse=commercial
+Woodview Business Centre,commercial_area,area,0.25672817077636717,53.01040301442647,-1.1595226914485988,way/367018634,Nottingham City Council,landuse=commercial
+Cabourn House Business Park,commercial_area,area,0.2336451919555664,52.95408028322214,-0.952235986756838,way/408065101,,landuse=commercial
+Newark Delivery Office,commercial_area,area,0.22478663024902343,53.0744839778475,-0.814258124410939,way/405626784,Royal Mail,amenity=post_depot;landuse=commercial
+Global Fire and Security,commercial_area,area,0.17897569274902345,52.94990767048458,-1.1788251086511508,way/29983368,,landuse=commercial
+Get A Better Car - Nottingham's Fair & Bad Credit Car Finance Specialists,commercial_area,area,0.17141593170166017,52.93758506603559,-1.2388577761885056,way/102222128,,landuse=commercial
+Caspian Kennels & Cattery,commercial_area,area,0.12049998016357422,52.82745785876918,-1.2045422275254631,way/384240103,,landuse=commercial
+Shiny Hand Car Wash,commercial_area,area,0.10021125793457031,52.97751597702541,-1.1682871392451295,way/226573513,,amenity=car_wash;landuse=commercial
+Get A Better Car,commercial_area,area,0.07989179382324219,53.003867038169325,-1.2490449580672247,way/1353183181,,landuse=commercial
+Oglesby Business Centre,commercial_area,area,0.0613290283203125,52.98290341215381,-0.9706030517688906,way/416579009,,landuse=commercial
+Vale View Business Park,commercial_area,area,0.059574781799316405,52.90821383813898,-0.9201529280922945,way/420140038,,landuse=commercial
+Shires Motorcycle Training Area,commercial_area,area,0.05272366333007812,52.930396795597744,-1.151195746648359,way/509447947,,landuse=commercial
+Courtyard Business Centre,commercial_area,area,0.047199618530273435,52.95701933471245,-1.192888181843005,way/458277495,,landuse=commercial
+T & S Motors,commercial_area,area,0.035152635192871096,52.97923819048596,-1.1746734617753753,way/278809055,,shop=car;landuse=commercial
+Elms Farm Shop,commercial_area,area,0.009261775207519531,52.83125076502242,-1.1567967692604266,way/604670255,,landuse=commercial
+Roberts Yard,commercial_area,area,0.003719921875,52.95075100420477,-1.1434256676405652,way/200076331,,landuse=commercial
+City Hospital,hospital,area,40.7409742767334,52.99036330449131,-1.1567407133206573,way/229426168,Nottingham University Hospitals NHS Trust,amenity=hospital;healthcare=hospital
+Queens Medical Centre,hospital,area,17.28936328125,52.94331121628931,-1.1848655266215566,way/101971673,,amenity=hospital;healthcare=hospital
+Highbury Hospital,hospital,area,5.560526429748535,52.99300853760482,-1.191318077796719,way/338402098,NHS,amenity=hospital;healthcare=hospital
+Duncan Macmillan House,hospital,area,4.959296762084961,52.97949880491949,-1.1271223631070924,way/216674163,NHS,amenity=hospital;healthcare=hospital
+Priory Hospital Arnold,hospital,area,3.39123106842041,53.03073184253155,-1.1136779891012456,way/1292180527,Priory Group,amenity=hospital;healthcare=hospital
+Newark Hospital,hospital,area,2.914971063232422,53.068019104983335,-0.8067767719994928,way/346317732,,amenity=hospital;healthcare=hospital
+The Wells Road Centre,hospital,area,2.8019999938964846,52.978403656681465,-1.1278988649194837,way/334439057,NHS,amenity=hospital;healthcare=hospital
+Thorneywood,hospital,area,2.5075606323242186,52.96921603691402,-1.1207295213063841,relation/4843549,Nottingham Healthcare NHS Trust,amenity=hospital;healthcare=hospital
+Hopewood,hospital,area,1.7054867462158203,52.990206173029584,-1.1413907934425125,way/430653948,NHS,amenity=hospital;healthcare=hospital
+The Park Hospital,hospital,area,1.4722827423095703,53.05030087611416,-1.1431336331371358,way/260889252,BMI Healthcare,amenity=hospital;healthcare=hospital
+Nottingham Woodthorpe Hospital,hospital,area,0.633384848022461,52.9904610597198,-1.1391938299843114,way/430661762,Ramsay Health Care,amenity=hospital;healthcare=hospital
+Lings Bar Hospital,hospital,area,0.606868472290039,52.922508578728056,-1.1000128416366581,relation/1152653,Nottinghamshire Healthcare NHS Trust; Nottingham University Hospitals NHS Trust,amenity=hospital;healthcare=hospital;building=yes
+NHS Treatment Centre,hospital,area,0.5411569946289062,52.94232777831827,-1.1824734631889424,way/30891414,NHS,amenity=hospital;healthcare=hospital;building=hospital
+Spire Nottingham Hospital,hospital,area,0.4409036666870117,52.918607918656235,-1.082952683609667,way/538373963,,amenity=hospital;healthcare=hospital;building=yes
+Priory Hospital Nottingham,hospital,area,0.04572846374511719,52.971574512935774,-1.1312983976402922,way/344157181,The Priory Group,amenity=hospital;healthcare=hospital;building=yes
+Colwick Industrial Estate,industrial_area,area,97.68025233459473,52.955743377825335,-1.0737861645000402,way/39869669,,landuse=industrial
+Boots PLC,industrial_area,area,86.24902439270019,52.92757547548678,-1.1884250843074862,way/643479471,,landuse=industrial
+Northern Road Industrial Estate,industrial_area,area,86.10917377471924,53.083365455366696,-0.7905854610379316,way/42037688,,landuse=industrial
+British Sugar Newark Factory,industrial_area,area,51.75643903808594,53.09079833186966,-0.8142498037357367,way/489170926,British Sugar,landuse=industrial
+Colwick Industrial Estate,industrial_area,area,41.78087834167481,52.95457242335471,-1.0653671161878027,way/715782572,,landuse=industrial
+Staythorpe Power Station,industrial_area,area,41.20016409759521,53.073562096507885,-0.8599129814412764,way/373726869,,landuse=industrial
+Glaisdale Park Industrial Estate,industrial_area,area,39.768157347106936,52.960652305982,-1.2222463545023143,way/338046734,,landuse=industrial
+Brookhill Industrial Estate,industrial_area,area,39.22977727966309,53.08827502849856,-1.3128996908767145,way/689381404,,landuse=industrial
+British Gypsum,industrial_area,area,37.82496115722656,52.84717042863225,-1.1769391427990015,way/31022856,,landuse=industrial
+Newlink Business Park,industrial_area,area,36.77316584625244,53.09109112600574,-0.7779283789938828,way/42038309,Team Knowhow,landuse=industrial
+Fulwood Insustrial Park,industrial_area,area,28.094615824890138,53.114253027478746,-1.2976973809587649,way/388133080,,landuse=industrial
+Blenheim Industrial Estate,industrial_area,area,25.24890182800293,53.00765258108255,-1.2164171840716789,way/31481663,,landuse=industrial
+Queens Drive Industrial Estate,industrial_area,area,21.960593362426756,52.93746171461755,-1.1637156529609523,way/40198000,,landuse=industrial
+Harrier Park,industrial_area,area,21.911199391174318,53.02111137466349,-1.215616897363416,way/97011888,,landuse=industrial
+Staythorpe C Power Station,industrial_area,area,19.433580801391603,53.07288434291573,-0.8599052622138391,way/229449727,RWE,landuse=industrial
+Moorgreen Industrial Estate,industrial_area,area,15.55775602722168,53.02556590051102,-1.2893343653474436,way/41924136,,landuse=industrial
+Blidworth Industrial Park,industrial_area,area,15.113526684570312,53.103847123842264,-1.113089743262476,way/41685916,,landuse=industrial
+Staythorpe Power Station,industrial_area,area,14.846920793151856,53.07737223418271,-0.8671551119845603,way/373726868,,landuse=industrial
+Jericho Works,industrial_area,area,13.385257090759277,53.045022357816215,-0.7975710018267522,way/173300152,,landuse=industrial
+Dorket Head Brick Works,industrial_area,area,12.10244967956543,53.02099026702807,-1.1187556289226976,way/53519852,Ibstock Brick,landuse=industrial
+Greasley Street Industrial Estate,industrial_area,area,11.257247476196289,53.00073159589372,-1.2030946130331577,way/58744501,,landuse=industrial
+New Basford Business Area,industrial_area,area,11.149393063354491,52.9733224203155,-1.1693002818489653,way/338712086,,landuse=industrial
+Bingham Industrial Park,industrial_area,area,10.87039278717041,52.95586802557777,-0.9541051036286724,way/76062299,,landuse=industrial
+Toton STW,industrial_area,area,10.735001264953613,52.900406209970015,-1.2439206230947184,way/29874260,Severn Trent Water Ltd,landuse=industrial
+Johnson Aggregates,industrial_area,area,10.079634855651856,52.852998503169225,-1.1384881059318606,way/279869779,,landuse=industrial
+Forterra - Hoveringham Brick Works,industrial_area,area,10.07358695526123,53.02966797459225,-0.9584574648806641,way/230315031,,landuse=industrial
+Furnace Road Industrial Estate,industrial_area,area,10.038671350097657,52.96374607286147,-1.2906241661411977,way/50311129,,landuse=industrial
+Beeston Business Park,industrial_area,area,8.985521376037598,52.91679942879124,-1.2110037973624006,way/830823148,,landuse=industrial
+Newton Park,industrial_area,area,8.670878085327148,52.965143739164276,-0.9822341449744794,way/98466899,,landuse=industrial
+Newthorpe (STW),industrial_area,area,8.64175517425537,52.998602649925715,-1.2916206966301909,way/37747360,Severn Trent,landuse=industrial
+Lowfield Works,industrial_area,area,8.383179258728028,53.05187374692516,-0.797596147249164,way/173300110,,landuse=industrial
+Calverton Industrial Estate,industrial_area,area,8.281672592163085,53.04415055336093,-1.082621304185898,way/353554418,,landuse=industrial
+Barnstone Works,industrial_area,area,8.161543434143066,52.907743173909715,-0.9053666064887327,relation/930088,,landuse=industrial
+Nottingham South and Wilford Industrial Estate,industrial_area,area,8.16127113342285,52.91515801025907,-1.1563290800878356,way/96859262,,landuse=industrial
+Daniels Way,industrial_area,area,7.757616937255859,53.023807083870835,-1.2176399417106951,way/97011882,,landuse=industrial
+The Hardstaff Group: Charnwood Truck Services,industrial_area,area,7.664609768676758,52.85396851301232,-1.2240194963909634,way/208149839,,landuse=industrial
+Canalside Industrial Park,industrial_area,area,7.249906672668457,52.907141961323724,-0.9884495851531222,way/415119621,,landuse=industrial
+Imperial Tobacco Distribution Warehouse,industrial_area,area,7.09176964263916,52.931007469943665,-1.1764450147703236,way/659563755,Imperial Tobacco,landuse=industrial
+Beeston - Lilac Grove (STW),industrial_area,area,6.01662783203125,52.92246031871724,-1.196011037824267,way/29874214,Severn Trent,landuse=industrial
+Langar Industrial Estate,industrial_area,area,5.706487062072754,52.900961498266604,-0.9156888899841974,way/220750628,,landuse=industrial
+Stoke Bardolph Energy Crop Anaerobic Digestion Plant,industrial_area,area,5.646873146057129,52.96992852532391,-1.0489028746608762,way/956542765,Severn Trent Water,landuse=industrial
+Bestwood Business Park,industrial_area,area,5.607447790527344,53.020448704384876,-1.181087993974265,way/338163274,,landuse=industrial
+Progress Rail Services,industrial_area,area,5.387957054138184,52.920732955939265,-1.284145363923965,way/60676390,,landuse=industrial
+Stapleford Sewage Treatment Works,industrial_area,area,5.220341233825684,52.918447295945356,-1.2765031890750558,way/46626976,Severn Trent,landuse=industrial
+The Aerodrome,industrial_area,area,4.906849996948242,53.02050792921261,-1.222650795373821,way/455406415,,landuse=industrial
+Portland Industrial Estate,industrial_area,area,4.687179354858398,53.10771177654843,-1.2492405112587939,way/410659880,,landuse=industrial
+Eastcroft Depot,industrial_area,area,4.5982160583496094,52.9456163986126,-1.1380542588750717,way/283940875,Nottingham City Council,landuse=industrial
+Kuehne + Nagel,industrial_area,area,4.594699856567383,53.11453049336913,-1.2833054224665732,way/300656993,,landuse=industrial
+Cossall Industrial Estate,industrial_area,area,4.5156180358886715,52.978968343154364,-1.2909671565023841,way/56190181,,landuse=industrial
+Amcor Flexibles,industrial_area,area,3.9024668533325197,52.97388957214369,-1.2944128591721225,way/59322199,,landuse=industrial
+Boulevard Industrial Park,industrial_area,area,3.8547679290771484,52.92702428197258,-1.1993856922623416,way/97372596,,landuse=industrial
+Hathernware Industrial Estate,industrial_area,area,3.463556427001953,52.81308511677321,-1.2380627226588918,way/129419722,,landuse=industrial
+Artex,industrial_area,area,3.450870606994629,52.89163601777339,-1.1634913617572948,way/192076406,,landuse=industrial
+Kirkby In Ashfield (STW),industrial_area,area,3.252057258605957,53.08951705057562,-1.2792563149539689,way/285422733,Severn Trent,landuse=industrial
+Bar Lane Trading Estate,industrial_area,area,3.144509648132324,52.98019462920017,-1.1840354695927946,way/291384079,,landuse=industrial
+Sneinton Sewage Pumping Station,industrial_area,area,3.055974351501465,52.947548563015445,-1.1180996663542289,way/33838932,,landuse=industrial
+Bloomsgrove Estate,industrial_area,area,2.9839187927246096,52.95669213015881,-1.1732468525941342,way/40447358,,landuse=industrial
+Castle Park Industrial Estate,industrial_area,area,2.9710512222290038,52.94478319184167,-1.155637294489814,way/33840403,,landuse=industrial
+Sims Metal Management,industrial_area,area,2.9670156524658204,52.93373353103819,-1.1845167026977892,way/16557526,,landuse=industrial
+Business Park,industrial_area,area,2.872721614074707,53.089352014930384,-0.8028039312005474,way/1348623334,,landuse=industrial
+Keyworth (STW),industrial_area,area,2.7386705978393553,52.86746695948935,-1.1014086110424148,way/103882891,Severn Trent,landuse=industrial
+Phoenix Industrial Park,industrial_area,area,2.7360967163085936,52.98944801587648,-1.2044381667600548,way/715814389,,landuse=industrial
+Thornfield Industrial Estate,industrial_area,area,2.581504559326172,52.95801567033484,-1.1251324307336086,way/385056663,,landuse=industrial
+ZF,industrial_area,area,2.5206583694458007,52.934499076604624,-1.175035749771505,way/236329925,,landuse=industrial
+Balderton Wastewater Treatment Works,industrial_area,area,2.4622166366577147,53.049487169152776,-0.7879030347290493,way/176562626,Severn Trent,landuse=industrial
+Eldon Industrial Estate,industrial_area,area,2.446255926513672,52.90424030828481,-1.2373137128195784,way/54856184,,landuse=industrial
+Bunny Trading Estate,industrial_area,area,2.4021114852905274,52.85407090007999,-1.1413350032941116,way/397541664,,landuse=industrial
+Ellesmere Business Park,industrial_area,area,2.388354522705078,52.97881650959914,-1.1587917686611888,way/31358981,,landuse=industrial
+Northern Court,industrial_area,area,2.316676600646973,52.990251098900934,-1.1827196984176909,way/715824109,,landuse=industrial
+Kimberley Depot,industrial_area,area,2.171184764099121,52.9976828682921,-1.2652043040047687,way/93104483,Broxtowe Borough Council,landuse=industrial
+Birch Park,industrial_area,area,2.1530751495361327,53.00369073842739,-1.296622557162411,way/37635067,,landuse=industrial
+Southglade Park,industrial_area,area,2.129229179382324,52.99899005198208,-1.1770417503224533,way/715819948,,landuse=industrial
+Newark Motor Auctions,industrial_area,area,2.103998301696777,53.09651708069348,-0.7595950569419572,way/178399738,,shop=car;landuse=industrial
+Trowell Park Industries,industrial_area,area,2.0177897079467773,52.948420801613295,-1.2758898404781673,way/59299367,,landuse=industrial
+Eastcroft Energy from Waste Facility,industrial_area,area,2.0053035232543945,52.94584900900823,-1.1354219607317784,way/407370530,,landuse=industrial
+Whitemoor Court,industrial_area,area,1.993805241394043,52.97037856472909,-1.1828681137238304,way/33279026,Nottingham City Council,landuse=industrial
+Giltbrook Industrial Park,industrial_area,area,1.9609569717407227,53.004197043207405,-1.2808059433303294,way/108031427,,landuse=industrial
+Briton Fabricators Ltd,industrial_area,area,1.9446814270019532,53.02627770893838,-1.217135402103432,way/357555756,,landuse=industrial
+Enterprise Park,industrial_area,area,1.942523370361328,53.0324877743312,-1.187314801656606,way/367166348,,landuse=industrial
+Kennelpak,industrial_area,area,1.9334208435058593,52.920731737632074,-1.2775479719622875,way/49731035,,landuse=industrial
+Farnsfield (STW),industrial_area,area,1.9326982208251953,53.099481342013085,-1.0164415780167841,way/389117787,Severn Trent,landuse=industrial
+Brown's Lane Industrial Estate,industrial_area,area,1.8981941696166993,52.86814124619448,-1.0593238787398194,way/34061876,,landuse=industrial
+DVSA Driving Test Centre Watnall,industrial_area,area,1.896549629211426,53.00638228662628,-1.2511061208797705,way/328673394,,landuse=industrial
+John A. Stephens Ltd,industrial_area,area,1.8098865631103516,52.94585191434187,-1.1565051031361369,way/33100768,,shop=trade;landuse=industrial
+Hollygate Industrial Park,industrial_area,area,1.7848027786254883,52.915724334295945,-1.0332717176766437,way/219328750,,landuse=industrial
+BioCity,industrial_area,area,1.726411570739746,52.950840338142086,-1.1366728350529647,way/242640691,BioCity Nottingham,landuse=industrial
+Gibbs & Dandy Timber,industrial_area,area,1.723291990661621,52.937505120545055,-1.1660225361753764,way/247955092,,shop=trade;landuse=industrial
+Taylors Transport Group,industrial_area,area,1.7173371047973633,53.113713793016935,-1.3025752188108057,way/388132131,,landuse=industrial
+Glaisdale Point,industrial_area,area,1.6190429931640624,52.95955378700251,-1.2251811249990978,way/715789586,,landuse=industrial
+Dacrylate Paints,industrial_area,area,1.5206788330078125,53.09773363045942,-1.2503454520050374,way/261166580,Dacrylate Paints Ltd,landuse=industrial
+Wolds Farm Business Park,industrial_area,area,1.4911008819580078,52.862507222523526,-1.027388377371058,way/220560195,,landuse=industrial
+Balloon Wood Industrial Estate,industrial_area,area,1.46593232421875,52.9538533401377,-1.2480416298264918,way/93935786,,landuse=industrial
+County Business Park,industrial_area,area,1.465727574157715,52.94482291374667,-1.13611980960862,way/715784175,,landuse=industrial
+Gamston Depot,industrial_area,area,1.3714287048339844,52.93125102278061,-1.0997336632139705,way/39775216,Via,landuse=industrial
+Severn-Trent Water Hucknall Road Depot,industrial_area,area,1.3277981491088868,52.980050911406174,-1.1582445166137518,way/93402095,Severn-Trent Water,landuse=industrial
+Colwick Industrial Estate Anaerobic Digestion Plant,industrial_area,area,1.3227141387939454,52.95211879092454,-1.0571945498650328,way/956611831,Bio Dynamic,landuse=industrial
+Cadent Basford AGI,industrial_area,area,1.312168798828125,52.9787962664109,-1.17572342829345,way/23055176,Cadent,landuse=industrial
+Amber Trading Centre,industrial_area,area,1.255877326965332,53.00104937585062,-1.277925994503161,way/99429898,,landuse=industrial
+Arnold Business Centre,industrial_area,area,1.2293653350830078,53.00181908564025,-1.1200009535239952,way/364816901,,landuse=industrial
+Centurion Business Park,industrial_area,area,1.172271533203125,53.00826085078739,-1.2205503518988026,way/424441054,,landuse=industrial
+Kegworth STW,industrial_area,area,1.1694589660644532,52.83173326779601,-1.2577367901056111,way/129371535,Severn Trent,landuse=industrial
+ABB furse,industrial_area,area,1.1535422119140626,52.94426730928844,-1.1543624097626666,way/231731698,,landuse=industrial
+Briggs Metals,industrial_area,area,1.1179462020874023,53.08548474942096,-0.8191370504632396,way/489170927,,landuse=industrial
+Martyn Barratt Transport Ltd,industrial_area,area,1.0914178848266602,52.94747593313837,-1.2769816972358932,way/50250038,,landuse=industrial
+Robin Hood Industrial Estate,industrial_area,area,1.081783251953125,52.95667709004924,-1.1361997432548234,way/154543564,,landuse=industrial
+100 Baker Road,industrial_area,area,1.070883009338379,53.01108922780396,-1.2782107319222886,way/207083037,,landuse=industrial
+Gas Storage Facility,industrial_area,area,1.038859716796875,52.975769159238475,-1.1746031816137796,way/218946026,,landuse=industrial
+European Metal Recycling Ltd,industrial_area,area,0.9933329071044922,52.93471299192191,-1.182807727612483,way/236138676,,landuse=industrial
+International Logistics Centre,industrial_area,area,0.9787053573608399,53.06426693607633,-0.8325612324067889,way/312146285,,landuse=industrial
+Urban Road Business Park,industrial_area,area,0.9703546096801757,53.0987164345822,-1.253841091183019,way/261166171,,landuse=industrial
+Jon Walker Timber Products,industrial_area,area,0.9698726348876953,53.04765029370266,-1.0835268269800944,way/353552493,,landuse=industrial
+Newark & Sherwood Transport Workshop Parking,industrial_area,area,0.8852485046386719,53.083227574971765,-0.7916128335259245,way/1342391629,Newark & Transport,landuse=industrial
+Evelyn Street Industrial Estate,industrial_area,area,0.8720116806030274,52.928723803754664,-1.2034854217163404,way/210529383,,landuse=industrial
+Trent South Industrial Park,industrial_area,area,0.833795588684082,52.945755371383335,-1.120062757059259,way/715821874,,landuse=industrial
+Debdale Lane Industrial Estate,industrial_area,area,0.8297507781982422,52.87708741322821,-1.0955824078687653,way/103038338,,landuse=industrial
+Gotham (STW),industrial_area,area,0.824960920715332,52.86494597446049,-1.1942818430976154,way/334326004,Severn Trent,landuse=industrial
+Digby Business Park,industrial_area,area,0.8094440383911132,52.975763413707455,-1.2956970742237506,way/587345008,,landuse=industrial
+Allsop Scrap Metal,industrial_area,area,0.8055078735351563,52.872560608774634,-1.0295425794103736,way/221323897,,landuse=industrial
+UPS,industrial_area,area,0.8008853866577148,52.92009206996061,-1.2785715822587986,way/60610332,,landuse=industrial
+Bonnington Horse Boxes,industrial_area,area,0.7945577011108399,52.82841206882915,-1.2242728700257473,way/488110798,,landuse=industrial
+Murphy and Sons,industrial_area,area,0.794275341796875,52.98157085165161,-1.1821745664187497,way/218923680,,landuse=industrial
+Chase Park,industrial_area,area,0.7832976959228516,52.94870539196766,-1.1192698221263755,way/39195352,,landuse=industrial
+Gotham Bus Garage,industrial_area,area,0.7676418991088867,52.864177234536925,-1.206535979815446,way/204243924,Nottingham City Transport,landuse=industrial
+Megavaux,industrial_area,area,0.7142974090576172,52.92334019941285,-1.283471105205136,way/49730346,,shop=car_parts;landuse=industrial
+Cropwell Bishop Creamery,industrial_area,area,0.6925837600708008,52.91307339954349,-0.9870904033706717,way/116029180,,landuse=industrial
+Parkway Court,industrial_area,area,0.6812296081542969,52.95834343069758,-1.2282886184969946,way/980929191,,landuse=industrial
+UCD,industrial_area,area,0.6436271255493164,53.07714268343932,-0.9401398478660042,way/396987061,,landuse=industrial
+Chettle's Yard Industrial Estate,industrial_area,area,0.6225607818603516,52.957462905814396,-1.1839133607164127,way/30844181,,landuse=industrial
+Ashling Court,industrial_area,area,0.6188265609741211,52.94193800613175,-1.1380224298066672,way/715774782,,landuse=industrial
+Genesis Park,industrial_area,area,0.6167212188720703,52.95849810022616,-1.1838883539884537,way/219244418,,landuse=industrial
+Tile Tec Fireplaces Limited Trade Distributor,industrial_area,area,0.6024372146606445,52.95715588765171,-1.0793679943253942,relation/7414153,,landuse=industrial
+Podders,industrial_area,area,0.5683500839233399,53.01652219749123,-1.0946061571068095,way/962181463,,landuse=industrial
+Broxtowe Park Business Centre,industrial_area,area,0.5481691680908203,52.97844131284842,-1.226951533767231,way/331746151,,landuse=industrial
+Cemex Nottingham Plant,industrial_area,area,0.5357508895874024,52.97510507090616,-1.1743744928815594,way/228153514,,landuse=industrial
+National Grid: Nottingham Depot,industrial_area,area,0.531414518737793,52.93588848761532,-1.1816773532620701,way/236341587,,landuse=industrial
+Simplex Knitting Company,industrial_area,area,0.5281228973388672,52.9137105480583,-1.233550163504611,way/99526648,,landuse=industrial
+South Flat Pad,industrial_area,area,0.5220132507324219,53.08994143866977,-0.8160103001951892,way/177552456,,landuse=industrial
+Soloman Park,industrial_area,area,0.5149482818603516,52.97977940002314,-1.2886918641534277,way/59322204,,landuse=industrial
+JMC Recycling Systems Ltd,industrial_area,area,0.49288944244384764,52.93331600985973,-1.1839564358506727,way/236138682,,landuse=industrial
+Silicone Altimex Limited,industrial_area,area,0.49116227416992186,52.936480612645674,-1.2723388491801342,way/46939155,,landuse=industrial
+Forest Court,industrial_area,area,0.4760642654418945,52.95917808654911,-1.1664932197686768,way/210609838,,landuse=industrial
+Redfield Road Gas Generation Plant,industrial_area,area,0.4729821990966797,52.934553941808815,-1.1789875228141056,way/951785974,,landuse=industrial
+Stonebridge Court,industrial_area,area,0.4649523696899414,52.9569516726041,-1.1346927152282555,way/115553154,,landuse=industrial
+A.H. Garner Ltd,industrial_area,area,0.46115933227539063,52.935123000982,-1.1806118646381627,way/236138674,,landuse=industrial
+MA Salvage,industrial_area,area,0.45949014892578127,52.91884629264225,-1.2793476930685606,way/60610359,,shop=car_parts;landuse=industrial
+Balfour Beatty,industrial_area,area,0.437856867980957,52.926559177738355,-1.1988312688537173,way/215101440,,landuse=industrial
+Tennis Court Industrial Estate,industrial_area,area,0.43189408569335935,52.94659327651117,-1.1204328262243832,way/1530039590,,landuse=industrial
+John Rann Business Park,industrial_area,area,0.42820960388183593,53.00113795865275,-1.1196168721692612,way/364816915,,landuse=industrial
+Meads,industrial_area,area,0.42805987396240236,52.94421078911846,-1.1808132933520117,way/667963649,,landuse=industrial
+Hartley Court,industrial_area,area,0.4161977981567383,52.96115732967499,-1.1742165025521427,way/228138337,,landuse=industrial
+Richford Motor Services Ltd,industrial_area,area,0.4100784469604492,52.980063112841734,-1.2878825012150947,way/586430874,,landuse=industrial
+Nottingham Cabin Company Ltd,industrial_area,area,0.4094146270751953,52.933969777144014,-1.1794313791140756,way/236329920,,landuse=industrial
+Eastcroft Incinerator,industrial_area,area,0.3858077331542969,52.945944126425466,-1.1350199430881072,way/31353854,,landuse=industrial;building=yes
+Medilink and LocalLink electric charging base,industrial_area,area,0.37875774383544925,52.929091251973766,-1.1664277712596638,way/361288118,CT4N,landuse=industrial
+Trent Park Trading Estate,industrial_area,area,0.37717847290039064,52.94530653015585,-1.1213117767876335,way/1530368568,,landuse=industrial
+Walter Harrison's,industrial_area,area,0.37543575439453125,52.94892696605402,-1.0302345627128355,way/366538796,,landuse=industrial
+Castle Industrial Park,industrial_area,area,0.3723131637573242,53.02786927949878,-1.2147490564262495,way/357283358,,landuse=industrial
+Auto Solutions 2K,industrial_area,area,0.35635034637451174,52.917985626932854,-1.2787694391805362,way/48196882,,shop=car_parts;landuse=industrial
+Geetee Signs,industrial_area,area,0.3543685806274414,53.01508781395763,-1.1847311961219447,way/272546407,,landuse=industrial
+Portakabin,industrial_area,area,0.3478483337402344,52.90455881685549,-1.241273143745549,way/214426808,,landuse=industrial
+Eagle Scientific Ltd,industrial_area,area,0.3068883529663086,52.92027194297898,-1.280531888268916,way/60610387,,landuse=industrial
+Kirkby-in-Ashfield Gas Peaking Plant,industrial_area,area,0.3006386856079102,53.090818345000685,-1.2697223908882262,way/974983007,Infinis,landuse=industrial
+Energy Manor,industrial_area,area,0.29055567474365235,53.07828068331143,-0.9394781210132809,way/1282528442,,landuse=industrial
+Farnsfield Substation,industrial_area,area,0.2878342742919922,53.10463771712622,-1.0232637533462192,way/567038682,National Grid Electricity Distribution,landuse=industrial
+Search,industrial_area,area,0.27974232177734376,52.93023255060616,-1.1792582920585537,way/236111515,,landuse=industrial
+Windsor Works,industrial_area,area,0.2732499481201172,52.92332244224047,-1.2040214469145458,way/217371166,,landuse=industrial
+The Woodyard,industrial_area,area,0.2660230133056641,52.851098703101485,-1.263944767373268,way/464579872,,landuse=industrial
+Champion Hire,industrial_area,area,0.254071208190918,52.920601656671096,-1.2798705355265616,way/60610383,,shop=tool_hire;landuse=industrial
+North Flat Pad,industrial_area,area,0.25401590728759765,53.090336326622804,-0.815992221942085,way/177552450,,landuse=industrial
+Harold Potter,industrial_area,area,0.2500785919189453,52.945303000514535,-1.122204975982638,way/1530357157,,landuse=industrial
+Gedling Energy Park,industrial_area,area,0.24986647338867188,52.98917266603411,-1.0900442515812645,way/334208574,Alkane Energy,landuse=industrial
+Private Road No. 5,industrial_area,area,0.24785681915283203,52.95706996466835,-1.0709308516064462,way/938146663,Mercia Power Response,landuse=industrial
+Hilton Building Services Engineers,industrial_area,area,0.2426163024902344,52.94507224432027,-1.1451572734514774,way/231764124,,landuse=industrial
+Balderton,industrial_area,area,0.2294358657836914,53.050910525204976,-0.8091103805806912,way/956046655,SPEP,landuse=industrial
+200 degrees Roasting House,industrial_area,area,0.22135887756347655,52.94190981511029,-1.1352036259577423,way/905468577,,landuse=industrial
+PFB Self Drive,industrial_area,area,0.21676747436523439,52.92404529722253,-1.1968655986641048,way/215101598,,amenity=car_rental;landuse=industrial
+Ashforth Business Centre,industrial_area,area,0.21615228729248046,52.962400962120604,-1.143901962018925,way/111502138,,landuse=industrial
+Trevethick's Boatyard,industrial_area,area,0.2147552749633789,52.942664856707765,-1.176780119014349,way/30923986,,landuse=industrial
+Manor Park,industrial_area,area,0.1979442596435547,52.93303153498584,-1.2723179632309463,way/83428321,,landuse=industrial
+Auto Reel,industrial_area,area,0.19416499938964843,52.920891949041554,-1.2788587030747909,way/60610346,,landuse=industrial
+P.J. Towey,industrial_area,area,0.1861177490234375,52.977331086487474,-1.1652497286398562,way/276338624,,landuse=industrial
+Fernwood Substation,industrial_area,area,0.1826502731323242,53.042236755994765,-0.7772179785160765,way/619786151,,landuse=industrial
+CMEC Demolition,industrial_area,area,0.17563026275634766,52.9370272688698,-1.179179470890314,way/236311412,,landuse=industrial
+William S. Kenyon Limited,industrial_area,area,0.17005040130615234,52.91995152474959,-1.2802130589259797,way/141654005,,landuse=industrial
+The Sawmill Biomass Plant,industrial_area,area,0.1673823745727539,52.84377893286138,-1.0327841292763253,way/759216732,Veolia Energy Services,landuse=industrial;building=yes
+Aubergine Print,industrial_area,area,0.1622838150024414,53.078801893329796,-0.9402563929328436,way/1282528443,,landuse=industrial
+Last Yard,industrial_area,area,0.15670738983154298,52.917322236905285,-1.2784027472078654,way/46732397,,landuse=industrial
+Antony Grice Ltd,industrial_area,area,0.1460605697631836,52.9304020912705,-1.2706489542381272,way/50290526,,landuse=industrial
+Millview Court,industrial_area,area,0.14521279754638672,52.951234482842544,-1.1337995638897427,way/125402954,,landuse=industrial
+eco Filters Ltd,industrial_area,area,0.13203344116210938,52.957371852955035,-1.1807634666835694,way/210724764,,landuse=industrial
+Lawsons Haulage Ltd,industrial_area,area,0.12968744812011718,52.92578734322791,-1.200727449571678,way/830976999,,landuse=industrial
+Brookside Units,industrial_area,area,0.122232861328125,52.934157048736594,-1.2755265306041998,way/58926510,,landuse=industrial
+Toton STOR Site Nottingham Rd,industrial_area,area,0.11554180297851563,52.904190736060094,-1.2411216035484733,way/938159092,Mercia Power Response,landuse=industrial
+Northern Oil Co. Ltd,industrial_area,area,0.11260423736572266,52.95535551294946,-1.1931919729651659,way/276486793,,landuse=industrial
+G.H. Hurt & Son Ltd,industrial_area,area,0.1027702117919922,52.921060269838875,-1.223051206927164,way/219960590,,landuse=industrial
+Siltech Ltd,industrial_area,area,0.08741381530761719,52.94736939328509,-1.177972850013372,way/667963655,,landuse=industrial
+Vale Skip Hire,industrial_area,area,0.07878023529052734,52.944805243918296,-1.1305973056193823,way/1423343743,,landuse=industrial
+Park Yard,industrial_area,area,0.07259452972412109,52.953168829221816,-1.1612050567168273,way/243960817,,landuse=industrial
+Dorket Head,industrial_area,area,0.06370296936035157,53.02074552423068,-1.1141030683170852,way/840064939,FCC Environment,landuse=industrial
+Selston Motor Services,industrial_area,area,0.06184221649169922,53.07012885468326,-1.303675849182162,way/388938552,,landuse=industrial
+Intercity Motor Spares,industrial_area,area,0.060640542602539066,52.923672942836845,-1.2042265034415864,way/44136789,,shop=car_parts;landuse=industrial
+CMEC Demolition,industrial_area,area,0.05764282684326172,52.93686428385515,-1.1786002649608438,way/236341586,,landuse=industrial
+Hubert Court Industrial Units,industrial_area,area,0.046900547790527346,52.96307172274652,-1.1696030626728822,way/209415881,,landuse=industrial
+Pumping Station,industrial_area,area,0.04017236633300781,52.998014415345885,-0.9960893441681592,way/1366210290,,landuse=industrial
+Mapperley Ridge,industrial_area,area,0.03936569366455078,52.976262431956044,-1.1327017151536836,way/1418060695,,landuse=industrial
+Pumping Station,industrial_area,area,0.03669753570556641,52.99245007776345,-0.9894659975729101,way/1366060624,,landuse=industrial
+Pumping Station,industrial_area,area,0.032205303955078125,53.003767031481004,-0.9784528938282988,way/1418362015,,landuse=industrial
+Sewage Pumping Station,industrial_area,area,0.03156153106689453,52.98707773769355,-0.9857571533317115,way/1368048238,,landuse=industrial
+Smith's of Stapleford,industrial_area,area,0.02413028564453125,52.93311895704172,-1.272884875217785,way/773602751,,landuse=industrial
+Mount Road Gas Govener Site,industrial_area,area,0.004584245300292969,53.05443596132749,-0.7867981126971624,way/1086803313,,landuse=industrial
+Nottingham Brewery,industrial_area,point,0.0,52.9581209,-1.1806796,node/343120423,,landuse=industrial
+Great Bear Distribution,office,area,1.9208223449707031,53.00913450688505,-1.215118753397572,way/220442838,,office=logistics;building=warehouse
+D90W,office,area,1.18437080078125,52.926892148474764,-1.1836847309408633,relation/128191,,office=yes;building=yes
+ASDA (HSC),office,area,1.0828216903686523,53.009154346314176,-1.20502301901671,way/324229717,,office=company;building=industrial
+Greenwoods Stock Boxes,office,area,1.0028716186523436,52.89224002766558,-1.2026680387453175,way/1279664452,Macfarlane Packaging,office=logistics;building=industrial
+Davenham Switchgear,office,area,0.9893818466186524,52.889720060242034,-1.207267814677013,way/1184485134,,office=logistics;building=industrial
+EssilorLuxxottica,office,area,0.9820352615356446,52.89098194566221,-1.2050246668491236,way/1184485132,,office=company;building=industrial
+Capital One,office,area,0.9481991516113282,52.948283331113124,-1.1428596191823908,way/17505332,,building=office
+ABB,office,area,0.8625978805541992,52.892812986883506,-1.2012678961737724,way/1339797658,,office=company;building=industrial
+Cheshires,office,area,0.7613280044555664,53.00692444263433,-1.2170957194090894,way/220442832,,office=company;building=industrial
+D90E,office,area,0.7583231491088868,52.9278807622468,-1.1820095838475952,way/37080662,,office=yes;building=yes
+Toll Global Forwarding Group,office,area,0.7263632934570312,53.0226473014357,-1.2183875143314493,way/166509413,,office=company;building=warehouse
+Ocado,office,area,0.6419280624389648,52.89003333942161,-1.2060435820308866,way/1184485133,,office=logistics;building=industrial
+Maurice Hill Transport,office,area,0.5669007080078124,53.11140543338585,-1.245252480761788,way/419902027,,office=company
+Waterfront House,office,area,0.5334093399047851,52.91490708105763,-1.2107559665010703,relation/137938,,building=office
+Scientific Laboratory Supplies,office,area,0.5102451629638672,52.893570668585575,-1.2002764344282435,way/1187427144,,office=logistics;building=industrial
+Clean,office,area,0.5085149291992187,52.89122196070887,-1.2004401646311602,way/1395047223,,office=company;building=industrial
+Newstead Court,office,area,0.4180446090698242,53.07336740507374,-1.2447662069431142,relation/3181516,,building=office
+Midland Aerospace,office,area,0.40519065399169923,53.10874420637233,-1.2991317367362596,way/425430025,,office=company;building=yes
+Vision Express,office,area,0.34637274322509765,52.88422412466735,-1.1433290034249664,way/230847193,,office=company;building=commercial
+dpd,office,area,0.33407367095947266,53.00822711534877,-1.2224908729998085,way/220442821,,office=logistics;building=warehouse
+Loxley House,office,area,0.32895827026367186,53.071488365833154,-1.2482109998767534,way/96105891,,building=office
+Natgraph,office,area,0.31119502563476564,53.007374974279934,-1.2224161487401777,way/220442824,,office=company;building=warehouse
+Briton Fabricators,office,area,0.3037610595703125,53.02559925914584,-1.2167541117112695,way/710990282,,office=company;building=warehouse
+G&M Gunn and Moore,office,area,0.3002356857299805,52.94462149124402,-1.1220282541219952,way/78190878,,building=office
+Oakstead Court,office,area,0.29221066131591794,53.072530869769984,-1.245191914073901,relation/3181515,,building=office
+Agora House,office,area,0.2814051986694336,52.95233255808565,-1.1555451096342484,relation/3333691,,building=office
+Unity Square,office,area,0.27491885223388673,52.94633495782965,-1.1481619288357876,way/903144387,HM Government,office=government;building=yes
+FedEx,office,area,0.2724033309936523,52.937037951372936,-1.1629041320869933,way/247955114,FedEx,amenity=post_depot;office=courier;building=industrial
+Parexel,office,area,0.2670823287963867,52.948376157882805,-1.1498885449229284,way/85644330,,office=company;building=office
+Commercial Vehicle Refinishers,office,area,0.2602102844238281,53.02294466763326,-1.2194123961059429,way/166509414,,office=company;building=warehouse
+Chinook Sciences,office,area,0.2526109634399414,52.936616002902134,-1.1868497017554651,way/65525897,,building=office
+County Hall,office,area,0.24504861602783204,52.93638688381055,-1.1358037907909335,way/25905708,Nottinghamshire County Council,office=government;building=office
+Bombardier,office,area,0.24015922241210938,53.10915516740158,-1.29833390544321,way/425430019,,office=company;building=yes
+City Gate West,office,area,0.23715318298339844,52.954984714667724,-1.1563377968862993,relation/2251402,,building=office
+EON,office,area,0.2321585723876953,52.98836468658504,-1.20506971885633,way/95262314,,office=company;building=office
+Fathomtree,office,area,0.22763914947509767,52.890728779769404,-1.2013437840334542,way/1416034649,,office=company;building=industrial
+Micro-Mesh,office,area,0.22643270568847657,53.007095208578406,-1.2183736099351803,way/220442831,,office=company;building=warehouse
+The Mailshop,office,area,0.2254966766357422,53.02348462992697,-1.2173440075047413,way/166624193,,office=advertising_agency;building=warehouse
+City Gate East,office,area,0.22164943389892577,52.954891418432474,-1.1552672747829646,relation/6927972,,building=office
+The Pod,office,area,0.21779808349609375,52.95278267388385,-1.1460907261214015,way/85473843,,building=office
+Clippasafe,office,area,0.21560794830322266,52.90337548235536,-1.1751261099991326,way/270484233,,office=company;building=industrial
+Pure Offices,office,area,0.21387062225341796,53.06872004886386,-1.2510512724475982,way/96105832,,office=serviced;building=yes
+York Place,office,area,0.21019173431396485,52.95851782626588,-1.1487640440473006,way/314449655,,building=office
+Nationwide: Crash Repair Centre Ltd,office,area,0.20177151641845703,52.902607648143785,-1.2384156843755494,way/214426807,,building=office
+E.ON,office,area,0.1787663604736328,52.95658210924083,-1.150024182836832,way/111184826,E.ON,building=office
+Hartley Business Centre,office,area,0.17698655853271483,52.97918124299138,-1.1576875937912825,way/226565588,,building=office
+Severns House,office,area,0.17582517852783203,52.95113012071638,-1.1465562163238698,way/296767058,,building=office
+ThyssenKrupp Elevator,office,area,0.17382219696044923,52.92997900627279,-1.172859064047403,way/37074670,,building=office
+Coldharbour Marine,office,area,0.17381079254150392,53.0481744029583,-1.201208009039388,way/454979707,,office=company;building=industrial
+Gala Coral Group,office,area,0.1736604217529297,52.94834066085522,-1.1528242817669836,way/90739754,,office=company;building=office
+Waterfront House,office,area,0.17251532440185546,53.07075956372513,-1.2505416458435445,way/95802479,,building=office
+Emfec,office,area,0.17010343475341796,52.965634283893316,-1.2011474169228442,way/38452338,,building=office
+Pentland,office,area,0.1649904281616211,52.9422586891596,-1.1650685197219537,way/207737392,,building=office
+Jigsaw24,office,area,0.16363300628662109,52.97359266398035,-1.1675786511372295,way/221840968,,office=it;building=yes
+Hucknall Training Centre,office,area,0.1629461853027344,53.03591126074867,-1.2049295530546404,way/343031534,Nottinghamshire Police,landuse=military;building=office
+Duke Clothing Company,office,area,0.16063907775878905,52.99040391564039,-1.1845628029522346,way/215967113,,office=company;building=yes
+Roseway House,office,area,0.159276904296875,52.90365490706643,-1.1272739791688013,way/715337446,,building=office
+Infosys Limited,office,area,0.156769482421875,53.072691166227486,-1.2476802862910585,way/96105892,,building=office
+Environment Agency,office,area,0.15673536071777344,52.941447179545236,-1.1315423410524297,way/38668461,,building=office
+Stirling House,office,area,0.15461490325927735,53.07081453359413,-1.2492348350207019,way/95802483,,building=office
+ATOS,office,area,0.14843352661132814,52.91998206258186,-1.2076132917330509,way/44180557,,building=office
+Land Registry,office,area,0.1428610656738281,52.94832694795189,-1.1509998753337098,way/85644326,,office=yes;building=office
+Specsavers,office,area,0.13890913848876954,52.94158482819749,-1.1648379629365808,way/60420013,,office=company;building=commercial
+Pilot Housewares,office,area,0.13835706481933593,53.023880991919256,-1.2168143637796633,way/710990277,,office=company;building=warehouse
+All Shire Foods,office,area,0.13729375762939452,53.024101349009484,-1.216567566377764,way/710990278,,office=company;building=warehouse
+Nottinghamshire County Council,office,area,0.13672662200927735,53.052946934644716,-1.2235111814650588,way/1534253495,Nottinghamshire County Council,office=government;building=office
+Langley House,office,area,0.13377218322753906,52.90402603716916,-1.1270463287078092,way/715337447,,building=office
+Home Brewery Building,office,area,0.1317524673461914,52.99884730268632,-1.1374814001371405,way/299471450,Nottinghamshire County Council,office=government;building=office
+GSC Ltd,office,area,0.12934741973876954,52.90321820148957,-1.1744846994711544,way/270484246,,office=company;building=industrial
+Omega Red Group Ltd,office,area,0.12854189300537108,53.00755798237067,-1.2160390832037629,way/424441058,,office=company;building=warehouse
+The Barcode Warehouse,office,area,0.12781353607177734,53.08314805304458,-0.7896163491295651,way/200666322,,building=office
+Enterprise Centre,office,area,0.1228732421875,52.95198811082045,-1.1823278616055988,way/258506717,,office=it;building=office
+William Smith Building,office,area,0.12256186828613282,52.87908002637566,-1.0772692660737604,way/244465344,,building=office
+Weld-A-Rail Ltd,office,area,0.11949364624023437,53.01065296099915,-1.1584271211323527,way/367018633,,office=company;building=industrial
+Blinds2Go,office,area,0.11810969696044922,52.95998350499913,-1.1491520357441103,way/116810777,,office=yes;building=commercial
+Eversheds,office,area,0.11399387054443359,52.951348941534654,-1.1548132875113315,way/168964927,,building=office
+NHS Supply Chain,office,area,0.11396363677978516,52.94935697241465,-1.1380521988789216,way/36840476,,office=government;building=yes
+Computacenter (UK) Ltd,office,area,0.10987044372558594,52.98741439727415,-1.205326990461477,way/95262311,,office=company;building=office
+CC Refridgeration,office,area,0.10919551849365235,53.08052810632943,-1.2431753866641917,way/560589258,,office=HVAC
+Lawrence House,office,area,0.10520419311523438,52.95570667263149,-1.1563085092679821,way/206428995,Study Inn,building=office
+The Student Lodge,office,area,0.10346880035400391,52.96218933035976,-1.1764462319481457,way/370951328,,building=office
+Print 4,office,area,0.0957964599609375,53.00735316631136,-1.2188142174950936,way/220442806,,office=printing;building=warehouse
+Nottingham City Homes,office,area,0.09454765472412109,52.95199713318991,-1.1502669259678981,relation/2739745,,office=yes;building=commercial
+AJS Embroidery,office,area,0.09426395263671875,53.072788028523966,-1.2495231769649624,way/96105853,,building=office
+James Hutton Building,office,area,0.09366495056152344,52.87862633021783,-1.0769812644209245,way/244465238,,building=office
+Waring Engineering,office,area,0.09007303771972656,53.105632534955625,-1.2474134246246693,way/261953814,,office=company;building=yes
+The Point,office,area,0.08961134796142578,52.93281428386523,-1.1372855774956248,way/79093105,,office=yes;building=office
+Express Logistics,office,area,0.08914429473876953,52.9330879685669,-1.1682881145885644,way/37074702,,building=office
+The Nottingham,office,area,0.08892301483154297,52.960553507132786,-1.1495280637950023,way/116810774,,office=yes;building=commercial
+CHAUVET Lighting,office,area,0.08884635162353516,53.07254108944965,-1.2484696033278333,way/96105883,,building=office
+3D Autokeys,office,area,0.08851365051269532,53.072666576226396,-1.249007281954534,way/96105885,,building=office
+Sterling House,office,area,0.08717331848144531,52.90350365782137,-1.1256833111932005,way/715337445,,building=office
+Decorating Warehouse,office,area,0.0859890396118164,52.92663773815168,-1.2809429454580248,way/61009147,,building=office
+Barratt Homes North Midlands,office,area,0.08541670837402343,52.98110272187123,-1.2382480546351142,way/330248189,,office=company;building=commercial
+Wright Roofing Ltd,office,area,0.0851912841796875,53.00738218676364,-1.2153587901820218,way/220442830,,office=company;building=warehouse
+Ready Steady Store,office,area,0.08516226043701172,52.92989272661385,-1.1735696091184709,way/235351760,,amenity=self_storage;building=office
+Zeppelin Systems,office,area,0.08414428405761719,53.07325178943375,-1.2489337442449195,way/96105859,,building=office
+Daisy,office,area,0.08380468444824218,52.98855252599029,-1.2027181011765022,way/95262374,,building=office
+Media House,office,area,0.08228995819091797,52.92798985215668,-1.1977366704828567,way/97372611,,building=office
+Baxter Freight,office,area,0.08189524536132813,52.92910875584539,-1.1711109934169852,way/235351762,,office=company;building=office
+Gate House,office,area,0.08094411010742188,52.95077095047602,-1.1528586538382861,way/204110345,,building=office
+Wolseley,office,area,0.08081849670410156,52.93328269532905,-1.168385555887386,way/236483169,,shop=trade;building=office
+Chem Dry Central,office,area,0.08037164611816407,52.90336009814787,-1.1747176843412241,way/270484243,,office=company;building=industrial
+Nottinghamshire County Council,office,area,0.07991666259765624,53.07240132643058,-1.247915014663102,way/96105875,,building=office
+Jubilee House,office,area,0.07983338928222657,53.076896928367475,-0.9577377743581408,way/508691242,,office=yes;building=yes
+Battlefront Miniatures,office,area,0.07922652740478515,52.9021339967517,-1.2389616089389377,way/214426796,,building=office
+Eversheds Sutherland,office,area,0.07892645416259765,52.948887041679896,-1.1446925723557346,way/68589645,,building=office
+EMCS,office,area,0.07561237335205079,52.902494417128864,-1.239835354733556,way/214426798,,building=office
+Ziztel Ltd,office,area,0.07522213897705078,53.00238475916449,-1.1146844616667397,way/364816960,,office=telecommunication;building=industrial
+Graingate Ltd,office,area,0.07421589813232422,53.009970451579264,-1.1590292325273284,way/367018626,,office=company;building=industrial
+Trent Bridge House,office,area,0.07298737335205079,52.93780322201526,-1.1313397635158915,way/260291431,Nottinghamshire County Council,office=government;building=commercial
+Lock House,office,area,0.07291501312255859,52.94775636778592,-1.1521649671933274,way/244747258,,building=office
+Avant Homes,office,area,0.07159789886474609,52.98872247646817,-1.2038651967513774,way/95262362,,office=company;building=office
+EON,office,area,0.06888122253417969,52.9880150839254,-1.2040615604665057,way/95262357,,office=company;building=office
+Landmark Business Centre,office,area,0.0670937026977539,52.93136812047924,-1.1254955730785525,way/78550442,,building=office
+The Poynt,office,area,0.0669841552734375,52.95496973266758,-1.1546033678491419,way/292622232,Foxhall Business Centres,building=office
+Griffin Court,office,area,0.06685575561523438,52.98745177815512,-1.2066698681782262,way/95262333,,office=company;building=office
+Park View House,office,area,0.06530961608886719,52.9521947238757,-1.1574894638867952,way/168979008,,building=office
+Prospect House,office,area,0.06258144073486328,52.92704718582394,-1.2003247907393304,way/97372588,Nottinghamshire County Council,office=government;building=office
+Dollar Financial UK Ltd,office,area,0.06134908142089844,52.94403569667407,-1.1629438178492828,way/93038282,,office=company;building=commercial
+SDL Group,office,area,0.060513587951660154,52.9069810615093,-1.248454075519899,way/215881986,,office=company;building=office
+Derbyshire Leicestershire Nottinghamshire & Rutland Probation CIC,office,area,0.06046870422363281,52.94447698344615,-1.1318659076522921,way/243483140,,building=office
+Priory Court,office,area,0.05997557373046875,52.938501143472784,-1.2174970077308913,way/221267409,,building=office
+DG Cars,office,area,0.05932265167236328,52.94579805645301,-1.1220758284342212,way/298592262,DG Cars,building=office
+Nottingham Community & Voluntary Service,office,area,0.05705595703125,52.957675328778876,-1.1491662367458209,way/116816375,,building=office
+The Philadelphia Centre,office,area,0.05684040832519531,52.97030093558987,-1.1760663099491915,way/367018632,,building=office
+Dollar Financial UK Ltd,office,area,0.056764874267578126,52.944450087426844,-1.1630355154819303,way/93038281,,office=company;building=commercial
+Heathfield House,office,area,0.05658470001220703,52.98956884577654,-1.1624504837043899,way/454730650,,building=office
+Middleton House,office,area,0.05628143310546875,52.90348870104316,-1.1266646016053659,way/715337442,,building=office
+Yü Energy,office,area,0.05615781555175781,52.98092334352058,-1.2380910943817065,way/344381543,,office=company;building=commercial
+Interoute,office,area,0.05496259155273438,52.907190122467206,-1.2478747266281378,way/215881980,,office=it;building=commercial
+Clip ‘n Climb Nottingham,office,area,0.0545,52.98900594385134,-1.202347541529426,way/307553213,,building=office
+Sainsbury's Local,office,area,0.05409098205566406,52.94821429567696,-1.182314417280677,way/196207741,,shop=convenience;building=office
+Sauce Shop,office,area,0.05376788635253906,52.932885459672036,-1.168226274060389,way/236483164,,building=office
+Paper Rose,office,area,0.05376325073242187,52.93272765116272,-1.1681386271198402,way/236483168,,building=office
+Nelsons,office,area,0.05375465545654297,52.95054167267527,-1.1498144531990624,way/268513973,,office=lawyer;building=commercial
+First Response Finance Ltd,office,area,0.05366813812255859,52.90749326368103,-1.249003995727747,way/215881881,,office=finance;building=commercial
+Barton House,office,area,0.05351274719238281,52.92134667109935,-1.2225820023332599,way/128309301,,building=office
+Loomis,office,area,0.05332273712158203,52.93773144235245,-1.1691247037832662,way/236483165,,office=security;building=office
+John Pye Auctions,office,area,0.05258355712890625,52.97216278290136,-1.1741895790618033,way/228486393,,office=government;building=yes
+KPMG,office,area,0.05155426330566406,52.95332115575303,-1.1551234404697346,way/247065280,,office=company;building=commercial
+Ropewalk Chambers,office,area,0.051416009521484375,52.95385207737726,-1.1592441726439189,way/243728967,,office=lawyer;building=yes
+Watlow,office,area,0.05117212524414062,53.048364520662005,-1.2023508446945785,way/454979719,,office=company;building=commercial
+The Old Pumphouse,office,area,0.050889736938476565,52.955305713447906,-1.161449384610739,way/100214085,,building=office
+Pelham Court,office,area,0.050815098571777344,52.97096667577097,-1.1545373774336574,way/229618829,,building=office
+The Wilson Organisation,office,area,0.050136265563964846,52.95962618541144,-1.1586503771278653,way/299990563,,office=financial_services;building=commercial
+Naskam Community Interest Company,office,area,0.05001026153564453,52.97015154272789,-1.1570610093698943,way/229614424,,office=yes;building=yes
+klipboard,office,area,0.04920530242919922,52.948873618114774,-1.1188004345845743,way/95389026,,office=company;building=yes
+Mayflower Washroom Solutions Newark,office,area,0.04898538818359375,53.08060654567924,-0.7905185813830795,way/200647113,,building=office
+Conestoga Rovers and Associates,office,area,0.048895639038085935,53.045437949280284,-1.0816196315291904,way/353554413,,office=company;building=yes
+Jobcentre Plus,office,area,0.048662628173828125,52.92698380444947,-1.213287587858452,way/91298280,,office=employment_agency;building=yes
+Fernwood Business Centre,office,area,0.04786200408935547,53.043447938077215,-0.7761536346243773,way/513547688,,office=yes;building=office
+CSY Retail Systems,office,area,0.04770694732666016,52.948397373883864,-1.1198753249985025,way/95389033,,office=company;building=yes
+Bell House,office,area,0.04755555114746094,52.90372362572344,-1.1265212858754219,way/715337443,,building=office
+Furniture Village,office,area,0.04658423309326172,52.941984872567396,-1.1714529723568263,way/236051601,,building=office
+McCann,office,area,0.04655846099853515,52.90582587862431,-1.2383156190685165,way/214426805,,building=office
+Van Elle Training,office,area,0.04536392211914062,53.10814104796629,-1.2535077587105108,way/467755645,,office=educational_institution;building=yes
+Trent Regional Cleft Lip & Palate Service,office,area,0.04510391082763672,52.98964547797547,-1.1628147623964684,way/493540404,,building=office
+GMB,office,area,0.04482429656982422,52.97652673688491,-1.135623694375713,way/40797418,,building=office
+City Sprint,office,area,0.044707212829589844,52.93880825449086,-1.1670887460906385,way/37079596,,office=courier;building=industrial
+Staffline Group plc,office,area,0.04411700744628906,52.940612892313546,-1.1655601170212813,way/60420015,,office=recruitment;building=commercial
+Kent Services,office,area,0.043996728515625,52.89037751466449,-1.2205471822841316,way/314287073,,office=company;building=industrial
+johnewright,office,area,0.04395484619140625,52.95946998932656,-1.1472116133513799,way/85474021,,shop=stationery;office=printing;building=yes
+Kadampa Meditation Centre,office,area,0.04294559326171875,52.9778603126307,-1.0653392394525492,way/346045128,,office=company;building=commercial
+Hampton Dean Ltd,office,area,0.04292727966308594,52.94377492248455,-1.165783502660753,way/93038279,,office=financial_advisor;building=commercial
+UNISON: Regional Centre,office,area,0.04213744659423828,52.97066692602458,-1.156707137122576,way/229474835,,building=office
+Haines Watts,office,area,0.04145687866210938,52.92987585041084,-1.2727316869015923,way/60758324,,office=accountant;building=yes
+GBG Nottingham,office,area,0.041314122009277345,52.91407918431912,-1.1557235502957335,way/80849901,,office=company;building=yes
+Toyota Material Handling,office,area,0.04129570770263672,52.90716518833429,-1.2472715112890376,way/215881988,,building=office
+Co-op Food,office,area,0.04110138854980469,52.93325531603666,-1.2046000189934571,way/210836911,The Co-operative Group,shop=convenience;building=office
+Trent Maintenance Co,office,area,0.04108448333740235,52.98479215505004,-1.1989785231217498,way/393062248,,building=office
+The Art Department,office,area,0.04099494018554688,52.944036275601086,-1.140252715449817,way/61739546,,office=graphic_design;building=yes
+Quadrant Security Group,office,area,0.04071528778076172,52.9133532422466,-1.236954714440799,way/207116526,,building=office
+NASUWT East Midlands,office,area,0.04063176879882813,52.987477730507514,-1.2033620950950754,way/95262377,,office=trade_union;building=office
+The Salvation Army: East Midlands Divisional Headquarters,office,area,0.04053425140380859,52.904238227179846,-1.2426473790193395,way/214388380,,building=office
+Creative House,office,area,0.04038321990966797,52.94861692609663,-1.120318731484113,way/95389054,,office=company;building=yes
+IFS: 360 Scheduling,office,area,0.04027312164306641,52.90742440527585,-1.2472769517203282,way/215881979,,building=office
+Octavian,office,area,0.040078424072265625,52.93761165078777,-1.1687344125775698,way/236483167,,office=security;building=office
+Answer-4U,office,area,0.039596525573730466,52.956791588081295,-1.1579735155606472,way/280039056,,office=company;building=commercial
+SIA,office,area,0.039536752319335934,52.93865042346846,-1.1200306183499642,way/78192069,,office=it;building=church
+Inspired Villages,office,area,0.03942248229980469,52.90267310157706,-1.1248980755001214,way/1119333380,,building=office
+PM-International,office,area,0.039198683166503906,52.94873565955803,-1.119629881036367,way/95389017,,office=company;building=yes
+Callaid UK,office,area,0.03902073059082031,52.96804092715204,-1.109461196212001,way/425984994,,office=company;building=detached
+Averill House,office,area,0.03868081359863281,52.90335337234299,-1.1262047923274197,way/715337441,,building=office
+Crawford,office,area,0.038501800537109374,52.98737183240622,-1.2060670739033297,way/95262329,,office=company;building=office
+SDL Group,office,area,0.038464794921875,52.90801829098363,-1.248708662966344,way/215881985,,office=company;building=office
+Miran Logistics,office,area,0.03818184661865234,52.94498869363482,-1.1278876688842308,way/1530767027,,office=company;building=yes
+British Red Cross,office,area,0.0381526611328125,52.98735365858071,-1.2037470937199704,way/95262370,,office=charity;building=office
+Dulux Amazing Space,office,area,0.037967071533203126,52.98792594059814,-1.203025156293188,way/95262332,,building=office
+The Vinden Partnership,office,area,0.03724410400390625,52.95527300407403,-1.1656756986329082,way/217686070,,office=company;building=commercial
+Express Buildings,office,area,0.03691925659179687,52.95495879121929,-1.1488400987127994,way/210409868,Urban Student Life,building=office
+Carbon Legacy,office,area,0.03686230621337891,52.84333824303046,-1.0143881546554119,way/227617744,,building=office
+Edmond Shipway,office,area,0.03668582458496094,52.988454428252936,-1.20896349149043,way/95286100,,office=company;building=office
+Focus,office,area,0.03656369018554687,52.988283992443506,-1.2099767187356714,way/95286094,,office=company;building=office
+Hoval,office,area,0.035693316650390626,53.08607974219393,-0.8029140259356402,way/1178546448,,office=company;building=yes
+Emmaus House,office,area,0.03540428466796875,53.077645208215046,-0.9563306283922243,way/828857195,,office=religion;building=yes
+Catch-22,office,area,0.0350785400390625,52.95087663286342,-1.1398485753220018,way/125373755,,office=yes;building=commercial
+Radcliffe House,office,area,0.03504118041992187,52.90363049334835,-1.1261035213968285,way/715337444,,building=office
+APIL,office,area,0.034804804992675784,52.93788033424333,-1.168774189406964,way/236483161,,building=office
+Carlton Road Business Centre,office,area,0.03473978576660156,52.95516471956583,-1.1354268743820441,way/184153720,The Renewal Trust,office=ngo;building=commercial
+Frank Key: Group Accounts Dept,office,area,0.03423629913330078,52.99780107651875,-1.1356475649883044,way/355573511,,office=yes
+Deltek,office,area,0.03418811950683594,52.94085500228155,-1.167542316131899,way/60420011,,office=company;building=commercial
+Fiscal Engineers,office,area,0.03406266174316406,52.95442834183215,-1.16023012921604,way/248563410,,office=financial_advisor;building=commercial
+Russell Ulyatt,office,area,0.03394975891113281,52.941620911915514,-1.166217372170488,way/60420009,,office=financial_advisor;building=commercial
+Playtop,office,area,0.0335536880493164,53.08438273563947,-0.7886327313554038,way/200666320,,office=yes;building=commercial
+Rothera Bray Solicitors Limited,office,area,0.03351789245605469,52.95156287838581,-1.1432802582124453,way/122280328,,office=lawyer;building=commercial
+Michon,office,area,0.03334702606201172,52.94682115787598,-1.040905446538605,way/72847406,,office=company;building=yes
+Places For People,office,area,0.03294627838134766,52.97096023056847,-1.1565216235593248,way/229474831,,building=office
+Newark Advertiser,office,area,0.03292160339355469,53.04316068000759,-0.7768355763510799,way/513547693,,building=office
+Hobsons,office,area,0.0328283203125,52.973105320430996,-1.1551083966205367,way/233920702,,office=accountant;building=office
+HLG,office,area,0.03254105377197265,52.9571085917599,-1.157692265321745,way/58702704,,office=charity;building=commercial
+Derbyshire and Nottinghamshire Chamber of Commerce,office,area,0.03227008209228516,52.9409519902798,-1.1651572963339467,way/60420005,,office=yes;building=commercial
+Trent Business Centre,office,area,0.03156864166259766,52.93900101361259,-1.1306638444482688,way/78191787,,building=office
+Carrier Landscapes,office,area,0.031352882385253904,52.82666596318438,-1.0064203182498184,way/439546725,,office=yes;building=yes
+D B Wood Ltd,office,area,0.03128954315185547,53.002696105463315,-1.1264947327606039,way/353944441,,office=financial_advisor;building=office
+Smalleys Solicitors,office,area,0.03100804748535156,53.006801755646876,-1.128179916466952,way/354382323,,office=lawyer;building=commercial
+NSPCC,office,area,0.030740821838378906,52.965811435537205,-1.1495857746151812,way/278387793,,office=charity;building=commercial
+Sumo Nottingham,office,area,0.030729208374023438,52.94461394179335,-1.162207857522141,way/249765513,,office=company;building=commercial
+Real Edge,office,area,0.03062386779785156,52.992163909890806,-1.2822468810844656,way/277654925,,office=company;building=yes
+The Recruitment People,office,area,0.030594078063964844,52.98818513542394,-1.2096308519914996,way/95286096,,office=recruitment;building=office
+Think for the Future,office,area,0.029938197326660157,52.946191471481704,-1.1785290378392441,way/243762609,,office=company;building=office
+Actons Solicitors,office,area,0.02929350128173828,52.95293566807701,-1.1561450751788798,way/219440120,,office=solicitor;building=commercial
+Clock Tower,office,area,0.028414955139160158,52.94629171695739,-1.139238660099636,way/407370453,,building=office
+Central Nottingham College,office,area,0.02835773620605469,52.92456425444081,-1.2136327467429284,way/154318309,,building=office
+Carers Federation Limited,office,area,0.028276832580566406,52.97171182912973,-1.1543677202195335,way/229474826,,building=office
+Product Web,office,area,0.02807889099121094,52.95484528706369,-1.164800712000429,way/243599756,,office=company;building=commercial
+Compass Plus,office,area,0.02785937957763672,52.94072625549055,-1.166873567438696,way/249427006,,office=company;building=commercial
+Nexor,office,area,0.02784461212158203,52.94078116614599,-1.167154272767809,way/249427003,,office=company;building=commercial
+Innes England,office,area,0.027363571166992187,52.94156428442293,-1.1666212217245444,way/60420008,,office=company;building=commercial
+QC Data,office,area,0.027297190856933592,52.94457603220053,-1.1624457340294234,way/93038286,,office=company;building=commercial
+All answers.co.uk,office,area,0.02682320556640625,53.0067497513543,-1.127915200797098,way/354382257,,office=company;building=commercial
+Jobcentre Plus,office,area,0.026776220703125,52.95468382455757,-1.1521306302303034,way/116851321,,office=employment_agency
+Swandec Ltd,office,area,0.026703443908691407,52.979974862701184,-1.1752496433602149,way/279528758,,office=accountant;building=office
+Global Fire Systems Ltd,office,area,0.026663125610351564,52.941107492501814,-1.1665626454027047,way/60420012,,office=company;building=commercial
+Fortune Fish,office,area,0.026599734497070312,52.94052724962567,-1.1651596800383526,way/249475967,,office=company;building=commercial
+Towry,office,area,0.026599024963378907,52.94070346350749,-1.1651589491608398,way/249475968,,office=financial_advisor;building=commercial
+Magic Mountain,office,area,0.026436505126953124,52.927881670659325,-1.2152562196633478,way/120298364,,shop=outdoor;office=yes;building=office
+Brook's Mayfield,office,area,0.026274246215820314,52.93557530403432,-1.13233331899984,way/78192492,,office=accountant;building=yes
+Ashfield District Council Customers Services,office,area,0.026227763366699217,53.0375418649286,-1.202529094416041,way/342863726,Ashfield District Council,office=civic;building=yes
+Prestige Accountants,office,area,0.026189263916015625,52.95514644116128,-1.1345521150200406,way/195455561,,office=accountant;building=yes
+Aarsleff Ground Engineering,office,area,0.026043699645996093,53.05730812987275,-0.8012751586725501,way/1090599258,,office=yes;building=office
+TrophyMaster,office,area,0.025721365356445314,52.932708683455786,-1.1377426222553468,way/79092983,,building=office
+Newtons Accountants Limited,office,area,0.025468629455566407,52.98611295213495,-1.158990665263045,way/226096971,,office=accountant;building=yes
+Lemens,office,area,0.0253212646484375,52.96210238232646,-1.1576987473362048,way/293978123,,office=accountant;building=yes
+Lincoln Chapman Limited,office,area,0.024904598999023437,52.95469941095732,-1.1607384761271489,way/248563414,,office=accountant;building=commercial
+Commercial & Industrial Dishwashers Direct,office,area,0.02488310852050781,52.96899454422248,-1.0933164781251903,way/432716569,,office=company;building=yes
+Campion & Co,office,area,0.024632896423339844,52.958940175816615,-1.1496798039125882,way/117924971,,office=lawyer;building=office
+Deltek,office,area,0.024438548278808595,52.94104347744192,-1.1661830407014224,way/249426998,,office=company;building=commercial
+Nottingham Islam Information Centre,office,area,0.024422615051269532,52.960630766836054,-1.1705782644296732,way/430118816,,office=information;building=yes
+Adlard Print,office,area,0.0243965576171875,52.890066142179975,-1.1507832889958625,way/362859533,,office=graphic_design;building=school
+People Plus,office,area,0.02416362762451172,52.956525973759064,-1.1443834449632801,way/289811072,,office=recruitment
+Care Training East Midlands,office,area,0.024033250427246095,52.95498265384154,-1.1642041703552257,way/243599757,,office=company;building=commercial
+Clegg Group,office,area,0.023597671508789064,52.95081946164902,-1.1430642471085493,way/200076287,,office=yes;building=commercial
+West One Studios,office,area,0.023367532348632813,52.93498719342925,-1.1326938396658737,way/78190612,,office=company;building=yes
+Jobcentre Plus,office,area,0.023299125671386717,52.99887511466435,-1.1975154829125696,way/423030196,,office=employment_agency
+Home Instead Senior Care,office,area,0.02302984161376953,52.97976577059155,-0.9646551948158864,way/416606716,,office=home_care;building=office
+Bingham Town Council,office,area,0.022829063415527345,52.95200894803065,-0.9498620861275695,way/407755110,,office=government;building=civic
+Fraser Brown,office,area,0.022802595520019533,52.951499243328186,-1.1532779099216046,way/247065274,,office=lawyer;building=yes
+Freestyle Marketing,office,area,0.02262127685546875,52.97065546739385,-1.1575965994139847,way/229474828,,office=marketing;building=office
+Ellis-Fermor & Negus,office,area,0.02240310821533203,52.925692389836506,-1.2178187429063365,way/91751533,,office=lawyer;building=yes
+2bm,office,area,0.022332411193847657,52.905216256377365,-1.2387655508231619,way/214448606,,office=company;building=commercial
+Park Estate Office,office,area,0.02212013702392578,52.94980651731113,-1.1580889548981976,way/244635609,,building=office
+St. Mary's Quarters,office,area,0.02209248046875,52.950795700916466,-1.1437199307015178,way/200076283,,office=lawyer;building=commercial
+M H Electrical Wholesaler Ltd,office,area,0.021936009216308595,52.99739831815378,-1.2560836700670859,way/199276303,,office=company;building=church
+Carnegie Centre,office,area,0.021899131774902342,52.929715469240925,-1.2768805959138183,way/47644549,,amenity=community_centre;office=government;building=civic
+RJB Accountants,office,area,0.0216163818359375,52.97611506640757,-1.166744509413466,way/212490888,,office=accountant;building=office
+MS Accountancy,office,area,0.021571646118164062,53.01870219030232,-1.3084561460658768,way/327166197,,office=accountant;building=yes
+Loreus,office,area,0.021561085510253906,52.90715598370732,-1.1865141921940852,way/1092674573,,office=company;building=commercial
+British Telecommunications,office,area,0.021549809265136718,52.95098190367154,-0.8976026904739984,way/587945040,,office=telecommunication;building=yes
+Hopkins Solicitors,office,area,0.021432025146484374,52.953331872683094,-1.1583488362562935,way/85652941,,office=lawyer;building=yes
+2425 (Nottingham Airport) Squadron Air Cadets,office,area,0.02131082305908203,52.917747748435666,-1.0822824991244342,way/1537284143,,building=office
+John Morris Architects,office,area,0.021095301818847657,52.98957013965209,-1.043025528809468,way/227763345,,office=architect;building=yes
+Versa Space,office,area,0.02107745361328125,52.93890294071622,-1.1302556333061207,way/405572342,,building=office
+Quantuma,office,area,0.020914208984375,52.9294788795706,-1.2751436258267113,way/59845350,,office=company;building=retail
+Saint,office,area,0.020680711364746095,52.95339257378004,-1.146564453283816,way/290618226,,office=estate_agent;building=yes
+Digital Space Headquarters,office,area,0.020597447204589843,53.078276625786785,-0.7919326864113677,way/200662693,,building=office
+Digital Space Headquarters,office,area,0.020487333679199218,53.07841187671503,-0.7923410499496198,way/200662747,,building=office
+Nottingham Community Housing Association,office,area,0.020393266296386717,52.95892247837657,-1.1490448294691553,way/116810781,,office=yes
+Logobrand,office,area,0.0203736572265625,52.95407956219616,-1.1447539519174155,way/95197609,,office=company;building=commercial
+Digital Space Headquarters,office,area,0.01997311248779297,53.07833464522666,-0.7921426676825489,way/200662697,,building=office
+Blue Spire,office,area,0.019910748291015624,53.023548202217334,-1.3063243694619229,way/363530009,,office=company;building=commercial
+Pavillion House,office,area,0.019603294372558595,52.935440375023155,-1.1321175253206917,way/78192072,,building=office
+P Hughes Construction Ltd,office,area,0.01953740539550781,53.04933261268682,-1.2971336565963008,way/367075826,,office=construction;building=yes
+J. H. Trease & Co,office,area,0.019416795349121094,52.93165512679778,-1.1407045054619103,way/79093197,,office=accountant;building=office
+Mohammed Aslam,office,area,0.019349420166015624,52.96437507726344,-1.1527122407920873,way/116531303,,office=accountant;building=yes
+DBS Andersons,office,area,0.01929790496826172,52.95295924990413,-1.1587855963779872,way/243728954,,office=lawyer;building=commercial
+The Wallis Building,office,area,0.01926903991699219,52.95220833848712,-1.1419056787443254,way/133575197,,building=office
+UHY Hacker Young,office,area,0.019140936279296875,52.95459759051192,-1.1604762128293273,way/248563417,,office=accountant;building=commercial
+Megaclose,office,area,0.019022145080566405,52.960971196008856,-1.1508949237420407,way/214769169,,office=estate_agent;building=yes
+Chartwell House,office,area,0.01877616729736328,52.950966470427645,-1.1526374168340847,way/204110349,,building=office
+SDL Group,office,area,0.018725015258789064,52.90820705489824,-1.2491746544416162,way/215881983,,building=office
+Nottinghamshire Football Association,office,area,0.018724990844726563,52.90826733188481,-1.248865706794567,way/215881885,,building=office
+Daily Internet Services,office,area,0.018719114685058595,52.908237191438516,-1.2490201850451008,way/215881876,,office=it;building=office
+Cobden Place,office,area,0.0186981689453125,52.954092263806984,-1.1459285227753904,way/193906091,,building=office
+Catalyst Corporate Finance,office,area,0.018679762268066405,52.941001718923204,-1.1655519132994527,way/249426995,,office=company;building=commercial
+Explore Learning,office,area,0.018586367797851562,52.92610930982062,-1.2158864970740355,way/154328017,,amenity=tutoring;office=tutoring;building=retail
+The Old Chapel,office,area,0.018570318603515625,52.95159614928638,-1.1559574176782477,way/1097822474,,building=office
+Clearwater Corporate Finance,office,area,0.018512904357910157,52.95478993661932,-1.1610091061329844,way/248563409,,office=financial_advisor;building=commercial
+Pells Chartered Accountants,office,area,0.018501986694335937,52.961779784414745,-1.1529809206666457,way/294087169,,office=accountant;building=office
+James Ryan Thornhill,office,area,0.01849139862060547,52.92857967742306,-1.2176727108056626,way/192724040,,office=financial_advisor;building=yes
+East Leake Parish Council Office,office,area,0.018350411987304686,52.83194662201019,-1.1788634404063119,way/196782423,,building=office
+RVS Group,office,area,0.018215708923339843,52.95490890972942,-1.1421286458718842,way/125402780,,office=yes;building=yes
+Basford Registration Office,office,area,0.01809176025390625,52.992774749346175,-1.18873960790455,way/1140723548,,office=government;building=yes
+Firth & Scott,office,area,0.017994102478027345,52.99213859046039,-1.1345042281103914,way/775764657,,office=financial;building=house
+EDF Tax,office,area,0.01788277893066406,52.907801840935655,-1.2493225899262463,way/215881878,,office=financial_advisor;building=office
+Moore Smalley,office,area,0.01787716827392578,52.90791250091532,-1.249382035257425,way/215881981,,office=accountant;building=office
+The Institute of Quarrying,office,area,0.01787315979003906,52.908023305141974,-1.2494410924526556,way/215881987,,building=office
+Voluntary Action Broxtowe,office,area,0.017777870178222657,52.92594052213105,-1.2172632684014062,way/91751586,,building=office
+Mercury Fire and Security Limited,office,area,0.01771775817871094,52.988327103564394,-1.0333957960003544,way/335394148,,office=company;building=yes
+Burton & Burton Solicitors,office,area,0.017689524841308594,52.951194999306615,-1.1304286902445788,way/370759023,,office=lawyer;building=pub
+Praxis,office,area,0.017609327697753908,52.96452195682456,-1.150620436526334,way/295153794,,office=yes;building=house
+T. Bailey,office,area,0.017522540283203124,52.95212693515094,-1.1541173631022164,way/247065285,,office=company;building=yes
+Brieley Grimsdell Falconer,office,area,0.01751838836669922,52.99659380277844,-1.2579244089276282,way/328673349,,office=accountant;building=office
+Russell Scanlan,office,area,0.01750645294189453,52.9534782070969,-1.156998259523741,way/219440140,,office=company;building=commercial
+Cross Roads Care East Midlands,office,area,0.017473886108398437,52.97161317522071,-1.1547120564070654,way/229474827,,building=office
+Morse Watchmans,office,area,0.01739156799316406,52.99639580267702,-1.137249152531515,way/354696777,,office=company;building=commercial
+Bullace Court,office,area,0.017367869567871095,52.96478782505314,-1.1302790363628388,way/407019808,Nottingham City Homes,amenity=community_centre;building=office
+FHP Property Consultants,office,area,0.01715752716064453,52.95316621686499,-1.1579409360491135,way/246861858,,office=company;building=commercial
+Robert Ellis,office,area,0.01696777648925781,53.00367470214439,-1.1271998407645363,way/353944520,,office=estate_agent
+Robert Barber,office,area,0.01682681427001953,53.017697734719235,-1.3080708088315987,way/328673390,,office=lawyer;building=yes
+Bazaar Food Store,office,area,0.016786215209960938,52.93894446303707,-1.1457775914573165,way/229224235,,shop=convenience;building=office
+A. W. Lymn The Family Funeral Service,office,area,0.016780699157714844,53.03542413507278,-1.1985120711638864,way/343031491,A. W. Lymn,shop=funeral_directors;office=yes;building=commercial
+Chapel House,office,area,0.016594544982910155,53.10068719969487,-1.2638679076393327,way/261158729,,office=yes;building=yes
+Rushcliffe Conservative Association,office,area,0.016513633728027343,52.9299848756703,-1.1298839498596733,way/78550348,,building=office
+Rolec Services Ltd,office,area,0.016445611572265626,52.936854544743845,-1.1867700434391726,way/1471955657,,building=office
+Oddie Dalton,office,area,0.016331240844726563,52.926859687494606,-1.129639316562546,way/79334363,,office=financial_advisor;building=yes
+Langridge Homes,office,area,0.01619602813720703,52.9702547954232,-1.155779506360951,way/229477520,,office=company;building=office
+Darwin Clayton,office,area,0.016165805053710937,52.92777850835177,-1.215478932170205,way/192923413,,office=insurance;building=office
+Tetris UK,office,area,0.01557091522216797,52.96412153138757,-1.1525854709252008,way/116570381,,office=estate_agent;building=yes
+34 Millecent Road Business Centre,office,area,0.015558128356933593,52.93435917777959,-1.1311774119565394,way/78193057,,office=yes;building=office
+Absolute Design,office,area,0.01554879150390625,52.9346005111862,-1.1326288522240011,way/403541243,,office=design;building=yes
+Barnardo's Family Support Service,office,area,0.015469793701171875,52.92654483804421,-1.2189370298354574,way/91751565,,building=office
+Safestyle UK,office,area,0.015342974853515625,52.92981193521596,-1.2720221991492502,way/60758319,,building=office
+Lesley Greaves,office,area,0.015178118896484375,52.98391707155425,-1.1215853256416402,way/350995749,,office=estate_agent;building=retail
+HFL Financial Advisers Ltd,office,area,0.015113034057617188,52.95393448534192,-1.1447058867375095,way/95197614,,office=financial_advisor;building=commercial
+St Anns Allotments Visitor Centre,office,area,0.015074601745605468,52.96983945111491,-1.1320250782984744,way/1004738507,,building=office
+TCP Chartered Accountants,office,area,0.014971536254882813,52.940673958493875,-1.1665833232470622,way/249427005,,office=accountant;building=commercial
+Premier Support Services Group,office,area,0.014970460510253907,52.94058539920914,-1.1661392578764898,way/249427004,,office=company;building=commercial
+WinFibre (U.K.) Limited,office,area,0.01496346435546875,52.94061485980353,-1.1662874533068324,way/249427001,,office=company;building=commercial
+Billerudkorsnäs,office,area,0.014962577819824218,52.94064445823003,-1.166435243114306,way/249426994,,office=company;building=commercial
+Iliffe Poulter,office,area,0.014953176879882813,52.984901389596416,-1.1215780353972424,way/350995696,,office=accountant;building=yes
+CDG,office,area,0.014948170471191406,52.94740129817616,-1.1642697937587347,way/224838180,,office=financial_advisor;building=office
+Impact,office,area,0.014921302795410157,52.92715882578734,-1.2795008186739407,way/60784743,,office=marketing;building=office
+Anthon Marlow Certified Accountants,office,area,0.014907949829101562,52.97202432673383,-1.1552950477993826,way/233569476,,office=accountant;building=office
+Balderton Horticultural Unit,office,area,0.01490271453857422,53.05585974719328,-0.7797525286336582,way/1086479089,Nottinghamshire County Council,office=educational_institution;building=school
+DMW Property Services,office,area,0.014813198852539063,52.98142677740178,-1.1256577661867444,way/449605387,,office=estate_agent;building=detached
+BSP Consulting,office,area,0.014713507080078125,52.95306086911834,-1.1580419177524788,way/246861853,,office=company;building=commercial
+SEP Telecom Solutions,office,area,0.014677891540527344,53.000481450598166,-1.2574011097077022,way/202180037,,office=telecommunication;building=yes
+Massers,office,area,0.014595072937011719,52.953410933620916,-1.1462947717326553,way/290618220,,office=lawyer;building=yes
+Carringtons Solicitors,office,area,0.014506817626953125,52.94629670616269,-1.146643142977586,way/231759983,,office=solicitor;building=commercial
+Octavian,office,area,0.014460441589355468,52.9577295575448,-1.145140524086106,way/127787219,,office=yes;building=yes
+Future Careers Centre,office,area,0.014423130798339843,52.95213500321765,-1.1525684718237403,way/291697289,,office=employment_agency;building=yes
+Elliott Clark & Hayes,office,area,0.014400006103515625,52.9287084232115,-1.2177301539904546,way/192724027,,office=accountant;building=office
+EVS Translations,office,area,0.014379061889648437,52.95295598617307,-1.1572122616569605,way/169039116,,office=translator;building=commercial
+Training & Assessment Consultans Ltd,office,area,0.014360499572753906,52.94514544880466,-1.131158838208722,way/1536462667,,office=educational_institution;building=yes
+Pells,office,area,0.0143397705078125,53.01769218774364,-1.3092086360053912,way/327309126,,office=accountant;building=office
+The Ear Foundation,office,area,0.014325459289550781,52.946127398910626,-1.1789096512319233,way/243762605,,office=charity;building=house
+MBC,office,area,0.014299510192871094,52.98168208502427,-1.238681245030508,way/344381532,,office=company;building=commercial
+Jacksons,office,area,0.014298768615722657,52.981533505654795,-1.238620561508152,way/344381528,,office=accountant;building=commercial
+Robert Ellis,office,area,0.014297886657714844,52.926853480031376,-1.2152282220542436,way/154325030,,office=estate_agent;building=retail
+Air-IT,office,area,0.014295716857910156,52.98160760062405,-1.2386513602025728,way/344381522,,office=it;building=commercial
+Baldwins,office,area,0.014291700744628906,52.90512559205234,-1.2392437955988194,way/214448321,,office=accountant;building=commercial
+Reynolds Recruitment,office,area,0.014290585327148438,52.90503802516768,-1.2391994220439504,way/214448372,,office=employment_agency;building=commercial
+Primary Intregrated Community Services Ltd,office,area,0.014290119934082031,52.98175630129726,-1.238711745221427,way/344381537,,office=yes;building=commercial
+Smith Emmerson,office,area,0.014290097045898438,52.981830434086746,-1.238742435583309,way/344381539,,office=accountant;building=commercial
+Remit Group,office,area,0.014282365417480469,52.98148297846729,-1.2381073275988466,way/344381538,,office=company;building=commercial
+Merrix Grogan,office,area,0.014281002807617188,52.98151903486756,-1.237864474721844,way/344381535,,office=financial_advisor;building=commercial
+Kaplan Learning Technologies,office,area,0.014273269653320313,52.981555070217354,-1.2376217802865523,way/344381529,,office=company;building=commercial
+Stora Enso,office,area,0.01426932373046875,52.981537256802646,-1.237742640269704,way/344381540,,office=company;building=commercial
+Allan Joyce Architects,office,area,0.014232374572753906,52.95454954989048,-1.1371422965915678,way/295752070,,office=architect;building=commercial
+Corporate Stays,office,area,0.014090800476074219,52.90462155115894,-1.2386286408081508,way/214448330,,office=company;building=commercial
+Admicra,office,area,0.014083309936523437,52.91966851243289,-1.225754597736616,way/219960588,,office=it;building=office
+The Nottingham,office,area,0.014003240966796875,52.927266781732136,-1.2146386629568313,way/192923446,,amenity=bank;office=estate_agent;building=retail
+Shuco International Limited,office,area,0.013971815490722655,53.04765957623394,-1.2017442925703101,way/454979716,,office=company;building=commercial
+4 Front Security,office,area,0.013960507202148437,52.96298200783697,-1.0759022612565148,way/346099861,,office=company;building=yes
+Victoria Centre Management Offices,office,area,0.013851531982421875,52.958976298603034,-1.1470524246544855,way/85473825,,building=office
+Johnson's & Partners,office,area,0.0137981201171875,53.01097876270399,-1.004022902702426,way/1336557136,,office=estate_agent;building=house
+William Ghent House,office,area,0.013710386657714844,53.05449932933928,-0.7872356026876924,way/1086447076,Newark and Sherwood District Council,amenity=social_facility;building=office
+Chesterton Humberts,office,area,0.01364642333984375,52.953372004072506,-1.1577768092041105,way/246861855,,office=company;building=commercial
+Radcomm UK Ltd,office,area,0.013593730163574218,52.98272294703572,-1.1093658738226264,way/364904083,,office=telecommunication;building=yes
+Age UK,office,area,0.013253790283203126,52.95756867427059,-1.1497211263820324,way/209078997,,office=charity;building=yes
+Gilbert & Hall,office,area,0.013202099609375,52.92909906367381,-1.2168438409151316,way/221092395,,office=company;building=office
+David James,office,area,0.013192654418945312,52.98574088024111,-1.119676639287249,way/350696271,,office=estate_agent;building=yes
+Taylor McGill,office,area,0.01317578125,53.00513723285234,-1.129599410903341,way/742540563,,office=insurance;building=house
+Robin Thompson,office,area,0.013055059814453126,52.95906423739773,-1.1497253018558493,way/117924975,,office=estate_agent;building=yes
+Gregsons Solicitors,office,area,0.012983563232421875,52.95277904213796,-1.156748409396785,way/246927468,,office=solicitor;building=commercial
+Rogers Spencer,office,area,0.012948086547851562,52.97153485163495,-1.1548847760776104,way/229474832,,office=accountant;building=yes
+Redbrick Communications Ltd,office,area,0.012943559265136718,52.95205180300847,-1.1543435537977746,way/247065284,,office=pr_consultant;building=yes
+The Helpful Bureau,office,area,0.012940023803710938,52.925754521062274,-1.2800832434108418,way/61951322,,amenity=social_facility;office=charity;building=office
+Domino's,office,area,0.012856985473632813,52.9392616039096,-1.2172808193454376,way/147751295,,amenity=fast_food;building=office
+Martin & Co,office,area,0.012827873229980469,53.0379322555984,-1.2017989812348264,way/343031543,,office=estate_agent;building=yes
+Primus Accounting Ltd,office,area,0.012770376586914062,52.98359535205141,-1.1221678235747445,way/351273458,,office=accountant;building=retail
+Security Office,office,area,0.012748312377929687,52.944942805176744,-1.134825082188921,way/227120649,,office=security
+Davidsons Homes,office,area,0.01252867431640625,52.864186702025584,-1.2058660749193213,way/410659611,,office=estate_agent;building=office
+Kip McGrath,office,area,0.012346170043945313,52.92955932360951,-1.13032369040707,way/78550242,,office=educational_institution;building=yes
+Tollerton Parish Rooms,office,area,0.012330158996582031,52.90211505226918,-1.0983347056019657,way/199880208,,amenity=community_centre;building=office
+GeoDyne Limited,office,area,0.012288154602050782,52.8750258388652,-1.2431935407519783,way/275855005,,office=company;building=yes
+Julian Owen Associates Architects,office,area,0.012235592651367188,52.92316198784854,-1.2098079172353065,way/217459948,,office=architect;building=house
+New West,office,area,0.012204615783691405,52.94117435385939,-1.1661809715158085,way/249427002,,office=architect;building=commercial
+Coriolis Limited,office,area,0.01210879364013672,52.9511221209281,-1.153386195767355,way/247496318,,office=company;building=commercial
+Scope Construction,office,area,0.011997862243652345,52.95012325360661,-1.1508981699172225,way/85644227,,office=company;building=yes
+Burchell Edwards,office,area,0.01196377716064453,53.03856661141948,-1.2039306907857217,way/342798257,,shop=estate_agent;office=estate_agent;building=yes
+Nelson Dean Associates,office,area,0.011917044067382813,52.95411602345862,-1.1445711336798305,way/1102250292,,office=financial_advisor;building=commercial
+Tony D Jacques & Co,office,area,0.011896414184570313,52.90039221932749,-1.2560179708348291,way/323162711,,office=accountant;building=house
+Gascoines,office,area,0.011895172119140625,53.07805339868762,-0.955124855704685,way/362049896,,office=estate_agent;building=yes
+Halsall Lloyd Partnership,office,area,0.011833311462402343,52.96395500083182,-1.1561786003106718,way/293797036,,office=architect;building=office
+Hallbrook Partners,office,area,0.011748287963867187,52.95254665904609,-1.1581939785772266,way/243728955,,office=financial_advisor;building=commercial
+BubbleIt,office,area,0.011706056213378906,52.92542411782222,-1.2126913759016995,way/216242233,,shop=computer_repair;office=it;building=retail
+Red Dog Transport,office,area,0.011663444519042969,52.9261453660483,-1.2170356003763338,way/91751557,,office=yes;building=office
+Bairstow Eves,office,area,0.011573931884765624,53.03762690269734,-1.2019612045770423,way/272971350,,office=estate_agent;building=yes
+DSK Business Centre,office,area,0.011505403137207031,52.92783992660505,-1.2779079181175155,way/60666991,,office=company;building=yes
+Haart,office,area,0.011475898742675782,53.037859015485154,-1.201759188590054,way/343031521,,office=estate_agent;building=yes
+Cableline UK,office,area,0.011391371154785156,52.926122177101036,-1.2014116674006359,way/214856588,,office=company;building=office
+Burchell Edwards,office,area,0.011374031066894531,53.017113086845505,-1.3020965742883428,way/327345153,,office=estate_agent;building=retail
+GNA Chartered Surveyors,office,area,0.011322691345214844,52.93466863083953,-1.1326777360491784,way/78190459,,office=surveyor;building=office
+The Sunshine Store,office,area,0.011272874450683593,52.94707742541371,-1.0389486106010584,way/366221254,,shop=beauty;building=office
+People Marketing Fashion Recruitment,office,area,0.011244438171386718,52.92615976543445,-1.2012991957362174,way/214856589,,office=marketing;building=office
+Execulets,office,area,0.011105789184570312,52.9931570715714,-1.1385821258108946,way/354696769,,office=estate_agent
+Estates Maintenance Office Fernwood Village,office,area,0.011103828430175782,53.048207943905645,-0.7704674875620428,way/818996863,,office=property_management;building=office
+Brown Dog Creative Ltd,office,area,0.011102726745605468,52.954177583422094,-1.1448213790976103,way/95197610,,office=commercial;building=commercial
+MinorOak Coworking,office,area,0.011085989379882812,52.9538647475282,-1.13889335405654,way/1369660205,,office=coworking;building=commercial
+French and Company Solicitors,office,area,0.01104698486328125,52.954697389770686,-1.1658064765574612,way/243599748,,office=lawyer;building=commercial
+Marriotts,office,area,0.010980934143066405,52.98524473399382,-1.1203975219667646,way/350995706,,office=estate_agent;building=yes
+Carnarvon Room,office,area,0.010858743286132812,52.9880748781047,-1.0358613340980987,way/227002270,,office=yes;building=yes
+Maclaren Warner Solicitors,office,area,0.010840533447265625,53.017779593381846,-1.3057878675052474,way/327309131,,office=lawyer;building=retail
+MGB Care Services,office,area,0.010838108825683593,52.92997856373,-1.134891324528452,way/79373532,,office=yes;building=yes
+AR Residential,office,area,0.010811614990234374,52.972575285026885,-1.0817980261763713,way/346045184,,office=estate_agent;building=retail
+Focus Help & Advice Office,office,area,0.010745745849609375,52.96551031837655,-1.1709125128226825,way/217453625,,office=advice;building=yes
+Walton & Allen,office,area,0.010640074157714844,53.00454944552073,-1.1269343636860303,way/353944523,,shop=estate_agent;office=estate_agent
+Notts Osteopathy,office,area,0.010587748718261718,52.98452246325045,-1.1171639858386329,way/447949486,,healthcare=alternative;office=osteopath;building=service
+BT Local Business,office,area,0.010519009399414062,52.93484510544283,-1.1327027711677635,way/78193388,,office=telecommunication;building=office
+Aaran Engineering and Design Services Ltd.,office,area,0.010493295288085937,52.967385295460474,-1.0929524538929805,way/427132771,,office=architect;building=yes
+Belvoir!,office,area,0.010482049560546875,52.92695764388324,-1.1297316519059464,way/79334674,,office=estate_agent;building=yes
+Hub 37,office,area,0.010420693969726563,52.92940579255326,-1.1251046023033002,way/191970905,,shop=vacant;building=office
+Holden Copley,office,area,0.010373405456542969,52.983831627829154,-1.121817255336999,way/351273443,,office=estate_agent;building=retail
+Cableline UK,office,area,0.010332406616210937,52.925974112178565,-1.2012947144740909,way/214856417,,office=company;building=office
+Rothera Bray Solicitors,office,area,0.01028983154296875,52.930758783233486,-1.1269090972897458,way/1106378196,,office=lawyer;building=commercial
+The Media Lounge,office,area,0.01028021240234375,52.963527593427905,-1.1521320880351367,way/116570384,,office=it;building=retail
+SAM Software Solutions Ltd,office,area,0.01021309356689453,52.957076926345515,-1.1636411156888793,way/217749293,,office=it;building=yes
+5&2 Community Centre,office,area,0.010067652893066405,52.94108698577392,-1.2665184080930663,way/773602735,Stapleford Community Group,amenity=community_centre;office=charity
+Aquinas,office,area,0.010024858093261719,52.94351608371954,-1.174384624613996,way/236493936,,office=recruitment;building=commercial
+Evans & Co,office,area,0.010007221984863281,52.94375189593543,-1.1746646168502326,way/236493939,,office=accountant;building=commercial
+Ten Wealth Management,office,area,0.01000719757080078,52.94384655406293,-1.174775828289419,way/236493949,,office=financial_advisor;building=commercial
+betterlanguages.com Ltd,office,area,0.010005975341796876,52.94370485498568,-1.1746083742034024,way/236493951,,office=translator;building=commercial
+Pure,office,area,0.009928900146484374,52.95153973094584,-1.1543809868717316,way/246555362,,office=design_consultant;building=commercial
+Beeston Physiotherapy and Sports Injury Clinic,office,area,0.009748214721679688,52.925763120854,-1.2174993736670314,way/91751562,,healthcare=physiotherapist;building=office
+Benwell Daykin,office,area,0.00971365966796875,52.891926442361815,-1.1495692422920254,way/362848666,,office=estate_agent;building=retail
+Driver Hire,office,area,0.009626414489746094,52.943224156654395,-1.17465386436909,way/236493938,,office=recruitment;building=commercial
+sna,office,area,0.009610394287109376,52.9735122055432,-1.0737163579920714,way/369521653,Simon Nicholas Associates,office=employment_agency;building=office
+LAW3,office,area,0.009588868713378907,53.013355552403446,-0.9108662406029933,way/497950319,,office=it;building=yes
+Belvoir,office,area,0.009505009460449219,52.95460047882769,-1.1515103883414486,way/120036325,,office=estate_agent
+Geo Hallam & Sons,office,area,0.009481509399414062,52.95317154928035,-1.1569322949001757,way/246927465,,office=surveyor;building=commercial
+Hawley and Rodgers Solicitors,office,area,0.009457110595703125,52.92938734089771,-1.2754085260894117,way/60667059,,office=lawyer;building=retail
+Fairham,office,area,0.009408139038085938,52.89165800610057,-1.1996856735283363,way/1382051134,,office=yes;building=yes
+Robert Spray Insurance Services Ltd,office,area,0.009340505981445313,53.03687780937582,-1.2031761522560782,way/343031549,,office=insurance;building=office
+Send2China express delivery (Nottingham),office,area,0.009339955139160156,52.99583631686154,-1.1889116859689288,way/1125328642,,building=office
+Actons Solicitors,office,area,0.009323414611816407,52.95311518639888,-1.1567525286077474,way/246927455,,office=solicitor;building=commercial
+Index Office,office,area,0.009319482421875,52.93790039768945,-1.126265334792001,way/78191367,,office=stationery;building=office
+Charles Newton & Co,office,area,0.009296151733398438,53.01740898085801,-1.3047727062822267,way/327309101,,office=lawyer;building=yes
+NG9-Line Taxis,office,area,0.009290660095214844,52.9291066508924,-1.211918691867224,way/217501729,,office=taxi;building=retail
+Rex Gooding,office,area,0.009282118225097656,52.95281756723115,-0.9529530658503094,way/408065115,,office=estate_agent
+Net Accountancy,office,area,0.009212741088867188,52.95472639187306,-1.1657238667463334,way/243599758,,office=accountant;building=commercial
+Frank Innes,office,area,0.009212666320800781,52.95230349674826,-0.951256097121983,way/267022865,,office=estate_agent;building=yes
+Your Move,office,area,0.009178636169433594,53.03751928238228,-1.2017142564804433,way/342633943,,office=estate_agent
+Robert Barber Solicitors,office,area,0.009166448974609375,52.93366740418502,-1.1292974027155054,way/403550758,,office=lawyer;building=yes
+RizkMcCay,office,area,0.00914356689453125,52.954250492633555,-1.1587556151465963,way/243728962,,office=marketing;building=commercial
+Ash Accounting Ltd.,office,area,0.009099179077148438,52.97131668556813,-1.0818453007150586,way/346045113,Sandra Collins,office=accountant;building=service
+Top Cut Barber,office,area,0.009097137451171876,52.9280040171857,-1.2784014217691584,way/60458103,,shop=hairdresser;building=office
+Compliance Surveys Ltd,office,area,0.009054841613769531,52.9540910112534,-1.1581916287993523,way/246861868,,office=surveyor;building=commercial
+Not Just Cooling,office,area,0.009029435729980469,52.972495491942944,-1.1104385521805398,way/437899282,,office=company;building=detached
+Torse Business Energy,office,area,0.009024502563476563,52.95090206258085,-1.1427059933033874,way/292477250,,office=company;building=commercial
+Castle Estates,office,area,0.008984115600585938,52.92267728663839,-1.209728825544085,way/217792757,,office=estate_agent;building=retail
+Fairview Estates,office,area,0.008966925048828124,52.92985066227941,-1.1206727475790192,way/320031237,,office=estate_agent;building=yes
+Trent Chambers,office,area,0.008876329040527344,52.95277613093736,-1.1566331509141727,way/246927524,,office=lawyer;building=commercial
+The Friary,office,area,0.008871815490722657,52.93456539142034,-1.133295634168692,way/403541280,,office=social_care
+Premier City Lets,office,area,0.008869926452636718,52.954466132705214,-1.1450417026769972,way/288352712,,office=property_management;building=commercial
+Cartwright Communications,office,area,0.008864378356933593,52.95430215209188,-1.158920510040038,way/243728974,,office=marketing;building=commercial
+P. G. Dyer,office,area,0.00881558837890625,52.9244615963963,-1.2343632279443604,way/223579761,,office=accountant;building=house
+SMI,office,area,0.0087007080078125,52.9252564659516,-1.2066110351506216,way/217459954,,building=office
+John Hooper & Co Solicitors,office,area,0.00866583251953125,52.952979049491724,-1.1563212120322646,way/219440136,,office=solicitor;building=commercial
+Bairstow Eves,office,area,0.008605949401855469,52.902922431560654,-1.1779759598862498,way/222014362,,office=estate_agent;building=retail
+AKA Case Management,office,area,0.008602177429199219,52.95406116442132,-1.158093797978212,way/246861865,,office=company;building=commercial
+SIMBA Education,office,area,0.00858186798095703,52.9256496814181,-1.2288939993341692,way/223078950,,building=office
+Frank Innes,office,area,0.008576210021972657,53.004205721143755,-1.1270630377173478,way/295199357,,office=estate_agent;building=commercial
+Premier Mortgage Services,office,area,0.008501200866699218,52.929514162942546,-1.274857252243069,way/60666993,,office=financial_advisor;building=office
+Customer Experience Suite,office,area,0.008490823364257813,52.89436855716051,-1.1958063320210595,way/1372501512,Redrow,office=estate_agent;building=house
+Sevacare (UK) Ltd,office,area,0.008476237487792969,52.963407604572254,-1.1769896086505132,way/575093084,,office=home_care;building=office
+JMS Lettings & Management,office,area,0.008473300170898437,53.035783077807814,-1.2039056965341062,way/343031535,,office=property_management;building=yes
+QMJ Publishing Ltd,office,area,0.0084693603515625,52.95274978067609,-1.1565396885974182,way/246927513,,office=company;building=commercial
+Smile Property Development,office,area,0.008451469421386719,52.94490207166761,-1.1297683432047163,way/1536132499,,building=office
+Bedi & Co,office,area,0.008418887329101562,52.947502808971066,-1.1693945382551,way/242759766,,office=financial_advisor;building=office
+Concept Financial Solutions Ltd,office,area,0.008416232299804687,52.98651811279274,-1.2165719380824416,way/332744420,,office=financial_advisor;building=retail
+Broxtowe Youth Homelessness,office,area,0.00834019012451172,52.93102453437618,-1.2717092966494503,way/80184243,,office=charity;building=office
+Tomlinson Estate Management,office,area,0.008311106872558593,52.9520225888385,-1.175252067662771,way/262112643,,shop=letting_agent;building=office
+Reset Renewables Ltd,office,area,0.008286973571777344,52.932604291427765,-1.262004603198318,way/83497250,,building=office
+Trent PTS,office,area,0.008286058044433595,52.954276369186225,-1.1588391398653377,way/463298518,,healthcare=mental_health;office=marketing;building=commercial
+Lesley Greaves,office,area,0.008182728576660156,52.98810628427118,-1.0338667113318531,way/335394147,,office=estate_agent;building=retail
+UPC Management Services,office,area,0.008122367858886719,52.9729290267917,-1.0815415702886855,way/346045197,,office=company;building=commercial
+Killarny Homes,office,area,0.00812154083251953,53.03425097458647,-1.0553782209876192,way/931180846,,office=estate_agent;building=yes
+CNR Engineering Services,office,area,0.008013674926757813,52.97813075706315,-1.0646327330993153,way/346045226,,office=company;building=yes
+Gladstone Solicitors,office,area,0.007999235534667968,53.002018546686344,-1.128114691312379,way/353944462,,office=lawyer;building=retail
+Smiths,office,area,0.00798994903564453,52.83137984590532,-1.1779934092629925,way/409362418,,office=estate_agent;building=retail
+Stephen Burdon Solicitors,office,area,0.007959539794921875,52.95137131190994,-1.1494915681926299,way/269445217,,office=lawyer;building=commercial
+Hammond Property Services,office,area,0.007925970458984376,52.952653888178375,-0.9533377002157927,way/408065106,,shop=estate_agent;office=estate_agent;building=retail
+Wright Mortgage,office,area,0.00788114013671875,52.953652849022276,-0.9518669895024181,way/408065121,,office=financial_advisor;building=commercial
+Haart,office,area,0.007861338806152343,53.00367804377426,-1.1285883381964619,way/354382294,,office=estate_agent
+Liftec Ltd.,office,area,0.0078379638671875,52.967282555083386,-1.0929870556120385,way/427132796,,office=company;building=commercial
+9ine,office,area,0.00778594970703125,52.93261963398555,-1.12828180345922,way/320018700,,office=accountant;building=office
+Select Accountancy,office,area,0.007698115539550781,53.00511112274006,-1.1292741355210072,way/742977032,,office=accountant;building=house
+Larken & Co Solicitors,office,area,0.007630563354492187,52.929894941718594,-1.1206787650064767,way/403754198,,office=lawyer
+Harrison McAfee,office,area,0.007618772888183594,52.96314307964187,-1.1519459337173559,way/116570386,,office=architect;building=yes
+Relate,office,area,0.007605497741699219,52.96059069343503,-1.149915776140543,way/116810784,,office=ngo;building=office
+French and Company Solicitors,office,area,0.0075583770751953125,52.954756273794395,-1.1656476953609203,way/243599747,,office=lawyer;building=commercial
+Auction Estates,office,area,0.007516642761230469,52.95321629405577,-1.1571595187085182,way/246927490,,office=auction_house;building=commercial
+Fiona Frankland Legal Services,office,area,0.00748011474609375,52.928049372538155,-1.2782784890216616,way/60458011,,office=legal_services;building=retail
+Dean McKay,office,area,0.007440620422363281,52.98303482897126,-1.1118082175265611,way/446421600,,office=government;building=commercial
+TLC Grooming & Dental,office,area,0.007416685485839844,52.92940187103087,-1.2753284892562466,way/60667185,,shop=pet_grooming;building=office
+Clayton Mott,office,area,0.007403950500488281,52.934648354147335,-1.1321724431958378,way/78190618,,office=lawyer;building=yes
+Nottingham Law Centre,office,area,0.007291705322265625,52.966017324780154,-1.1709640807751032,way/217453624,,office=advice;building=yes
+Pinnacle,office,area,0.0072012847900390625,52.93010551215931,-1.272779318837712,way/58926531,,office=company;building=yes
+Alvaredus Show Home,office,area,0.007200498962402344,52.893870563895334,-1.192793121021842,way/1372038684,Countryside Homes,office=estate_agent;building=garages
+East England Chinese Association,office,area,0.007194526672363281,52.963158670020945,-1.1509887686779607,way/116531297,,office=ngo;building=yes
+Rock Civil Engineering Limited,office,area,0.007169535827636719,52.90817499631458,-0.9201194821133526,way/420140035,,office=company
+Q'Z CUTS,office,area,0.007067863464355469,52.946598936944035,-1.1691769870046609,way/243077185,,shop=hairdresser;office=insurance;building=retail
+Shelton Solicitors,office,area,0.007054652404785157,52.96583054321012,-1.1120957773288165,way/352173613,,office=lawyer;building=retail
+Smith Cookson,office,area,0.006995796203613281,53.038024513746855,-1.2059729094324856,way/342798264,,office=accountant;building=yes
+Lesley Greaves,office,area,0.0069242431640625,52.97307637616725,-1.0809338122908942,way/346045142,,office=estate_agent;building=retail
+Frank Innes,office,area,0.00689781494140625,52.932362532420285,-1.1274297805570608,way/267021201,,office=estate_agent
+Carter Legrand Wealth Management,office,area,0.006869352722167969,52.94879542468475,-1.1554328050021467,way/244770840,,office=financial_advisor;building=office
+Girlings Accountants,office,area,0.00686187744140625,52.89226960268441,-1.1491941867332418,way/362671095,,office=accountant;building=yes
+Frank Innes,office,area,0.00674580078125,52.98519168724338,-1.119712673383589,way/350995689,,office=estate_agent
+Diamond Financial Solutions Limited,office,area,0.006730302429199218,53.01409022200359,-1.2931336164405212,way/327495141,,office=accountant;building=office
+GT Insurance,office,area,0.006725773620605469,52.92583773396615,-1.2805197636010375,way/60738274,,office=insurance;building=office
+Clumber Chambers,office,area,0.006640087890625,52.95394923414782,-1.146337097213963,way/1097851219,,building=office
+M R Cowdrey & Co,office,area,0.006636929321289063,52.932294847082936,-1.264701491982899,way/83497166,,office=accountant;building=office
+L.A.K.,office,area,0.006634770202636719,52.95703976543608,-1.1642490453187029,way/217744880,,office=lawyer;building=yes
+David Wilson Homes Marketing Suite,office,area,0.006626715087890625,53.04933054438909,-0.7639073452661591,way/1054176555,,office=company;building=office
+Goscar Properties,office,area,0.006569563293457031,52.95164420740939,-0.9565033531941349,way/407553830,,office=property_management
+DW Design Studio,office,area,0.006565887451171875,52.925395861777375,-1.2807082215333703,way/60738288,,office=graphic_design;building=office
+Lucas Rubbish Removal Ltd.,office,area,0.00650828857421875,52.960226078997174,-1.1321779535989256,way/677444209,,office=moving_company;building=detached
+Independent Insurance Bureau (Inc. David),office,area,0.006499015808105469,52.9558091404604,-1.1627433818442057,way/100199196,,office=insurance;building=yes
+Nixtex Limited / c-tex Limited,office,area,0.006453329467773438,52.922200588961985,-1.2216160656118373,way/219844553,,building=office
+Leaders,office,area,0.006447897338867187,52.99237393062397,-1.1325229949271722,way/677154741,,office=estate_agent;building=house
+Nottingham Print and Web,office,area,0.00641761474609375,52.95834340445077,-1.1271842482777752,way/385027821,,office=graphic_design;web_design;building=retail
+Bexons,office,area,0.006415994262695312,52.92963300947271,-1.1299047761874463,way/403754190,,office=accountant;building=office
+Peter Shirley Financial Services,office,area,0.006309806823730469,52.92887679595049,-1.2759299941321258,way/60667047,,office=financial_advisor;building=semidetached_house
+Naakus Centre For Human Rights & Immigration,office,area,0.006277348327636718,52.925793078730564,-1.280534199033618,way/60738296,,office=ngo;building=yes
+Gaskell,office,area,0.006263995361328125,52.96078381218906,-1.150028017390328,way/116810772,,office=company;building=office
+Sigma Accounting Solutions Ltd,office,area,0.006251934814453125,52.98620677788886,-1.1598312142267824,way/226096959,,office=accountant;building=office
+Granger & Oaks,office,area,0.006211441040039062,52.97136899017252,-1.1536516374357848,way/225438647,,office=estate_agent;building=retail
+GB Removals,office,area,0.0061619338989257815,52.97491912385163,-1.1053088680982686,way/439825446,,office=company;building=semidetached_house
+1st Call,office,area,0.006154446411132813,52.96517630478234,-1.1677004600526502,way/429522109,,office=lawyer;building=yes
+Hotknife Digitalmedia,office,area,0.006128901672363281,52.96069211068971,-1.149970237977336,way/116810769,,office=company;building=office
+Perfect Motion,office,area,0.006102438354492187,52.92882103963048,-1.217191278069727,way/220406495,,office=marketing;building=retail
+SO Flexi,office,area,0.006062716674804687,52.8941678864906,-1.1922057141799767,way/1372020152,,office=estate_agent;building=house
+Polar Air Limited,office,area,0.005968455505371094,52.960644560306,-1.1499426937624113,way/116810785,,office=company;building=office
+John S. Cocking & Partners,office,area,0.005938104248046875,53.01810729153821,-1.3060567212542822,way/327160776,,office=insurance;building=retail
+Need To Insure,office,area,0.005937294006347656,53.100270947526276,-1.2573156641789975,way/261159255,,office=insurance;building=yes
+Forces in the Community,office,area,0.005910935974121094,52.928311484008276,-1.2164840246353938,way/192809135,,office=charity;building=office
+Bulletin PR,office,area,0.005910928344726563,52.92837757906666,-1.216369790719514,way/192809131,,office=communications;building=office
+Edwards Clegg Solicitors,office,area,0.005910917663574219,52.92844418790687,-1.216254388327903,way/192809132,,office=lawyer;building=office
+Wren Accounting Services Ltd,office,area,0.005897035217285156,52.928344790971884,-1.2164263176155619,way/192809146,,office=accountant;building=office
+CHaRM,office,area,0.005895317077636719,52.89214516594863,-1.1491579157977423,way/362671092,,office=company
+Keystone Chartered Accountants,office,area,0.005868769836425781,52.97737694803595,-1.1678249458877668,way/434654614,,office=accountant;building=yes
+Ives & Co.,office,area,0.005837992858886719,52.892059423764636,-1.1495438748782492,way/362848650,,office=lawyer;building=retail
+Optillion Internet Marketing,office,area,0.005816989135742187,52.89259274100637,-1.1497944495342445,way/362671108,,office=company;building=retail
+Donna Rose,office,area,0.005799662780761719,53.03769988303145,-1.202109441548273,way/342633876,,office=estate_agent
+Murray Bray,office,area,0.005725032043457031,52.92823851327737,-1.216678668697088,way/192809139,,office=lawyer;building=office
+Red Lettings,office,area,0.005722309875488281,53.03465680627596,-1.2058727177213828,way/343097286,,office=property_management;building=retail
+u&i Recruitment,office,area,0.0056955459594726565,52.954673306274216,-1.166083607519397,way/243599775,,office=recruitment;building=commercial
+Congregational Federation,office,area,0.005689122009277344,52.95146275471394,-1.1498304482607418,way/85644190,,building=office
+W.D. Gill,office,area,0.0056650039672851565,52.87081256864664,-1.0892557672917091,way/360209007,,office=insurance;building=office
+Ruddington Computers,office,area,0.00562613525390625,52.89430290522189,-1.1452978252578252,way/1474793132,,office=it;building=house
+Pro Choice Recruitment Services,office,area,0.005608610534667969,52.96073773712125,-1.1499983027439296,way/116810771,,office=recruitment;building=office
+Highclere Interiors,office,area,0.005579525756835938,52.9278044095702,-1.2132909473885183,way/218523488,,office=interior_design;building=retail
+Woodside Management Services,office,area,0.005537664794921875,52.92812417170357,-1.216556826512578,way/192809145,,office=company;building=office
+"Wright, Shaw & Partners",office,area,0.0054966644287109375,53.03739841645538,-1.2008069649934023,way/343031584,,office=accountant;building=retail
+St. Bartholomew's Court,office,area,0.005446669006347656,52.96527938937562,-1.1295424310356221,way/407983033,,office=workshops;building=yes
+RJH Conversion Specialists,office,area,0.005431300354003906,52.92820669522757,-1.2166279711618302,way/166300880,,office=home_improvement;building=office
+Your Move,office,area,0.005390827941894531,53.01816127677209,-1.3068167228277858,way/327160782,,office=estate_agent;building=retail
+Peter J. Rockley A.F.A.,office,area,0.005376708984375,52.98688432300512,-1.116761789516131,way/350696285,,office=accountant;building=retail
+A2B Cars - Training Center,office,area,0.005355564880371094,53.03890365114115,-1.2045624181406722,way/342727405,,office=taxi
+Bostock White,office,area,0.0052064453125,52.95401795733147,-0.9516915458132528,way/408065100,,office=accountant;building=industrial
+Samra Wealth Management,office,area,0.005155148315429688,52.92807222845472,-1.2165400926868317,way/192809140,,office=financial_advisor;building=office
+Computer Training Centre,office,area,0.005122685241699219,52.9557361624095,-1.1698797815269542,way/217798278,,office=computer;building=yes
+Keith Simpson Associates,office,area,0.00505537109375,53.003066844223014,-1.1291279317003344,way/354382317,,office=company;building=commercial
+Robert Ellis,office,area,0.005024555969238282,52.9289199041318,-1.2117332351642964,way/211048550,,office=estate_agent;building=retail
+Carlton Professional,office,area,0.005018069458007812,53.03726899598828,-1.2005703905949099,way/343031499,,office=recruitment;building=retail
+Muirfield Property,office,area,0.005001541137695313,53.01904397241405,-1.3080166693806705,way/327309216,,shop=estate_agent;office=estate_agent;building=office
+M.I.C. Design,office,area,0.004997897338867187,53.03709674461365,-1.203016919902144,way/342863737,,office=architect;building=retail
+Reeds Rains,office,area,0.0049946929931640625,52.95522760564732,-1.1495734308927463,way/120036346,,office=estate_agent
+Webmaster Centre,office,area,0.004984269714355468,53.00310783433845,-1.1291069176084625,way/354382349,,office=web_design;building=commercial
+Gedling Conservative Association Headquarters,office,area,0.004981121826171875,52.966509550790235,-1.1023241069467782,way/428334376,,office=political_party;building=detached
+City Estates,office,area,0.0049490234375,52.95435598664281,-1.136510568197294,way/684183084,,office=property_management;building=residential
+Marketing Suite,office,area,0.004947340393066406,53.04076106427332,-0.7699719626476846,way/1200619950,,building=office
+C.P. Walker Letting,office,area,0.004919256591796875,52.94668520705712,-1.1721674950651568,way/235294221,,office=property_management;building=office
+The Big Issue,office,area,0.004912333679199219,52.95559223701426,-1.1613426332397896,way/100214090,,office=yes;building=retail
+Broxtowe Labour Party,office,area,0.0048770584106445315,52.92298320003646,-1.2201133236984343,way/218669491,,office=political_party;building=retail
+CDF,office,area,0.004873335266113281,53.037292938871005,-1.2006186616506476,way/343031497,,office=property_management;building=retail
+Pampered Pets Boarding Ltd.,office,area,0.004758499145507813,52.98300312902526,-1.0796314108130645,way/482938337,,amenity=animal_boarding;office=company;building=office
+Bairstow Eves,office,area,0.00475543212890625,53.099078369165845,-1.2467892556937878,relation/7371674,,office=estate_agent;building=yes
+Astrelle Insurance,office,area,0.0047224868774414066,52.97964389370866,-1.1534676329275675,way/1075532351,,office=insurance;building=yes
+Rupert Bear Murray Davies Solicitors,office,area,0.004668658447265625,52.95082048405406,-1.1433654753403129,way/1100953722,,office=lawyer;building=commercial
+JR Estates,office,area,0.004662419128417969,52.97003926377516,-1.0774240692645973,way/369591301,,office=estate_agent;building=retail
+Alba Financial Accountants,office,area,0.004633741760253906,52.83164611536616,-1.177098742111675,way/383857845,,office=accountant;building=yes
+Cameleon (UK) Ltd,office,area,0.004551185607910156,52.98101782329869,-1.1759454644054133,way/424625478,,office=yes;building=house
+Whitegates,office,area,0.004544044494628906,52.98100673689807,-1.1462743408162914,way/350374538,,office=estate_agent;building=retail
+RS Insurance Brokers,office,area,0.004487527465820313,52.988437456049,-1.0350879650650957,way/227002271,,office=insurance;building=yes
+Sharp Wesson Chartered Accountants,office,area,0.004474021911621094,52.83157613259142,-1.1780558014880578,way/384240083,,office=accountant;building=yes
+Fraser Brown Solicitors,office,area,0.004419044494628906,52.951648543524925,-0.9538778190005729,way/407816505,,office=lawyer
+Northwood,office,area,0.004359455871582031,52.981082100356296,-1.1462329601934211,way/350374531,,office=estate_agent;building=retail
+Dessert Lane,office,area,0.004301829528808593,52.94832722131259,-1.1740514934686335,way/241985269,,amenity=fast_food;building=office
+Independent Financial Services Bureau,office,area,0.004174652099609375,52.93093892109537,-1.2715786337782315,way/83522532,,office=financial_advisor;building=office
+Abbey Cars,office,area,0.004058642578125,52.935602821033996,-1.133615349864186,way/403541238,,office=taxi;building=yes
+Ash Accounting,office,area,0.0040378890991210935,52.95158961413317,-0.9564687369892005,way/407553828,,office=accountant
+Driven,office,area,0.004008892822265625,52.92941799001825,-1.2106307059248742,way/210453588,,amenity=driving_school;building=office
+B W West & Co,office,area,0.003978581237792969,52.97994050531205,-1.1527797015447925,way/1056416985,,office=accountant;building=office
+need2view,office,area,0.003976156616210937,53.03749426121697,-1.201499793109837,way/343031651,,shop=estate_agent;office=estate_agent;building=yes
+Roy Geddes Bricks Ltd,office,area,0.003966175842285156,52.955398807572,-1.1604025281043082,way/248400014,,office=company;building=office
+Prestige Brick & Stone Ltd,office,area,0.003963951110839844,52.955417522054,-1.1605125633967506,way/248400008,,office=company;building=office
+"The Hall, Edwalton - Sales Centre",office,area,0.003946792602539062,52.90691860082076,-1.1195179631310104,way/692847527,,office=estate_agent;building=yes
+Top 365 Student / Professional Lettings,office,area,0.003895478820800781,52.95541584843334,-1.163817788757194,way/248322779,,office=property_management;building=retail
+D. White Financial Planning Limited,office,area,0.003890174865722656,52.946932876600464,-1.0366703620923525,way/366402215,,office=financial_advisor;building=retail
+Quest Arc,office,area,0.0038102523803710936,52.99762835703967,-1.2563094602832379,way/326159711,,building=office
+Action Alarms,office,area,0.003771827697753906,53.01792711755579,-1.30830349003657,way/327309095,,shop=security;office=company;building=retail
+CG Partnership,office,area,0.003718421936035156,52.998179390192995,-1.1385540118913362,way/355564401,,office=architect;building=commercial
+Vernon Coaker MP,office,area,0.0036775955200195314,52.99818579870898,-1.1386066526810779,way/355564420,,office=politician;building=commercial
+CVH Accounting,office,area,0.003627178955078125,52.92561287005007,-1.2062979969006657,way/217459916,,office=accountant;building=office
+DC Anderson,office,area,0.00350159912109375,52.951647380986266,-1.1469404453675902,way/288669937,,office=estate_agent;building=yes
+Direct Nottingham Insurance Services,office,area,0.00337799072265625,52.955765085760994,-1.1697655705073005,way/217798282,,office=insurance;building=yes
+Right at Home,office,area,0.0033600372314453123,52.93484129500117,-1.1332959570973062,way/403541294,,office=social_care
+Kwik Cars Nottingham,office,area,0.0033099578857421876,52.980766786944216,-1.1462152446923204,way/1066728398,,office=taxi;building=yes
+Newton Fallowell,office,area,0.003223457336425781,52.95210853994683,-0.9518554617710259,way/407755104,,office=estate_agent
+Porchester Holdings Ltd.,office,area,0.0031049102783203123,52.96660406588671,-1.093623753627628,way/430661648,,office=company;building=yes
+Frank Innes,office,area,0.0030761093139648438,52.946965815855066,-1.036725892123638,way/366402219,,office=estate_agent;building=yes
+Diamond Financial Solutions Limited,office,area,0.0029712188720703125,53.014012015169115,-1.2929061022149066,way/327495140,,office=yes;building=office
+Harrisons Accounting Services Ltd.,office,area,0.0028961471557617186,52.973117436480145,-1.081452563332228,way/475122172,,office=accountant;building=office
+Seatons Accountants Limited,office,area,0.0028914215087890625,52.973092151093184,-1.0814593729926623,way/346045153,,office=accountant;building=office
+Herbert Button & Partners (Surveyors),office,area,0.00289080810546875,52.97316837712295,-1.0814381729895588,way/475122170,,office=company;building=office
+Myotonic Dystrophy Support Group,office,area,0.0028904525756835936,52.97314330091037,-1.0814445025994108,way/475122171,,office=ngo;building=office
+Home 4 Mortgages,office,area,0.00286220703125,53.03744388846119,-1.2015435529215472,way/343031525,,office=mortgage;building=yes
+Little Toes Nursery,office,area,0.0027935379028320314,52.94714369760304,-1.0344797786775117,way/366402238,,healthcare=alternative;building=office
+Trust Cars,office,area,0.002776324462890625,53.018229162526644,-1.3068253061379247,way/327309119,,office=taxi;building=retail
+East Midland Homes Cooperative,office,area,0.0026943756103515624,52.95524099971152,-1.1353788562724727,way/685677386,,office=ngo;building=yes
+Whole Being Therapy,office,area,0.00261087646484375,52.97981524786548,-1.1512098108682756,way/1074904685,,office=therapist;building=office
+John German,office,area,0.002283740234375,52.83158730102825,-1.1769399677328567,way/383857840,,office=estate_agent;building=yes
+Customer Service Centre,office,point,0.0,52.9307444,-1.125636,node/345587881,Rushcliffe Borough Council,office=government
+Chayah Development Project,office,point,0.0,52.963016,-1.1378854,node/430512146,,office=yes
+The Good Weigh,office,point,0.0,52.9382582,-1.1195516,node/455891558,,shop=convenience;office=yes
+Kelham Hall,office,point,0.0,53.0916308,-0.8458859,node/602652136,,office=council
+James Thomas,office,point,0.0,52.9561202,-1.1565485,node/727430217,,office=estate_agent
+Spencer Birch,office,point,0.0,52.9565065,-1.1567583,node/727430227,,office=chartered_surveyor
+Musson Liggins,office,point,0.0,52.9569591,-1.1570095,node/727430243,,office=property_surveyor
+Blusource,office,point,0.0,52.9566153,-1.1572286,node/727430274,,office=company
+Armed Forces Careers Centre,office,point,0.0,52.9522283,-1.1498899,node/810227233,,office=government
+MegaClose,office,point,0.0,52.957437,-1.1489444,node/817267408,,office=estate_agent
+Freeth Cartwright LLP,office,point,0.0,52.9521928,-1.1550818,node/990954050,,office=lawyer
+Africa Inland Mission International,office,point,0.0,52.9514366,-1.1449296,node/993692327,,office=yes
+KRCS Group Ltd,office,point,0.0,52.9301568,-1.167697,node/1078960380,,office=company
+Instrument Repair Service,office,point,0.0,52.9381181,-1.1319887,node/1100531483,,office=company
+Instrument Repair Service,office,point,0.0,52.938153,-1.1317862,node/1100531550,,office=company
+Whitegates,office,point,0.0,52.929587,-1.2103615,node/1127074300,,office=estate_agent;building=office
+Fifteen,office,point,0.0,52.9280604,-1.1976593,node/1127792584,,office=design
+Royston & Lund,office,point,0.0,52.9308335,-1.1256633,node/1189482574,,office=estate_agent
+Holden Copley,office,point,0.0,52.9312918,-1.1256588,node/1189482645,,shop=vacant;office=estate_agent
+FHP Student Living,office,point,0.0,52.9574443,-1.1490894,node/1316079527,,office=estate_agent
+William H. Brown,office,point,0.0,52.9552483,-1.148776,node/1316151259,,office=estate_agent
+Dan Whittaker Personal Training Studios,office,point,0.0,52.9465478,-1.2321061,node/1609535592,,office=fitness_trainer
+Your Move,office,point,0.0,52.9464843,-1.2322398,node/1609535638,,office=estate_agent
+Bairstow Eves,office,point,0.0,52.94598,-1.2321967,node/1609607275,,office=estate_agent
+Centrick Property,office,point,0.0,52.9462951,-1.1455393,node/1883767687,,office=estate_agent
+DG Taxis,office,point,0.0,52.9463129,-1.1447774,node/1883767692,,office=taxi
+Percurra,office,point,0.0,52.9385306,-1.1193062,node/2000026232,,office=yes
+Boom Online Marketing,office,point,0.0,52.9290974,-1.2181442,node/2034583994,,office=marketing
+GK Abbott & Co,office,point,0.0,52.928268,-1.2173205,node/2034584007,,office=accountant
+G.J. Morris,office,point,0.0,52.9274147,-1.2157771,node/2034584014,,office=accountant
+CDS Consulting,office,point,0.0,52.9288206,-1.2175201,node/2034584462,,office=structural_designer
+Quality Service Recruitment,office,point,0.0,52.9646863,-1.1806334,node/2191434411,,shop=jobs;office=recruitment
+Smith Cooper Midland Accountants,office,point,0.0,52.9529627,-1.1444881,node/2198760716,,office=accountant
+Frank Innes,office,point,0.0,52.9523722,-1.1494204,node/2204533825,,office=estate_agent
+Bairstow Eves,office,point,0.0,52.9524447,-1.1536039,node/2204800764,,office=estate_agent
+Cubo,office,point,0.0,52.9542701,-1.1493515,node/2204808318,,office=coworking
+New Dawn Counselling Centre,office,point,0.0,52.9296752,-1.2102658,node/2205270551,,healthcare=counselling;building=office
+Talk Back,office,point,0.0,52.9274592,-1.2040061,node/2206143163,,office=market_research
+getyouonline.co.uk,office,point,0.0,52.9273533,-1.2042394,node/2206143168,,office=web_design
+M&F Links Limited,office,point,0.0,52.9589896,-1.167236,node/2208339107,,office=yes
+Mojatu,office,point,0.0,52.9589768,-1.1677082,node/2208454532,,office=yes
+Medina Accountants,office,point,0.0,52.9590898,-1.1678732,node/2208454535,,office=accountant
+UK Accident Solutions,office,point,0.0,52.9593323,-1.1676935,node/2208481671,,office=yes
+Oak Student Letts,office,point,0.0,52.9576984,-1.1508867,node/2240253772,,office=estate_agent
+Sladen Builders,office,point,0.0,52.975393,-1.1363907,node/2245351257,,office=builders
+Jobcentre Plus,office,point,0.0,52.9659214,-1.1703459,node/2255954856,,office=employment_agency
+Nottingham Radio Cars,office,point,0.0,52.9556316,-1.1851131,node/2265742132,,office=mini_cab
+ZK Accountants,office,point,0.0,52.9657492,-1.1707648,node/2267167135,,office=accountant
+Integrated Energy Building Services Ltd,office,point,0.0,52.9286604,-1.2128342,node/2267694739,,office=yes
+Blake Landa & Co Ltd,office,point,0.0,52.9287439,-1.2125431,node/2267776844,,office=accountant
+Rotheras Solicitors,office,point,0.0,52.9288842,-1.2122865,node/2267776847,,office=lawyer
+Patrick David Building Services,office,point,0.0,52.9245945,-1.2112118,node/2270980064,,office=company
+Rana & Co. Accountants,office,point,0.0,52.9700313,-1.1671691,node/2275416580,,office=accountant
+Sak Innovative Solutions,office,point,0.0,52.9707306,-1.1743112,node/2275593398,,office=it
+Mata's Letting Agent,office,point,0.0,52.9682198,-1.1728173,node/2275813411,,shop=estate_agent;office=estate_agent
+McLean Property Services,office,point,0.0,52.9713788,-1.1997105,node/2285899802,,shop=estate_agent;office=estate_agent
+Accident Assist,office,point,0.0,52.9533246,-1.1241166,node/2287995205,,shop=estate_agent;office=insurance
+Bale Insurance Brokers,office,point,0.0,52.9768888,-1.1900256,node/2288578182,,office=insurance
+County Cars,office,point,0.0,52.976199,-1.2114204,node/2290298744,,office=minicab
+Bartons PLC,office,point,0.0,52.9213187,-1.2226354,node/2290935857,,office=company
+Boden Associates,office,point,0.0,52.921351,-1.222567,node/2290935858,,office=architect
+Leathams PLC,office,point,0.0,52.9213122,-1.2226548,node/2290935859,,office=company
+Steve Cant & Associates Ltd,office,point,0.0,52.9213419,-1.2225872,node/2290935862,,office=financial_advisor
+e2z Web Design,office,point,0.0,52.9213579,-1.222543,node/2290935874,,office=web_design
+William H. Brown,office,point,0.0,53.0759827,-0.8099267,node/2293326348,,office=estate_agent
+Tanners,office,point,0.0,52.9535578,-1.1463315,node/2296761839,,office=estate_agent
+Axis,office,point,0.0,52.9604083,-1.150946,node/2301203437,,office=recruitment
+bcs Agency,office,point,0.0,52.9600768,-1.1509381,node/2301249967,,office=yes
+Archer Legal Ltd,office,point,0.0,52.9571846,-1.1451805,node/2301313304,,office=insurance
+Recart Recruitment,office,point,0.0,52.9290398,-1.2177513,node/2301480426,,office=recruitment
+Fantuan Delivery,office,point,0.0,52.9536047,-1.1429411,node/2301671776,,office=yes
+Yates & Co Ltd,office,point,0.0,52.9514757,-1.1438821,node/2301815668,,office=lawyer
+No.1 High Pavement Chambers,office,point,0.0,52.9512811,-1.1454953,node/2301815673,,office=lawyer
+No 60,office,point,0.0,52.953618,-1.1413364,node/2302094815,,office=yes;building=commercial
+Clayton Mott,office,point,0.0,52.9385889,-1.2176125,node/2303141753,,office=lawyer
+Richard Nelson LLP Solicitors,office,point,0.0,52.9385858,-1.2176281,node/2303141755,,office=lawyer
+Curtis Parkinson,office,point,0.0,53.0027502,-1.1957454,node/2303455870,,office=lawyer
+William H. Brown,office,point,0.0,53.0026637,-1.1961303,node/2303455906,,office=estate_agent
+Sheltons,office,point,0.0,53.0036265,-1.1953963,node/2303484390,,office=lawyer
+Nottingham Accident Claims Ltd,office,point,0.0,52.9635051,-1.1775535,node/2303818264,,office=insurance
+Butterfield Taylor & Co,office,point,0.0,52.9511903,-1.1405228,node/2306714483,,office=company
+Rework Interiors,office,point,0.0,52.9513103,-1.1405829,node/2306714484,,office=yes
+Bradstock Bourne Ltd,office,point,0.0,52.9519876,-1.1564309,node/2312030546,,office=financial_advisor
+CG Westminster Insurance,office,point,0.0,52.9600356,-1.1074216,node/2329502032,,office=insurance
+Nottingham Cars,office,point,0.0,52.9614046,-1.1211149,node/2329943142,,shop=minicab;office=taxi
+TaxAssist Accountants,office,point,0.0,52.9837115,-1.1442364,node/2348240731,,office=accountant
+Janet Jones,office,point,0.0,52.9832998,-1.1450464,node/2348245648,,office=estate_agent
+Wise Properties,office,point,0.0,52.980763,-1.1469082,node/2348358735,,office=estate_agent
+Syed & Co,office,point,0.0,52.9626265,-1.1691106,node/2367791410,,office=accountant
+Scott & Co.,office,point,0.0,52.9709028,-1.1543628,node/2381884348,,office=accountant
+Clarendon Solutions,office,point,0.0,52.9690641,-1.155539,node/2383517926,,office=financial
+The Johnson Partnership,office,point,0.0,52.9542524,-1.1525833,node/2383902860,,office=lawyer
+Lan Lettings,office,point,0.0,52.954258,-1.1524837,node/2383902863,,office=estate_agent
+Alqhtani Education and Consultancy Services,office,point,0.0,52.954295,-1.1524924,node/2383902864,,office=yes
+Express Recruitment,office,point,0.0,52.9521908,-1.1503828,node/2384090800,,office=employment_agency
+Therapy Nottingham,office,point,0.0,52.9521627,-1.1504281,node/2384090806,,office=therapist
+Vets 4 Pets,office,point,0.0,52.9448025,-1.1429959,node/2401014872,,office=company
+BDO,office,point,0.0,52.9718011,-1.1559173,node/2419354738,,office=accountant
+BIS Nationwide,office,point,0.0,53.07692,-1.3004048,node/2421259328,,office=insurance
+Opus,office,point,0.0,52.9714405,-1.157318,node/2421363803,,office=company
+Tower Surveys Ltd,office,point,0.0,52.9714564,-1.1572188,node/2421363804,,office=surveyor
+Angela Murdoch Student Homes,office,point,0.0,52.9467291,-1.1728449,node/2433755822,,office=property_management
+Nottingham Scientific Ltd,office,point,0.0,52.9348277,-1.1646307,node/2445083839,,office=company
+Recycle Shop,office,point,0.0,52.9406713,-1.1765726,node/2445140076,,office=company
+Clayton & Brewill,office,point,0.0,52.9496617,-1.1423902,node/2458509630,,office=accountant
+Sonder,office,point,0.0,52.9506873,-1.1425997,node/2461031713,,office=architect
+Cubic,office,point,0.0,52.9508259,-1.1424886,node/2462238539,,office=graphic_design
+Large Creative Ltd,office,point,0.0,52.9515429,-1.1429371,node/2462238548,,office=interior_design
+Marchini Curran Associates,office,point,0.0,52.950807,-1.142378,node/2462238550,,office=architect
+Price Myers,office,point,0.0,52.9515364,-1.1429368,node/2462238553,,office=architect
+Alien Concepts Ltd,office,point,0.0,52.9506248,-1.1432575,node/2462267529,,office=company
+Macaulay Sinclair,office,point,0.0,52.9506438,-1.1432606,node/2462267533,,office=architect
+Russell Group Limited,office,point,0.0,52.9506076,-1.143258,node/2462267534,,office=company
+Eden PR,office,point,0.0,52.9505605,-1.1430297,node/2462267535,,office=company
+Monk Estates,office,point,0.0,52.9508645,-1.1405987,node/2462794048,,office=company
+Grace Machin Planning and Property,office,point,0.0,52.9508373,-1.141135,node/2462794053,,office=planning_consultant
+Tenfold,office,point,0.0,52.9509988,-1.1404891,node/2462794099,,office=company
+Nottingham Panthers,office,point,0.0,52.9509394,-1.1408668,node/2462794101,,office=yes
+ProEnergis,office,point,0.0,52.9490446,-1.174909,node/2505162800,,office=surveyor
+Alex McIntyre Architects,office,point,0.0,52.9550752,-1.1640101,node/2509859379,,office=architect
+Robins Estates,office,point,0.0,52.954741,-1.166003,node/2509859384,,office=estate_agent
+Comfort Letting Agents,office,point,0.0,52.9524139,-1.1578363,node/2510705541,,office=property_management
+CBP Architects,office,point,0.0,52.9528226,-1.1584946,node/2511021420,,office=architect
+Curtins,office,point,0.0,52.9523353,-1.1579222,node/2511021421,,office=consulting
+Freeman and Mitchell,office,point,0.0,52.953659,-1.1588637,node/2511021423,,office=surveyor
+Gladstone Solicitors,office,point,0.0,52.9529318,-1.1585493,node/2511021424,,office=lawyer
+Bracken Presentations,office,point,0.0,52.9481437,-1.1538941,node/2520250921,,office=company
+Foremost Security Ltd,office,point,0.0,52.9475444,-1.158524,node/2520250923,,office=company
+Impetus Recruitment,office,point,0.0,52.9475442,-1.1585244,node/2520250961,,office=recruitment
+Novozymes Biopharma UK Ltd,office,point,0.0,52.9481219,-1.1541162,node/2520250981,,office=company
+Tramlink Nottingham,office,point,0.0,52.9473914,-1.1576291,node/2520251009,,office=company
+UNiDAYS,office,point,0.0,52.9488462,-1.1508475,node/2521733524,,office=company
+Henson Aslam Financial Management LLP,office,point,0.0,52.938718,-1.1232046,node/2526539928,,office=financial
+Bhatia Best Solicitors,office,point,0.0,52.9492533,-1.1484215,node/2535343387,,office=lawyer
+Hawley and Rodgers Solicitors,office,point,0.0,52.9487454,-1.1496235,node/2535343393,,office=lawyer
+Leonard Design Architects,office,point,0.0,52.9487542,-1.1497202,node/2535343399,,office=architect
+Chris Leslie MP,office,point,0.0,52.952956,-1.1564439,node/2538908541,,office=politician
+John Pacey-Lowrie Ltd,office,point,0.0,52.9529558,-1.1564438,node/2538908544,,healthcare=ocular_prosthetics;office=architect
+KCH Garden Square,office,point,0.0,52.9533364,-1.1573012,node/2538908545,,office=lawyer
+Lilian Greenwood MP,office,point,0.0,52.9529559,-1.1564443,node/2538908546,,office=politician
+Peart Bradley Architects,office,point,0.0,52.9529559,-1.1564435,node/2538908547,,office=architect
+Tate,office,point,0.0,52.9529379,-1.1570245,node/2538908548,,office=recruitment
+Reflections,office,point,0.0,52.9529561,-1.156444,node/2538908549,,office=company
+HSKS Greenhalgh,office,point,0.0,52.9531424,-1.1553681,node/2540047329,,office=accountant
+Lloyds Banking Group,office,point,0.0,52.9531505,-1.1553624,node/2540047347,,office=bank
+The Rowing Company,office,point,0.0,52.9143164,-1.1576571,node/2540458717,,office=company
+Oarsport Ltd,office,point,0.0,52.9142662,-1.1575793,node/2540461797,,office=company
+Again Faster Europe Ltd,office,point,0.0,52.9145242,-1.1577027,node/2540463694,,office=company
+Franklin Ellis Architects,office,point,0.0,52.9551926,-1.1612282,node/2551905253,,office=architect
+L.E.A.D. Academy Trust,office,point,0.0,52.9552674,-1.1616172,node/2551905254,,office=yes
+Kirk Hughes Medlock,office,point,0.0,52.9547766,-1.1576928,node/2553300502,,office=accountant
+Roman Catholic Diocese of Nottingham,office,point,0.0,52.9547738,-1.1576957,node/2553300508,,office=church
+Trent Law,office,point,0.0,52.9547007,-1.1605964,node/2553300651,,office=lawyer
+Coutts,office,point,0.0,52.9414549,-1.1638183,node/2560702971,,office=company
+Geldards Law Firm,office,point,0.0,52.9414544,-1.1638009,node/2560702976,,office=lawyer
+HSBC,office,point,0.0,52.9414477,-1.1637988,node/2560702981,,office=yes
+ITV Central,office,point,0.0,52.9407083,-1.165058,node/2560702989,,office=yes
+The Co-operative,office,point,0.0,52.9414483,-1.1638157,node/2560702995,,office=yes
+Towry,office,point,0.0,52.9406692,-1.1650582,node/2560702999,,office=financial_advisor
+Cafcass,office,point,0.0,52.9440945,-1.1641787,node/2563259280,,office=yes
+Capita Social Care & Housing,office,point,0.0,52.944229,-1.1618204,node/2563259285,,office=yes
+Towergate Financial,office,point,0.0,52.9439966,-1.1643761,node/2563259294,,office=financial_advisor
+Browne Jacobson LLP,office,point,0.0,52.9473598,-1.1521959,node/2573629267,,office=lawyer
+Wilford Church Office,office,point,0.0,52.9340117,-1.1583904,node/2595718430,,office=church
+Percurra,office,point,0.0,52.9386388,-1.1192948,node/2694262597,,office=yes
+PIP Estate Agents,office,point,0.0,52.9550205,-1.2397241,node/2700689312,,office=estate_agent
+We Are Unstuck,office,point,0.0,52.9538025,-1.1457574,node/2710786276,,office=yes
+Whitegates,office,point,0.0,52.9520316,-1.1406938,node/2711217298,,office=estate_agent
+DHP Family,office,point,0.0,52.9521554,-1.1420015,node/2711217329,,office=company
+Init Innovations in Transport Ltd,office,point,0.0,52.9521223,-1.1426792,node/2711217393,,office=yes
+Linsco Recruitment,office,point,0.0,52.952133,-1.1426843,node/2711217400,,office=recruitment
+Maber,office,point,0.0,52.9525475,-1.1415744,node/2711217406,,office=architect
+Poppleston Allen,office,point,0.0,52.9521274,-1.1426817,node/2711217412,,office=lawyer
+Walton & Allen,office,point,0.0,52.95213,-1.1426829,node/2711217420,,office=estate_agent
+Keith Willis Associates Chartered Accountants,office,point,0.0,52.9525335,-1.1420764,node/2711767757,,office=accountant
+Alight Ltd,office,point,0.0,52.9532257,-1.1414075,node/2713295279,,office=digital_design
+Nzine,office,point,0.0,52.9532262,-1.1413958,node/2713295307,,office=marketing;digital_design
+Skylight Media,office,point,0.0,52.9532254,-1.1414198,node/2713295308,,office=web_design
+Vanishing Point,office,point,0.0,52.9532261,-1.1413841,node/2713295310,,office=graphic_design;photography
+Spinning Clock,office,point,0.0,52.951755,-1.1418319,node/2713380228,,office=marketing
+Millward,office,point,0.0,52.9509642,-1.140637,node/2713839386,,office=engineering_consultants
+Catering Projects Ltd,office,point,0.0,52.9507244,-1.1456334,node/2714928105,,office=yes
+Pulse Associates,office,point,0.0,52.9512618,-1.1452285,node/2714928200,,office=company
+Equator,office,point,0.0,52.950664,-1.1453011,node/2721428451,,office=packaging_design
+Fairview Estates,office,point,0.0,52.9507059,-1.1455542,node/2721428456,,office=estate_agent
+Elliott Wood,office,point,0.0,52.9515737,-1.1450288,node/2722596571,,office=architect
+Switchstones,office,point,0.0,52.9522886,-1.1441457,node/2722596607,,office=estate_agent
+cpmg,office,point,0.0,52.9532348,-1.1444359,node/2724365585,,office=architect
+Nottingham One Concierge Office,office,point,0.0,52.9494275,-1.1421378,node/2725146645,,office=yes
+Dambuster Studios,office,point,0.0,52.9490833,-1.144113,node/2725146649,,office=company
+BWB,office,point,0.0,52.9481833,-1.1411285,node/2725670206,,office=company
+Brewin Dolphin,office,point,0.0,52.9481813,-1.1411222,node/2725670207,,office=financial_services
+Ikano,office,point,0.0,52.9481791,-1.1411288,node/2725670211,,office=financial_services
+Shoosmiths,office,point,0.0,52.9481805,-1.1411672,node/2725670212,,office=lawyer
+fhp Living,office,point,0.0,52.9519359,-1.1456767,node/2725670214,,office=estate_agent
+The Best Connection,office,point,0.0,52.9513426,-1.1495685,node/2746641256,,office=employment_agency
+Printing.com,office,point,0.0,52.9545261,-1.141012,node/2786814195,,office=yes
+Love Russia,office,point,0.0,52.8738554,-1.2347181,node/2805124834,,office=charity
+Botham Accounting,office,point,0.0,52.9566732,-1.1568329,node/2840239175,,office=accountant
+Castlegate Capital LLP,office,point,0.0,52.9565016,-1.1571525,node/2840239176,,office=company
+Henry Mein Partnership,office,point,0.0,52.9566164,-1.156801,node/2840239179,,office=architect
+Higson & Co,office,point,0.0,52.9555347,-1.1567246,node/2840239180,,office=accountant
+Marriotts Chartered Surveyors,office,point,0.0,52.9559307,-1.156798,node/2840239197,,office=chartered_surveyor
+Mitchell Dodd,office,point,0.0,52.95625,-1.1566288,node/2840239198,,office=chartered_surveyor
+Samaritans,office,point,0.0,52.9567514,-1.1568782,node/2840239802,,amenity=social_facility;office=charity
+Sterling Financial Services,office,point,0.0,52.9563897,-1.1570798,node/2840239803,,office=financial_services
+Talbot & Muir,office,point,0.0,52.9568309,-1.1569234,node/2840239804,,office=company
+Devonté Drinks Ltd,office,point,0.0,52.9564078,-1.1559967,node/2840884402,,office=company
+PAM Occupational Health,office,point,0.0,52.956296,-1.1559417,node/2840884408,,office=company
+Imputus Recruitment,office,point,0.0,52.9561246,-1.1548177,node/2840960540,,office=recruitment
+VHS Fletchers,office,point,0.0,52.9476626,-1.1472861,node/2879588431,,office=solicitor
+Groundworks Architects LLP,office,point,0.0,52.9548538,-1.1439498,node/2897305676,,office=architect
+Ward Cole,office,point,0.0,52.9548676,-1.1439455,node/2897305685,,office=consulting
+National Ice Skating Association,office,point,0.0,52.9545197,-1.1433984,node/2917956400,,office=yes
+DG Taxis,office,point,0.0,52.955141,-1.1454596,node/2919107496,,office=taxi
+Glover & Company Design,office,point,0.0,52.9534861,-1.1434776,node/2919107497,,office=company
+Turner Stubbs Personnel,office,point,0.0,52.9550472,-1.1454381,node/2919107814,,office=recruitment
+Paragon Law,office,point,0.0,52.953986,-1.1440383,node/2921249269,,office=lawyer
+British Red Cross,office,point,0.0,52.9562225,-1.1438038,node/2930343157,,office=yes
+Creative Quarter,office,point,0.0,52.9556115,-1.1429239,node/2930343160,,office=yes
+Kuki Ventures,office,point,0.0,52.9563511,-1.1439864,node/2930343164,,office=web_development
+The Conservatives,office,point,0.0,52.9561052,-1.1439573,node/2930343166,,office=political_party
+Cardea,office,point,0.0,52.9564149,-1.1447837,node/2933503932,,office=yes
+Hanlon Software Solutions,office,point,0.0,52.956521,-1.1448073,node/2933503933,,office=company
+JRA Research,office,point,0.0,52.956467,-1.1448744,node/2933503937,,office=yes
+UKI Partnerships,office,point,0.0,52.956291,-1.1449936,node/2933503940,,office=yes
+Unite,office,point,0.0,52.9564945,-1.1448402,node/2933503941,,office=yes
+Citizens Advice Bureau,office,point,0.0,52.9603178,-1.1496074,node/2934689660,,office=yes
+Cartwright King Solicitors,office,point,0.0,52.9529889,-1.1498092,node/2939184703,,office=lawyer
+The Hockley Pod Work,office,point,0.0,52.953009,-1.1457485,node/2941144863,,office=company
+Brady Solicitors,office,point,0.0,52.9532164,-1.1459414,node/2941304201,,office=lawyer
+Church Lukas,office,point,0.0,52.9532165,-1.1459458,node/2941304203,,office=architect
+Adecco,office,point,0.0,52.9532589,-1.1478676,node/2942220224,,office=employment_agency
+Badenoch & Clark,office,point,0.0,52.9532555,-1.1478676,node/2942220225,,office=employment_agency
+Computer People,office,point,0.0,52.9532556,-1.1478635,node/2942220228,,office=employment_agency
+Nottingham City Council Planning Department,office,point,0.0,52.9535933,-1.1484978,node/2942220237,,office=yes
+Office Angels,office,point,0.0,52.9532588,-1.1478631,node/2942220238,,office=employment_agency
+Quality Solicitors Yates & Co,office,point,0.0,52.9528561,-1.1481254,node/2946599885,,office=lawyer
+Sills MacLaren Britton Solicitors,office,point,0.0,52.9547822,-1.1495964,node/2952839923,,office=lawyer
+Barclays,office,point,0.0,52.9535139,-1.1540819,node/2961577823,,office=yes
+LSEG,office,point,0.0,52.9535168,-1.1540852,node/2961577826,,office=company
+Driver & Vehicle Standards Agency,office,point,0.0,52.9546805,-1.1539863,node/2961959230,Driver and Vehicle Standards Agency,office=government
+Double Impact,office,point,0.0,52.9525485,-1.1516833,node/2962920344,,office=yes
+Framework,office,point,0.0,52.9526321,-1.1515646,node/2962920345,,amenity=social_facility;office=charity
+KP House,office,point,0.0,52.9550407,-1.1484496,node/2963577701,Urban Student Living,office=estate_agent
+Unipol,office,point,0.0,52.9576594,-1.1506471,node/2964710888,,office=estate_agent
+Elizabeth Michael,office,point,0.0,52.9483693,-1.148626,node/2970658282,,office=recruitment
+Trisoft,office,point,0.0,52.9483693,-1.1486227,node/2970658283,,office=it
+Student Living,office,point,0.0,52.9630644,-1.152263,node/2973462661,,office=property_management
+Leverton & Co,office,point,0.0,52.9635092,-1.1527131,node/2973839790,,office=property_management
+Bairstow Eves,office,point,0.0,53.0854511,-1.1653795,node/2978951796,,office=estate_agent
+BMC Global Services,office,point,0.0,52.9599969,-1.1507327,node/2983938801,,office=yes
+DL Design Studio,office,point,0.0,52.9632347,-1.1500083,node/2994184371,,office=design
+Fat Free Media,office,point,0.0,52.9632348,-1.1500066,node/2994184372,,office=yes
+Roller Agency,office,point,0.0,52.9632344,-1.1500083,node/2994184382,,office=web_design
+Trent Cars,office,point,0.0,52.953402,-1.1370345,node/2997543541,,office=taxi
+Splatt,office,point,0.0,52.9539422,-1.1378401,node/2998620529,,office=yes
+BoneArrow,office,point,0.0,52.9539685,-1.1378849,node/2998621153,,office=architect
+Left Lion,office,point,0.0,52.953808,-1.1373256,node/2998621257,,office=magazine
+Studio Renton,office,point,0.0,52.9539342,-1.1380332,node/2998621272,,office=design
+Chambers & McClay,office,point,0.0,52.9587614,-1.1642773,node/3041789377,,office=lawyer
+Internova Uk Limited,office,point,0.0,52.9587619,-1.1642774,node/3041789382,,office=company
+Universal Works,office,point,0.0,52.9587618,-1.1642767,node/3041789383,,office=company
+Risk Safety Consultants,office,point,0.0,53.0684615,-1.2508457,node/3225075949,,office=company
+FHP Living,office,point,0.0,52.9326024,-1.1278411,node/3265245901,,office=estate_agent
+Massers,office,point,0.0,52.9308888,-1.1257755,node/3265322882,,office=lawyer
+A2B Cars,office,point,0.0,52.9971377,-1.2552645,node/3327754921,,office=taxi
+CAP Debt Help,office,point,0.0,52.994536,-1.1765737,node/3373201124,,amenity=social_facility;office=yes
+Carlton Registration Office,office,point,0.0,52.9665689,-1.0813727,node/3413684642,Nottingham County Council,office=yes
+Sharp Young & Pearce,office,point,0.0,52.9880918,-1.033836,node/3425083321,,office=lawyer
+White House Lettings,office,point,0.0,53.0999612,-1.2552568,node/3435891540,,office=estate_agent
+Gloria Del Piero,office,point,0.0,53.0992447,-1.2477624,node/3435891551,,office=politician
+Unique Insurance Services,office,point,0.0,52.9700815,-1.1634788,node/3439190507,,office=insurance
+Walton & Allen,office,point,0.0,53.0386289,-1.2043389,node/3497518630,,office=estate_agent
+Robert Barber Solicitors,office,point,0.0,53.0362197,-1.2036481,node/3499526541,,office=lawyer
+Spowage Romano Accountants,office,point,0.0,52.985542,-1.119931,node/3564621294,,office=accountant
+Jordan Brown & Co,office,point,0.0,52.983949,-1.1215841,node/3567145948,Eric Brown,office=accountant
+Kwan Chan Accounting Services Ltd,office,point,0.0,52.9659888,-1.1100796,node/3579384307,,office=accountant
+Crown Deepclean,office,point,0.0,53.0064593,-1.133387,node/3594888435,,office=yes
+NG Magazines,office,point,0.0,53.00651,-1.1332181,node/3594888437,,office=yes
+Sharp Young & Pearce,office,point,0.0,53.0053881,-1.1268424,node/3597344640,,office=lawyer
+Aldergate Properties Limited,office,point,0.0,53.0037562,-1.1291054,node/3601160241,,office=company
+2000 Cars,office,point,0.0,53.0026622,-1.129354,node/3601162967,,office=taxi
+Heaton Planning,office,point,0.0,52.8710204,-1.0901551,node/3648088475,,office=planning_consultant
+Brights Accounts & Tax,office,point,0.0,52.8704575,-1.0897086,node/3649752092,,office=accountant
+Keyworth Parish Council Office,office,point,0.0,52.8724547,-1.0872412,node/3649752096,,office=civic
+Ives & Co Solicitors,office,point,0.0,52.891857,-1.0909862,node/3650466299,,office=lawyer
+Akers Pritchett,office,point,0.0,52.9309749,-1.126211,node/3653523657,,office=mortgage_broker
+Elevate RTC,office,point,0.0,52.8919064,-1.1491839,node/3669369594,,office=recruitment
+Pinpoint,office,point,0.0,52.891603,-1.1493798,node/3670945609,,office=accountant
+Cosmetic Digital,office,point,0.0,52.9318169,-1.1251193,node/3690533525,,office=company
+Radcliffe-on-Trent Parish Council Office,office,point,0.0,52.9462369,-1.0400725,node/3702058847,,office=civic
+Resolve Recruitment Solutions,office,point,0.0,52.9472739,-1.0376983,node/3702098028,,office=recruitment
+Bluebird Care,office,point,0.0,52.9492688,-1.0164777,node/3703771998,,office=company
+Signs Express,office,point,0.0,53.0126426,-1.1883805,node/3710894747,,office=company
+Unique Services,office,point,0.0,52.9543646,-1.1224933,node/3741924767,,office=yes
+1 Stop Solutions,office,point,0.0,52.9531488,-1.1244105,node/3742010347,,office=advice
+ACA,office,point,0.0,52.9535875,-1.1229755,node/3743434742,,office=yes
+Gospel Hunt,office,point,0.0,52.9598632,-1.1099736,node/3850273767,,office=accountant
+Barracuda,office,point,0.0,52.9886597,-1.2032077,node/3962138287,,office=company
+Flexible Finance,office,point,0.0,52.9847195,-1.1989686,node/3962626222,,office=finance
+Prestige Lettings,office,point,0.0,52.9847417,-1.1990872,node/3962626223,,office=property_management
+Southwell Computer Centre,office,point,0.0,53.0776946,-0.9405606,node/3998152346,,office=computer
+Eastwood Volunteer Bureau,office,point,0.0,53.0174752,-1.3014541,node/4006550628,,amenity=social_facility;office=charity
+Serosensa Creative,office,point,0.0,52.9540645,-1.145888,node/4042605752,,office=design
+Right at Home,office,point,0.0,52.9347238,-1.1331843,node/4058909678,,office=home_care
+Longleys,office,point,0.0,52.9274632,-1.1296827,node/4070293637,,office=accountant
+Studio 20,office,point,0.0,52.927673,-1.1306168,node/4070641203,,office=architect
+Prestige Nursing + Care,office,point,0.0,52.9275453,-1.1305001,node/4070641204,,office=nursing_agency
+Same Day Today Couriers Nottingham,office,point,0.0,52.9515674,-0.9564103,node/4096070634,,office=courier
+Ashmore & McGill,office,point,0.0,52.9511519,-0.9523198,node/4097898784,,office=accountant
+Hallmark Financial Advisers,office,point,0.0,52.9511544,-0.9523842,node/4097898893,,office=financial_advisor
+Hawley and Rodgers Solicitors,office,point,0.0,52.9510926,-0.9524445,node/4097898895,,office=lawyer
+St Mary and All Saints Parish Office,office,point,0.0,52.9519455,-0.947913,node/4097898898,,office=church
+Thompsons Solicitors,office,point,0.0,52.9519997,-0.9497937,node/4097898900,,office=lawyer
+smlbiz,office,point,0.0,52.9511495,-0.9524371,node/4097899287,,office=company
+Gingerlily,office,point,0.0,52.9541101,-0.951546,node/4100856860,,office=company
+Belvoir!,office,point,0.0,52.9527021,-0.9523921,node/4106615347,,office=property_management
+JH,office,point,0.0,52.9515295,-1.1426843,node/4174978352,,office=company
+100+ Logistics,office,point,0.0,53.1122336,-1.2439163,node/4198906676,,office=company
+Alex Norris,office,point,0.0,53.0015319,-1.1976476,node/4229161247,,office=political_party
+Belvoir,office,point,0.0,53.0001241,-1.1958632,node/4232604988,,office=estate_agent
+D.&.D Security,office,point,0.0,53.0045829,-1.1938502,node/4232608191,,office=company
+Swinton Insurance,office,point,0.0,53.0000968,-1.1959427,node/4232608194,,office=insurance
+Ahmed & Co,office,point,0.0,52.9663547,-1.1118039,node/4239920855,,office=accountant
+CDF Estates Ltd,office,point,0.0,52.979669,-1.1568172,node/4242147651,,office=estate_agent
+Nadra Card Online Services,office,point,0.0,52.9701414,-1.1618623,node/4280930688,,office=yes
+City College Nottingham Job Shop,office,point,0.0,52.9648112,-1.1698241,node/4286726408,First Enterprise,office=yes
+Imperial Accounting,office,point,0.0,52.9641813,-1.1698173,node/4286726416,,office=accountant
+Sullay Jalloh Business Centre,office,point,0.0,52.964682,-1.1697584,node/4286726420,First Enterprise,office=yes
+Aegis Business Services,office,point,0.0,52.980558,-1.1472002,node/4297220330,,office=yes
+Nottingham Community Transport,office,point,0.0,52.982437,-1.1451769,node/4301295072,,office=yes
+D.E.S. Electrical Limited,office,point,0.0,52.9804547,-1.1733893,node/4329984977,,office=company
+Fletchers Chartered Surveyors,office,point,0.0,53.0785815,-0.956135,node/4388456875,,office=surveyor
+Anderson IT Management,office,point,0.0,52.9835486,-1.1221829,node/4457133226,,office=it
+National Link Cars,office,point,0.0,52.9605319,-1.1690638,node/4485602213,,office=taxi
+RM Accountancy Services,office,point,0.0,52.9586176,-1.1672386,node/4485847253,,office=accountant
+Metropolitan Housing Trust,office,point,0.0,52.9575863,-1.1647404,node/4486148624,,office=housing_association
+JTA Chartered Certified Accountants,office,point,0.0,52.9694692,-1.1845121,node/4487704779,,office=accountant
+Hosta Consulting,office,point,0.0,52.9538599,-1.1457562,node/4564898785,,office=yes
+Allied Irish Bank (GB),office,point,0.0,52.9522979,-1.1576237,node/4585772283,,office=bank
+Gateley PLC,office,point,0.0,52.9522567,-1.1575272,node/4585772284,,office=lawyer
+Mazars,office,point,0.0,52.9522139,-1.1574253,node/4585772287,,office=accountant
+Bridgewood,office,point,0.0,52.9528835,-1.1568493,node/4586213438,,office=company
+Citizen Corporate Finance,office,point,0.0,52.9528867,-1.1568667,node/4586213439,,office=company
+Corporate Financial Solutions,office,point,0.0,52.9528803,-1.1568352,node/4586213441,,office=company
+Harris Lamb Property Consultancy,office,point,0.0,52.9529341,-1.1570035,node/4586213442,,office=company
+LDC,office,point,0.0,52.9531593,-1.1553571,node/4586213443,,office=company
+Mellor Oxland,office,point,0.0,52.9540558,-1.1579624,node/4586213444,,office=accountant
+Now: Pensions Ltd,office,point,0.0,52.9525958,-1.1557854,node/4586213445,,office=company
+Phantom Lifestyle Management,office,point,0.0,52.9530191,-1.157295,node/4586213447,,office=company
+Seagrave French,office,point,0.0,52.9528762,-1.1568238,node/4586213448,,office=financial_advisor
+Thompsons Solicitors LLP,office,point,0.0,52.952591,-1.1558471,node/4586213449,,office=lawyer
+Your IT Department,office,point,0.0,52.9846076,-1.1832038,node/4590807672,,office=it
+Butler,office,point,0.0,53.1012778,-1.2583626,node/4624182509,,office=company
+Carillion,office,point,0.0,52.9823068,-1.1746069,node/4630764779,,office=company
+Accommodation and Business Services,office,point,0.0,52.9728841,-1.081502,node/4707342256,,office=estate_agent
+Jepson Property and Developments Ltd,office,point,0.0,53.0997044,-1.2561443,node/4868334874,,office=company
+Tallents Solicitors,office,point,0.0,53.077317,-0.8098015,node/4929582821,,office=lawyer
+The Vale Physiotherapy Clinic,office,point,0.0,52.8572991,-0.9754667,node/5153642522,,healthcare=physiotherapist;office=yes
+Boditrax Technologies Limited,office,point,0.0,52.9537408,-1.1389169,node/5249650706,,office=company
+Saffa Associates,office,point,0.0,53.0686343,-1.2511439,node/5250184373,,office=company
+Ashforth Cleaning Company,office,point,0.0,52.9490985,-1.1289887,node/5264618443,,office=cleaning_services
+Sneinton Neighbourhood Police Team,office,point,0.0,52.9547488,-1.1206913,node/5264618454,,office=police
+Parish of St Peter's & All Saints Church Office,office,point,0.0,52.9520763,-1.1487046,node/5268663717,,office=religion
+Killicks,office,point,0.0,53.096959,-1.2435034,node/5420226910,,office=accountant
+Natoli UK Ltd,office,point,0.0,53.0969928,-1.2435249,node/5420226915,,office=company
+Centurion Legal Limited,office,point,0.0,52.9577963,-1.206008,node/5527999129,,office=lawyer
+Biowood Recycling,office,point,0.0,52.9787897,-1.2918699,node/5603152578,,office=company
+Birch,office,point,0.0,52.9788874,-1.2914756,node/5603152579,,office=marketing
+Ventio,office,point,0.0,52.9788398,-1.2916338,node/5603152583,,office=marketing
+GHC Solutions,office,point,0.0,52.9786613,-1.2911779,node/5603152585,,office=company
+Coalesco,office,point,0.0,52.9554445,-1.2226697,node/5732128167,,office=accountant
+Creative Asset ltd,office,point,0.0,52.9927213,-1.1796213,node/5846395161,,office=company
+Linden Homes Sales Centre,office,point,0.0,52.9272983,-1.1485225,node/5881210132,,office=estate_agent
+The Washroom,office,point,0.0,52.938251,-1.1313062,node/5908299834,,shop=bathroom_furnishing;office=company
+Connolly Land and Developments Ltd,office,point,0.0,52.9306183,-1.1256866,node/6051250657,,office=yes
+Page & Kirk,office,point,0.0,52.9681982,-1.1572978,node/6117183486,,office=accountant
+Dare To Bare,office,point,0.0,52.9556823,-1.1349197,node/6521705523,,office=company
+M-S Estates,office,point,0.0,52.9513062,-1.1730178,node/6522494224,,office=estate_agent
+K&M Hauliers,office,point,0.0,53.0211244,-1.2224528,node/6547235597,,office=company
+Waldeck,office,point,0.0,53.0804914,-0.8107634,node/6602425685,,office=company
+Proactive International PR,office,point,0.0,53.0805253,-0.8109719,node/6602425686,,office=company
+Canal & River Trust,office,point,0.0,53.0803456,-0.8108177,node/6602425687,,office=charity
+The Wildlife Trust,office,point,0.0,53.0801813,-0.81099,node/6602425695,,office=charity
+Royal Society of Wildlife Trusts,office,point,0.0,53.0802578,-0.8109243,node/6602425696,,office=association
+Wood Moore & Co Ltd,office,point,0.0,53.0747988,-0.8168426,node/6602439231,,office=company
+Management Suite,office,point,0.0,52.9537344,-1.1378722,node/6602473260,,office=company
+Clarity Reach & Wash,office,point,0.0,52.9567371,-1.1811263,node/6622556612,,office=company
+H&C Offices,office,point,0.0,52.9416782,-1.1388841,node/6632018154,,building=office
+Elliot Mather LLP,office,point,0.0,52.9490431,-1.1482907,node/6677722998,,office=lawyer
+Your Move,office,point,0.0,53.0987773,-1.244813,node/6708033889,,office=estate_agent
+TBAC @ The Learning Centre,office,point,0.0,52.9490927,-1.1342051,node/6797112028,,office=educational_institution
+F D G Group Ltd,office,point,0.0,53.0031239,-1.1389145,node/6804156697,,office=energy_supplier
+Ageincare,office,point,0.0,53.0030965,-1.1389147,node/6812951746,,office=social_facility
+NHS Healthcare Trust,office,point,0.0,53.0031522,-1.1389147,node/6812951747,,office=government
+Senso.cloud,office,point,0.0,52.9035657,-1.1255861,node/6930013991,,office=company
+Sterling Capital Reserve,office,point,0.0,52.9034272,-1.1258233,node/6930013992,,office=company
+Encon Associates Ltd,office,point,0.0,53.0053472,-1.1297694,node/6951606736,,office=enviromental_consultant
+Ramtech Electronics Ltd.,office,point,0.0,52.9437065,-1.1645801,node/7019041713,,office=company
+Alert Cars,office,point,0.0,53.0058131,-1.1291861,node/7074500496,,office=company
+Hilton Bodill,office,point,0.0,53.0058228,-1.1289501,node/7074500497,,office=company
+Jobcentre Plus,office,point,0.0,52.9479899,-1.1450175,node/7167635291,,office=employment_agency
+Intelicle,office,point,0.0,52.954573,-1.1938841,node/7428745680,,office=company
+Sumo Digital,office,point,0.0,52.9441116,-1.164456,node/7746641922,,office=company
+UPS Customer Centre,office,point,0.0,52.9201823,-1.279329,node/7752025695,,office=courier
+Worldwide Clinical Trials,office,point,0.0,52.9146053,-1.2107867,node/7757240448,,office=yes
+GoDaddy,office,point,0.0,52.9148706,-1.2112856,node/7757240449,,office=it
+Home Instead Senior Care,office,point,0.0,52.9274341,-1.1982259,node/7759206521,,office=home_care
+Adcock Financial,office,point,0.0,53.0853134,-1.1653662,node/7777295857,Adcock Financial,office=accountant
+Gascoines,office,point,0.0,53.0854882,-1.1660582,node/7777295858,,office=estate_agent
+"Lincs & Notts Air Ambulance, Nottigham Office",office,point,0.0,52.9486351,-1.1202092,node/8312901861,,office=charity
+Sherwood Interiors Ltd,office,point,0.0,52.9742399,-1.1736497,node/8315173806,,office=company
+Second Look Medical Group,office,point,0.0,52.9414262,-1.1368462,node/8408755580,,office=estate_agent
+Onyx Insight,office,point,0.0,52.9520814,-1.1824327,node/8589850250,,office=it
+Kuhne and Nagel,office,point,0.0,52.8798204,-1.1425864,node/8590259345,,office=logistics
+Romax  Technologies,office,point,0.0,52.8798507,-1.1422433,node/8590259347,,office=it
+Ideagen,office,point,0.0,52.8796772,-1.1424008,node/8590259348,,office=software
+Ringrose Law Solicitors,office,point,0.0,53.0777601,-0.8107804,node/8926402100,,office=lawyer
+Happy Chickens,office,point,0.0,53.0098446,-1.2556613,node/9213947826,,office=yes
+Ministry of Justice,office,point,0.0,52.9334753,-1.1629709,node/9781387734,,office=government
+Governors House,office,point,0.0,52.9505715,-1.1441284,node/10075934089,,office=yes
+Eden PR,office,point,0.0,52.9505368,-1.1430341,node/10075964339,,office=company
+WeBoost Internet Marketing,office,point,0.0,52.9737524,-1.0754755,node/10860484805,,office=internet_marketing_company_office
+Advanta,office,point,0.0,52.9351445,-1.1314364,node/10980901510,,office=consulting
+Care Found,office,point,0.0,52.9322013,-1.1280379,node/11028360587,,office=social_care
+Coco Studio,office,point,0.0,52.9308384,-1.126399,node/11028360591,,office=yes
+Michelle O'Shea & Co,office,point,0.0,52.9306953,-1.1263226,node/11028360592,,office=lawyer
+Landlord Direct,office,point,0.0,52.9300817,-1.1251464,node/11028360599,,office=estate_agent
+Brown's Taxis,office,point,0.0,52.9301359,-1.1248273,node/11028360600,,office=taxi
+RJA Consultants,office,point,0.0,52.9389405,-1.13039,node/11171442508,,office=company
+RJA Consultants,office,point,0.0,52.9389514,-1.1303355,node/11171442509,,office=company
+Smithers Purslow,office,point,0.0,52.938962,-1.1302822,node/11171442510,,office=construction_company
+Smithers Purslow,office,point,0.0,52.938973,-1.1302267,node/11171442511,,office=construction_company
+NottinghamCar.com,office,point,0.0,52.9440209,-1.1305346,node/11179111005,,office=company
+Justop Ltd,office,point,0.0,52.9439824,-1.130655,node/11179111006,,office=company
+Smart Direct Grass,office,point,0.0,52.9437775,-1.1312514,node/11179111007,,office=company
+Eyesore Merch,office,point,0.0,52.9437037,-1.1314711,node/11179111013,,office=company
+Martin's Chocolatier,office,point,0.0,52.9436609,-1.1315978,node/11179111014,,office=company
+DG Cars,office,point,0.0,52.9463696,-1.1231375,node/11179111016,,office=company
+Smart Direct Grass,office,point,0.0,52.9438523,-1.1310165,node/11180669428,,office=company
+Cubo,office,point,0.0,52.9517803,-1.1558123,node/11570708493,,office=coworking
+Sales Centre,office,point,0.0,52.9568146,-0.9575003,node/11881807627,,office=estate_agent
+Rothera Bray Solicitors,office,point,0.0,52.9850839,-1.1199755,node/11893112990,,office=lawyer
+Rothera Bray Solcitors,office,point,0.0,52.9278603,-1.217661,node/11893121349,,office=lawyer
+UL,office,point,0.0,52.9040296,-1.1270562,node/11919426760,,office=company
+ERT,office,point,0.0,52.9036559,-1.1272815,node/11919426761,,office=company
+Reis Motorsport Insurance,office,point,0.0,52.9037206,-1.1265278,node/11919426762,,office=insurance
+Oxalis Planning,office,point,0.0,52.9034892,-1.1266619,node/11919426763,,office=architect
+Ergo Computing UK Ltd,office,point,0.0,52.9033533,-1.1262113,node/11919426764,,office=it
+QVS Global UK,office,point,0.0,52.9036235,-1.1261201,node/11919426765,,office=company
+Harvest Community Haven CIC,office,point,0.0,52.9260321,-1.2056611,node/11924866646,,office=charity
+Garvey Glade Bestwood Sales Centre,office,point,0.0,52.9984672,-1.1658823,node/12068713543,,office=estate_agent
+Armoured Drives Ltd,office,point,0.0,52.9525526,-1.1516413,node/12180119063,,office=construction_company
+FYSLA Luxury Chauffeurs,office,point,0.0,52.9527806,-1.1446263,node/12302181981,,office=company
+Cloudworks,office,point,0.0,52.9761454,-1.1666939,node/12339270354,,office=it
+City Lettings,office,point,0.0,52.9555058,-1.1633358,node/12776117387,,office=property_management
+Remarkable Commerce,office,point,0.0,53.0708098,-1.2562098,node/13031419502,,office=company
+Larkern & Co,office,point,0.0,52.9298942,-1.1207617,node/13086623321,,office=lawyer
+Beauty Training & Supplies Ltd,office,point,0.0,52.9274178,-1.1294987,node/13086623324,,office=yes
+WB Lets,office,point,0.0,52.9275892,-1.1304091,node/13086623325,,office=estate_agent
+Swish,office,point,0.0,52.9276092,-1.1304563,node/13086623326,,office=yes
+ReviewSolicitors,office,point,0.0,52.987907,-1.2042118,node/13135666319,,office=lawyer
+Nottingham Community Housing Association,office,point,0.0,52.9016014,-1.1663458,node/13250002310,,office=company
+Pragma Law,office,point,0.0,52.9551056,-1.1605957,node/13270800194,,office=lawyer
+STAA,office,point,0.0,52.9602251,-1.1496083,node/13456196086,,office=charity
+Clayton Mott,office,point,0.0,52.9329689,-1.1363173,node/13686156408,,office=lawyer
+Torvill Park Sales Centre,office,point,0.0,52.8867916,-1.1959152,node/13811842877,Bellway Homes,office=estate_agent
+Beaumont Fold Sales Centre,office,point,0.0,52.8868242,-1.1957317,node/13811842878,Ashberry Homes,office=estate_agent
+Magpie Security,office,point,0.0,52.9455323,-1.1274625,node/13997114944,,office=company
+Approach Personnel,office,point,0.0,52.9490189,-1.1181996,node/14008279041,,office=company;building=yes
+Elizabeth Michael,office,point,0.0,52.9489117,-1.1181584,node/14008279042,,office=company;building=yes
+Societi,office,point,0.0,53.1052599,-0.7918653,node/14091741200,,office=charity
+Lanarca,office,point,0.0,53.1052151,-0.791904,node/14091802901,,office=consulting
+E-days Absence Management,office,point,0.0,52.9484669,-1.149415,node/14092942718,,office=it
+Conquer Learning,office,point,0.0,52.9321152,-1.2691403,node/14127753319,,office=educational_institution
+Kite Business Solutions,office,point,0.0,52.95132,-1.1530032,node/14212087326,,office=yes
+Loxley Rise Showhome,office,point,0.0,52.890239,-1.187542,node/14212566204,Lagan Homes,office=estate_agent
+Vallences Coaches Ltd,office,point,0.0,53.0794604,-1.2547383,node/14262149972,,office=yes
+Magical Mushroom Company,office,point,0.0,52.9184765,-1.2099427,node/14279676677,,office=company
+Porchester Gardens,quarter,area,68.87753004455567,52.980262186663104,-1.1187014026426432,way/143445782,,landuse=residential;place=neighbourhood
+Edwalton Chase,quarter,area,25.29422738494873,52.910932187056865,-1.1235644206610491,way/737047456,Taylor Wimply Homes,landuse=residential;place=neighbourhood
+New Stapleford,quarter,area,22.441251844787597,52.940764788553516,-1.2654718208044464,relation/9301793,,place=neighbourhood
+Romans Quarter,quarter,area,18.427050447082518,52.96089109921127,-0.9614878459460977,way/706816229,Barratt Homes,landuse=residential;place=neighbourhood
+Edwalton Park,quarter,area,9.886615742492676,52.904265467931154,-1.1173571710286343,way/601317941,,landuse=residential;place=neighbourhood
+Edwalton Fields,quarter,area,9.616797900390624,52.90674501559953,-1.122260907547021,way/783368154,Bovis Homes,landuse=residential;place=neighbourhood
+Edwalton Park,quarter,area,7.454237605285645,52.90655905435614,-1.1256920584717822,way/783368153,Bovis Homes,landuse=residential;place=neighbourhood
+Fairham Green,quarter,area,6.205412045288086,52.899268349046906,-1.1536781398604863,way/903581704,Bloor Homes,landuse=residential;place=neighbourhood
+Bingham Gate,quarter,area,5.909992518615723,52.958166530518795,-0.9605829431358508,way/1279970195,,landuse=residential;place=neighbourhood
+Newton Park,quarter,area,5.35608367767334,52.96377667412976,-0.9745852847343625,way/173960829,,landuse=residential;place=neighbourhood
+Newton Garden Village,quarter,area,4.612850390625,52.96664725921865,-0.9781318022692689,way/23608994,,landuse=residential;place=neighbourhood
+Romans Quarter,quarter,area,4.4450213317871095,52.955819918303774,-0.9594350988501391,way/1279970183,Barratt Homes,landuse=residential;place=neighbourhood
+Knightshayes,quarter,area,3.876798908996582,52.929919808042925,-1.1090975122445252,way/34030937,,landuse=residential;place=neighbourhood
+The Hall,quarter,area,2.8134872146606447,52.906625740598635,-1.1180306259858281,way/781394302,,landuse=residential;place=neighbourhood
+Newton Garden Village,quarter,area,2.5872513061523437,52.962025751352115,-0.9762841346266928,way/1279997800,,landuse=residential;place=neighbourhood
+Poppyfields,quarter,area,2.288760047912598,52.96501628912252,-0.9752371959282669,way/173960823,,landuse=residential;place=neighbourhood
+Trent Park,quarter,area,1.9365628555297851,52.94373968574849,-1.1190152965907372,way/37418392,,landuse=residential;place=neighbourhood
+The Maltings,quarter,area,1.7454776031494141,52.91937789911862,-1.2106147726753471,way/16558316,,landuse=residential;place=neighbourhood
+Pelham Waterside,quarter,area,1.557106936645508,52.94386188489437,-1.1215531755391934,way/311302137,,landuse=residential;place=neighbourhood
+Yacht Club Place,quarter,area,0.5832676620483398,52.943189044621505,-1.1212128407367186,way/591823372,,landuse=residential;place=neighbourhood
+Plumtree Park,quarter,point,0.0,52.8820551,-1.0852128,node/26955549,,place=neighbourhood
+Friezeland,quarter,point,0.0,53.0548699,-1.2894206,node/29351018,,place=neighbourhood
+Inham Nook,quarter,point,0.0,52.9227489,-1.2483837,node/2197505877,,place=neighbourhood
+New Stapleford,quarter,point,0.0,52.9404573,-1.267156,node/2197505882,,place=neighbourhood
+Cossall Marsh,quarter,point,0.0,52.9818159,-1.2839734,node/2823688117,,place=neighbourhood
+Crabtree Farm Estate,quarter,point,0.0,52.9959163,-1.2031777,node/3388401371,,place=neighbourhood
+Warren Hill,quarter,point,0.0,53.0139755,-1.159993,node/3454841315,,place=neighbourhood
+Thorneywood,quarter,point,0.0,52.9649104,-1.1230692,node/3462355131,,place=neighbourhood
+New Balderton,quarter,point,0.0,53.061716,-0.7876796,node/3693880466,,place=neighbourhood
+New Town,quarter,point,0.0,53.0724371,-0.7984035,node/3693880467,,place=neighbourhood
+Lace Market,quarter,point,0.0,52.9523393,-1.1431345,node/3978851628,,place=neighbourhood
+Lakeside View,quarter,point,0.0,53.0333063,-1.0534108,node/8634416919,,place=neighbourhood
+Pond View,quarter,point,0.0,53.0334015,-1.0541725,node/8634416920,,place=neighbourhood
+Rivendell,quarter,point,0.0,52.9656781,-1.0595691,node/10754348286,,place=neighbourhood
+Old Lenton,quarter,point,0.0,52.946536,-1.1782959,node/11289364469,,place=neighbourhood
+Aerodrome,quarter,point,0.0,53.0163914,-1.2219628,node/11869567639,,place=neighbourhood
+Nabbs,quarter,point,0.0,53.0323365,-1.2283649,node/11869567640,,place=neighbourhood
+Hazelgrove,quarter,point,0.0,53.0282948,-1.2103358,node/11869587938,,place=neighbourhood
+Hillside,quarter,point,0.0,53.0397023,-1.2169322,node/11871465130,,place=neighbourhood
+Washdyke,quarter,point,0.0,53.0425689,-1.2132935,node/11871465131,,place=neighbourhood
+Beardall Fields,quarter,point,0.0,53.0409999,-1.1930947,node/11871465132,,place=neighbourhood
+Whyburn,quarter,point,0.0,53.0372565,-1.2258921,node/11871465134,,place=neighbourhood
+Hockley,quarter,point,0.0,52.9536181,-1.1437569,node/13195701475,,place=quarter
+Rainbow Quarter,quarter,point,0.0,52.9541511,-1.1438047,node/13195787302,,place=neighbourhood
+Chase Farm,quarter,point,0.0,52.9868825,-1.0929814,node/13421866240,,place=neighbourhood
+West Heart Lees,quarter,point,0.0,52.8872993,-1.2048185,node/13589624831,,place=neighbourhood
+East Heart Lees,quarter,point,0.0,52.8867989,-1.1971035,node/13589624832,,place=neighbourhood
+Driftmoor,quarter,point,0.0,52.8880222,-1.1903826,node/13589624833,,place=neighbourhood
+Lower Brecks,quarter,point,0.0,52.8890291,-1.1861038,node/13589624834,,place=neighbourhood
+Upper Brecks,quarter,point,0.0,52.8913187,-1.1849782,node/13589624835,,place=neighbourhood
+Fairham Centre,quarter,point,0.0,52.8921197,-1.1934691,node/13589624836,,place=neighbourhood
+Broad Marsh,quarter,point,0.0,52.9496389,-1.1482569,node/14249284432,,place=quarter
+Giltbrook Retail Park,retail_area,area,12.469046675109864,53.00253469473352,-1.282293067873183,way/326011538,,landuse=retail
+Victoria Retail Park,retail_area,area,11.543132650756837,52.96082321367544,-1.0668108102573168,way/29138033,The Crown Estate,landuse=retail
+East Midlands Designer Outlet,retail_area,area,9.055388919067383,53.10777743827347,-1.3113502991090975,way/257042029,,landuse=retail
+Lowdham Leisureworld,retail_area,area,6.686880572509765,52.98991794095584,-0.9914925777314475,way/100472973,,landuse=retail
+Riverside Retail Park,retail_area,area,6.559513981628418,52.93170571670062,-1.1659329963889649,way/40197992,,landuse=retail
+Castle Marina Retail Park,retail_area,area,5.467909103393555,52.94585566220469,-1.159480854924254,way/30896610,Savills,landuse=retail
+Gamston District Centre,retail_area,area,4.496401943969727,52.924308576937904,-1.1017055455273597,way/406083066,,landuse=retail
+Floralands Garden Village,retail_area,area,4.3586141250610355,53.00515110281664,-1.0819961074456095,way/53513300,,shop=garden_centre;landuse=retail
+Brownhills Motorhomes,retail_area,area,4.192485093688965,53.09196892325744,-0.7867722170167624,way/312146284,,shop=motorhome;landuse=retail
+Criftin Enterprise Centre,retail_area,area,4.000642289733887,53.04086396496968,-1.0539038966619056,way/562023273,,landuse=retail
+Chilwell Retail Park,retail_area,area,3.7543024490356447,52.90302535043447,-1.2445264977888575,way/67118336,,landuse=retail
+Castle Retail Park,retail_area,area,3.139092039489746,52.96117876344936,-1.1780228849365517,way/30844230,,landuse=retail
+Lady Bay Retail Park,retail_area,area,3.0722934326171876,52.94592755385492,-1.13269700111139,way/218622739,,landuse=retail
+Clifton Shopping,retail_area,area,2.9475136947631837,52.9033497293007,-1.1785209537766554,way/31420239,,landuse=retail
+Carshop,retail_area,area,2.7068820892333982,52.94294895192678,-1.1611100941438464,way/33840299,,shop=car;landuse=retail
+Northgate Retail Park,retail_area,area,2.691726013183594,53.083297749840405,-0.8045126053841753,way/1303423842,,landuse=retail
+Springfield Retail Park,retail_area,area,2.6035670959472657,53.00616021187348,-1.19132465721254,way/38449046,,landuse=retail
+Brookfields Garden Centre,retail_area,area,2.491261996459961,53.00469141128616,-1.1017629652520546,way/97020843,,shop=garden_centre;landuse=retail
+Southwell Garden Centre,retail_area,area,2.3177526916503908,53.071699928644044,-0.9409560915436632,way/1279114204,,shop=garden_centre;landuse=retail
+Trowell Garden Centre,retail_area,area,2.313587744140625,52.949515488988204,-1.271177566279388,way/50250067,Trowell Garden Centre,shop=garden_centre;landuse=retail
+Madford Retail Park,retail_area,area,2.2791577209472655,52.995615408946406,-1.139422668092731,way/93402043,,landuse=retail
+Clifton Triangle,retail_area,area,2.0027937194824217,52.90414482981527,-1.1815062734783115,way/38589764,,landuse=retail
+Bardill's Garden and Aquatic Centre,retail_area,area,1.9985442001342772,52.920324645064774,-1.2632392702887651,way/50413442,,shop=garden_centre;landuse=retail
+Bracebridge Drive,retail_area,area,1.7769036911010743,52.964417929510965,-1.2288331808106168,way/218455206,,landuse=retail
+East Point Retail Park,retail_area,area,1.748375912475586,52.94729682275801,-1.1244767981897053,way/95389040,,landuse=retail
+Moores Nursery,retail_area,area,1.7161576858520509,52.871646912068094,-1.052522787287573,way/228375087,,shop=garden_centre;landuse=retail
+Edwalton Retail Park,retail_area,area,1.5925249816894531,52.90216475262606,-1.1218136509109982,way/31422150,,landuse=retail
+The Maltings Retail Park,retail_area,area,1.5656659744262695,53.081682585168814,-0.8066224366708087,way/703049019,,landuse=retail
+Wilford Lane Retail Park,retail_area,area,1.558738801574707,52.92654600437407,-1.1535137771786241,way/254707323,,landuse=retail
+Reg Taylors Garden Centre,retail_area,area,1.5144019317626953,53.08602135003972,-0.9443936939828229,way/380267288,,shop=garden_centre;landuse=retail
+Reuben Shaw and Sons Nurserymen,retail_area,area,1.3837360763549804,53.02611684673311,-1.27944251426985,way/336755098,,shop=garden_centre;landuse=retail
+The Portal Retail & Business Park,retail_area,area,1.3022924835205079,52.94387678433012,-1.1585903125153338,way/250868576,,landuse=retail
+Japanese Water Gardens,retail_area,area,1.292886996459961,52.91923966182596,-1.2638850342902792,way/60825816,,landuse=retail
+Cotgrave Shopping Centre,retail_area,area,1.2751086181640625,52.91059145973573,-1.0372080316746417,way/361489635,,landuse=retail
+Compton Acres Shopping Centre,retail_area,area,1.2694306610107422,52.91842054074993,-1.1528465358192452,way/219256270,,landuse=retail
+Beechdale Retail Park,retail_area,area,1.2002546401977539,52.96043662502723,-1.1921393624848784,way/1083982867,,landuse=retail
+Carlton Square,retail_area,area,1.1590955001831054,52.96694447579588,-1.0859755253857981,way/229673437,,landuse=retail
+Midland Way Retail Park,retail_area,area,1.0207166961669922,52.95619666147939,-1.1837021671502104,way/40359996,,landuse=retail
+Mansfield Road Retail Park,retail_area,area,0.974350601196289,52.99513430324143,-1.136989216107623,way/207605804,,landuse=retail
+Frank Key,retail_area,area,0.9727715347290039,52.99776893793082,-1.1366112675478026,way/355573512,,shop=trade;landuse=retail
+Hollybeck Garden Centre,retail_area,area,0.9373284561157227,53.060462703100654,-1.021386928949397,way/1283364242,,shop=garden_centre;landuse=retail
+West Point Shopping Centre,retail_area,area,0.9114993911743164,52.905171325150164,-1.2422279724794578,way/35016165,,landuse=retail
+Elmbridge Shops,retail_area,area,0.8118824798583985,53.00273223660784,-1.1569177608177486,way/38692204,,landuse=retail
+Jewson,retail_area,area,0.8100991561889649,52.98486505384646,-1.1872897192912781,way/44331795,,shop=trade;landuse=retail
+Ashgate Retail Park,retail_area,area,0.7972423126220703,53.036356643551244,-1.1951639762440416,way/237499711,,landuse=retail
+Kimberley Retail Park,retail_area,area,0.7016654571533203,52.99663458996325,-1.2561944542217631,way/326159702,,landuse=retail
+Kimberley Caravans & Motorhomes,retail_area,area,0.6933281341552734,52.99851463275875,-1.2643581480208197,way/326294854,,shop=caravan;landuse=retail
+The Gamston Lock,retail_area,area,0.6825202072143555,52.93142139903311,-1.1024509678656769,way/406083069,,landuse=retail
+Bridgeway Shopping Centre,retail_area,area,0.5887965454101562,52.9433071890673,-1.1461699205280218,way/35546013,,landuse=retail
+Sandicliffe: Commercial Vehicles,retail_area,area,0.5884451934814453,52.931593219302336,-1.2681044198752296,way/50290503,,shop=car;landuse=retail
+Sandicliffe,retail_area,area,0.5794494110107422,52.931843000201866,-1.2631486740447644,way/83507259,,landuse=retail;office=company
+Mertrux Truck & Van,retail_area,area,0.4899465560913086,52.921778096563905,-1.165587225323418,way/676905290,,shop=commercial_vehicles;landuse=retail
+ESSO Service Station,retail_area,area,0.4104015441894531,52.90631593503086,-1.1878377725831752,way/1108561677,Esso,amenity=fuel;landuse=retail
+Shell,retail_area,area,0.3886942901611328,52.997433328637335,-1.280427861390569,way/328439818,,amenity=fuel;landuse=retail
+Daybrook Retail Park,retail_area,area,0.3370298126220703,52.994516606809455,-1.137781890159795,way/1307943367,,landuse=retail
+Hucknall Bypass Filling Station,retail_area,area,0.26525709533691405,53.02829067125414,-1.2150657671918017,way/357283374,,landuse=retail
+Handicentre,retail_area,area,0.25814656219482424,53.07666895157943,-0.940615550372807,way/397557700,,shop=doityourself;landuse=retail
+Farndon Green,retail_area,area,0.24027147216796876,52.95025524149234,-1.1929623851646014,way/218454576,,landuse=retail
+BP,retail_area,area,0.2235321502685547,53.07796606345764,-0.9415495597959809,way/871586435,,amenity=fuel;landuse=retail
+Tesco,retail_area,area,0.21920272674560548,52.9266409057796,-1.2109601786517303,way/216266113,Tesco,amenity=fuel;landuse=retail
+Oak Tree Motorhomes,retail_area,area,0.21877372283935548,52.997707425897985,-1.2815024203017111,way/327691391,,shop=motorhome;landuse=retail
+Wilford Lane Garage,retail_area,area,0.2147914047241211,52.9272302784841,-1.1500602561784041,way/253850822,,shop=car_repair;landuse=retail
+Esso,retail_area,area,0.18821451721191407,52.935439248322794,-1.0776159160509517,way/251749858,,amenity=fuel;landuse=retail
+Nottingham Autocraft,retail_area,area,0.16537543029785157,52.935667898926674,-1.0766514772570697,way/312143316,,shop=car_repair;landuse=retail
+Esso,retail_area,area,0.16469515991210937,52.922526926622915,-1.2667301220256948,way/79341340,Rontec,amenity=fuel;landuse=retail
+Johns of Nottingham,retail_area,area,0.1082640899658203,52.97912067245166,-1.133438892496463,way/215118135,,shop=decorating;landuse=retail
+Scattergoods Coal Merchants,retail_area,area,0.0996353271484375,53.00810062658388,-1.1266838428575823,way/355711761,,shop=coal_merchant;landuse=retail
+Hollinwell Trade Centre Cars Bought For Cash,retail_area,area,0.09301190948486328,53.09681423087647,-1.2258322937444628,way/261634430,,shop=car;landuse=retail
+J D Motor Company,retail_area,area,0.08494996185302735,52.90464051493559,-1.2519399458677798,way/218754718,,shop=car;landuse=retail
+Splendid Hand Car Wash,retail_area,area,0.07402633514404297,53.01618935106606,-1.2977437864885701,way/327495186,,amenity=car_wash;landuse=retail
+Manor Garage,retail_area,area,0.07345880126953125,52.93319711633532,-1.2729878893526065,way/83428341,,shop=car_repair;landuse=retail
+Love & Piste,retail_area,area,0.06640404815673828,52.83217712256611,-1.1672791195470236,way/604667895,,shop=ski;landuse=retail
+R. Shepherd Motors,retail_area,area,0.0639071807861328,52.921691525523656,-1.2816760337206023,way/60610371,,shop=car;landuse=retail
+Swan Motorss Ltd; LMA Cars Ltd,retail_area,area,0.05946520538330078,53.084575920583276,-1.2675225998556068,way/285445716,,shop=car;landuse=retail
+B & S Motorcycles,retail_area,area,0.026652513122558594,53.099475996027124,-1.2502102317372865,way/261166186,,shop=motorcycle;landuse=retail
+Victoria Centre,shopping_centre,area,4.037108712768554,52.95679727408704,-1.1472852176015824,way/16469518,Global Mutual;Savills,shop=mall;building=yes
+St Marks Place,shopping_centre,area,0.6145032638549804,53.07527995318437,-0.8101509297897168,way/119745122,,amenity=parking;shop=mall;building=yes
+The Buttermarket,shopping_centre,area,0.47119764709472656,53.07641263622809,-0.8103441198233237,way/67493669,,shop=mall;building=yes
+The Exchange,shopping_centre,area,0.2322583740234375,52.95342413072698,-1.148407987105427,way/122678358,,shop=mall
+Flying Horse Walk,shopping_centre,area,0.1604727813720703,52.95287252630849,-1.1485349289149245,way/291261135,,shop=mall
+West End Arcade,shopping_centre,area,0.06751568756103515,52.95434136684568,-1.153316609703728,way/116925420,,shop=mall;building=retail
+University of Nottingham,university,area,117.57841669769287,52.939416329203894,-1.1987814072005425,way/16478993,University of Nottingham,amenity=university
+University of Nottingham (Sutton Bonington Campus),university,area,39.879527499389646,52.83120810955096,-1.2511711904684475,way/39181693,,amenity=university
+Nottingham Trent University - Brackenhurst Campus,university,area,32.2722818283081,53.06276900301301,-0.9603699394815365,relation/11197024,Nottingham Trent University,amenity=university
+Nottingham Trent University (Clifton Campus),university,area,31.136576902770997,52.91179134652208,-1.1856882760224123,way/29348267,,amenity=university
+Jubilee Campus (University of Nottingham),university,area,27.916609301757813,52.95167293106428,-1.1858174334943905,relation/377796,University of Nottingham,amenity=university
+Nottingham Trent University,university,area,11.354385469055176,52.95817392515675,-1.1541046883295298,relation/3721676,Nottingham Trent University,amenity=university
+University of Nottingham King's Meadow Campus,university,area,6.603622290039063,52.938547454971165,-1.1716122833516327,way/29400296,University of Nottingham,amenity=university
+University of Nottingham Castle Meadow Campus,university,area,3.0233727584838865,52.946809821792705,-1.1541590701056332,way/30897050,University of Nottingham,amenity=university
+Medical School,university,area,0.8512081390380859,52.942489145629544,-1.1857996965280206,way/16878374,University of Nottingham,amenity=university
+Open University Student Recruitment and Support Centre,university,area,0.5005670013427734,52.96861557116748,-1.1548012217211123,way/36405213,,amenity=university
+Clinical Sciences,university,area,0.2350078338623047,52.992167178600475,-1.156509788861513,way/41804997,University of Nottingham,amenity=university;building=yes
+Chaucer Study Space,university,point,0.0,52.9576645,-1.1548135,node/2619804273,,amenity=university
