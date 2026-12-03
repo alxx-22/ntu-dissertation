@@ -1,6 +1,6 @@
 # Session log: NTU work with Claude, 23 to 30 November 2026
 
-The conversation text of the Claude Code session on the student's PC that did all of this work (session `97147852`). Only what the student and Claude wrote to each other is kept: tool calls, tool output, screenshots and attached images are left out, and so are automatic system notes. The long 'This session is being continued...' entries are Claude's own summaries, written when the conversation was compacted; they are the best overview of the earlier parts. Times are UK time (GMT).
+The conversation text of the Claude Code session on the student's PC that did all of this work (session `97147852`). Only what the student and Claude wrote to each other is kept: tool calls, tool output, screenshots and attached images are left out, and so are automatic system notes. The long 'This session is being continued...' entries are Claude's own summaries, written when the conversation was compacted; they are the best overview of the earlier parts. Times are UK time (GMT). The complete raw record, with every tool call and its output, is in `session_transcript_97147852.zip` next to this file.
 
 Use this file to look up why something was done or what the student asked for. For current results, trust `HANDOVER.md` and the files in `Dissertation/` over anything said here.
 
