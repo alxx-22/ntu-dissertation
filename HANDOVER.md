@@ -10,6 +10,7 @@ Add a dated line at the end of every work session: what changed, which files, an
 
 - **30 Nov 2026 (PC):** teaching doc finished and reordered so it reads top to bottom (graph, what it shows, why, the maths, then a link to the code). Word and PDF copies re-exported. Walking-coverage and per-stop bus-count bugs fixed (section 3).
 - **2 Dec 2026 (PC):** everything packed into this repo for cloud sessions. Added `CLAUDE.md`, this file, `Dissertation/requirements-linux.txt`, Markdown versions of the two docs in `Dissertation/docs/`, and `_context/`. No analysis has changed since 30 Nov. **Next:** the oral presentation in the week of 7–11 December (section 5).
+- **3 Dec 2026 (PC):** added `_context/session_transcript_97147852.zip`, the complete raw transcript of the PC session (section 2). No analysis has changed.
 
 ## 2. Key files
 
@@ -23,6 +24,7 @@ Add a dated line at the end of every work session: what changed, which files, an
 | `Dissertation/outputs/` | Every figure and table, one folder per script |
 | `Dissertation/code/` | `nottnet.py` (shared library) and one script per analysis. Run order is in `Dissertation/README.md` |
 | `2026-27/*/_question-map.md` | For each module, every seminar or exercise question mapped to the lecture-note pages that answer it |
+| `_context/session_transcript_97147852.zip` | The complete raw transcript of the PC session (23–30 Nov, 5,282 lines of JSON): every message, tool call and tool output, plus the larger outputs it saved separately in `tool-results/`. The Word and PDF exports of the two Claude Docs are left out; the final versions are in `Dissertation/docs/`. To search it, unzip it outside the repo: `python -m zipfile -e _context/session_transcript_97147852.zip /tmp/transcript`. `_context/session-log-2026-11-23-to-30.md` is the readable version |
 
 ## 3. What has been done
 
@@ -114,7 +116,6 @@ Other accounts cannot open these links unless the owner shares them. The copies 
 ## 8. Not in this repo
 
 - `Dissertation/.venv/`: the Windows Python environment. Rebuild it from the requirements files.
-- The raw Claude Code transcript (62 MB of JSON lines, session `97147852`). It stays on the PC, and a 30 Nov copy is in the NTU OneDrive. `_context/session-log-2026-11-23-to-30.md` has the conversation text from it.
 - The student's NTU OneDrive has the same material in `Claude University workspace/` and `Dissertation - Transport networks/` (synced on 30 Nov).
 
 ## 9. Lessons that save time

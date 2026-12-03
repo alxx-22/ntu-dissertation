@@ -32,7 +32,7 @@ This repo holds a final-year maths student's university work, done with Claude C
 | `Dissertation/docs/*.md` | Text versions of the research guide and the teaching doc, with the Word and PDF originals alongside |
 | `2026-27/` | All the 2026–27 module material from NTU's NOW site. Each module has `_index.md` and `_question-map.md` (seminar question to lecture-note pages); `_text/` holds extracted text |
 | `_tools/` | The Windows scripts that downloaded and indexed `2026-27/`. Kept for reference; they do not run here |
-| `_context/` | Memory notes and the conversation log from the PC sessions. They are background reading; `HANDOVER.md` wins if they disagree |
+| `_context/` | Memory notes, the readable conversation log from the PC sessions, and the complete raw transcript (`session_transcript_97147852.zip`; unzip it to `/tmp`, never into the repo). They are background reading; `HANDOVER.md` wins if they disagree |
 
 ## Running the code (Linux)
 
