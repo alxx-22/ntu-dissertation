@@ -23,7 +23,13 @@ Clarified by the student on 3 December:
 - **"Modula":** a module, meaning a community.
 - **"Vains method":** the Louvain method. The existing results use Leiden, so compare the two.
 
-Still unclear. These are best readings to confirm, and the work that depends on them is on hold:
+Three notes were unclear. Their status after the student's answers of 3 December (results in section 6):
+
+- **"On one space two space":** still open. Both readings now have numbers from this network (section 6a), so the student can choose.
+- **Quotient graph:** the first reading, with plain link counts as weights. Done (section 6b).
+- **Regions:** regions built around commuter destinations (university campuses, the Lace Market, large office areas, hospitals, shopping areas). Done (section 6c). The districts, MSOAs and k-means regions stay as comparisons.
+
+The original table of readings:
 
 | Note | Best reading | Other possible reading |
 | --- | --- | --- |
@@ -69,10 +75,10 @@ The scripts are `code/null_models.py`, `code/communities.py` and `code/presentat
 | 3 | Stub matching | **Done** | 20,000 simulations against the theory: 0.969 self-loops (0.974), 0.948 double links (0.947), P(simple) 0.148 (0.146). Ten exactly uniform simple graphs, from stub matching with rejection, agree with the Markov chain on every measure. The chain loses the original links as e^(−2t) for t swaps per link | `fig_stub_matching.png`, `fig_swap_convergence.png` |
 | 6, 12 | Louvain against Leiden | **Done** | Unweighted: Louvain Q 0.927 with 34 communities, Leiden 0.929 with 37. They agree at NMI 0.89 on the real network but only 0.53–0.59 on random graphs: real communities are found whichever method is used. No community is disconnected under either method | `outputs/communities/` (`fig_louvain_vs_leiden.png`) |
 | 7 | Average shortest path | **Done** | See tasks 1 and 2 | — |
-| 8 | Regions | **Done; the choice of regions is still to confirm** | Districts keep 96.8% of links inside, but chance alone would put 33.1% inside because Nottingham city is half the network, so Q = 0.637 (the most possible with these sizes is 0.669). MSOAs: Q 0.758 (83 areas). 34 k-means regions: Q 0.872, 94% of the communities' 0.927. NMI with the communities: districts 0.49, MSOAs 0.75, k-means 0.75 | `fig_regions.png`, `district_contributions.csv` |
+| 8 | Regions | **Done; regions around commuter destinations added in section 6c** | Districts keep 96.8% of links inside, but chance alone would put 33.1% inside because Nottingham city is half the network, so Q = 0.637 (the most possible with these sizes is 0.669). MSOAs: Q 0.758 (83 areas). 34 k-means regions: Q 0.872, 94% of the communities' 0.927. NMI with the communities: districts 0.49, MSOAs 0.75, k-means 0.75 | `fig_regions.png`, `district_contributions.csv` |
 | 9 | Walking | **Done** | With 10-minute walks: 22 communities (34 without), Q 0.853, NMI 0.79 with the bus-only communities. The city centre becomes one community. With 5-minute walks: 35 communities, NMI 0.84 | `fig_walking_communities.png` |
 | 10 | Directed | **Done** | Directed Louvain: Q 0.916 with 30 communities, NMI 0.85 with the undirected ones. The undirected communities score 0.913 on directed modularity, so direction changes little | `outputs/communities/summary.md` |
-| 11 | Quotient graph | **Waiting** for the weighting to be confirmed | — | — |
+| 11 | Quotient graph | **Done** (section 6b) | Link counts as weights, self-loops for internal links, Q_c on each vertex; Q is kept exactly | `outputs/quotient_graph/` |
 | 13 | Commuting communities | **Done** | Bus commuters (2011, 32,899 journeys between 84 MSOAs): 5 communities, but weak (Q 0.11), because flows converge on the city centre. At the same scale (5 bus communities) the NMI is 0.52; 5 k-means regions give only 0.41, so bus commuting follows the bus network more than plain geography. All commuters: Q 0.22, NMI 0.49 against 0.55 for k-means | `fig_commuting.png`, `msoa_commuting_communities.csv` |
 | 5 | Slides | Outline updated with these numbers; waiting for the format | — | `presentation/outline - 7 slides.md` |
 
@@ -82,3 +88,53 @@ Caveats to say out loud:
 - The census flows are from 2011. The 2021 census was taken during lockdown.
 - Stops are placed in areas by the nearest population-weighted centre, not by boundaries.
 - Modularity is high for any sparse spatial graph, which is why every Q above is compared with random graphs or with geographic splits.
+
+## 6. Results of 3 December, part 2: the three answers
+
+Scripts: `code/null_models_pspace.py`, `code/quotient_graph.py`, `code/osm_extract.py` and `code/target_regions.py`. Each output folder has a `summary.md` with the full tables.
+
+### 6a. "On one space two space": both readings, with this network's numbers
+
+**Reading A: the two kinds of loop that stub matching makes.** A loop on **one** stop is a self-loop. A loop through **two** stops is a double link. In L-space (the network used everywhere), ν = Σk(k−1)/Σk = 1.95, so a random matching has 0.97 self-loops and 0.95 double links on average, and 15% of matchings come out simple. Slide 3 already covers this, so nothing more needs running.
+
+**Reading B: L-space and P-space.** In L-space, stops are joined when they are consecutive on a trip (1,911 links). In P-space, stops are joined when one route serves both (60,116 links: each of the 95 routes is a clique of 12 to 94 stops). A path of k links in P-space means k − 1 changes of bus. The same comparison, redone in P-space (`outputs/null_models_pspace/`):
+
+| P-space measure | Real | ER G(n, m) | Configuration (swaps) |
+| --- | --- | --- | --- |
+| Mean shortest path (links) | 2.67 (1.67 changes) | 1.96 | 2.00 |
+| Pairs of stops reachable with at most one change | 39% | 99% | 95% |
+| Mean clustering | 0.86 | 0.05 | 0.10 |
+| Louvain Q (communities) | 0.71 (9) | 0.10 (8) | 0.09 (9) |
+
+- P-space is a small world: paths are only 1.36 times the random value, while clustering is 16 times higher. L-space is not: its paths are 4.4 times the random value (`fig_small_world.png`).
+- Stub matching fails in P-space. With ν = 111, every sample has about 56 self-loops and 3,090 double links, and P(simple) ≈ e^(−ν/2−ν²/4) ≈ 10^−1,369. Deleting the loops loses 4.9% of the links, and 8.1% for the busiest tenth of stops, so the degrees are not kept. Only the swap method works there. The exact means, ΣC(k,2)/(2m−1) = 55.6 and 3,089, match the simulation (55.1 and 3,087 over 500 samples).
+- An extra null model, the route shuffle, keeps every route's length and every stop's number of routes. It keeps the cliques, and with them most of the clustering (0.70). But Q falls to 0.25 and the mean path to 1.94, so the long paths and the strong communities come from which stops the routes share. That is geography.
+- The 9 P-space communities agree with the 34 L-space communities at NMI 0.59, and with NCT's colour corridors at 0.66.
+
+Both readings fit the talk: A on slide 3, and B as one line on slide 4 or a backup slide.
+
+### 6b. Quotient graph (link counts as weights)
+
+- **Q is kept exactly**: 0.927373 for the partition and for the quotient graph with each vertex on its own (bus), and 0.853058 with walking. The reason: each vertex's strength is 2l_c + Σ_d e_cd = d_c, and the total weight is m.
+- Bus network: 34 vertices and 54 edges. 39 of the 54 neighbouring pairs share a single link. The quotient graph has diameter 7 and a mean path of 3.33 communities, with 21 independent cycles. **The hub is the City centre community** (80 stops, 7 neighbours, betweenness 0.39). Communities are named after the OpenStreetMap place nearest to most of their stops.
+- **Every merge lowers Q**: ΔQ = e_cd/m − d_c d_d/(2m²) < 0 for all 54 pairs. The closest is −2.9 × 10⁻⁶ (Stapleford/Bramcote with Chilwell/Bramcote: 1 shared link, 1.0 expected). Two typical communities would need more than 3.3 shared links to merge, and most pairs share 1 or 2. The threshold d_c d_d/2m depends on the size of the whole network, not just on the two communities. That is the mechanism behind modularity's resolution limit.
+- **Hierarchy**: in one Louvain run the levels go 1,496 stops → 576 → 217 → 74 → 37 communities, with Q 0.549 → 0.811 → 0.909 → 0.925. Each level is the quotient graph of the one before.
+- With walking: 22 vertices and 37 edges. The City centre community holds 19.6% of Q, and the hub is the Wollaton Park community.
+- Figure: `outputs/quotient_graph/fig_quotient_graph.png`.
+
+### 6c. Regions around commuter destinations
+
+- **64 destinations** from OpenStreetMap, chosen by fixed rules, each with a stop within 500 m. They form **41 zones**, joining any closer than 500 m. The rules: university campuses ≥ 3 ha, hospitals ≥ 5 ha, shopping centres ≥ 1 ha, retail parks ≥ 2.5 ha, business parks ≥ 5 ha, office buildings with a footprint ≥ 0.2 ha, and colleges ≥ 1 ha, plus the Lace Market and the city and town centres as shopping areas. The city-centre zone holds 15 of them: the Lace Market, Victoria Centre, NTU City Campus, Unity Square and others. **The student should check the list** (`outputs/target_regions/commuter_targets.csv`).
+- **Check against the 2011 census**: 16 of the 20 biggest workplace MSOAs near the network have a destination within 1 km (85% of their workers). Three of the misses are in Loughborough and North West Leicestershire, outside the OpenStreetMap extract (Nottinghamshire only); the fourth is Rushcliffe 007.
+- **Catchments**: each stop joins the zone it reaches soonest by bus and walking, with no waiting time. Median time to the nearest destination 5.2 min; 93% of stops within 15 min; median 19.2 min to the city-centre zone.
+- **Against the communities**:
+
+| Partition | Parts | Q (bus) | NMI with the communities |
+| --- | --- | --- | --- |
+| Louvain communities | 34 | 0.927 | 1 |
+| Destination catchments, by travel time | 40 | 0.862 | 0.74 |
+| Destination catchments, by straight line | 41 | 0.832 | 0.72 |
+| k-means regions | 41 | 0.880 | 0.75 |
+
+- Message: the communities do not follow where commuters go any more than they follow plain geography. Catchments drawn in travel time fit the network better than straight-line ones, so the bus network does shape them.
+- Figures: `outputs/target_regions/fig_commuter_targets.png` (the destinations) and `fig_target_regions.png` (catchments, communities and k-means side by side).
