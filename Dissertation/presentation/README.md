@@ -1,12 +1,14 @@
 # Presentation material
 
-**Start with `outline - 7 slides.md`.** The latest supervisor meeting asked for 7 slides built around comparisons with random graphs and communities; the material below is from before it.
+**The deck for Monday 7 December is `Nottingham buses against random graphs - 7 slides.pptx`** (PowerPoint: 7 talk slides and 4 backups, with speaker notes and timings). Pictures of every slide are in `deck/previews/`. `outline - 7 slides.md` explains each slide, the likely questions and the references to check. Before the talk, add your name and your supervisor's to slide 1 and check every reference. The rest of this folder is from before the latest supervisor meeting.
 
 The oral presentation is in week 20 (7–11 December 2026). The 29 November meeting set it at 10 minutes plus 2–3 minutes of questions, with this structure: background (project, network, dataset), progress so far (the graph and its computations), next stages.
 
 | File | What it is |
 | --- | --- |
-| `outline - 7 slides.md` | **The current plan (3 Dec):** 7 slides built on the latest supervisor meeting (`../Supervisor meeting notes - presentation.md`), with timings, figures, numbers and likely questions |
+| `Nottingham buses against random graphs - 7 slides.pptx` | **The deck (4 Dec).** Slides 1–7 are the 10-minute talk; slides 8–11 are backups (edge betweenness, P-space, random failures, references) |
+| `deck/` | How the deck is built (`README.md`, `build_deck.js`, `make_assets.py`), the cropped figures it uses (`assets/`) and a picture of every slide (`previews/`) |
+| `outline - 7 slides.md` | **The plan behind the deck:** each slide's message, figure and numbers, a short script, likely questions with answers, and the references to check |
 | `../Meeting follow-up - graph computations (2026-11-29).md` | Which two graphs to focus on, what to say, likely questions, and a timed running order |
 | `../outputs/network_metrics/fig_edge_betweenness.png` | Focus graph A: a quarter of all shortest paths use the Victoria Centre to Trent Bridge corridor |
 | `../outputs/network_metrics/fig_communities.png` | Focus graph B: network communities against NCT's colour corridors (modularity) |

@@ -23,11 +23,11 @@ Clarified by the student on 3 December:
 - **"Modula":** a module, meaning a community.
 - **"Vains method":** the Louvain method. The existing results use Leiden, so compare the two.
 
-Three notes were unclear. Their status after the student's answers of 3 December (results in section 6):
+Three notes were unclear. Their status after the student's answers of 3 and 4 December (results in sections 6 and 7):
 
-- **"On one space two space":** still open. Both readings now have numbers from this network (section 6a), so the student can choose.
+- **"On one space two space":** reading A recommended on 4 December (section 6a). It is on slide 3; reading B is backup slide 9.
 - **Quotient graph:** the first reading, with plain link counts as weights. Done (section 6b).
-- **Regions:** regions built around commuter destinations (university campuses, the Lace Market, large office areas, hospitals, shopping areas). Done (section 6c). The districts, MSOAs and k-means regions stay as comparisons.
+- **Regions:** regions built around commuter destinations (university campuses, the Lace Market, large office areas, hospitals, shopping areas). First built from OpenStreetMap (section 6c). On 4 December the student asked for an official dataset instead of our picks, so the destinations now come from the ONS 2011 Census workplace zones (section 7). The districts, MSOAs and k-means regions stay as comparisons.
 
 The original table of readings:
 
@@ -80,7 +80,7 @@ The scripts are `code/null_models.py`, `code/communities.py` and `code/presentat
 | 10 | Directed | **Done** | Directed Louvain: Q 0.916 with 30 communities, NMI 0.85 with the undirected ones. The undirected communities score 0.913 on directed modularity, so direction changes little | `outputs/communities/summary.md` |
 | 11 | Quotient graph | **Done** (section 6b) | Link counts as weights, self-loops for internal links, Q_c on each vertex; Q is kept exactly | `outputs/quotient_graph/` |
 | 13 | Commuting communities | **Done** | Bus commuters (2011, 32,899 journeys between 84 MSOAs): 5 communities, but weak (Q 0.11), because flows converge on the city centre. At the same scale (5 bus communities) the NMI is 0.52; 5 k-means regions give only 0.41, so bus commuting follows the bus network more than plain geography. All commuters: Q 0.22, NMI 0.49 against 0.55 for k-means | `fig_commuting.png`, `msoa_commuting_communities.csv` |
-| 5 | Slides | Outline updated with these numbers; waiting for the format | — | `presentation/outline - 7 slides.md` |
+| 5 | Slides | **Done (4 Dec):** PowerPoint, 7 slides plus 4 backups, with speaker notes (section 7) | — | `presentation/Nottingham buses against random graphs - 7 slides.pptx` |
 
 Caveats to say out loud:
 
@@ -113,6 +113,8 @@ Scripts: `code/null_models_pspace.py`, `code/quotient_graph.py`, `code/osm_extra
 
 Both readings fit the talk: A on slide 3, and B as one line on slide 4 or a backup slide.
 
+**Recommendation (4 December): reading A.** The phrase comes between "possibility of loops" and "markov chain approach", so it describes what stub matching does. In random-graph theory the self-loops and double links are the 1-cycles and 2-cycles, whose numbers are approximately Poisson with means ν/2 and ν²/4, and slide 3 checks exactly that against 20,000 simulations. Reading B is kept as backup slide 9, so either meaning is covered if the supervisor asks.
+
 ### 6b. Quotient graph (link counts as weights)
 
 - **Q is kept exactly**: 0.927373 for the partition and for the quotient graph with each vertex on its own (bus), and 0.853058 with walking. The reason: each vertex's strength is 2l_c + Σ_d e_cd = d_c, and the total weight is m.
@@ -123,6 +125,8 @@ Both readings fit the talk: A on slide 3, and B as one line on slide 4 or a back
 - Figure: `outputs/quotient_graph/fig_quotient_graph.png`.
 
 ### 6c. Regions around commuter destinations
+
+*Replaced on 4 December by the official destinations in section 7. Kept as a check: the two sets of catchments agree at NMI 0.71, and the conclusion is the same.*
 
 - **64 destinations** from OpenStreetMap, chosen by fixed rules, each with a stop within 500 m. They form **41 zones**, joining any closer than 500 m. The rules: university campuses ≥ 3 ha, hospitals ≥ 5 ha, shopping centres ≥ 1 ha, retail parks ≥ 2.5 ha, business parks ≥ 5 ha, office buildings with a footprint ≥ 0.2 ha, and colleges ≥ 1 ha, plus the Lace Market and the city and town centres as shopping areas. The city-centre zone holds 15 of them: the Lace Market, Victoria Centre, NTU City Campus, Unity Square and others. **The student should check the list** (`outputs/target_regions/commuter_targets.csv`).
 - **Check against the 2011 census**: 16 of the 20 biggest workplace MSOAs near the network have a destination within 1 km (85% of their workers). Three of the misses are in Loughborough and North West Leicestershire, outside the OpenStreetMap extract (Nottinghamshire only); the fourth is Rushcliffe 007.
@@ -138,3 +142,32 @@ Both readings fit the talk: A on slide 3, and B as one line on slide 4 or a back
 
 - Message: the communities do not follow where commuters go any more than they follow plain geography. Catchments drawn in travel time fit the network better than straight-line ones, so the bus network does shape them.
 - Figures: `outputs/target_regions/fig_commuter_targets.png` (the destinations) and `fig_target_regions.png` (catchments, communities and k-means side by side).
+
+## 7. Results of 4 December: official commuter destinations, and the slides
+
+Scripts: `code/get_census_workplaces.py` (downloads the data) and `code/workplace_regions.py`. Data in `data/raw/census_workplace_2011/`, results in `outputs/workplace_regions/` (`summary.md` has the full tables).
+
+**The data, all from the Office for National Statistics (Open Government Licence v3.0):**
+
+- **2011 Census workplace zones (WZs):** the census's unit for where people work, about 200 to 625 workers each, smaller where jobs are dense. There are 909 of them around the network.
+- **Table WP703EW:** everyone who works in each WZ, by how they travel there. Commuters are all workers minus those working mainly at home: 466,099 workers in the 909 zones.
+- **The Classification of Workplace Zones (COWZ):** what kind of place each WZ is, for example G2 "Healthcare and public administration", G3 "Large scale education", B2 "Administrative centres" or A5 "Shop until you drop".
+
+**The rule:** a destination is a WZ with at least 750 commuters and a stop within 500 m of its outline; touching ones are merged. That gives **55 WZs in 36 destinations**, holding 28% of the commuters and 32% of the bus commuters who work near the network. The biggest are QMC and University Park (13,717 commuters), the ng2 Business Park and Castle Marina (9,693), the city-centre offices labelled College City Hub & Capital One (8,303), City Hospital (7,640) and Victoria Centre (3,165, of whom 53% come by bus). Names are labels only: the biggest OpenStreetMap site in the zone, otherwise the House of Commons Library's MSOA name.
+
+**Catchments:** each stop joins the destination it reaches soonest by bus and walking (no waiting). Median 3.9 min to the nearest destination; 88% of stops within 15 min. The two Loughborough destinations are no stop's nearest, so 34 of the 36 get stops.
+
+| Partition | Parts | Q (bus) | NMI with the communities |
+| --- | --- | --- | --- |
+| Louvain communities | 34 | 0.927 | 1 |
+| Catchments, by travel time | 34 | 0.831 | 0.73 |
+| Catchments, by straight line | 35 | 0.807 | 0.71 |
+| k-means regions | 36 | 0.874 | 0.74 |
+| Louvain at resolution 1.08 (36 communities) | 36 | 0.927 | 0.91 |
+| Catchments of the OpenStreetMap destinations (section 6c) | 40 | 0.862 | 0.74 |
+
+**Does the 750 matter?** No. For every threshold from 500 to 1,500 commuters (13 to 50 destinations), k-means scores at least as high a Q as the catchments (0.84–0.88 against 0.80–0.83), and both match the communities about equally (NMI 0.65–0.76).
+
+**Message:** the communities follow geography, not where people work. Catchments drawn in travel time fit the network better than straight-line ones (0.83 against 0.81), so the bus network does shape them, but plain distance clusters do better still.
+
+**The slides:** `presentation/Nottingham buses against random graphs - 7 slides.pptx`, PowerPoint as the student chose. Slides 1–7 follow `presentation/outline - 7 slides.md`; slides 8–11 are backups (edge betweenness, P-space, random failures, references). Each slide's speaker notes give the script and timing, and `presentation/deck/previews/` has a picture of every slide. Still to do by the student: their name and the supervisor's on slide 1, and checking every reference.

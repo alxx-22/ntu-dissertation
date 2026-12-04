@@ -21,11 +21,15 @@
 | `code/osm_extract.py` | Places and candidate commuter destinations (campuses, hospitals, shopping, office and business areas, the Lace Market) from the OpenStreetMap extract (writes to `outputs/osm_extract/`) |
 | `code/target_regions.py` | Regions around commuter destinations: the chosen destinations, a check against 2011 census workplaces, travel-time catchments, and their modularity and match with the communities (writes to `outputs/target_regions/`, with `summary.md`; `commuter_targets.csv` is the list to check) |
 | `code/presentation_figures.py` | Two explanatory figures for the talk: the city centre as a weighted graph, and the three random-graph models (writes to `outputs/presentation_figures/`) |
-| `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 December |
+| `code/get_census_workplaces.py` | Downloads the official workplace data around the network: ONS 2011 Census workplace zones (centroids, outlines, the Classification of Workplace Zones), table WP703EW (travel to work by workplace) and MSOA names (writes to `data/raw/census_workplace_2011/`, with a README). Already run on 4 Dec 2026; rerun only for a fresh copy |
+| `code/workplace_regions.py` | Regions around the official commuter destinations: every workplace zone with at least 750 commuters, travel-time catchments, their modularity and match with the communities, k-means and Louvain with the same number of parts, and a check of thresholds from 500 to 1,500 (writes to `outputs/workplace_regions/`, with `summary.md`). Replaces the OpenStreetMap picks of `target_regions.py`, which stay as a check |
+| `presentation/deck/` | Builds the PowerPoint for 7 Dec 2026: `make_assets.py` crops the figures, `build_deck.js` writes `presentation/Nottingham buses against random graphs - 7 slides.pptx` (see `presentation/deck/README.md`) |
+| `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 and 4 December |
 | `Meeting follow-up - graph computations (2026-11-29).md` | Results of the follow-up, what to focus on in the presentation, suggested next steps, and the step-1 result (section 7) |
 | `docs/` | The research guide exported to Word and PDF (online version: see `LINKS.md` or `HANDOVER.md`) |
-| `presentation/` | Talk notes, the slide deck's source files (Claude Slides format) and PNG previews of the 10 slides |
+| `presentation/` | The 7-slide PowerPoint for 7 December, its outline, build scripts and slide previews; also the earlier 10-slide deck of 23 November (Claude Slides source and PNG previews) |
 | `data/raw/osm_geofabrik/` | OpenStreetMap extract for Nottinghamshire (Geofabrik, 29 Nov 2026; ODbL) used for walking distances |
+| `data/raw/census_workplace_2011/` | ONS 2011 Census workplace zones and travel to work (WP703EW) around the network, for the commuter destinations (OGL v3.0) |
 | `requirements.txt` | Exact Python package versions, to rebuild `.venv` |
 | `.venv/` | Private Python 3.12 environment with the analysis packages (not synced to OneDrive) |
 
@@ -52,10 +56,18 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe -I code\osm_extract.py --osm data\raw\osm_geofabrik\nottinghamshire-latest.osm.pbf --metrics outputs\network_metrics --out outputs\osm_extract
 .venv\Scripts\python.exe -I code\quotient_graph.py --metrics outputs\network_metrics --partitions outputs\communities\stop_partitions.csv --places outputs\osm_extract\osm_places.csv --out outputs\quotient_graph
 .venv\Scripts\python.exe -I code\target_regions.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --osm-extract outputs\osm_extract --partitions outputs\communities\stop_partitions.csv --raw data\raw --out outputs\target_regions
+.venv\Scripts\python.exe -I code\workplace_regions.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --census data\raw\census_workplace_2011 --partitions outputs\communities\stop_partitions.csv --osm-extract outputs\osm_extract --osm-regions outputs\target_regions --out outputs\workplace_regions
 .venv\Scripts\python.exe -I code\presentation_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --metrics outputs\network_metrics --out outputs\presentation_figures
+.venv\Scripts\python.exe -I presentation\deck\make_assets.py
 ```
 
-The last three read the graphs that `network_metrics.py` saved, so run them after it. They take about 75 s, 15 s and 15 s.
+Everything from `null_models.py` on reads the graphs that `network_metrics.py` saved, so run it after that. `null_models.py` takes about 75 s; `workplace_regions.py` about 10 s. Then build the PowerPoint with `presentation/deck/build_deck.js`, which needs Node.js and pptxgenjs (see `presentation/deck/README.md`).
+
+The census workplace data are already in `data/raw/census_workplace_2011/`. For a fresh copy (needs the network to allow www.nomisweb.co.uk and services1.arcgis.com):
+
+```
+.venv\Scripts\python.exe -I code\get_census_workplaces.py --metrics outputs\network_metrics --out data\raw\census_workplace_2011
+```
 
 To measure one version of the network on its own, `network_metrics.py` also takes `--operators NCT` (keep only those operators) and `--min-link-buses 10` (drop links with fewer buses a day, both directions together).
 
@@ -84,3 +96,4 @@ NCT's live feed: https://data.discoverpassenger.com/operator/nctx/dataset/curren
 ## Data licences and attribution
 - NCT GTFS: open data published by Nottingham City Transport. Check their open-data terms before publishing anything beyond the dissertation.
 - If you add BODS or DfT data: Open Government Licence v3.0. OpenStreetMap: ODbL ("© OpenStreetMap contributors").
+- ONS 2011 Census workplace zones, WP703EW and the Classification of Workplace Zones: Open Government Licence v3.0. Credit: "Source: Office for National Statistics, 2011 Census. Contains OS data © Crown copyright and database right." MSOA names: House of Commons Library, Open Parliament Licence.

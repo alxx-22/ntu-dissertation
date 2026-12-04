@@ -77,7 +77,7 @@ The same analysis with other minimum sizes (`sensitivity.csv`):
 
 ## 5. Caveats
 
-- The workplace data describe 2011. Some sites have changed since (Broadmarsh has been demolished; HMRC's Castle Meadow offices are now a university campus). Census 2021 took place during a lockdown, so the ONS advises care with its travel-to-work results; 2011 is the last normal year.
+- The workplace data describe 2011. Some sites have changed since (for example, the Broadmarsh shopping centre has been demolished). Census 2021 took place during a lockdown, so the ONS advises care with its travel-to-work results; 2011 is the last normal year.
 - Workplace data count workers, not students, so campuses appear through their staff only.
 - Destinations are not weighted by size in the catchments: each stop joins the nearest one in travel time.
 

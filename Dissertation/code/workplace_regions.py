@@ -463,9 +463,9 @@ def write_summary(out, Z, R, comp, sens, K):
                  f"{r.Q_catchments:.3f} | {r.Q_kmeans:.3f} | {r.nmi_catchments_louvain:.2f} | {r.nmi_kmeans_louvain:.2f} | "
                  f"{r.nmi_with_main_catchments:.2f} |")
     L += ["", "## 5. Caveats", "",
-          "- The workplace data describe 2011. Some sites have changed since (Broadmarsh has been demolished; HMRC's Castle "
-          "Meadow offices are now a university campus). Census 2021 took place during a lockdown, so the ONS advises "
-          "care with its travel-to-work results; 2011 is the last normal year.",
+          "- The workplace data describe 2011. Some sites have changed since (for example, the Broadmarsh shopping centre "
+          "has been demolished). Census 2021 took place during a lockdown, so the ONS advises care with its "
+          "travel-to-work results; 2011 is the last normal year.",
           "- Workplace data count workers, not students, so campuses appear through their staff only.",
           "- Destinations are not weighted by size in the catchments: each stop joins the nearest one in travel time.",
           "", "Sources: Office for National Statistics, 2011 Census table WP703EW (Nomis); Workplace Zones (December 2011) "
