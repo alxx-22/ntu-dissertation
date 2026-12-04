@@ -234,8 +234,9 @@ def route_map(G, route_colours, path, sizes):
     save(fig, path, sizes, w, h)
 
 
-def betweenness_map(G, cen, path, sizes):
-    """Right-hand map panel for 'Which stops matter?': stops sized and shaded by betweenness."""
+def betweenness_map(G, cen, path, sizes, label_stops=None):
+    """Right-hand map panel for 'Which stops matter?': stops sized and shaded by betweenness.
+    label_stops: full stop names to label; by default, the 10 most central stops at least 450 m apart."""
     w, h = 920, 1080
     fig = new_fig(w, h, CARD)
     top = cen.nlargest(10, "betweenness_time")
@@ -275,10 +276,16 @@ def betweenness_map(G, cen, path, sizes):
 
     items, chosen = [(0.0, 0.0, "City centre")], []
     for _, row in top.iterrows():                                              # label within the 10 most central
+        if label_stops is not None:
+            continue
         if all(nn.haversine_m(row.lat, row.lon, q.lat, q.lon) > 450 for q in chosen):
             chosen.append(row)
             xx, yy = km(row.lat, row.lon)
             items.append((float(xx), float(yy), short(row["name"])))
+    for name in label_stops or []:
+        row = cen[cen.name == name].iloc[0]
+        xx, yy = km(row.lat, row.lon)
+        items.append((float(xx), float(yy), short(name)))
     labelled = place_labels(m, items, CARD, placed)
     save(fig, path, sizes, w, h)
     return labelled

@@ -14,6 +14,11 @@ CARD = (252, 252, 250)   # the cards' fill (theme colour lt1, FCFCFA); white fig
 # name: (source, crop box (left, top, right, bottom) in pixels, None = keep whole)
 CROPS = {
     "cover_network.png": ("outputs/talk_figures/cover_network.png", None),
+    "map_routes.png": ("outputs/talk_figures/map_routes.png", None),
+    "diameter.png": ("outputs/network_metrics/fig_diameter.png", (640, 216, 2300, 1700)),
+    "betweenness_map.png": ("outputs/basics/fig_betweenness_map.png", None),
+    "busy_vs_betweenness.png": ("outputs/basics/fig_busy_vs_betweenness.png", None),
+    "colour_lines_maps.png": ("outputs/colour_lines/fig_colour_lines_vs_communities.png", (0, 416, 3600, 2080)),   # panel titles go on the slide
     "weighted_graph.png": ("outputs/presentation_figures/fig_weighted_graph.png", (0, 290, 2800, 2000)),
     "random_graphs.png": ("outputs/presentation_figures/fig_random_graphs.png", (0, 120, 3600, 1520)),
     "battery.png": ("outputs/null_models/fig_battery.png", (0, 70, 2600, 1240)),

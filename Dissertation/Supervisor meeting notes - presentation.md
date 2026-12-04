@@ -80,7 +80,7 @@ The scripts are `code/null_models.py`, `code/communities.py` and `code/presentat
 | 10 | Directed | **Done** | Directed Louvain: Q 0.916 with 30 communities, NMI 0.85 with the undirected ones. The undirected communities score 0.913 on directed modularity, so direction changes little | `outputs/communities/summary.md` |
 | 11 | Quotient graph | **Done** (section 6b) | Link counts as weights, self-loops for internal links, Q_c on each vertex; Q is kept exactly | `outputs/quotient_graph/` |
 | 13 | Commuting communities | **Done** | Bus commuters (2011, 32,899 journeys between 84 MSOAs): 5 communities, but weak (Q 0.11), because flows converge on the city centre. At the same scale (5 bus communities) the NMI is 0.52; 5 k-means regions give only 0.41, so bus commuting follows the bus network more than plain geography. All commuters: Q 0.22, NMI 0.49 against 0.55 for k-means | `fig_commuting.png`, `msoa_commuting_communities.csv` |
-| 5 | Slides | **Done (4 Dec):** PowerPoint, 7 slides plus 4 backups, with speaker notes (section 7) | — | `presentation/Nottingham buses against random graphs - 7 slides.pptx` |
+| 5 | Slides | **Done (4 Dec), rebuilt the same day:** PowerPoint, 7 slides plus 9 backups, with speaker notes (sections 7 and 8) | — | `presentation/Nottingham buses against random graphs - 7 slides.pptx` |
 
 Caveats to say out loud:
 
@@ -170,4 +170,47 @@ Scripts: `code/get_census_workplaces.py` (downloads the data) and `code/workplac
 
 **Message:** the communities follow geography, not where people work. Catchments drawn in travel time fit the network better than straight-line ones (0.83 against 0.81), so the bus network does shape them, but plain distance clusters do better still.
 
-**The slides:** `presentation/Nottingham buses against random graphs - 7 slides.pptx`, PowerPoint as the student chose. Slides 1–7 follow `presentation/outline - 7 slides.md`; slides 8–11 are backups (edge betweenness, P-space, random failures, references). Each slide's speaker notes give the script and timing, and `presentation/deck/previews/` has a picture of every slide. Still to do by the student: their name and the supervisor's on slide 1, and checking every reference.
+**The slides:** `presentation/Nottingham buses against random graphs - 7 slides.pptx`, PowerPoint as the student chose. Slides 1–7 follow `presentation/outline - 7 slides.md`; slides 8–11 were backups (edge betweenness, P-space, random failures, references). **Rebuilt later the same day: see section 8.** Each slide's speaker notes give the script and timing, and `presentation/deck/previews/` has a picture of every slide. Still to do by the student: their name and the supervisor's on slide 1, and checking every reference.
+
+## 8. Results of 4 December, part 2: the first-run basics, NCT's colour lines, and the new running order
+
+The student asked for the first-run basics (the graph itself, the diameter, betweenness) at the start of the talk, then NCT's colour lines against the communities and the commuting zones. Scripts: `code/basics_figures.py` (results in `outputs/basics/`) and `code/colour_lines.py` (results in `outputs/colour_lines/`). Each folder has a `summary.md` with the full tables.
+
+### 8a. The first-run basics, redone with the smoothed times
+
+The first look of 23 November weighted each link by the timetable's whole minutes, so a quarter of links took 0 s. Measures counted in stops do not change; measures in minutes do.
+
+- **The graph:** 1,496 stops and 1,911 links. 1,152 links (60%) are served in one direction only. Mean degree 2.55, largest 9. 63% of stops have exactly two neighbours, against 25% in G(n, m) with the same n and m (Poisson with mean 2m/n): the network is chains along roads.
+- **Diameter:** 102 stops (Loughborough Endowed Schools to Miners Welfare). In minutes 97 min and in km 61.6 km, both Loughborough to Fernwood. The 88 min in section 3 used the whole minutes. Mean shortest path: 33.5 stops, 29.9 min, 13.2 km.
+- **Betweenness by travel time,** b(v) = Σ σ_st(v)/σ_st over pairs of other stops, divided by (n − 1)(n − 2)/2. Two corridors now tie at about 0.25: the ring road (Western Boulevard 0.254, Valley Road 0.236) and Trent Bridge (0.251). In the first look Trent Bridge led (0.27, then the Cricket Ground at 0.24) and the ring-road stops were at 0.15–0.21; the two rankings still agree closely (Spearman 0.91).
+- **Central is not busy:** the three busiest stops (Forest Recreation Ground, Huntingdon Street, Woodborough Road, 1,140 buses a day each) have betweenness 0.043, 0.025 and 0.024. Spearman correlation with buses a day: 0.33. Betweenness is very unequal (Gini 0.68).
+
+### 8b. NCT's colour lines as a partition
+
+Each stop takes the colour of the route that calls there most often. That gives 15 colours plus one "no colour" class: the 393 stops whose main route has no colour (county and Centrebus routes, and some NCT routes). The colour words describe the timetable's colour codes; they are not NCT's official names. Every partition is scored on the same unweighted bus graph.
+
+| Partition | Parts | Q | NMI with the communities |
+| --- | --- | --- | --- |
+| Louvain communities | 34 | 0.927 | 1 |
+| Louvain forced to 16 communities | 16 | 0.908 | 0.84 |
+| k-means, 16 regions | 16 | 0.853 | 0.70 |
+| Catchments of the workplace destinations (section 7) | 34 | 0.831 | 0.73 |
+| NCT colour lines | 16 | 0.746 | 0.58 |
+| Louvain forced to 5 communities | 5 | 0.771 | 0.59 |
+| Bus-commuting zones (2011 census flows, section 5 task 13) | 5 | 0.696 | 0.48 |
+| k-means, 5 regions | 5 | 0.602 | 0.43 |
+| Best Q in random graphs: G(n, m) / configuration | — | 0.711 / 0.767 | — |
+
+- **The colour lines split the network less well than plain distance.** With 16 parts each: colour lines 0.746, k-means 0.853, Louvain 0.908. Giving each uncoloured route its own class (36 parts) raises the colour lines only to 0.784.
+- **Lines are split, communities are mixed.** 12 of the 15 colours have at least 5 stops in each of 3 or more communities: a line's branches on opposite sides of the city fall into different communities. 21 of the 34 communities hold at least 5 stops of each of 2 or more lines.
+- **The lines meet in the centre.** 280 links join two colour lines, against 72 between communities; 24% of them are within 1 km of the centre, three times the share of all links there.
+- **Weighted by buses a day** the colour lines score 0.803. That is the figure in section 3 (task 6), which was weighted. The busiest links run inside lines, so the branding fits where the buses run better than it fits the shape of the network.
+- **Commuting zones:** the 5 bus-commuting zones score 0.696, between 5 k-means regions (0.602) and Louvain forced to 5 (0.771). Their NMI with the colour lines is only 0.33.
+
+**Message for slide 6:** the communities are real (far above random graphs), but they are not NCT's colour lines. Branding follows the routes out from the centre; the network's structure follows geography.
+
+### 8c. The deck, rebuilt
+
+`presentation/Nottingham buses against random graphs - 7 slides.pptx`. Slides 1–7 are the talk (9:30 in total): the cover; the graph (route map, the numbers, and a chart of the degrees against Poisson); the diameter and betweenness; the random-graph maths; real against random; communities against NCT's colour lines and the commuting zones; take-home points and the plan. Slides 8–16 are backups: the quotient graph, the workplace destinations, every split scored on one graph, betweenness against buses a day, the weighted city-centre close-up, edge betweenness, P-space, random failures, and the references.
+
+**The quotient graph was on the supervisor's list, so it is the first swap-in** (backup 8). `presentation/outline - 7 slides.md` has the menu of parts and says how to swap one in. The charts on slides 2, 6 and 10 are native PowerPoint charts that read their numbers from the two new `results.json` files.
