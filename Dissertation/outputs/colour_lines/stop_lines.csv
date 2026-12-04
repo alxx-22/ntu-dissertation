@@ -1,0 +1,1497 @@
+node,name,colour_line,line,community,community_name,louvain_16,kmeans_16
+0,Loughborough Endowed Schs,002663,navy,0,East Leake / Stanford on Soar,0,9
+1,Gordon Road,002663,navy,0,East Leake / Stanford on Soar,0,9
+2,Thomas Cook Place,002663,navy,0,East Leake / Stanford on Soar,0,9
+3,Aumberry Gap,002663,navy,0,East Leake / Stanford on Soar,0,9
+4,Sparrow Hill,002663,navy,0,East Leake / Stanford on Soar,0,9
+5,The Greyhound,002663,navy,0,East Leake / Stanford on Soar,0,9
+6,"Loughborough Station, stand A",002663,navy,0,East Leake / Stanford on Soar,0,9
+7,"Loughborough Station, stand C",002663,navy,0,East Leake / Stanford on Soar,0,9
+8,"Loughborough, Baxter Gate BA",002663,navy,0,East Leake / Stanford on Soar,0,9
+9,"Loughborough Station, stand D",002663,navy,0,East Leake / Stanford on Soar,0,9
+10,Meadow Lane,002663,navy,0,East Leake / Stanford on Soar,0,9
+11,"Kegworth, Market Place",005581,sea blue,1,Clifton,1,4
+12,Hollands Way,005581,sea blue,1,Clifton,1,4
+13,Borough Street,005581,sea blue,1,Clifton,1,4
+14,Nottingham Road,005581,sea blue,1,Clifton,1,4
+15,Frederick Avenue,005581,sea blue,1,Clifton,1,4
+16,Mill Lane,005581,sea blue,1,Clifton,1,4
+17,Anchor Inn,005581,sea blue,1,Clifton,1,4
+18,Valmont Road,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+19,Cator Lane Top,E37222,orange,3,Chilwell / Bramcote,3,3
+20,Mottram Road,E37222,orange,3,Chilwell / Bramcote,3,3
+21,Windermere Road,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+22,"Derby Rd, Coniston Rd",FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+23,Nurseryman,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+24,Wollaton Road,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+25,Farfield Avenue,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+26,Fellows Road,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+27,Leisure Centre,FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+28,Cyprus Avenue,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+29,The Poplars,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+30,"Ilkeston Rd, Hickings La",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+31,Cator Lane,E37222,orange,3,Chilwell / Bramcote,3,3
+32,"High Road, Bridge Avenue",E37222,orange,5,Beeston / Beeston Rylands,3,3
+33,Rowan Avenue,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+34,Cow Lane,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+35,"Thoresby Rd, Sandringham Dr",FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+36,Burnside Drive,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+37,Recreation Ground,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+38,Washington Drive,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+39,Collin Street,E37222,orange,5,Beeston / Beeston Rylands,3,3
+40,Ellis Grove,E37222,orange,5,Beeston / Beeston Rylands,3,3
+41,Wilmot Lane,E37222,orange,5,Beeston / Beeston Rylands,3,3
+42,Thoresby Road,FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+43,"Derby Rd, Bembridge Ct",FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+44,Albert Street,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+45,"Stapleford, Chequers Inn",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+46,Stanley Drive,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+47,"Ewe Lamb La, Derby Rd",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+48,"Nottingham Rd, Ryecroft St",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+49,Ewe Lamb Close,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+50,Braddon Avenue,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+51,"Hickings La, West Av",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+52,Pasture Road,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+53,West Avenue,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+54,Cemetery Road,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+55,"Bramcote La, Hallams Lane",E37222,orange,3,Chilwell / Bramcote,3,3
+56,Sandby Court,E37222,orange,3,Chilwell / Bramcote,3,3
+57,Oak Acre,E37222,orange,3,Chilwell / Bramcote,3,3
+58,Gt Hogget Drive,E37222,orange,3,Chilwell / Bramcote,3,3
+59,"Cator La, Greenwood Court",E37222,orange,3,Chilwell / Bramcote,3,3
+60,"Chilwell, Blandford Rd",E37222,orange,3,Chilwell / Bramcote,3,3
+61,Wentworth Road,E37222,orange,3,Chilwell / Bramcote,3,3
+62,"Chilwell La, Alderman White Sch",FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+63,Valley Road,E37222,orange,3,Chilwell / Bramcote,3,3
+64,Eskdale Drive,E37222,orange,3,Chilwell / Bramcote,3,3
+65,Caldbeck Court,E37222,orange,3,Chilwell / Bramcote,3,3
+66,Kirkbride Court,E37222,orange,3,Chilwell / Bramcote,3,3
+67,"Field La, Burton Drive",E37222,orange,3,Chilwell / Bramcote,3,3
+68,Jessamine Court,E37222,orange,5,Beeston / Beeston Rylands,3,3
+69,Common Lane,FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+70,"Field Lane, School Lane",E37222,orange,3,Chilwell / Bramcote,3,3
+71,Roy Avenue,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+72,Resource Centre,E37222,orange,5,Beeston / Beeston Rylands,3,3
+73,Mill Road,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+74,Arthur Mee Centre,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+75,City Road,E37222,orange,5,Beeston / Beeston Rylands,3,3
+76,Middleton Crescent,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+77,Chapel Street,FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+78,The Nurseryman,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+79,Padge Road,FFFFFF,no colour,6,Dunkirk,3,3
+80,"Lilac Gr, Humber Rd Sth",FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+81,The Parrs,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+82,Lilac Crescent,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+83,Beech Avenue,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+84,West Crescent,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+85,St Michaels Square,FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+86,Hassocks Lane,FFFFFF,no colour,6,Dunkirk,3,3
+87,Queens Road,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+88,Marina,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+89,Trent Vale Road,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+90,"Meadow Rd, Rylands Shops",FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+91,Boundary Road,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+92,Moss Drive,FFFFFF,no colour,3,Chilwell / Bramcote,3,3
+93,The Green,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+94,"Dennis Av, Central Av",FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+95,Salisbury Street,FFFFFF,no colour,6,Dunkirk,3,3
+96,"Stapleford, Arthur Mee Ctr",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+97,Trafalgar Road,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+98,Laburnum Grove,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+99,Wilkinson Avenue,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+100,Wimbledon Drive,3FCFD5,turquoise,7,Bilborough,4,14
+101,Colindale Gardens,3FCFD5,turquoise,7,Bilborough,4,14
+102,Northolt Drive,3FCFD5,turquoise,7,Bilborough,4,14
+103,"Assarts Fm, Willesden Grn",3FCFD5,turquoise,7,Bilborough,4,14
+104,"Assarts Fm, Canterbury Close",3FCFD5,turquoise,7,Bilborough,4,14
+105,"Dennis Av, Brook Road",FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+106,Rivergreen Crescent,DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+107,Deddington Lane,DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+108,Eyam Close,DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+109,East Crescent,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+110,Linden Grove,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+111,Hall Drive,E37222,orange,3,Chilwell / Bramcote,3,3
+112,"Brook Rd, Boundary Rd",FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+113,Trowell Road,E37222,orange,7,Bilborough,5,3
+114,Nether Street,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+115,"Melbourne Rd, Ramsey Cl",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+116,"Melbourne Rd, Brisbane Dr",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+117,Willesden Green,3FCFD5,turquoise,7,Bilborough,4,14
+118,Greenwood Court,E37222,orange,3,Chilwell / Bramcote,3,3
+119,Bramcote Avenue,E37222,orange,3,Chilwell / Bramcote,3,3
+120,Church Street,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+121,Humber Road,E37222,orange,5,Beeston / Beeston Rylands,3,3
+122,Salthouse Lane,E37222,orange,6,Dunkirk,3,3
+123,Marlborough Road,E37222,orange,5,Beeston / Beeston Rylands,3,3
+124,Trent Road,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+125,"Riverside Rd, South Rd",FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+126,Suffolk Avenue,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+127,Appleton Road,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,7
+128,"Hickings La, Ewe Lamb La",FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+129,Trenton Close,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+130,Beeston Interchange bay 1,E37222,orange,5,Beeston / Beeston Rylands,3,3
+131,Beeston Interchange bay 2,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+132,Beeston Interchange bay 4,E37222,orange,5,Beeston / Beeston Rylands,3,3
+133,Beeston Interchange bay 5,FFFFFF,no colour,5,Beeston / Beeston Rylands,3,3
+134,Lower Road,FFFFFF,no colour,6,Dunkirk,3,3
+135,Severals,FFFFFF,no colour,2,Stapleford / Bramcote,2,3
+136,Norman Close,E37222,orange,3,Chilwell / Bramcote,3,3
+137,Marwood Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+138,Carlton Square,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+139,Belper Avenue,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+140,Alpine Crescent,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+141,Cemetery,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+142,Manor Green Walk,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+143,Manor Crescent,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+144,"Burton Road, Ousebridge Drive",C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+145,Burton Close,C1AFE5,lilac,9,Netherfield,6,0
+146,Huckerby's Field,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+147,Coningswath Rd Bottom,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+148,Fraser Crescent,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+149,Florence Road,C1AFE5,lilac,9,Netherfield,6,0
+150,Chesterfield Street,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+151,Southcliffe Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+152,"Carlton, Tesco",C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+153,Tesco,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+154,Burton Avenue,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+155,Hillview Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+156,Prospect Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+157,Foxhill Road West,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+158,Ernest Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+159,"Fraser Rd, Marshall Hill Dr",00A1DE,blue,10,Mapperley / Bakersfield,7,0
+160,"Arnold Lane, Wykes Avenue",CD202C,red,11,Gedling,6,0
+161,Knight Street,CD202C,red,9,Netherfield,6,0
+162,Marshall Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+163,Lees Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+164,Fraser Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+165,"Valley Rd, Foxhill Rd Central",00A1DE,blue,10,Mapperley / Bakersfield,7,0
+166,Arnold La Cemetery,CD202C,red,11,Gedling,6,0
+167,Ploughman Avenue,FFFFFF,no colour,12,Calverton / Woodborough,8,1
+168,Bakewell Avenue,C1AFE5,lilac,11,Gedling,6,0
+169,"Westdale La E, Ramsdale Rd",C1AFE5,lilac,11,Gedling,6,0
+170,Victoria Street,C1AFE5,lilac,11,Gedling,6,0
+171,"Westdale La, Digby Av",C1AFE5,lilac,11,Gedling,6,0
+172,Lascelles Avenue,C1AFE5,lilac,11,Gedling,6,0
+173,Hartington Avenue,C1AFE5,lilac,11,Gedling,6,0
+174,Redland Grove,CD202C,red,11,Gedling,6,0
+175,"Gedling Rd, Westdale La E",CD202C,red,11,Gedling,6,0
+176,"Main Rd, Westdale La E",CD202C,red,11,Gedling,6,0
+177,Tennyson Avenue,CD202C,red,11,Gedling,6,0
+178,Church View,CD202C,red,11,Gedling,6,0
+179,"Vale Rd, New Vale Road",CD202C,red,9,Netherfield,6,0
+180,St John School,CD202C,red,9,Netherfield,6,0
+181,Verona Avenue,CD202C,red,9,Netherfield,6,0
+182,Chaworth Road,CD202C,red,9,Netherfield,6,0
+183,Private Road No. 8,CD202C,red,9,Netherfield,6,0
+184,"Burton Joyce, Wheatsheaf Ct",C1AFE5,lilac,9,Netherfield,8,5
+185,Lambley Lane,C1AFE5,lilac,9,Netherfield,8,5
+186,Besecar Avenue,CD202C,red,11,Gedling,6,0
+187,"Burton Road, Linden Grove",C1AFE5,lilac,9,Netherfield,6,0
+188,"Carlton-le-Willows School, Turnround",FFFFFF,no colour,9,Netherfield,6,0
+189,Nottingham Road (2),C1AFE5,lilac,9,Netherfield,6,0
+190,Woodside Road,C1AFE5,lilac,9,Netherfield,8,0
+191,Cragmoor Road,C1AFE5,lilac,9,Netherfield,8,5
+192,Westfields Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+193,Church Meadow,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+194,Hooton Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+195,Buntings Lane,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+196,Forester Grove,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+197,Main Street,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+198,Park Avenue,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+199,Paddock Close,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+200,Orchard Drive,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+201,St Wilfrids Church,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+202,Newton Road,FFFFFF,no colour,11,Gedling,6,0
+203,Brentcliffe Avenue,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+204,"Carlton Hill, Standhill Rd",C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+205,Second Avenue,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+206,Smalls Croft,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+207,St Swithuns Church,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+208,69 Green Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+209,43 Green Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+210,42 Green Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+211,"Lambley, The Dumbles",FFFFFF,no colour,12,Calverton / Woodborough,9,1
+212,Holy Trinity Church,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+213,"Greenwood Rd, Douglas Av",CD202C,red,13,Bakersfield / Sneinton,7,0
+214,Colwick Manor Farm,6AADE4,sky blue,9,Netherfield,6,0
+215,Trentdale Road,CD202C,red,13,Bakersfield / Sneinton,7,0
+216,Seely Avenue,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+217,St Wilfrids Square,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+218,Nabarro Court,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+219,Chesterfield Drive,C1AFE5,lilac,9,Netherfield,8,5
+220,Iona Gardens,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+221,Poplars Avenue,C1AFE5,lilac,9,Netherfield,8,5
+222,Hillarys,6AADE4,sky blue,9,Netherfield,6,0
+223,"Netherfield, Victoria Rd Shops",CD202C,red,11,Gedling,6,0
+224,Labray Road,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+225,"Private Rd no. 2, Private Rd no. 1",6AADE4,sky blue,9,Netherfield,6,0
+226,"Oakdale Rd, Avondale Rd",CD202C,red,13,Bakersfield / Sneinton,7,0
+227,"Private Rd no. 1, Private Rd no. 2",CD202C,red,9,Netherfield,6,0
+228,"Arnold, Front Street stand 2",3FCFD5,turquoise,15,Arnold / Redhill,11,11
+229,"Arnold, Front Street stand 5",92D400,lime,15,Arnold / Redhill,11,11
+230,"Arnold, Front Street stand 6",92D400,lime,15,Arnold / Redhill,11,11
+231,"Arnold, Front Street stand 7",C1AFE5,lilac,15,Arnold / Redhill,11,11
+232,"Arnold, High Street, ASDA",92D400,lime,15,Arnold / Redhill,11,11
+233,High Street Avenue,92D400,lime,15,Arnold / Redhill,11,11
+234,Charles Street,92D400,lime,15,Arnold / Redhill,11,11
+235,"Nottingham Rd, Sainsbury's",92D400,lime,15,Arnold / Redhill,11,11
+236,Portland Street,92D400,lime,15,Arnold / Redhill,11,11
+237,Daybrook Square,92D400,lime,16,Woodthorpe / Arnold,11,11
+238,Brackendale Avenue,92D400,lime,15,Arnold / Redhill,11,11
+239,Mellors Road,92D400,lime,15,Arnold / Redhill,11,11
+240,St Mary's Close,92D400,lime,15,Arnold / Redhill,11,11
+241,Albion Rise,92D400,lime,15,Arnold / Redhill,11,11
+242,Patricia Drive,92D400,lime,15,Arnold / Redhill,11,11
+243,Surgeys Lane,92D400,lime,15,Arnold / Redhill,11,11
+244,Karen Rise,92D400,lime,15,Arnold / Redhill,11,11
+245,Walton Road,92D400,lime,15,Arnold / Redhill,11,11
+246,Ashdale Road,92D400,lime,15,Arnold / Redhill,11,11
+247,Cedar Grove,92D400,lime,15,Arnold / Redhill,11,11
+248,Spinningdale,92D400,lime,15,Arnold / Redhill,11,11
+249,"Killisick, Gleneagles Dr",92D400,lime,15,Arnold / Redhill,11,11
+250,Canonbie Close,92D400,lime,15,Arnold / Redhill,11,11
+251,"Arnold, Croft Rd",92D400,lime,15,Arnold / Redhill,11,11
+252,Oakdale Road,92D400,lime,15,Arnold / Redhill,11,11
+253,"Church St, Brackendale Ave",92D400,lime,15,Arnold / Redhill,11,11
+254,Cornell Drive,92D400,lime,15,Arnold / Redhill,11,11
+255,Coppice Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+256,"Rolleston Dr, Kiddier Ave",92D400,lime,16,Woodthorpe / Arnold,11,11
+257,Rolleston Drive Shops,92D400,lime,16,Woodthorpe / Arnold,11,11
+258,"Gedling Rd, Rolleston Dr",92D400,lime,16,Woodthorpe / Arnold,11,11
+259,Arnold View School,92D400,lime,16,Woodthorpe / Arnold,11,11
+260,Friar Tuck,92D400,lime,16,Woodthorpe / Arnold,11,11
+261,Arnold Market,92D400,lime,16,Woodthorpe / Arnold,11,11
+262,Eaton Avenue,92D400,lime,16,Woodthorpe / Arnold,11,11
+263,Kiddier Avenue,92D400,lime,16,Woodthorpe / Arnold,11,11
+264,Berriedale Close,92D400,lime,15,Arnold / Redhill,11,11
+265,Gedling Road Shops,92D400,lime,16,Woodthorpe / Arnold,11,11
+266,Flowers Close,92D400,lime,16,Woodthorpe / Arnold,11,11
+267,Banks Close,92D400,lime,16,Woodthorpe / Arnold,11,11
+268,Trueman Gardens,92D400,lime,16,Woodthorpe / Arnold,11,11
+269,Hunter Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+270,"Ramsey Dr, Newcombe Dr",92D400,lime,16,Woodthorpe / Arnold,11,11
+271,Edison Way,92D400,lime,16,Woodthorpe / Arnold,11,11
+272,Mapperley Orchard,92D400,lime,16,Woodthorpe / Arnold,11,11
+273,Hinsley Close,92D400,lime,16,Woodthorpe / Arnold,11,11
+274,Beechwood Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+275,Catton Road,92D400,lime,15,Arnold / Redhill,11,11
+276,Runswick Drive,92D400,lime,15,Arnold / Redhill,11,11
+277,Leivers Avenue,92D400,lime,15,Arnold / Redhill,11,11
+278,Galway Road,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+279,Cross Street,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+280,Redhill Cemetery,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+281,Redhill Lodge Drive,522398,purple,15,Arnold / Redhill,11,11
+282,Mansfield Road,522398,purple,15,Arnold / Redhill,11,11
+283,Lodge Farm Lane,522398,purple,15,Arnold / Redhill,11,11
+284,"Mellors Rd, Churchmoor La",522398,purple,15,Arnold / Redhill,11,11
+285,"Redhill Rd, Churchmoor La",522398,purple,15,Arnold / Redhill,11,11
+286,Newcombe Drive,FFFFFF,no colour,16,Woodthorpe / Arnold,11,11
+287,"Newcombe Dr, Darlton Dr",92D400,lime,16,Woodthorpe / Arnold,11,11
+288,Davidson Drive,FFFFFF,no colour,16,Woodthorpe / Arnold,11,11
+289,Furlong Avenue,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+290,James Street,3FCFD5,turquoise,15,Arnold / Redhill,11,11
+291,Conway Gardens,92D400,lime,16,Woodthorpe / Arnold,11,11
+292,Carmel Gardens,92D400,lime,16,Woodthorpe / Arnold,11,11
+293,Lynton Gardens,92D400,lime,16,Woodthorpe / Arnold,11,11
+294,Homefield Avenue,92D400,lime,15,Arnold / Redhill,11,11
+295,"Oxclose Lane, Mansfield Rd",522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+296,Queens Bower Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+297,Byron Street,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+298,Burford School,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+299,Florimel Court,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+300,Bestwood Lodge Drive,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+301,Roundwood Road,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+302,Manor Road,CD202C,red,11,Gedling,6,0
+303,Elm Drive,CD202C,red,11,Gedling,6,0
+304,Valley Road (2),00A1DE,blue,10,Mapperley / Bakersfield,7,0
+305,Hickling Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+306,Kent Road,FFFFFF,no colour,11,Gedling,9,11
+307,Kenrick Road,FFFFFF,no colour,11,Gedling,9,0
+308,Fernleigh Avenue,FFFFFF,no colour,11,Gedling,6,0
+309,Elmhurst Avenue,C1AFE5,lilac,11,Gedling,6,0
+310,Holyoake Road,FFFFFF,no colour,11,Gedling,6,0
+311,Keyworth Road,FFFFFF,no colour,11,Gedling,6,0
+312,"Gedling, Wollaton Ave",CD202C,red,11,Gedling,6,0
+313,County Road,FFFFFF,no colour,11,Gedling,6,0
+314,Turpin Avenue,FFFFFF,no colour,11,Gedling,6,0
+315,"Porchester Rd, Morley Rd",00A1DE,blue,10,Mapperley / Bakersfield,7,0
+316,Mapperley Shops,FFFFFF,no colour,17,Mapperley,9,11
+317,Robinson Road,FFFFFF,no colour,17,Mapperley,9,11
+318,"Mapperley, Steedman Avenue",FFFFFF,no colour,17,Mapperley,9,11
+319,Newbury Close,FFFFFF,no colour,17,Mapperley,9,11
+320,Moore Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+321,Lees Road Top,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+322,"Porchester Rd, Longbeck Ave",00A1DE,blue,10,Mapperley / Bakersfield,7,0
+323,Podder Lane,FFFFFF,no colour,17,Mapperley,9,11
+324,Plains Farm Close,FFFFFF,no colour,17,Mapperley,9,11
+325,"Mapperley Plains, Spring La",FFFFFF,no colour,17,Mapperley,9,11
+326,Bailey Drive,FFFFFF,no colour,17,Mapperley,9,11
+327,Tree Tops,FFFFFF,no colour,17,Mapperley,9,11
+328,Morrisons,6AADE4,sky blue,9,Netherfield,6,0
+329,"Victoria Pk, Morrisons",6AADE4,sky blue,9,Netherfield,6,0
+330,Foster Drive,92D400,lime,16,Woodthorpe / Arnold,11,11
+331,Woodthorpe Drive,92D400,lime,18,Sherwood,10,11
+332,Muirfield Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+333,Stockdale Close,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+334,Ruthwell Gardens,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+335,"Bewcastle Rd, Tithe Gdns",522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+336,Emmanuel Avenue,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+337,Breck Hill Top,C1AFE5,lilac,17,Mapperley,9,11
+338,Coronation Road,C1AFE5,lilac,17,Mapperley,9,11
+339,Maitland Road,C1AFE5,lilac,17,Mapperley,9,11
+340,Littlegreen Road,C1AFE5,lilac,16,Woodthorpe / Arnold,11,11
+341,The Crescent,C1AFE5,lilac,16,Woodthorpe / Arnold,11,11
+342,Calstock Road,C1AFE5,lilac,16,Woodthorpe / Arnold,11,11
+343,"Thackeray's La, Knighton Rd",C1AFE5,lilac,16,Woodthorpe / Arnold,11,11
+344,"Thackeray's La, Calstock Rd",C1AFE5,lilac,16,Woodthorpe / Arnold,11,11
+345,Raibank Gardens,C1AFE5,lilac,16,Woodthorpe / Arnold,11,11
+346,"Somersby Rd, Nordean Rd",92D400,lime,16,Woodthorpe / Arnold,11,11
+347,Weaverthorpe Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+348,Walsingham Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+349,Thackerays Lane,92D400,lime,16,Woodthorpe / Arnold,11,11
+350,Saville Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+351,Somersby Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+352,Littlegreen Road (2),92D400,lime,16,Woodthorpe / Arnold,11,11
+353,Worcester Road,92D400,lime,16,Woodthorpe / Arnold,11,11
+354,"Vale Rd, New Vale Rd",CD202C,red,9,Netherfield,6,0
+355,The Good Shepherd School,FFFFFF,no colour,16,Woodthorpe / Arnold,11,11
+356,Ash Close,C1AFE5,lilac,9,Netherfield,8,5
+357,Mays Avenue,CD202C,red,13,Bakersfield / Sneinton,7,0
+358,"Arnold, Front Street stand 1",522398,purple,15,Arnold / Redhill,11,11
+359,Spring Lane Top,FFFFFF,no colour,17,Mapperley,9,11
+360,Cheddington Avenue,FFFFFF,no colour,17,Mapperley,9,11
+361,"Spring La, Bradstone Dr",FFFFFF,no colour,17,Mapperley,9,11
+362,Gedling Country Park,FFFFFF,no colour,17,Mapperley,9,0
+363,Sunrise Farm,FFFFFF,no colour,17,Mapperley,9,1
+364,Spring Lane End,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+365,"Lambley, Catfoot Lane",FFFFFF,no colour,12,Calverton / Woodborough,9,1
+366,Ross Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+367,"Woodboro', Lingwood La, Church",FFFFFF,no colour,12,Calverton / Woodborough,9,1
+368,Cromwell Crescent,FFFFFF,no colour,17,Mapperley,9,1
+369,Lambley Lane (2),FFFFFF,no colour,17,Mapperley,9,0
+370,Spring Lane Cattery,FFFFFF,no colour,17,Mapperley,9,0
+371,Dover Beck Drive,FFFFFF,no colour,12,Calverton / Woodborough,8,1
+372,Sunningdale Drive,FFFFFF,no colour,12,Calverton / Woodborough,8,1
+373,Chapel Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+374,Oakland Grove,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+375,Springwater,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+376,66 Green Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+377,"Arnold, Front Street stand 4",B5B6B3,grey,15,Arnold / Redhill,11,11
+378,"Carlton, Elmhurst Avenue",C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+379,West End,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+380,Jumelles Drive,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+381,Doveys Orchard,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+383,Private Road No. 2,CD202C,red,9,Netherfield,6,0
+384,Beaumaris Drive,C1AFE5,lilac,9,Netherfield,6,0
+385,Miners Welfare,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+386,Hollinwood Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+387,"Mansfield Rd, The Vale",92D400,lime,16,Woodthorpe / Arnold,11,11
+388,Mews Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+389,Foxwood Allotments,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+390,Lingwood Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+391,Shelt Hill,FFFFFF,no colour,12,Calverton / Woodborough,8,1
+392,Golf Club,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+393,Bonner Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+394,Sainsburys,6AADE4,sky blue,9,Netherfield,6,0
+395,Pond Hills Lane,FFFFFF,no colour,15,Arnold / Redhill,11,11
+396,Rivendell Academy,6AADE4,sky blue,9,Netherfield,6,0
+397,"Chase Farm, Harviston Ave",FFFFFF,no colour,11,Gedling,6,0
+398,Wollaton Avenue,FFFFFF,no colour,11,Gedling,6,0
+399,Cherry Blossom Road,6AADE4,sky blue,9,Netherfield,6,0
+400,"Rivendell, Cherry Blossom Rd",6AADE4,sky blue,9,Netherfield,6,0
+401,Spindle Lane,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+402,NTU Brackenhurst Campus,C1AFE5,lilac,19,Southwell,8,12
+403,Belvoir Road,FFFFFF,no colour,20,Newark on Trent,12,2
+404,Sibcy Lane,FFFFFF,no colour,20,Newark on Trent,12,2
+405,Staple Lane,FFFFFF,no colour,20,Newark on Trent,12,2
+406,Baines Avenue,FFFFFF,no colour,20,Newark on Trent,12,2
+407,Greengate,FFFFFF,no colour,20,Newark on Trent,12,2
+408,Eden Hall,FFFFFF,no colour,20,Newark on Trent,12,2
+409,Mount Road,FFFFFF,no colour,20,Newark on Trent,12,2
+410,"East Stoke, Moor Lane",FFFFFF,no colour,20,Newark on Trent,12,2
+411,"Balderton, Smith Street",FFFFFF,no colour,20,Newark on Trent,12,2
+412,Park Terrace,C1AFE5,lilac,19,Southwell,8,12
+413,Landseer Road,C1AFE5,lilac,19,Southwell,8,12
+414,Lowes Wong,C1AFE5,lilac,19,Southwell,8,12
+415,Easthorpe,C1AFE5,lilac,19,Southwell,8,12
+416,Long Lane,FFFFFF,no colour,20,Newark on Trent,12,2
+417,The Ropewalk,C1AFE5,lilac,19,Southwell,8,12
+418,Norwood Gardens Turning Circle,C1AFE5,lilac,19,Southwell,8,12
+419,Chimes Meadow,C1AFE5,lilac,19,Southwell,8,12
+421,"Farndon, Church Street",FFFFFF,no colour,20,Newark on Trent,12,2
+422,"Newark Bus Station, Bay A",FFFFFF,no colour,20,Newark on Trent,12,2
+423,Grays Court,FFFFFF,no colour,20,Newark on Trent,12,2
+424,Marsh Lane,FFFFFF,no colour,20,Newark on Trent,12,2
+425,Village Way,FFFFFF,no colour,20,Newark on Trent,12,2
+426,Memorial Hall,FFFFFF,no colour,20,Newark on Trent,12,2
+427,Holy Trinity Church (2),C1AFE5,lilac,9,Netherfield,8,5
+428,Hobsons Acre,FFFFFF,no colour,19,Southwell,8,5
+429,"Church Street, Fiskerton Road",C1AFE5,lilac,19,Southwell,8,12
+430,Co-op,FFFFFF,no colour,19,Southwell,8,5
+431,The Leys,FFFFFF,no colour,19,Southwell,8,5
+432,Health Centre,FFFFFF,no colour,19,Southwell,8,5
+433,"Church Street, Farthingate",C1AFE5,lilac,19,Southwell,8,12
+434,Magna Charta,FFFFFF,no colour,19,Southwell,8,5
+435,"Church Street, The Minster",C1AFE5,lilac,19,Southwell,8,12
+436,New Road,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+437,Village Hall,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+438,Ye Olde Bridge Inn,FFFFFF,no colour,12,Calverton / Woodborough,9,1
+439,Wash Bridge,FFFFFF,no colour,19,Southwell,8,1
+440,Chapel Lane (2),FFFFFF,no colour,19,Southwell,8,1
+441,Old Hall,FFFFFF,no colour,19,Southwell,8,5
+442,Nottingham Road for Halloughton,C1AFE5,lilac,19,Southwell,8,12
+443,Dorner Avenue,FFFFFF,no colour,20,Newark on Trent,12,2
+444,"Victoria St, Boundary Rd",FFFFFF,no colour,20,Newark on Trent,12,2
+445,Grange Farm,FFFFFF,no colour,19,Southwell,8,5
+446,Winchilsea Avenue,FFFFFF,no colour,20,Newark on Trent,12,2
+447,Lime Grove,FFFFFF,no colour,20,Newark on Trent,12,2
+448,Polish Cemetery,FFFFFF,no colour,20,Newark on Trent,12,2
+449,The Paddocks,FFFFFF,no colour,20,Newark on Trent,12,2
+450,The Woodwards,FFFFFF,no colour,20,Newark on Trent,12,2
+451,Brakes Farm,C1AFE5,lilac,9,Netherfield,8,5
+452,Skithorne Rise,C1AFE5,lilac,9,Netherfield,8,5
+453,Tall Trees,C1AFE5,lilac,9,Netherfield,8,5
+454,Nottingham Road (3),C1AFE5,lilac,9,Netherfield,8,5
+455,Beaumond Gardens,FFFFFF,no colour,20,Newark on Trent,12,2
+456,The Ivies,FFFFFF,no colour,20,Newark on Trent,12,2
+457,War Memorial,C1AFE5,lilac,19,Southwell,8,5
+458,Old Main Road,C1AFE5,lilac,9,Netherfield,8,5
+459,"Thurgarton, Corner Croft",C1AFE5,lilac,19,Southwell,8,12
+460,Unicorn Hotel,FFFFFF,no colour,19,Southwell,8,5
+461,Davids Lane,FFFFFF,no colour,19,Southwell,8,5
+462,"Southwell, Hillside Drive",C1AFE5,lilac,19,Southwell,8,12
+463,The Dumbles,C1AFE5,lilac,19,Southwell,8,12
+464,"Southwell, Vicarage Road",C1AFE5,lilac,19,Southwell,8,12
+465,Woodland View,C1AFE5,lilac,19,Southwell,8,12
+466,Co-op (2),C1AFE5,lilac,19,Southwell,8,12
+467,Queen Street,C1AFE5,lilac,19,Southwell,8,12
+468,Health Centre (2),FFFFFF,no colour,20,Newark on Trent,12,2
+469,Princes Street,FFFFFF,no colour,20,Newark on Trent,12,2
+470,"Fosse Way, Stoke Wharf Farm",FFFFFF,no colour,20,Newark on Trent,12,2
+471,Glebe Park,FFFFFF,no colour,20,Newark on Trent,12,2
+472,"Fernwood, Great North Rd",FFFFFF,no colour,20,Newark on Trent,12,2
+473,Station Road,C1AFE5,lilac,19,Southwell,8,12
+474,Meadow View,C1AFE5,lilac,19,Southwell,8,12
+475,"Southwell, Minster School",C1AFE5,lilac,19,Southwell,8,12
+476,Gonalston Farm,C1AFE5,lilac,19,Southwell,8,5
+477,Southwell Leisure Centre,C1AFE5,lilac,19,Southwell,8,12
+478,"Thurgarton, Station Road",C1AFE5,lilac,19,Southwell,8,5
+479,The Maltsters,FFFFFF,no colour,20,Newark on Trent,12,2
+480,"Thurgarton, Orchard View",C1AFE5,lilac,19,Southwell,8,12
+481,Cottage Pasture Lane,FFFFFF,no colour,19,Southwell,8,5
+482,Chestnut Grove,FFFFFF,no colour,20,Newark on Trent,12,2
+483,Gonalston Crossroads,C1AFE5,lilac,19,Southwell,8,5
+484,"Fernwood, Suthers School",FFFFFF,no colour,20,Newark on Trent,12,2
+485,County Hall,002663,navy,21,West Bridgford,13,8
+486,Balmoral Avenue,007A4D,green,21,West Bridgford,13,8
+487,"Wilford Lane, ROKO",002663,navy,21,West Bridgford,13,8
+488,Foxfield Way,002663,navy,21,West Bridgford,13,8
+489,Little Bounds,002663,navy,21,West Bridgford,13,8
+490,Bruce Drive,002663,navy,21,West Bridgford,13,8
+491,Gresham Close,002663,navy,21,West Bridgford,13,8
+492,Queensbury Avenue,007A4D,green,22,Ruddington / Compton Acres,14,7
+493,The Poplars (2),007A4D,green,23,Lady Bay,13,8
+494,Saxondale Island,FFFFFF,no colour,24,Bingham,12,13
+495,Greythorn Drive Top,007A4D,green,22,Ruddington / Compton Acres,14,7
+496,Laughton Avenue,007A4D,green,22,Ruddington / Compton Acres,14,8
+497,Stowe Avenue,007A4D,green,21,West Bridgford,14,8
+498,Burnside Road,007A4D,green,21,West Bridgford,13,8
+499,Machins Lane,007A4D,green,21,West Bridgford,13,8
+500,Saxondale Island (2),FFFFFF,no colour,24,Bingham,12,13
+501,Highfield Road,007A4D,green,21,West Bridgford,13,8
+502,"Musters Rd, Kingston Rd",007A4D,green,21,West Bridgford,13,8
+503,South Road,007A4D,green,21,West Bridgford,13,8
+504,"Boundary Rd, Selby Rd",007A4D,green,21,West Bridgford,13,8
+505,"Barnstone, Main Rd East",FFFFFF,no colour,24,Bingham,12,10
+506,Bosworth Close,FFFFFF,no colour,19,Southwell,8,5
+507,Burden Lane,FFFFFF,no colour,19,Southwell,8,5
+508,Valley Road (3),FFFFFF,no colour,19,Southwell,8,13
+509,"Loughborough Rd, ASDA",007A4D,green,21,West Bridgford,13,8
+510,Chaworth Road (2),007A4D,green,21,West Bridgford,13,8
+511,Musters Road,007A4D,green,21,West Bridgford,13,8
+512,Ellesmere Road,007A4D,green,21,West Bridgford,13,8
+513,Malvern Road,007A4D,green,21,West Bridgford,13,8
+514,Sherborne Road,007A4D,green,21,West Bridgford,13,8
+515,Baptist Church,007A4D,green,21,West Bridgford,13,8
+516,Melton Rd Shops,007A4D,green,21,West Bridgford,13,8
+517,Turning Circle,FFFFFF,no colour,24,Bingham,12,13
+519,Rail Station,FFFFFF,no colour,19,Southwell,8,13
+520,Victoria Road,007A4D,green,21,West Bridgford,13,8
+521,Chestnut Grove (2),007A4D,green,21,West Bridgford,13,8
+522,"Gamston, Morrisons",007A4D,green,23,Lady Bay,13,8
+523,Woodview,007A4D,green,23,Lady Bay,13,8
+524,"Compton Acres, Mickleboro' Way",007A4D,green,22,Ruddington / Compton Acres,14,7
+525,Cranford Gardens,007A4D,green,22,Ruddington / Compton Acres,14,7
+526,Lings Bar Hospital,007A4D,green,23,Lady Bay,13,8
+527,Beckside,FFFFFF,no colour,23,Lady Bay,13,8
+528,Hickoryâs Smokehouse,FFFFFF,no colour,23,Lady Bay,13,8
+529,Borrowdale Close,FFFFFF,no colour,23,Lady Bay,13,8
+530,Elterwater Drive,FFFFFF,no colour,23,Lady Bay,13,8
+531,Kirkstone Drive,FFFFFF,no colour,23,Lady Bay,13,8
+532,"Radcliffe Road, Cyril Road",FFFFFF,no colour,23,Lady Bay,13,8
+533,"Edwalton, Wellin La terminus",007A4D,green,23,Lady Bay,13,8
+534,Kingfishers Court,007A4D,green,23,Lady Bay,13,8
+535,Herons Court,007A4D,green,23,Lady Bay,13,8
+536,Rosthwaite Close,007A4D,green,23,Lady Bay,13,8
+537,Mickleborough Way,007A4D,green,22,Ruddington / Compton Acres,14,7
+538,New Road (2),FFFFFF,no colour,19,Southwell,8,13
+539,Watendlath Close,007A4D,green,23,Lady Bay,13,8
+540,Yewdale Close,007A4D,green,23,Lady Bay,13,8
+541,Claremont Drive,007A4D,green,22,Ruddington / Compton Acres,14,7
+542,"Kirk Lane, Sycamore Close",007A4D,green,22,Ruddington / Compton Acres,14,7
+543,"Loughboro' Rd, Ashworth Av",007A4D,green,22,Ruddington / Compton Acres,14,7
+544,Ashworth Avenue,FFFFFF,no colour,22,Ruddington / Compton Acres,14,7
+545,Flawforth Lane,007A4D,green,22,Ruddington / Compton Acres,14,7
+546,"A52 Radcliffe, Cropwell Road",FFFFFF,no colour,23,Lady Bay,8,13
+547,St James Business Park,FFFFFF,no colour,24,Bingham,12,13
+548,Rushcliffe Country Park,007A4D,green,22,Ruddington / Compton Acres,14,7
+549,Scout Hut,007A4D,green,22,Ruddington / Compton Acres,14,7
+550,Butt Lane,FFFFFF,no colour,20,Newark on Trent,12,10
+551,Coney Grey Spinney,FFFFFF,no colour,20,Newark on Trent,12,5
+552,Landmere Lane,007A4D,green,22,Ruddington / Compton Acres,14,7
+553,Walcote Drive,007A4D,green,22,Ruddington / Compton Acres,14,8
+554,Rushcliffe Arena,007A4D,green,22,Ruddington / Compton Acres,14,8
+555,Cartbridge,FFFFFF,no colour,23,Lady Bay,13,13
+556,Syon Park Close,007A4D,green,22,Ruddington / Compton Acres,14,8
+557,Exeter Road,007A4D,green,21,West Bridgford,13,8
+558,Firs Road,007A4D,green,21,West Bridgford,13,8
+559,Valley Road (4),007A4D,green,21,West Bridgford,13,8
+560,Dovedale Road,007A4D,green,21,West Bridgford,13,8
+561,Mellors Road (2),007A4D,green,21,West Bridgford,13,8
+562,Taunton Road,007A4D,green,21,West Bridgford,13,8
+563,"Alford Rd, Spinney Close",007A4D,green,23,Lady Bay,13,8
+564,Charlecote Park Drive,007A4D,green,22,Ruddington / Compton Acres,14,7
+565,Leahurst Road,007A4D,green,23,Lady Bay,13,8
+566,St Luke's Close,007A4D,green,23,Lady Bay,13,8
+567,Recreation Ground (2),007A4D,green,23,Lady Bay,13,8
+568,Parkstone Close,007A4D,green,22,Ruddington / Compton Acres,14,7
+569,Compton Acres Shops,007A4D,green,22,Ruddington / Compton Acres,14,7
+570,Burleigh Road,007A4D,green,23,Lady Bay,13,8
+571,Dorset Gardens,007A4D,green,22,Ruddington / Compton Acres,14,7
+572,Moorbridge Road,FFFFFF,no colour,24,Bingham,12,10
+573,"Trevor Road, Stamford Road",007A4D,green,23,Lady Bay,13,8
+574,Butlers Field,FFFFFF,no colour,24,Bingham,12,10
+575,Test Match,007A4D,green,23,Lady Bay,13,8
+576,Ethel Road,007A4D,green,23,Lady Bay,13,8
+577,"Adbolton Lane, opposite terminus",007A4D,green,23,Lady Bay,13,8
+578,"Wychwood Road, Grizedale Grove",FFFFFF,no colour,24,Bingham,12,10
+579,"Buckfast Way, Bisham Drive",007A4D,green,23,Lady Bay,13,8
+580,Eltham Road,007A4D,green,23,Lady Bay,13,8
+581,"Buckfast Way, Turning Circle",FFFFFF,no colour,23,Lady Bay,13,8
+582,Mountsorrel Drive,007A4D,green,23,Lady Bay,13,8
+583,Nearsby Drive,007A4D,green,23,Lady Bay,13,8
+584,Covert Road,007A4D,green,23,Lady Bay,13,8
+585,East Acres,FFFFFF,no colour,23,Lady Bay,13,13
+586,Tudor Square,007A4D,green,23,Lady Bay,13,8
+587,The Maltings,FFFFFF,no colour,24,Bingham,12,13
+588,Glenmore Road,007A4D,green,23,Lady Bay,13,8
+589,Stackyard Close,FFFFFF,no colour,24,Bingham,12,13
+590,"Cropwell Bishop, Church St",FFFFFF,no colour,24,Bingham,12,13
+591,Church Street (2),FFFFFF,no colour,24,Bingham,12,13
+592,Etheldene,FFFFFF,no colour,24,Bingham,12,13
+593,HMP Whatton,FFFFFF,no colour,24,Bingham,12,10
+594,Main Street (2),FFFFFF,no colour,24,Bingham,12,13
+595,The Green (2),FFFFFF,no colour,24,Bingham,12,13
+596,Kinoulton Road,FFFFFF,no colour,24,Bingham,12,13
+597,Conery Lane,FFFFFF,no colour,24,Bingham,12,10
+598,"Bingham, Market Place",FFFFFF,no colour,24,Bingham,12,10
+600,"Cotgrave, White Furrows",FFFFFF,no colour,23,Lady Bay,13,13
+601,The Old School House,002663,navy,0,East Leake / Stanford on Soar,0,9
+602,Rodney Road,007A4D,green,23,Lady Bay,13,8
+603,"Stamford Rd, Trevor Rd",007A4D,green,23,Lady Bay,13,8
+604,Woodview (2),FFFFFF,no colour,23,Lady Bay,13,13
+605,Little Meadow,FFFFFF,no colour,23,Lady Bay,13,13
+606,Daleside,FFFFFF,no colour,23,Lady Bay,13,13
+607,Nottingham Road (4),FFFFFF,no colour,24,Bingham,12,13
+608,Tithby Road,FFFFFF,no colour,24,Bingham,12,13
+609,Dawns Lane,FFFFFF,no colour,24,Bingham,12,10
+610,"Cotgrave, Candleby Lane School",FFFFFF,no colour,23,Lady Bay,13,13
+611,"E.Leake, Lantern La",002663,navy,0,East Leake / Stanford on Soar,0,4
+612,Gypsum Way,002663,navy,0,East Leake / Stanford on Soar,0,4
+613,Ridgeway Plantation,002663,navy,0,East Leake / Stanford on Soar,0,4
+614,Highthorn Farm,002663,navy,0,East Leake / Stanford on Soar,0,4
+615,Bunny Lane,002663,navy,0,East Leake / Stanford on Soar,0,4
+616,Gypsum Works,002663,navy,0,East Leake / Stanford on Soar,0,4
+617,St.Mary's Cres,002663,navy,0,East Leake / Stanford on Soar,0,4
+618,Mensing Avenue,FFFFFF,no colour,23,Lady Bay,13,13
+619,Stonebridge Drive,002663,navy,0,East Leake / Stanford on Soar,0,4
+620,"Abbey Road, Davies Road",FFFFFF,no colour,23,Lady Bay,13,8
+621,Eyres Lane,002663,navy,0,East Leake / Stanford on Soar,0,4
+622,Nottingham Road (5),002663,navy,0,East Leake / Stanford on Soar,0,4
+623,Bidwell Crescent,002663,navy,0,East Leake / Stanford on Soar,0,4
+624,Wallace Street,002663,navy,0,East Leake / Stanford on Soar,0,4
+625,Curzon Street,002663,navy,0,East Leake / Stanford on Soar,0,4
+626,Violet Road,FFFFFF,no colour,23,Lady Bay,13,8
+627,"Gotham, Leake Rd (Garage)",002663,navy,0,East Leake / Stanford on Soar,0,4
+628,Cotgrave Lane End,FFFFFF,no colour,23,Lady Bay,13,8
+629,Cotgrave Road,FFFFFF,no colour,23,Lady Bay,13,8
+630,Brockley Road,007A4D,green,23,Lady Bay,13,8
+631,Cyril Road,007A4D,green,23,Lady Bay,13,8
+632,Abbey Road,007A4D,green,23,Lady Bay,13,8
+633,Davies Road,007A4D,green,23,Lady Bay,13,8
+634,Tollerton Park,FFFFFF,no colour,23,Lady Bay,13,8
+635,"Tollerton, Chestnut Mews",FFFFFF,no colour,23,Lady Bay,13,8
+636,School Green,002663,navy,0,East Leake / Stanford on Soar,0,4
+637,"Loughboro' Rd, Melton Rd",002663,navy,0,East Leake / Stanford on Soar,0,4
+638,Leake Lane,002663,navy,0,East Leake / Stanford on Soar,0,9
+639,Nottingham Airport,FFFFFF,no colour,23,Lady Bay,13,8
+640,Woodgate Road,002663,navy,0,East Leake / Stanford on Soar,0,4
+641,East Leake Shops,002663,navy,0,East Leake / Stanford on Soar,0,4
+642,"East Leake, Kirk Ley Rd Top",002663,navy,0,East Leake / Stanford on Soar,0,4
+643,Stanford on Soar Church,002663,navy,0,East Leake / Stanford on Soar,0,9
+644,Windsor Court,FFFFFF,no colour,24,Bingham,12,10
+645,"Ruddington, Clifton La, Nth Rd",007A4D,green,22,Ruddington / Compton Acres,14,7
+646,Repton Road,007A4D,green,21,West Bridgford,13,8
+647,"Landmere La, Cloverlands layby",007A4D,green,22,Ruddington / Compton Acres,14,7
+648,"Landmere La, Cloverlands",007A4D,green,22,Ruddington / Compton Acres,14,7
+649,Maythorn Close,007A4D,green,22,Ruddington / Compton Acres,14,7
+650,Fox Road,007A4D,green,23,Lady Bay,13,8
+651,St James’ Business Park,FFFFFF,no colour,24,Bingham,12,13
+652,Henson Lane,FFFFFF,no colour,24,Bingham,12,13
+653,Primary School,007A4D,green,23,Lady Bay,13,8
+654,Oakham Road,007A4D,green,22,Ruddington / Compton Acres,14,7
+657,Wilford Road,007A4D,green,22,Ruddington / Compton Acres,14,7
+658,Cricket Ground,007A4D,green,23,Lady Bay,13,8
+659,Skylarks,007A4D,green,23,Lady Bay,13,8
+660,Adbolton Lane Terminus,007A4D,green,23,Lady Bay,13,8
+661,Seymour Road,007A4D,green,23,Lady Bay,13,8
+662,Gertrude Road,007A4D,green,23,Lady Bay,13,8
+663,Woodland Road,007A4D,green,23,Lady Bay,13,8
+664,Balmoral Road,FFFFFF,no colour,24,Bingham,12,10
+665,Trevelyan Road,FFFFFF,no colour,23,Lady Bay,13,8
+666,Mabel Grove,FFFFFF,no colour,23,Lady Bay,13,8
+667,Trent Boulevard,FFFFFF,no colour,23,Lady Bay,13,8
+668,Priory Road,FFFFFF,no colour,23,Lady Bay,13,8
+669,"Radcliffe Rd, Gamston Lock",FFFFFF,no colour,23,Lady Bay,13,8
+670,Camelot Street,007A4D,green,22,Ruddington / Compton Acres,14,7
+671,Central Ave Shops,007A4D,green,23,Lady Bay,13,8
+672,Hound Road,007A4D,green,23,Lady Bay,13,8
+673,Co-Op,007A4D,green,23,Lady Bay,13,8
+674,Greenacres Park,007A4D,green,23,Lady Bay,13,8
+675,National Water Sports Centre,007A4D,green,23,Lady Bay,13,8
+676,Caravan Park,007A4D,green,23,Lady Bay,13,8
+677,Harvest Close,FFFFFF,no colour,24,Bingham,12,10
+678,Meadowsweet Hill,FFFFFF,no colour,24,Bingham,12,10
+679,Grange Court,007A4D,green,22,Ruddington / Compton Acres,14,7
+680,High Street,007A4D,green,22,Ruddington / Compton Acres,14,7
+681,Cumberland Close,007A4D,green,22,Ruddington / Compton Acres,14,7
+682,Rufford Road,007A4D,green,22,Ruddington / Compton Acres,14,7
+683,Upper Canaan,007A4D,green,22,Ruddington / Compton Acres,14,7
+684,Lower Canaan,007A4D,green,22,Ruddington / Compton Acres,14,7
+685,Loughborough Road,007A4D,green,22,Ruddington / Compton Acres,14,7
+686,Paget Crescent,007A4D,green,22,Ruddington / Compton Acres,14,7
+687,Savages Road,007A4D,green,22,Ruddington / Compton Acres,14,7
+688,Clifton Road,007A4D,green,22,Ruddington / Compton Acres,14,7
+689,Packman Drive,007A4D,green,22,Ruddington / Compton Acres,14,7
+690,Eastwood Road,FFFFFF,no colour,19,Southwell,8,13
+691,Ruddington Church,007A4D,green,22,Ruddington / Compton Acres,14,7
+692,Ruddington Green,007A4D,green,22,Ruddington / Compton Acres,14,7
+693,Golf Road,FFFFFF,no colour,23,Lady Bay,8,13
+694,Playing Fields,FFFFFF,no colour,23,Lady Bay,8,13
+695,Woodside Road (2),FFFFFF,no colour,23,Lady Bay,8,13
+696,Northfield Avenue,FFFFFF,no colour,24,Bingham,12,13
+697,Regatta Way,FFFFFF,no colour,23,Lady Bay,13,8
+698,Hill Farm Court,007A4D,green,21,West Bridgford,13,8
+699,Grantham Road,FFFFFF,no colour,24,Bingham,12,13
+700,Hallam Drive,FFFFFF,no colour,19,Southwell,8,13
+701,Bowland Road,FFFFFF,no colour,24,Bingham,12,10
+702,Hoe Nook,FFFFFF,no colour,24,Bingham,12,13
+703,Brownhill Close,FFFFFF,no colour,24,Bingham,12,13
+704,Parkin Close,FFFFFF,no colour,24,Bingham,12,13
+705,Hoe View Road,FFFFFF,no colour,24,Bingham,12,13
+706,Hoe View Road End,FFFFFF,no colour,24,Bingham,12,13
+707,Cotgrave Lane,FFFFFF,no colour,23,Lady Bay,13,8
+708,Welbeck Road,FFFFFF,no colour,19,Southwell,8,13
+709,Haddon Way,FFFFFF,no colour,19,Southwell,8,13
+710,Penrith Avenue,FFFFFF,no colour,19,Southwell,8,13
+711,Addington Court,FFFFFF,no colour,19,Southwell,8,13
+712,Malkin Avenue,FFFFFF,no colour,19,Southwell,8,13
+713,Queens Road (2),FFFFFF,no colour,19,Southwell,8,13
+714,Newton Avenue,FFFFFF,no colour,24,Bingham,12,10
+715,Chesterfield Avenue,FFFFFF,no colour,24,Bingham,12,10
+716,Hill Drive,FFFFFF,no colour,24,Bingham,12,10
+717,Church,FFFFFF,no colour,24,Bingham,12,10
+718,Shelford Hill,FFFFFF,no colour,19,Southwell,8,5
+719,Wesminster Drive,FFFFFF,no colour,24,Bingham,12,13
+720,Sutton Bonington Campus,005581,sea blue,1,Clifton,1,4
+721,Stavely Way,FFFFFF,no colour,23,Lady Bay,13,8
+722,"Aslockton, Dark Lane",FFFFFF,no colour,24,Bingham,12,10
+723,Brendon Grove,FFFFFF,no colour,24,Bingham,12,10
+724,Charnwood Grove,FFFFFF,no colour,24,Bingham,12,10
+725,Garden Road,FFFFFF,no colour,24,Bingham,12,10
+726,The Flats,FFFFFF,no colour,24,Bingham,12,10
+727,Westminster Drive,FFFFFF,no colour,24,Bingham,12,13
+728,Melton Road,002663,navy,0,East Leake / Stanford on Soar,0,4
+729,"Orston, Church St",FFFFFF,no colour,24,Bingham,12,10
+730,"Sutton Cum Granby, Sutton La",FFFFFF,no colour,24,Bingham,12,10
+731,"Elton, Church",FFFFFF,no colour,24,Bingham,12,10
+732,Cliffhill Lane,FFFFFF,no colour,24,Bingham,12,10
+733,"Barnstone, Main Rd West",FFFFFF,no colour,24,Bingham,12,10
+734,Main Road,FFFFFF,no colour,24,Bingham,12,10
+735,East Leake Academy,FFFFFF,no colour,0,East Leake / Stanford on Soar,0,4
+736,"Adbolton Lane, outside terminus",007A4D,green,23,Lady Bay,13,8
+737,Church Street (3),FFFFFF,no colour,19,Southwell,8,5
+738,"Mere Way, The Avenue",007A4D,green,22,Ruddington / Compton Acres,14,7
+740,"Whatton, Old Grantham Rd",FFFFFF,no colour,24,Bingham,12,10
+741,"Granby, Old Forge La",FFFFFF,no colour,24,Bingham,12,10
+742,Rushcliffe Country Park (out),FFFFFF,no colour,22,Ruddington / Compton Acres,14,7
+743,Welfare Park and Ride,FFFFFF,no colour,23,Lady Bay,13,13
+744,High Hazles Road,FFFFFF,no colour,24,Bingham,12,13
+745,Surgery,FFFFFF,no colour,24,Bingham,12,13
+746,Tythby Lane,FFFFFF,no colour,24,Bingham,12,13
+747,Blue Diamond Garden Centre,FFFFFF,no colour,20,Newark on Trent,12,10
+748,Main Road (2),FFFFFF,no colour,24,Bingham,12,10
+749,"Elton, Rectory Court",FFFFFF,no colour,24,Bingham,12,10
+750,Langar Road,FFFFFF,no colour,24,Bingham,12,10
+751,Rempstone Road,002663,navy,0,East Leake / Stanford on Soar,0,4
+752,"Bingham, Starnhill Way",FFFFFF,no colour,24,Bingham,12,10
+753,Fieldfare Road,FFFFFF,no colour,24,Bingham,12,13
+754,"Hollygate Pk, Fieldfare Road",FFFFFF,no colour,24,Bingham,12,13
+755,Maygreen Avenue,FFFFFF,no colour,24,Bingham,12,13
+756,Yew Tree Road,FFFFFF,no colour,24,Bingham,12,13
+757,"Hollygate Pk, Yew Tree Road",FFFFFF,no colour,24,Bingham,12,13
+758,"Langar, Main St",FFFFFF,no colour,24,Bingham,12,10
+759,Elizabeth Drive,002663,navy,0,East Leake / Stanford on Soar,0,4
+760,Dunsmore Avenue,FFFFFF,no colour,24,Bingham,12,10
+761,"Dunsmore Av, Primary School",FFFFFF,no colour,20,Newark on Trent,12,10
+762,Penson Gardens,FFFFFF,no colour,20,Newark on Trent,12,10
+763,"Dunsmore Av, Fosse Way",FFFFFF,no colour,20,Newark on Trent,12,10
+764,"Fairham Way, Nottingham Rd",002663,navy,1,Clifton,1,7
+765,"Rose Way, Lily Grove",007A4D,green,21,West Bridgford,13,8
+766,Jasmine Gardens,007A4D,green,21,West Bridgford,13,8
+767,Fairham Way,002663,navy,1,Clifton,1,7
+768,Fairham Way (North End),002663,navy,1,Clifton,1,7
+769,White Lion,FFFFFF,no colour,24,Bingham,12,10
+770,"City, Angel Row A1",007A4D,green,25,City centre,15,6
+771,"City, Angel Row A2",007A4D,green,25,City centre,15,6
+772,"City, Angel Row A3",E37222,orange,25,City centre,15,6
+773,"City, Angel Row A4",E37222,orange,25,City centre,15,6
+774,Nottingham Business Park,3FCFD5,turquoise,7,Bilborough,4,14
+775,"Bells Lane, Walbrook Close",E37222,orange,26,Bell's Lane Estate,4,14
+776,Harpenden Square,E37222,orange,26,Bell's Lane Estate,4,14
+777,Dulverton Vale,E37222,orange,26,Bell's Lane Estate,4,14
+778,Eltham Drive,E37222,orange,26,Bell's Lane Estate,4,14
+779,Exbourne Road,3FCFD5,turquoise,7,Bilborough,5,14
+780,Ambleside Road,3FCFD5,turquoise,7,Bilborough,5,14
+781,Grannis Drive,3FCFD5,turquoise,7,Bilborough,5,14
+782,Aylestone Drive,3FCFD5,turquoise,7,Bilborough,5,14
+783,"Aspley La, Melbourne Rd",3FCFD5,turquoise,7,Bilborough,5,14
+784,St Margarets Church,3FCFD5,turquoise,7,Bilborough,5,14
+785,"Aspley La, Bluecoat Sch",3FCFD5,turquoise,7,Bilborough,5,14
+786,Fitness Centre,3FCFD5,turquoise,7,Bilborough,5,14
+787,Ascot Road,3FCFD5,turquoise,7,Bilborough,5,14
+788,Broxtowe Lane,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+789,Minver Crescent,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+790,Nuthall Road,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+791,Harwill Crescent,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+792,Shepton Crescent,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+793,"Minver Cres, Hilcot Drive",3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+794,Roslyn Drive,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+795,Bells Lane,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+796,The Green (3),3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+797,Dulverton Vale (2),3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+798,"Broxtowe La, Broxtowe Ave",3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+799,Coleby Road,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+800,Rosslyn Drive,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+801,Nottingham Girls Academy,B5B6B3,grey,7,Bilborough,5,14
+802,"City, Beastmarket Hill B1",FFFFFF,no colour,25,City centre,15,6
+803,"City, Beastmarket Hill B2",002663,navy,25,City centre,15,6
+804,"City, Beastmarket Hill B3",002663,navy,25,City centre,15,6
+805,Vernon Avenue,FED100,yellow,26,Bell's Lane Estate,4,15
+806,"Vernon Rd, Basford Crossing",FED100,yellow,26,Bell's Lane Estate,4,15
+807,Nottingham Road (6),FED100,yellow,26,Bell's Lane Estate,4,14
+808,Hucknall Road,B5B6B3,grey,18,Sherwood,10,11
+809,Ventnor Rise,B5B6B3,grey,18,Sherwood,10,15
+810,Heatherley Drive,B5B6B3,grey,18,Sherwood,10,15
+811,"Valley Rd, Futurist",B5B6B3,grey,18,Sherwood,10,14
+812,"Valley Road, Heatherley Drive",B5B6B3,grey,18,Sherwood,10,15
+813,"Valley Road, Ventnor Rise",B5B6B3,grey,18,Sherwood,10,15
+814,Beech Avenue (2),FED100,yellow,27,City centre / New Basford,9,6
+815,Sherwood Rise Health Centre,FED100,yellow,27,City centre / New Basford,9,6
+816,Central Avenue,FED100,yellow,27,City centre / New Basford,9,6
+817,Haydn Road,FED100,yellow,27,City centre / New Basford,9,14
+818,"Nottingham Rd, Zulu Rd",FED100,yellow,27,City centre / New Basford,9,14
+819,Perry Road,FED100,yellow,26,Bell's Lane Estate,4,14
+820,Basford Church,FED100,yellow,26,Bell's Lane Estate,4,14
+821,Basford Road,FED100,yellow,26,Bell's Lane Estate,4,14
+822,Bar Lane,FED100,yellow,26,Bell's Lane Estate,4,14
+823,"Percy Street, Coriander Dr",FED100,yellow,26,Bell's Lane Estate,4,14
+824,Health Centre (3),FED100,yellow,27,City centre / New Basford,9,6
+825,Vernon Road,FED100,yellow,26,Bell's Lane Estate,4,14
+826,"Beechdale Rd, Beechdale Baths",DA487E,pink,28,Wollaton Park / Beechdale,5,14
+827,Redbourne Drive,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+828,Enthorpe Street,DA487E,pink,7,Bilborough,5,14
+829,Beechdale Baths,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+830,"Western Blvd, Chalfont Drive",B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+831,Beechdale Road,B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+832,"Western Blvd, Beechdale Rd",B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+833,Aspley Gardens,B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+834,Beechdale Rd Top,B5B6B3,grey,7,Bilborough,5,14
+835,Fircroft Avenue,B5B6B3,grey,7,Bilborough,5,14
+836,Highwood Avenue,B5B6B3,grey,7,Bilborough,5,14
+837,Denewood Crescent,B5B6B3,grey,7,Bilborough,5,14
+838,Kingsbury Drive,B5B6B3,grey,7,Bilborough,5,14
+842,"Beechdale Rd, Trinity Sch",B5B6B3,grey,7,Bilborough,5,14
+843,Parkdale Road,CD202C,red,13,Bakersfield / Sneinton,7,0
+844,Eastdale Road,CD202C,red,13,Bakersfield / Sneinton,7,0
+845,"Harrogate Rd, Langdale Rd",CD202C,red,13,Bakersfield / Sneinton,7,0
+846,Harrogate Road,CD202C,red,13,Bakersfield / Sneinton,7,0
+847,Greenwood Avenue,CD202C,red,13,Bakersfield / Sneinton,7,0
+848,The Bakersfield,CD202C,red,13,Bakersfield / Sneinton,7,0
+849,"Oakdale Rd, Eastdale Rd",CD202C,red,13,Bakersfield / Sneinton,7,0
+850,"Oakdale Rd, Parkdale Rd",CD202C,red,13,Bakersfield / Sneinton,7,0
+851,Langdale Road East,CD202C,red,13,Bakersfield / Sneinton,7,0
+852,"Cardale Road, Linton Rise",6AADE4,sky blue,8,Carlton / Bakersfield,6,0
+853,Langham Avenue,6AADE4,sky blue,8,Carlton / Bakersfield,6,0
+854,Felstead Road,DA487E,pink,7,Bilborough,5,14
+855,"Hollington Rd, Bathurst Dr",DA487E,pink,7,Bilborough,5,14
+856,Greetwell Close,DA487E,pink,7,Bilborough,5,14
+857,Glaisdale Drive,DA487E,pink,7,Bilborough,5,14
+858,Graylands Road,DA487E,pink,7,Bilborough,5,14
+859,Bracebridge Drive End,E37222,orange,7,Bilborough,5,14
+860,Darnhall Crescent,DA487E,pink,7,Bilborough,5,14
+861,Bracebridge Drive Shops,DA487E,pink,7,Bilborough,5,14
+862,Burnside Green,DA487E,pink,7,Bilborough,5,14
+863,Tremayne Road,DA487E,pink,7,Bilborough,5,14
+864,Westwick Road,DA487E,pink,7,Bilborough,5,14
+865,Brindley Road,DA487E,pink,7,Bilborough,5,3
+866,Stotfield Road,E37222,orange,7,Bilborough,5,3
+867,Byley Road,DA487E,pink,7,Bilborough,5,3
+868,Stotfield Road Terminus,DA487E,pink,7,Bilborough,5,3
+869,"Bilborough, Burnside Grn",DA487E,pink,7,Bilborough,5,14
+870,"Wigman Rd, Bracebridge Dr End",DA487E,pink,7,Bilborough,5,14
+871,Wigman Road Top,E37222,orange,7,Bilborough,4,14
+872,Fairnley Road,E37222,orange,7,Bilborough,5,14
+873,Chingford Road,E37222,orange,7,Bilborough,5,14
+874,Cockington Road,E37222,orange,7,Bilborough,5,3
+875,Boundary Road (2),FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,3,3
+876,Holmewood Crescent,935E3A,brown,29,Highbury Vale,10,11
+877,Hartcroft Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+878,Eastglade Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+879,Belsay Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+880,"Beckhampton Rd, Elmbridge Shops",522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+881,Chediston Vale,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+882,Belleville Drive,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+883,Harkstead Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+884,Eastglade Road (2),522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+885,Stevenholme Crescent,935E3A,brown,29,Highbury Vale,10,11
+886,Oxclose Police Station,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+887,Bembridge Drive,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+888,Mosswood Crescent,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+889,Hillington Rise,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+890,"Chippenham Rd, Wendling Gdns",3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+891,Deer Park Drive,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+892,Mildenhall Crescent,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+893,Tregarth Square,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+894,"Queens Bower Rd, Mildenhall Cres",522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+895,Stevenholme Crescent (2),935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+896,Hillington Rise (2),3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,11
+897,Hartcroft Road (2),935E3A,brown,29,Highbury Vale,10,11
+898,Coleby Rd Bottom,E37222,orange,26,Bell's Lane Estate,4,14
+899,"Coleby Rd, Beckley Rd",E37222,orange,7,Bilborough,4,14
+900,Coleby Road Top,E37222,orange,7,Bilborough,4,14
+901,Whitwell Road,E37222,orange,7,Bilborough,4,14
+902,Withern Road,E37222,orange,7,Bilborough,4,14
+903,Denton Green,3FCFD5,turquoise,7,Bilborough,4,14
+904,Westleigh Road,3FCFD5,turquoise,7,Bilborough,4,14
+905,Frinton Road,3FCFD5,turquoise,7,Bilborough,4,14
+906,"Boots, D82 Green Stop C",002663,navy,30,Wilford,15,7
+907,"Boots, B Road",002663,navy,30,Wilford,15,7
+908,"Boots, D90",002663,navy,30,Wilford,15,7
+909,"Boots, Fifth Avenue",002663,navy,30,Wilford,15,7
+910,Bulwell Bus Station stand A,935E3A,brown,31,Bulwell,4,15
+911,Bulwell Bus Station stand B,3FCFD5,turquoise,31,Bulwell,4,15
+912,Bulwell Bus Station stand C,FED100,yellow,31,Bulwell,4,15
+913,Bulwell Bus Station stand D,FED100,yellow,31,Bulwell,4,15
+914,Bulwell Bus Station stand E,E37222,orange,31,Bulwell,4,15
+915,Bulwell Bus Station stand F,3FCFD5,turquoise,31,Bulwell,4,15
+916,Bulwell Bus Station stand G,FED100,yellow,31,Bulwell,4,15
+917,Bulwell Bus Station stand H,FED100,yellow,31,Bulwell,4,15
+918,Bulwell Market,FED100,yellow,31,Bulwell,4,15
+919,Winbourne Walk,FED100,yellow,31,Bulwell,4,15
+920,Springhill Close,FED100,yellow,31,Bulwell,4,15
+921,Wingbourne Walk,FED100,yellow,31,Bulwell,4,15
+922,Acton Avenue,FED100,yellow,31,Bulwell,4,15
+923,Catchems Corner,FED100,yellow,31,Bulwell,4,15
+924,Bedford Grove,FED100,yellow,31,Bulwell,4,15
+925,Highbury Hospital,FED100,yellow,31,Bulwell,4,15
+926,Piccadilly,FED100,yellow,31,Bulwell,4,15
+927,Deptford Crescent,FED100,yellow,31,Bulwell,4,15
+928,Cantrell Road,FED100,yellow,31,Bulwell,4,15
+929,Bulwell Church,FED100,yellow,31,Bulwell,4,15
+930,Merchant Street,935E3A,brown,29,Highbury Vale,10,15
+931,Squires Avenue,3FCFD5,turquoise,29,Highbury Vale,10,15
+932,Ludford Road,3FCFD5,turquoise,29,Highbury Vale,10,15
+933,"Hucknall La, Morrisons",3FCFD5,turquoise,29,Highbury Vale,10,15
+934,Ventura Drive,3FCFD5,turquoise,29,Highbury Vale,10,15
+935,"Hucknall La, Lawton Dr",3FCFD5,turquoise,29,Highbury Vale,10,15
+936,Bestwood Road,3FCFD5,turquoise,29,Highbury Vale,10,15
+937,Lawton Drive,3FCFD5,turquoise,29,Highbury Vale,10,15
+938,Duke Street,935E3A,brown,31,Bulwell,4,15
+939,"Vernon Rd, Catchems Corner",FED100,yellow,31,Bulwell,4,15
+940,Gordon Street,FED100,yellow,31,Bulwell,4,15
+941,"St Albans Rd, Kersall Drive",935E3A,brown,29,Highbury Vale,10,15
+942,Sellers Wood Drive,E37222,orange,31,Bulwell,4,15
+943,Coventry Court,E37222,orange,26,Bell's Lane Estate,4,15
+944,Glenn's,E37222,orange,26,Bell's Lane Estate,4,15
+945,Leonard Street,E37222,orange,26,Bell's Lane Estate,4,15
+946,Headstocks,E37222,orange,26,Bell's Lane Estate,4,15
+947,Piccadilly (2),935E3A,brown,29,Highbury Vale,10,15
+948,Logan Street,935E3A,brown,29,Highbury Vale,10,15
+949,Cantrell Road (2),935E3A,brown,29,Highbury Vale,10,15
+950,Bancroft Street,935E3A,brown,29,Highbury Vale,10,15
+951,Bestwood Road (2),935E3A,brown,29,Highbury Vale,10,15
+952,Carey Road,935E3A,brown,29,Highbury Vale,10,15
+953,Hazel Street,FED100,yellow,31,Bulwell,4,15
+954,Latham Street,FED100,yellow,31,Bulwell,4,15
+955,Rock Street,FED100,yellow,31,Bulwell,4,15
+956,Crabtree Rd East,FED100,yellow,31,Bulwell,4,15
+957,Hoewood Road,FED100,yellow,31,Bulwell,4,15
+958,Sandhurst Road,FED100,yellow,31,Bulwell,4,15
+959,Norwich Gardens turning circle,FED100,yellow,31,Bulwell,4,15
+960,"Bulwell, Morrisons Car Pk",FED100,yellow,31,Bulwell,4,15
+961,Gainsford Crescent,935E3A,brown,29,Highbury Vale,10,15
+962,Teviot Road,935E3A,brown,29,Highbury Vale,10,15
+963,Eardley Road,935E3A,brown,29,Highbury Vale,10,15
+964,Gala Bingo,935E3A,brown,29,Highbury Vale,10,15
+965,Southglade Leisure Centre,935E3A,brown,29,Highbury Vale,10,15
+966,Morrell Bank,935E3A,brown,29,Highbury Vale,10,15
+967,Riber Crescent,935E3A,brown,29,Highbury Vale,10,15
+968,Gorse Court,935E3A,brown,29,Highbury Vale,10,15
+969,Gainsford Close,935E3A,brown,29,Highbury Vale,10,15
+970,Pavior Road,935E3A,brown,29,Highbury Vale,10,15
+971,Carnwood Road,935E3A,brown,29,Highbury Vale,10,15
+972,"Arnold Rd, Landcroft Cres",935E3A,brown,29,Highbury Vale,10,11
+973,"Collin St, Broadmarsh C1",6AADE4,sky blue,25,City centre,15,6
+974,"Canal St, Broadmarsh C2",002663,navy,25,City centre,15,6
+975,"Canal St, Broadmarsh C3",007A4D,green,25,City centre,15,6
+976,"Canal St, Broadmarsh C4",3FCFD5,turquoise,25,City centre,15,6
+977,Comery Avenue,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+978,Porchester Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+979,"Derby Rd, Canning Circus",E37222,orange,25,City centre,15,6
+980,"Ilkeston Rd, Canning Circus",DA487E,pink,25,City centre,15,6
+981,"Alfreton Rd, Canning Circus",3FCFD5,turquoise,25,City centre,15,6
+982,"Cinderhill Rd, Phoenix Pk",E37222,orange,26,Bell's Lane Estate,4,15
+983,Broxtowe Lane (2),3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+984,Llanberis Grove,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+985,Bar Lane (2),3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+986,Mill Street,FED100,yellow,26,Bell's Lane Estate,4,14
+987,Basford Hall College,FED100,yellow,26,Bell's Lane Estate,4,14
+988,Nuthall Road (2),FED100,yellow,26,Bell's Lane Estate,4,14
+989,Basford Hall College (2),FED100,yellow,26,Bell's Lane Estate,4,14
+990,"Nuthall Rd, Cinderhill Island",FED100,yellow,26,Bell's Lane Estate,4,14
+991,Greenwich Avenue,FED100,yellow,26,Bell's Lane Estate,4,15
+992,Christina Avenue,FED100,yellow,26,Bell's Lane Estate,4,15
+993,Sycamore Rise,FED100,yellow,26,Bell's Lane Estate,4,15
+994,"Bagnall Rd, Tricornia Dr",FED100,yellow,26,Bell's Lane Estate,4,15
+995,Phoenix Park and Ride,3FCFD5,turquoise,26,Bell's Lane Estate,4,15
+996,Racecourse Road,CD202C,red,32,City centre / Sneinton,7,0
+997,Greyhound Stadium,CD202C,red,32,City centre / Sneinton,7,0
+998,Candle Meadow,CD202C,red,9,Netherfield,6,0
+999,Rectory Road,6AADE4,sky blue,9,Netherfield,6,0
+1000,Racecourse Park and Ride,CD202C,red,32,City centre / Sneinton,7,0
+1001,"Clifton Lane, Fabis Drive",002663,navy,1,Clifton,1,7
+1002,Orford Avenue,002663,navy,1,Clifton,1,7
+1003,Farnborough Rd Co-op,002663,navy,1,Clifton,1,7
+1004,Dovenby Road,002663,navy,1,Clifton,1,7
+1005,Rivergreen,002663,navy,1,Clifton,1,7
+1006,"Sthchurch Dr, Clifton Library",002663,navy,1,Clifton,1,7
+1007,"Southchurch Dr, Peacock",002663,navy,1,Clifton,1,7
+1008,Dungannon Road,002663,navy,1,Clifton,1,7
+1009,"Southchurch Dr, Holy Trinity",002663,navy,1,Clifton,1,7
+1010,The Fairham,007A4D,green,1,Clifton,1,7
+1011,Dungannon Road (2),B5B6B3,grey,1,Clifton,1,7
+1012,Wheatacre Road,B5B6B3,grey,1,Clifton,1,7
+1013,"Green Lane, Peacock",B5B6B3,grey,1,Clifton,1,7
+1014,Scafell Way,FFFFFF,no colour,1,Clifton,1,7
+1015,"Summerwood La, Manesty Cres",FFFFFF,no colour,1,Clifton,1,7
+1016,Clifton Leisure Centre,002663,navy,1,Clifton,1,7
+1017,Highbank Drive,002663,navy,1,Clifton,1,7
+1018,Lark Hill Village,FFFFFF,no colour,1,Clifton,1,7
+1019,Pastures Avenue,002663,navy,1,Clifton,1,7
+1020,Clifton Park and Ride,005581,sea blue,1,Clifton,1,7
+1021,Bransdale Road,002663,navy,1,Clifton,1,7
+1022,The Crusader,B5B6B3,grey,1,Clifton,1,7
+1023,Myrtus Close,B5B6B3,grey,1,Clifton,1,7
+1024,Lilac Court,B5B6B3,grey,1,Clifton,1,7
+1025,"Clifton, Hartness Rd",B5B6B3,grey,1,Clifton,1,7
+1026,"Nobel Rd, Fleming Gdns",002663,navy,1,Clifton,1,7
+1027,Krebs Close,002663,navy,1,Clifton,1,7
+1028,Todd Close,002663,navy,1,Clifton,1,7
+1029,Harden Court,002663,navy,1,Clifton,1,7
+1030,Varney Road,002663,navy,1,Clifton,1,7
+1031,Southchurch Drive,002663,navy,1,Clifton,1,7
+1032,Nobel Road Turn Round,002663,navy,1,Clifton,1,7
+1033,Southchurch Drive (2),007A4D,green,1,Clifton,1,7
+1034,Farnborough School,007A4D,green,1,Clifton,1,7
+1035,Clifton Sports Centre,007A4D,green,1,Clifton,1,7
+1036,"Farnboro' Rd, Sumburgh Rd",007A4D,green,1,Clifton,1,7
+1037,"Farnborough Rd, Dunkery Rd",B5B6B3,grey,1,Clifton,1,7
+1038,Fairham School,B5B6B3,grey,1,Clifton,1,7
+1039,Glencoyne Road,B5B6B3,grey,1,Clifton,1,7
+1040,"Farnboro' Rd, Holy Trinity",B5B6B3,grey,1,Clifton,1,7
+1041,Dunkery Road,B5B6B3,grey,1,Clifton,1,7
+1042,Greencroft,FFFFFF,no colour,1,Clifton,1,7
+1043,Brinkhill Crescent,FFFFFF,no colour,1,Clifton,1,7
+1044,Woodbridge Avenue,FFFFFF,no colour,1,Clifton,1,7
+1045,Sunninghill Drive,FFFFFF,no colour,1,Clifton,1,7
+1046,Sunninghill Drive Shops,FFFFFF,no colour,1,Clifton,1,7
+1047,Rivergreen Roundabout,FFFFFF,no colour,1,Clifton,1,7
+1048,Woodsford Grove,FFFFFF,no colour,1,Clifton,1,7
+1049,"Green Lane, Dalehead Road",007A4D,green,1,Clifton,1,7
+1050,Langstrath Road,007A4D,green,1,Clifton,1,7
+1051,Whitegate Vale,007A4D,green,1,Clifton,1,7
+1052,Morrisons (2),007A4D,green,1,Clifton,1,7
+1053,Winscombe Mount,FFFFFF,no colour,1,Clifton,1,7
+1054,Pastures Avenue South,FFFFFF,no colour,1,Clifton,1,7
+1055,Thistledown Road,FFFFFF,no colour,1,Clifton,1,7
+1056,Clarewood Grove,FFFFFF,no colour,1,Clifton,1,7
+1057,Breckswood Drive,FFFFFF,no colour,1,Clifton,1,7
+1058,"Clifton Lane, Nottm Trent Uni",002663,navy,1,Clifton,1,7
+1059,Clifton Green,002663,navy,1,Clifton,1,7
+1060,"Clifton La, Crusader Island",002663,navy,1,Clifton,1,7
+1061,"Clifton Lane, The Dip",002663,navy,1,Clifton,1,7
+1062,Clifton Pastures,002663,navy,1,Clifton,1,7
+1063,The Farm House,002663,navy,1,Clifton,1,7
+1064,"Clifton Lane, Clifton Green",002663,navy,1,Clifton,1,7
+1065,NTU Clifton Campus,002663,navy,1,Clifton,1,7
+1066,"City, Elite E1",007A4D,green,25,City centre,15,6
+1067,"City, Elite E2",E37222,orange,25,City centre,15,6
+1068,"Sherwood Rise, Gregory Blvd",FED100,yellow,27,City centre / New Basford,9,6
+1069,Berridge Road,FED100,yellow,27,City centre / New Basford,9,6
+1070,"Mansfield Rd, Redcliffe Rd",92D400,lime,18,Sherwood,10,6
+1071,Forest Recreation Ground,92D400,lime,27,City centre / New Basford,9,6
+1072,Forest Road,FED100,yellow,27,City centre / New Basford,9,6
+1073,Huntingdon Street,92D400,lime,27,City centre / New Basford,9,6
+1074,Woodborough Road,92D400,lime,27,City centre / New Basford,9,6
+1075,Frogmore Street,FED100,yellow,27,City centre / New Basford,9,6
+1076,"City, S Sherwood St G1",002663,navy,25,City centre,15,6
+1077,"City, S Sherwood St G2",DA487E,pink,25,City centre,15,6
+1078,"City, S Sherwood St G3",92D400,lime,27,City centre / New Basford,9,6
+1079,Thorneywood Mt Top,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+1080,Wheatfields Road,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+1081,Thirlmere Close,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+1082,Edginton Street,00A1DE,blue,10,Mapperley / Bakersfield,7,0
+1083,Dowson Street,00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1084,Ridgway Street,00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1085,"Beacon Hill Rise, Nugent Gdns",00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1086,Hawkridge Gardens,00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1087,Roden Street,00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1088,Kelvedon Gardens,00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1089,Victoria Leisure Centre,00A1DE,blue,10,Mapperley / Bakersfield,7,6
+1090,Fletcher Gate H1,3FCFD5,turquoise,25,City centre,15,6
+1091,George Street H2,3FCFD5,turquoise,25,City centre,15,6
+1092,Pryzm,00A1DE,blue,32,City centre / Sneinton,7,6
+1093,"Lwr Parliament St, Boston St",CD202C,red,32,City centre / Sneinton,7,6
+1094,Hockley,CD202C,red,32,City centre / Sneinton,7,6
+1095,"City, George Street H8",002663,navy,25,City centre,15,6
+1096,"Hempshill Va, Armstrong Rd",FED100,yellow,31,Bulwell,4,15
+1097,Meadow Rise,FED100,yellow,31,Bulwell,4,15
+1098,Irwin Drive,FED100,yellow,31,Bulwell,4,15
+1099,Northern Cemetery,FED100,yellow,31,Bulwell,4,15
+1100,"Crabtree Rd, Clayfield Close",FED100,yellow,31,Bulwell,4,15
+1101,Courtleet Way,FED100,yellow,31,Bulwell,4,15
+1102,"Hempshill La, Northern Cemetery",FED100,yellow,31,Bulwell,4,15
+1103,"Hempshill Vale, Armstrong Rd",FED100,yellow,31,Bulwell,4,15
+1104,"City, Victoria Centre J1",FFFFFF,no colour,27,City centre / New Basford,9,6
+1105,"City, Victoria Centre J3",E37222,orange,25,City centre,15,6
+1106,"City, Victoria Centre J4",E37222,orange,25,City centre,15,6
+1107,"City, Victoria Centre J5",DA487E,pink,25,City centre,15,6
+1108,"City, Victoria Centre J6",DA487E,pink,25,City centre,15,6
+1109,"City, King Street K1",C1AFE5,lilac,32,City centre / Sneinton,7,6
+1110,"City, King Street K2",C1AFE5,lilac,32,City centre / Sneinton,7,6
+1111,"City, King Street K3",CD202C,red,32,City centre / Sneinton,7,6
+1112,Hillside for Gatehouse Lodge,E37222,orange,6,Dunkirk,3,6
+1113,Triumph Road,E37222,orange,6,Dunkirk,3,6
+1114,Faraday Road,E37222,orange,6,Dunkirk,3,6
+1115,Savoy Cinema,E37222,orange,6,Dunkirk,3,6
+1116,Harrington Drive,E37222,orange,6,Dunkirk,3,6
+1117,Seely Road,E37222,orange,6,Dunkirk,15,6
+1118,Lenton Boulevard,E37222,orange,6,Dunkirk,3,6
+1119,Showcase Cinema,005581,sea blue,6,Dunkirk,3,6
+1120,"Clifton Blvd, Clifton Br North",B5B6B3,grey,6,Dunkirk,3,7
+1121,"Queens Dr, Clifton Br North",002663,navy,30,Wilford,15,7
+1122,Tottle Road,002663,navy,30,Wilford,15,6
+1123,Pork Farms,002663,navy,30,Wilford,15,6
+1124,Queens Drive P+R (in),002663,navy,30,Wilford,15,7
+1125,Queens Drive P+R (out),002663,navy,30,Wilford,15,7
+1126,"Electric Av, Experian",002663,navy,30,Wilford,15,6
+1127,B & Q Warehouse,002663,navy,30,Wilford,15,6
+1128,Bull Close Road,002663,navy,30,Wilford,15,7
+1129,Power League,002663,navy,30,Wilford,15,7
+1130,Riverside Farm Restaurant,002663,navy,30,Wilford,15,6
+1131,"City, Maid Marian Way M1",007A4D,green,25,City centre,15,6
+1132,"City, Maid Marian Way M2",002663,navy,25,City centre,15,6
+1133,"City, Maid Marian Way M3",E37222,orange,25,City centre,15,6
+1134,"City, Maid Marian Way M4",3FCFD5,turquoise,25,City centre,15,6
+1135,"City, Maid Marian Way M5",002663,navy,25,City centre,15,6
+1136,"City, Maid Marian Way M6",002663,navy,25,City centre,15,6
+1137,Huntingdon Street (2),FFFFFF,no colour,27,City centre / New Basford,9,6
+1138,Shelton St,FFFFFF,no colour,27,City centre / New Basford,9,6
+1139,Peas Hill Road,FFFFFF,no colour,27,City centre / New Basford,9,6
+1140,Cranmer Street,FFFFFF,no colour,17,Mapperley,9,6
+1141,Bowers Avenue,FFFFFF,no colour,17,Mapperley,9,6
+1142,"Woodboro'Rd, Hungerhill Road",FFFFFF,no colour,17,Mapperley,9,6
+1143,Alexandra Court,FFFFFF,no colour,17,Mapperley,9,6
+1144,Dagmar Grove,FFFFFF,no colour,17,Mapperley,9,6
+1145,Malvern Road (2),FFFFFF,no colour,17,Mapperley,9,11
+1146,"Woodboro' Rd, Ransom Rd Top",FFFFFF,no colour,17,Mapperley,9,11
+1147,Private Road,FFFFFF,no colour,17,Mapperley,9,11
+1148,Mapperley Rise,FFFFFF,no colour,17,Mapperley,9,11
+1149,Belvoir Street,FFFFFF,no colour,17,Mapperley,9,11
+1150,Porchester Road (2),FFFFFF,no colour,17,Mapperley,9,11
+1151,Maurice Drive,00A1DE,blue,33,St Ann's / Mapperley,7,11
+1152,Gordon Rise,00A1DE,blue,33,St Ann's / Mapperley,7,11
+1153,Arkwright Street,007A4D,green,25,City centre,15,6
+1154,Lammas Gardens,007A4D,green,25,City centre,15,6
+1155,Eugene Gardens,007A4D,green,25,City centre,13,6
+1156,"Meadows Way, Ryehill St",007A4D,green,25,City centre,13,6
+1157,"Trent Bridge, Victoria Embknt",007A4D,green,25,City centre,13,6
+1158,Ryehill Street,007A4D,green,25,City centre,13,6
+1159,"Queens Drive, Crossgate Drive",002663,navy,30,Wilford,15,6
+1160,Traffic Street,002663,navy,25,City centre,15,6
+1161,Wilford Road (2),002663,navy,30,Wilford,15,6
+1162,Castle Bridge Road,002663,navy,30,Wilford,15,6
+1163,NG2 Business Park,002663,navy,30,Wilford,15,6
+1164,Bridgeway Centre,002663,navy,25,City centre,15,6
+1165,Houseman Gardens,002663,navy,25,City centre,15,6
+1166,Queens Walk,002663,navy,25,City centre,15,6
+1167,"Robin Hood Way, Soudan Dr",002663,navy,25,City centre,15,6
+1168,Riverside Way,002663,navy,30,Wilford,15,6
+1169,Thrumpton Drive,002663,navy,25,City centre,15,6
+1170,"Robin Hood Way, Queens Walk",002663,navy,25,City centre,15,6
+1171,Manifold Gardens,002663,navy,25,City centre,15,6
+1172,Crossgate Drive,002663,navy,30,Wilford,15,6
+1173,Wilford Crescent,007A4D,green,25,City centre,13,6
+1174,Holgate Road,007A4D,green,25,City centre,13,6
+1175,Collygate Road,007A4D,green,25,City centre,13,6
+1176,"Bathley St, Bunbury St",007A4D,green,25,City centre,13,6
+1177,Portal Business Park,002663,navy,30,Wilford,15,6
+1178,Ainsworth Drive,002663,navy,30,Wilford,15,6
+1179,NG2 Homebase,002663,navy,30,Wilford,15,6
+1180,Canal Street,E37222,orange,32,City centre / Sneinton,7,6
+1181,"Belward Street, Ice Arena",E37222,orange,32,City centre / Sneinton,7,6
+1182,Popham Street,E37222,orange,25,City centre,15,6
+1183,"City, Parliament St P1",FFFFFF,no colour,27,City centre / New Basford,9,6
+1184,"City, Parliament St P2",92D400,lime,27,City centre / New Basford,9,6
+1185,"City, Parliament St P3",92D400,lime,27,City centre / New Basford,9,6
+1186,"City, Parliament St P4",522398,purple,27,City centre / New Basford,9,6
+1187,"City, Parliament St P5",522398,purple,27,City centre / New Basford,9,6
+1188,"City, Queen Street Q1",FFFFFF,no colour,27,City centre / New Basford,9,6
+1189,"City, Queen Street Q2",00A1DE,blue,32,City centre / Sneinton,7,6
+1190,"City, Queen Street Q3",00A1DE,blue,32,City centre / Sneinton,7,6
+1191,University East Entrance,E37222,orange,6,Dunkirk,3,6
+1192,"Derby Rd, QMC Main Entrance",E37222,orange,6,Dunkirk,3,6
+1193,QMC,E37222,orange,6,Dunkirk,3,6
+1194,QMC Derby Road,B5B6B3,grey,6,Dunkirk,3,3
+1195,Medical School,B5B6B3,grey,6,Dunkirk,3,6
+1196,Dunkirk,B5B6B3,grey,6,Dunkirk,3,6
+1197,QMC Forecourt (stop QM08),B5B6B3,grey,6,Dunkirk,3,6
+1198,Highurst Street,DA487E,pink,25,City centre,15,6
+1199,Albert Grove,DA487E,pink,25,City centre,15,6
+1200,Rothesay Avenue,DA487E,pink,25,City centre,15,6
+1201,Radford Boulevard,DA487E,pink,25,City centre,15,6
+1202,Middleton Street,DA487E,pink,28,Wollaton Park / Beechdale,5,6
+1203,Faraday Road (2),DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1204,Jubilee Campus,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1205,Triumph Road (2),DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1206,"Ilkeston Rd, Highurst St",DA487E,pink,25,City centre,15,6
+1207,Peveril Street,3FCFD5,turquoise,25,City centre,15,6
+1208,"Alfreton Rd, Bentinck Rd",3FCFD5,turquoise,25,City centre,15,6
+1209,Boden Street,3FCFD5,turquoise,25,City centre,15,6
+1210,Newdigate Street,3FCFD5,turquoise,25,City centre,15,6
+1211,Chadwick Road,3FCFD5,turquoise,7,Bilborough,5,14
+1212,"Alfreton Rd, Gregory Blvd",3FCFD5,turquoise,7,Bilborough,5,14
+1213,Bridlington Street,3FCFD5,turquoise,7,Bilborough,5,14
+1214,Player Street,3FCFD5,turquoise,7,Bilborough,5,6
+1215,Hartley Road,3FCFD5,turquoise,25,City centre,15,6
+1216,"Triumph Road, Jubilee Campus",FFFFFF,no colour,6,Dunkirk,3,14
+1217,"Triumph Road, Triumph Road",005581,sea blue,6,Dunkirk,3,6
+1218,"Jubilee Campus, The Exchange",005581,sea blue,6,Dunkirk,3,14
+1219,Newark Hall,005581,sea blue,6,Dunkirk,3,14
+1220,Innovation Park,005581,sea blue,6,Dunkirk,3,6
+1221,Rise Park Bus Terminus,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,15
+1222,Rise Park Road East,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,15
+1223,Rise Park Road West,3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,15
+1224,"Bestwd Pk Dr E, Rise Pk Rd E",3FCFD5,turquoise,14,Bestwood Park Estate / Top Valley,10,15
+1225,Pine Hill Close,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1226,Nottingham Station S1,002663,navy,25,City centre,15,6
+1227,Nottingham Station S2,002663,navy,25,City centre,15,6
+1228,Nottingham Station S4,FFFFFF,no colour,25,City centre,15,6
+1229,Nottingham Station S5,007A4D,green,25,City centre,15,6
+1230,Nottingham Station S6,002663,navy,25,City centre,15,6
+1231,Nottingham Station S7,007A4D,green,25,City centre,15,6
+1232,"St Ann's, Kildare Road terminus",00A1DE,blue,33,St Ann's / Mapperley,7,0
+1233,Brewsters Road,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1234,Botany Avenue,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1235,"St Ann's Well Rd, Ransom Road",00A1DE,blue,33,St Ann's / Mapperley,7,6
+1236,Luther Close,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1237,"St Ann's Well Rd, Robin Hd Chase",00A1DE,blue,33,St Ann's / Mapperley,7,6
+1238,Hedderley Walk,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1239,Curzon Street (2),00A1DE,blue,33,St Ann's / Mapperley,7,6
+1240,Ransom Road,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1241,Gilpet Avenue,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1242,Gedney Avenue,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1243,Brewsters Road Top,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1244,Blundell Close,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1245,Ransom Road (2),00A1DE,blue,33,St Ann's / Mapperley,7,6
+1246,Lotus Close,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1247,Abbotsford Drive,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1248,"Abbotsford Dr, Robin Hood Chase",00A1DE,blue,33,St Ann's / Mapperley,7,6
+1249,Penrhyn Close,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1250,Comyn Gardens,00A1DE,blue,33,St Ann's / Mapperley,7,6
+1251,"St Ann's, Kildare Road",00A1DE,blue,33,St Ann's / Mapperley,7,0
+1252,Landmere Gardens,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1253,The Chestnuts,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1254,Boynton Drive,00A1DE,blue,33,St Ann's / Mapperley,7,0
+1255,Elliott Durham Nature Area,00A1DE,blue,33,St Ann's / Mapperley,7,11
+1256,"The Wells Rd, Woodboro' Rd",00A1DE,blue,33,St Ann's / Mapperley,7,11
+1257,Hucknall Road (2),92D400,lime,18,Sherwood,10,6
+1258,Tavistock Drive,92D400,lime,18,Sherwood,10,6
+1259,Church Drive,92D400,lime,18,Sherwood,10,6
+1260,Bingham Road,92D400,lime,18,Sherwood,10,11
+1261,"Sherwood, Haydn Rd",92D400,lime,18,Sherwood,10,11
+1262,Sherwood Shops,92D400,lime,18,Sherwood,10,11
+1263,Magnus Road,92D400,lime,18,Sherwood,10,11
+1264,Rushcliffe Rise,92D400,lime,16,Woodthorpe / Arnold,11,11
+1265,"City Hospl, Main Entrance",FFFFFF,no colour,18,Sherwood,10,11
+1266,Day Surgery Unit,FFFFFF,no colour,18,Sherwood,10,11
+1267,Five Ways,522398,purple,18,Sherwood,10,11
+1268,"City Hospital, Purple Car Park",FFFFFF,no colour,18,Sherwood,10,11
+1269,"City Hospl, Radiotherapy",FFFFFF,no colour,18,Sherwood,10,11
+1270,Yellow Car Park,FFFFFF,no colour,18,Sherwood,10,11
+1271,"Sherwood, Winchester St",92D400,lime,18,Sherwood,10,11
+1272,Haydn Road (2),92D400,lime,18,Sherwood,10,11
+1273,"Valley Rd, Mansfield Rd",B5B6B3,grey,16,Woodthorpe / Arnold,11,11
+1274,Linby Close,B5B6B3,grey,18,Sherwood,10,11
+1275,"Valley Rd, Edwards La",B5B6B3,grey,18,Sherwood,10,11
+1276,Whatton Rise,B5B6B3,grey,18,Sherwood,10,11
+1277,"Valley Rd, Hucknall Rd",B5B6B3,grey,18,Sherwood,10,11
+1278,Sherwood Manor,522398,purple,18,Sherwood,10,11
+1279,Perry Road (2),522398,purple,18,Sherwood,10,11
+1280,Ribblesdale Road,522398,purple,18,Sherwood,10,11
+1281,"Edwards La, City Hospital",522398,purple,18,Sherwood,10,11
+1282,Arnold Road,522398,purple,14,Bestwood Park Estate / Top Valley,10,11
+1283,"Magnus Rd, Perry Road",522398,purple,18,Sherwood,10,11
+1284,Mansfield Road (2),935E3A,brown,18,Sherwood,10,6
+1285,Ebury Road,935E3A,brown,18,Sherwood,10,6
+1286,Bernard Street,935E3A,brown,18,Sherwood,10,6
+1287,Teesdale Road,935E3A,brown,18,Sherwood,10,11
+1288,Leonard Avenue,935E3A,brown,18,Sherwood,10,11
+1289,Perry Road (3),935E3A,brown,18,Sherwood,10,11
+1290,Valley Road (5),935E3A,brown,18,Sherwood,10,11
+1291,"Hucknall Rd, City Hospital",935E3A,brown,18,Sherwood,10,11
+1292,Heathfield Road,935E3A,brown,18,Sherwood,10,15
+1293,Arnold Road (2),935E3A,brown,29,Highbury Vale,10,15
+1294,Sherwood Vale,00A1DE,blue,33,St Ann's / Mapperley,7,11
+1295,Cavendish Vale,00A1DE,blue,33,St Ann's / Mapperley,7,11
+1296,"Sherwood, Mansfield Street",00A1DE,blue,33,St Ann's / Mapperley,7,11
+1297,Briarwood Court,00A1DE,blue,33,St Ann's / Mapperley,7,11
+1298,"Winwood Hts, Winchester Ct",00A1DE,blue,33,St Ann's / Mapperley,7,11
+1299,Silverdale,002663,navy,1,Clifton,1,7
+1300,Westerfield Way,FFFFFF,no colour,1,Clifton,1,7
+1301,"Silverdale, Monksway",FFFFFF,no colour,1,Clifton,1,7
+1302,The Hollows,FFFFFF,no colour,1,Clifton,1,7
+1303,Quinton Close,FFFFFF,no colour,1,Clifton,1,7
+1304,Alma Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,6
+1305,Randolph Street,C1AFE5,lilac,8,Carlton / Bakersfield,6,6
+1306,"Carlton Rd, St. Matthias Rd",C1AFE5,lilac,8,Carlton / Bakersfield,6,6
+1307,St Chads Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,6
+1308,Handel Street,C1AFE5,lilac,8,Carlton / Bakersfield,6,6
+1309,Marmion Road,C1AFE5,lilac,8,Carlton / Bakersfield,6,0
+1310,Lower Eldon Street,CD202C,red,32,City centre / Sneinton,7,6
+1311,Meadow Lane (2),CD202C,red,32,City centre / Sneinton,7,6
+1312,"Colwick Road, Trent Lane",CD202C,red,32,City centre / Sneinton,7,6
+1313,Lyndhurst Road,CD202C,red,32,City centre / Sneinton,7,6
+1314,Colwick Crossing,CD202C,red,32,City centre / Sneinton,7,6
+1315,Trent Lane,CD202C,red,32,City centre / Sneinton,7,6
+1316,Pennyfoot Street,CD202C,red,32,City centre / Sneinton,7,6
+1317,Eyre Street,CD202C,red,13,Bakersfield / Sneinton,7,6
+1318,"Sneinton Rd, Windmill Lane",CD202C,red,13,Bakersfield / Sneinton,7,6
+1319,Lord Nelson Street,CD202C,red,13,Bakersfield / Sneinton,7,6
+1320,Sandringham Road,CD202C,red,13,Bakersfield / Sneinton,7,6
+1321,Edale Road,CD202C,red,13,Bakersfield / Sneinton,7,6
+1322,Skipton Circus,CD202C,red,13,Bakersfield / Sneinton,7,0
+1323,"Sneinton Dale, Cardale Rd",CD202C,red,13,Bakersfield / Sneinton,7,0
+1324,"Dale Street, Windmill Lane",CD202C,red,13,Bakersfield / Sneinton,7,6
+1325,Lees Hill Street,CD202C,red,32,City centre / Sneinton,7,6
+1326,Racecourse Road (2),6AADE4,sky blue,32,City centre / Sneinton,7,6
+1327,Virgin Media,6AADE4,sky blue,32,City centre / Sneinton,7,6
+1328,"Daleside Rd, Trent La",6AADE4,sky blue,32,City centre / Sneinton,7,6
+1329,Poulton Drive,6AADE4,sky blue,32,City centre / Sneinton,7,6
+1330,Southwell Road,CD202C,red,32,City centre / Sneinton,7,6
+1331,Lace Way,6AADE4,sky blue,32,City centre / Sneinton,7,6
+1332,City Link (east),6AADE4,sky blue,32,City centre / Sneinton,7,6
+1333,Lady Bay Retail Park,6AADE4,sky blue,32,City centre / Sneinton,7,6
+1334,"Strelley Road, ASDA",3FCFD5,turquoise,7,Bilborough,4,14
+1335,Helston Drive,3FCFD5,turquoise,7,Bilborough,4,14
+1336,St Michaels Ave,E37222,orange,7,Bilborough,4,14
+1337,"Strelley Rd, Melbury Rd",3FCFD5,turquoise,7,Bilborough,4,14
+1338,"Moor Road, The Rose",3FCFD5,turquoise,7,Bilborough,4,14
+1339,Morris Road,3FCFD5,turquoise,7,Bilborough,4,14
+1340,"Strelley, Flamsteed Rd",3FCFD5,turquoise,7,Bilborough,4,14
+1341,Moor Road,E37222,orange,7,Bilborough,4,14
+1342,"Princess Blvd, Greymede Av",3FCFD5,turquoise,7,Bilborough,4,14
+1343,Underwood Mews,3FCFD5,turquoise,7,Bilborough,4,14
+1344,"Hoewood Rd, Bacton Ave",FED100,yellow,31,Bulwell,4,15
+1345,"Hoewood Rd, Bardney Dr",FED100,yellow,31,Bulwell,4,15
+1346,Catherine Close,FED100,yellow,31,Bulwell,4,15
+1347,Aldi,FED100,yellow,31,Bulwell,4,15
+1348,Camberley Road,FED100,yellow,31,Bulwell,4,15
+1349,Stoney Houghton Gardens,FED100,yellow,31,Bulwell,4,15
+1350,Corben Gardens,FED100,yellow,31,Bulwell,4,15
+1351,Rowan Gardens (out),FED100,yellow,31,Bulwell,4,15
+1352,"Snape Wood, Rowan Gdns (in)",FED100,yellow,31,Bulwell,4,15
+1353,Stoney Houghton Gdns.,FED100,yellow,31,Bulwell,4,15
+1354,"Sellers Wd Dr, Camberley Rd",FED100,yellow,31,Bulwell,4,15
+1355,Bardney Drive,FED100,yellow,31,Bulwell,4,15
+1356,Dabell Avenue,FED100,yellow,31,Bulwell,4,15
+1357,Coop Distribution Centre,FED100,yellow,31,Bulwell,4,15
+1358,"Blenheim Ind Est, Widdowson Close",FED100,yellow,31,Bulwell,4,15
+1359,Sellers Wood Drive (2),FED100,yellow,31,Bulwell,4,15
+1360,Subway,FED100,yellow,31,Bulwell,4,15
+1361,Dabell Avenue (2),FED100,yellow,31,Bulwell,4,15
+1362,"City, Victoria Centre T1",935E3A,brown,27,City centre / New Basford,9,6
+1363,"City, Victoria Centre T2",935E3A,brown,27,City centre / New Basford,9,6
+1364,"City, Victoria Centre T3",FED100,yellow,27,City centre / New Basford,9,6
+1365,"City, Victoria Centre T4",FED100,yellow,27,City centre / New Basford,9,6
+1366,"Victoria Ctr, Rose of England T5",FFFFFF,no colour,27,City centre / New Basford,9,6
+1367,"Victoria Ctr, Rose of England T6",92D400,lime,27,City centre / New Basford,9,6
+1368,"City, Cornerhouse T7",002663,navy,25,City centre,15,6
+1369,Duke Of St Albans,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1370,Old Farm Road,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1371,"Old Farm Rd, Knights Close",522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1372,Stacey Avenue,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1373,"Ridgeway, Tesco",935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1374,Flaxton Way,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1375,Bradwell Drive West,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1376,"Bewcastle Rd, Duke Of St Albans",522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1377,Edern Close,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1378,"Parkview Rd, Ridge Way",935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1379,Top Valley Social Club,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1380,Bradwell Drive East,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1381,Verder Grove,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1382,Parkvale Academy,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1383,Crossfield Drive,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1384,"Ridgeway, Crossfield Dr",522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1385,Kyle View,522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1386,Muirfield Road (2),522398,purple,14,Bestwood Park Estate / Top Valley,10,15
+1387,Stevenholme Cres,935E3A,brown,14,Bestwood Park Estate / Top Valley,10,15
+1388,"City, Upper Parliament St U2",DA487E,pink,25,City centre,15,6
+1389,"City, Upper Parliament St U3",3FCFD5,turquoise,25,City centre,15,6
+1390,"City, Upper Parliament St U5",002663,navy,25,City centre,15,6
+1391,University Boulevard,FFFFFF,no colour,6,Dunkirk,3,3
+1392,University South Entrance (UN04),FFFFFF,no colour,6,Dunkirk,3,3
+1393,"Dunkirk, Lace Street",E37222,orange,6,Dunkirk,3,6
+1394,Uni S Entrance,FFFFFF,no colour,6,Dunkirk,3,3
+1395,Tennis Centre,FFFFFF,no colour,6,Dunkirk,3,3
+1396,Paddling Pool,FFFFFF,no colour,6,Dunkirk,3,3
+1398,"Derby Road, Charles Avenue",E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1399,Wollaton Park Gates,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1400,Lenton Hall,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1401,Uni North Entrance,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1402,Charles Avenue,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1403,Winster Close,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1404,Uni West Gate,E37222,orange,6,Dunkirk,3,3
+1405,Manton Crescent,E37222,orange,6,Dunkirk,3,3
+1406,"Woodside Rd, Hathern Green",E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1407,Derby Road,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1408,"Cut Through La, George Green Liby",E37222,orange,6,Dunkirk,3,3
+1409,"Cut Through Lane, Library Rd",005581,sea blue,6,Dunkirk,3,3
+1410,West Entrance,FFFFFF,no colour,6,Dunkirk,3,3
+1411,Arts Centre,E37222,orange,6,Dunkirk,3,3
+1412,"Univ Campus, Portland Hill",E37222,orange,6,Dunkirk,3,3
+1413,"University Park Campus, East Dr",E37222,orange,6,Dunkirk,3,3
+1414,"University Park, East Drive",005581,sea blue,6,Dunkirk,3,3
+1415,"Beeston Lane, History",005581,sea blue,6,Dunkirk,3,3
+1416,"Beeston La, East Mids Conf Ctr",005581,sea blue,6,Dunkirk,3,3
+1417,Derby Hall,005581,sea blue,6,Dunkirk,3,3
+1418,Lenton and Wortley Hall,005581,sea blue,6,Dunkirk,3,3
+1419,Greenfield Street,E37222,orange,6,Dunkirk,3,3
+1420,"City, Victoria Centre V1",CD202C,red,32,City centre / Sneinton,7,6
+1421,"City, Victoria Centre V2",00A1DE,blue,32,City centre / Sneinton,7,6
+1422,"City, Victoria Centre V3",C1AFE5,lilac,32,City centre / Sneinton,7,6
+1423,"City, Victoria Centre V4",C1AFE5,lilac,32,City centre / Sneinton,7,6
+1424,"City, Victoria Centre V5",CD202C,red,32,City centre / Sneinton,7,6
+1425,"City, Victoria Centre W1",E37222,orange,25,City centre,15,6
+1426,"City, Victoria Centre W2",3FCFD5,turquoise,25,City centre,15,6
+1427,"City, Victoria Centre W3",007A4D,green,25,City centre,15,6
+1428,"City, Victoria Centre W4",007A4D,green,25,City centre,15,6
+1429,Wilford Green,002663,navy,21,West Bridgford,13,7
+1430,Clifton Bridge South,002663,navy,21,West Bridgford,13,7
+1431,Harvester PH,002663,navy,21,West Bridgford,13,7
+1432,Wilford Lane Tram Stop,002663,navy,21,West Bridgford,13,7
+1433,Radford Road,B5B6B3,grey,7,Bilborough,5,14
+1434,Newport Drive,B5B6B3,grey,7,Bilborough,5,14
+1435,"Western Blvd, Nuthall Rd",B5B6B3,grey,7,Bilborough,5,14
+1436,Newlyn Drive,B5B6B3,grey,7,Bilborough,5,14
+1437,"Western Blvd, Bluecoat Sch",B5B6B3,grey,7,Bilborough,5,14
+1438,"Western Blvd, Newlyn Drive",B5B6B3,grey,7,Bilborough,5,14
+1439,Western Boulevard,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1440,"Nuthall Rd, Basford Rd",3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1441,"Nuthall Rd, Bar Lane",3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1442,Basford Road (2),3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1443,"Nuthall Rd, The Whitemoor",3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1444,Aspley Lane,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1445,The Whitemoor,3FCFD5,turquoise,26,Bell's Lane Estate,4,14
+1446,"Wollaton Rd, Ringwood Cres",DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1447,Eton Grove,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1448,Brendon Road,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1449,Wollaton Hall,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1450,Rectory Gardens,DA487E,pink,28,Wollaton Park / Beechdale,5,3
+1451,"Wollaton, Admiral Rodney",DA487E,pink,28,Wollaton Park / Beechdale,5,3
+1452,Parkside,DA487E,pink,28,Wollaton Park / Beechdale,5,3
+1453,Bramcote Drive,DA487E,pink,28,Wollaton Park / Beechdale,5,3
+1454,Arleston Drive,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1455,Humberston Road,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1456,Wharfedale,DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+1457,Grangewood Road,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1458,"Rosedale Dr, Wollaton Vale",DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+1459,"Wollaton Va, Rosedale Dr",E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1460,"Wollaton Va, Grangewood Rd",E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1461,"Wollaton Rd, Rectory Gdns",DA487E,pink,28,Wollaton Park / Beechdale,5,3
+1462,Old Coach Road,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1463,Ringwood Crescent,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1464,"Middleton Blvd, Jubilee Campus",B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+1465,Hawton Crescent,B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+1466,Scalford Drive,B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+1467,Wollaton Hall Dr,B5B6B3,grey,6,Dunkirk,3,14
+1468,"Middleton Blvd, Oundle Dr",B5B6B3,grey,6,Dunkirk,3,3
+1469,Jubilee Campus (2),B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+1470,"Western Blvd, The Crown",DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1471,"Wollaton Rd, Jubilee Campus",DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1472,Marchwood Close,DA487E,pink,28,Wollaton Park / Beechdale,5,14
+1473,Firbeck Academy,E37222,orange,7,Bilborough,5,3
+1474,Bramcote Lane,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1475,Sheraton Drive,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1476,Wollaton Rise,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1477,Parkside Rise,E37222,orange,4,Lenton Abbey / Wollaton Vale,5,3
+1478,Parkside (2),E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1479,The Priory,E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1480,"Wollaton Vale, The Priory",E37222,orange,4,Lenton Abbey / Wollaton Vale,3,3
+1481,"Woodhall Rd, Hollinwell Ave",FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1482,"Elvaston Rd, Lambourne Dr",FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1483,Woodyard Lane,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1484,Hallowell Drive,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1485,"Torvill Dr, Courtney Close",FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1486,Dean Close,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1487,Bridge Road,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,3
+1488,Brendon Road (2),FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1489,Woodhall Road,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1490,Sydney Road,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1491,Coventry Lane,E37222,orange,7,Bilborough,5,3
+1492,Hemlock Stone,DA487E,pink,28,Wollaton Park / Beechdale,5,3
+1493,Bramcote Lane Shops,DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+1494,Grangewood Road (2),DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+1495,Grangewood Court,DA487E,pink,4,Lenton Abbey / Wollaton Vale,5,3
+1496,"Middleton Blvd, Hawton Cres",B5B6B3,grey,28,Wollaton Park / Beechdale,5,14
+1497,Far Rye,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,14
+1498,Birdsall Avenue,FFFFFF,no colour,28,Wollaton Park / Beechdale,5,3
+1499,Kevin Road,FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,5,3
+1500,Humberston Road (2),FFFFFF,no colour,4,Lenton Abbey / Wollaton Vale,5,3
+1501,"City, Mount Street X2",002663,navy,25,City centre,15,6
+1502,Cathedral,DA487E,pink,25,City centre,15,6
+1503,Wollaton Street,3FCFD5,turquoise,25,City centre,15,6
+1504,Talbot Street,DA487E,pink,25,City centre,15,6
+1505,Tollhouse Hill,3FCFD5,turquoise,25,City centre,15,6
+1506,Clarendon Street,DA487E,pink,25,City centre,15,6

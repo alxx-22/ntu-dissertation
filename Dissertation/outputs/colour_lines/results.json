@@ -1,0 +1,216 @@
+{
+ "colour_classes": 16,
+ "colours": 15,
+ "stops_with_no_colour": 393,
+ "louvain_K_resolution": 0.19809265301592865,
+ "random_graph_Q": {
+  "er": 0.7111333049099363,
+  "configuration": 0.767113116630946
+ },
+ "scores": {
+  "communities": {
+   "parts": 34,
+   "inside": 0.9623233908948194,
+   "expected": 0.03495023578001824,
+   "Q": 0.9273731551148015,
+   "Q_buses_a_day": 0.882565158392627,
+   "Q_if_no_link_crossed": 0.9650497642199818,
+   "nmi_with_communities": 1.0,
+   "ari_with_communities": 1.0,
+   "nmi_with_colour_lines": 0.5797718877998692,
+   "nmi_with_commuting_zones": 0.4766164851308953,
+   "nmi_with_catchments": 0.7283652948053901
+  },
+  "louvain_K": {
+   "parts": 16,
+   "inside": 0.9790685504971219,
+   "expected": 0.07139242606836238,
+   "Q": 0.9076761244287594,
+   "Q_buses_a_day": 0.87049570160835,
+   "Q_if_no_link_crossed": 0.9286075739316376,
+   "nmi_with_communities": 0.8382128071439364,
+   "ari_with_communities": 0.565030319166446,
+   "nmi_with_colour_lines": 0.576439903515199,
+   "nmi_with_commuting_zones": 0.49078831013048396,
+   "nmi_with_catchments": 0.7036337356172989
+  },
+  "kmeans_34": {
+   "parts": 34,
+   "inside": 0.9152276295133438,
+   "expected": 0.04361279994830118,
+   "Q": 0.8716148295650428,
+   "Q_buses_a_day": 0.835520535210096,
+   "Q_if_no_link_crossed": 0.9563872000516989,
+   "nmi_with_communities": 0.7472585723842591,
+   "ari_with_communities": 0.4508756002662296,
+   "nmi_with_colour_lines": 0.5015150733169175,
+   "nmi_with_commuting_zones": 0.4884574975896123,
+   "nmi_with_catchments": 0.7059353370449305
+  },
+  "catchments": {
+   "parts": 34,
+   "inside": 0.8895866038723181,
+   "expected": 0.05898676340479435,
+   "Q": 0.830599840467524,
+   "Q_buses_a_day": 0.8070106066625563,
+   "Q_if_no_link_crossed": 0.9410132365952056,
+   "nmi_with_communities": 0.7283652948053898,
+   "ari_with_communities": 0.38781645963127304,
+   "nmi_with_colour_lines": 0.5115168423704866,
+   "nmi_with_commuting_zones": 0.48915216902468117,
+   "nmi_with_catchments": 1.0
+  },
+  "kmeans_K": {
+   "parts": 16,
+   "inside": 0.9497645211930926,
+   "expected": 0.0966465320580593,
+   "Q": 0.8531179891350333,
+   "Q_buses_a_day": 0.7898008243911869,
+   "Q_if_no_link_crossed": 0.9033534679419407,
+   "nmi_with_communities": 0.6990145582428717,
+   "ari_with_communities": 0.36279279383513324,
+   "nmi_with_colour_lines": 0.46174070300433084,
+   "nmi_with_commuting_zones": 0.5494965329235134,
+   "nmi_with_catchments": 0.6661736716507873
+  },
+  "msoas": {
+   "parts": 83,
+   "inside": 0.7739403453689168,
+   "expected": 0.01580743395051536,
+   "Q": 0.758132911418402,
+   "Q_buses_a_day": 0.7120414020879332,
+   "Q_if_no_link_crossed": 0.9841925660494847,
+   "nmi_with_communities": 0.7503672673381695,
+   "ari_with_communities": 0.361960510448095,
+   "nmi_with_colour_lines": 0.5115991789104987,
+   "nmi_with_commuting_zones": 0.47276754752863875,
+   "nmi_with_catchments": 0.70591023217458
+  },
+  "colour_lines": {
+   "parts": 16,
+   "inside": 0.8534798534798534,
+   "expected": 0.10700943421284305,
+   "Q": 0.7464704192670105,
+   "Q_buses_a_day": 0.8033638862353817,
+   "Q_if_no_link_crossed": 0.892990565787157,
+   "nmi_with_communities": 0.5797718877998692,
+   "ari_with_communities": 0.19674270095407723,
+   "nmi_with_colour_lines": 1.0,
+   "nmi_with_commuting_zones": 0.3300597748589548,
+   "nmi_with_catchments": 0.5115168423704867
+  },
+  "colour_lines_split": {
+   "parts": 36,
+   "inside": 0.837257980115123,
+   "expected": 0.05365189991787884,
+   "Q": 0.7836060801972444,
+   "Q_buses_a_day": 0.8070983154505339,
+   "Q_if_no_link_crossed": 0.9463481000821211,
+   "nmi_with_communities": 0.6700158682953103,
+   "ari_with_communities": 0.32165950602748944,
+   "nmi_with_colour_lines": 0.8883534095996813,
+   "nmi_with_commuting_zones": 0.4083377389251087,
+   "nmi_with_catchments": 0.5755959818999375
+  },
+  "communities_buses": {
+   "parts": 34,
+   "inside": 0.9314495028780743,
+   "expected": 0.03818291797659369,
+   "Q": 0.8932665849014809,
+   "Q_buses_a_day": 0.903964469088456,
+   "Q_if_no_link_crossed": 0.9618170820234063,
+   "nmi_with_communities": 0.805401490494515,
+   "ari_with_communities": 0.5562607285932736,
+   "nmi_with_colour_lines": 0.6402019570622749,
+   "nmi_with_commuting_zones": 0.4687106046851673,
+   "nmi_with_catchments": 0.7161062565997147
+  },
+  "commuting_bus": {
+   "parts": 5,
+   "inside": 0.9429618001046572,
+   "expected": 0.246512588853921,
+   "Q": 0.6964492112507363,
+   "Q_buses_a_day": 0.6353577842833404,
+   "Q_if_no_link_crossed": 0.753487411146079,
+   "nmi_with_communities": 0.4766164851308954,
+   "ari_with_communities": 0.14576179465207098,
+   "nmi_with_colour_lines": 0.33005977485895477,
+   "nmi_with_commuting_zones": 1.0,
+   "nmi_with_catchments": 0.48915216902468106
+  },
+  "louvain_5": {
+   "parts": 5,
+   "inside": 0.9916274201988488,
+   "expected": 0.22098711883416974,
+   "Q": 0.770640301364679,
+   "Q_buses_a_day": 0.7309926440672593,
+   "Q_if_no_link_crossed": 0.7790128811658302,
+   "nmi_with_communities": 0.5900713520106831,
+   "ari_with_communities": 0.20572085464037837,
+   "nmi_with_colour_lines": 0.4340265269214698,
+   "nmi_with_commuting_zones": 0.5191288156041889,
+   "nmi_with_catchments": 0.5411837458608508
+  },
+  "kmeans_5": {
+   "parts": 5,
+   "inside": 0.9822082679225537,
+   "expected": 0.37975355983878073,
+   "Q": 0.602454708083773,
+   "Q_buses_a_day": 0.5278740816089382,
+   "Q_if_no_link_crossed": 0.6202464401612193,
+   "nmi_with_communities": 0.4347591749662869,
+   "ari_with_communities": 0.09194407358249561,
+   "nmi_with_colour_lines": 0.28424562986309243,
+   "nmi_with_commuting_zones": 0.40824749865115806,
+   "nmi_with_catchments": 0.4231538751785782
+  },
+  "districts": {
+   "parts": 7,
+   "inside": 0.968079539508111,
+   "expected": 0.331066854951134,
+   "Q": 0.6370126845569769,
+   "Q_buses_a_day": 0.4786396186776614,
+   "Q_if_no_link_crossed": 0.668933145048866,
+   "nmi_with_communities": 0.4866646315437551,
+   "ari_with_communities": 0.11462063601014284,
+   "nmi_with_colour_lines": 0.3034342349909822,
+   "nmi_with_commuting_zones": 0.5594984916429929,
+   "nmi_with_catchments": 0.49451298681985434
+  }
+ },
+ "coloured_stops_only": {
+  "stops": 1103,
+  "nmi_colour_lines_vs_communities": 0.6402682068074905,
+  "nmi_kmeans_K_vs_communities": 0.6758565201707109,
+  "nmi_louvain_K_vs_colour_lines": 0.6436059576477948,
+  "nmi_kmeans_K_vs_colour_lines": 0.5049488683535188
+ },
+ "links_between_parts": {
+  "colour_lines": {
+   "links_between_parts": 280,
+   "share_within_1km_of_centre": 0.24285714285714285,
+   "share_within_2km_of_centre": 0.26785714285714285,
+   "share_within_3km_of_centre": 0.3607142857142857,
+   "share_touching_no_colour": 0.2857142857142857
+  },
+  "communities": {
+   "links_between_parts": 72,
+   "share_within_1km_of_centre": 0.09722222222222222,
+   "share_within_2km_of_centre": 0.2222222222222222,
+   "share_within_3km_of_centre": 0.2916666666666667
+  },
+  "kmeans_K": {
+   "links_between_parts": 96,
+   "share_within_1km_of_centre": 0.0,
+   "share_within_2km_of_centre": 0.07291666666666667,
+   "share_within_3km_of_centre": 0.4166666666666667
+  },
+  "all_links": {
+   "share_within_1km_of_centre": 0.08058608058608059,
+   "share_within_2km_of_centre": 0.13762428048142333,
+   "share_within_3km_of_centre": 0.22291993720565148
+  }
+ },
+ "lines_split_over_3_or_more_communities": 12,
+ "communities_mixing_2_or_more_lines": 21
+}
