@@ -5,7 +5,7 @@ Each numbered section starts a new page, the contents list links to the sections
 PDF has bookmarks. The slide pictures come from `../deck/previews/`. The fonts are DejaVu
 Sans and DejaVu Sans Mono, which have every maths symbol the pack uses.
 
-Needs the Python package `markdown`, and Node.js with Playwright and its Chromium. Run from
+Needs the Python packages `markdown` and `pypdf`, and Node.js with Playwright and its Chromium. Run from
 the Dissertation folder:
 
     <python with markdown> -I presentation/revision/make_pdf.py
@@ -18,6 +18,8 @@ import tempfile
 from pathlib import Path
 
 import markdown
+from pypdf import PdfReader, PdfWriter
+from pypdf.generic import NameObject, TextStringObject
 
 HERE = Path(__file__).resolve().parent
 SRC = HERE / "Revision pack.md"
@@ -65,7 +67,30 @@ def html_body(text: str) -> str:
     body = re.sub(r'<p><strong>(Q\d+\.)', r'<p class="q"><strong>\1', body)              # questions
     body = re.sub(r'<p><strong>(\d+ · )', r'<p class="slide"><strong>\1', body)          # slide blocks
     body = body.replace("<li>☐ ", '<li class="check">☐ ')                              # box, no bullet
+    body = re.sub(r'<td>(\d:\d\d–\d:\d\d)</td>', r'<td style="white-space: nowrap">\1</td>', body)  # flight-plan times
     return body
+
+
+def fix_bookmarks(pdf: Path, text: str) -> None:
+    """Chromium drops the space where a heading wraps onto a second line ("Monday'stalk").
+    Put each bookmark's title back to its heading's own text."""
+    squash = lambda t: re.sub(r"\s+", "", t)
+    want = {squash(h): h for h in re.findall(r"^#{1,3} (.+)$", text, re.M)}
+    w = PdfWriter(clone_from=PdfReader(pdf))
+
+    def walk(node) -> None:
+        while node is not None:
+            node = node.get_object()
+            title = want.get(squash(str(node["/Title"])))
+            if title:
+                node[NameObject("/Title")] = TextStringObject(title)
+            if "/First" in node:
+                walk(node["/First"])
+            node = node.get("/Next")
+
+    if "/Outlines" in w._root_object:
+        walk(w._root_object["/Outlines"].get_object().get("/First"))
+    w.write(pdf)
 
 
 def main() -> None:
@@ -93,6 +118,7 @@ const {{ chromium }} = require('playwright');
         script = Path(tmp) / "print.js"
         script.write_text(js, encoding="utf-8")
         subprocess.run(["node", str(script), str(page), str(PDF)], check=True)
+    fix_bookmarks(PDF, SRC.read_text(encoding="utf-8"))
     print(f"{PDF.name}: {PDF.stat().st_size / 1e6:.1f} MB")
 
 

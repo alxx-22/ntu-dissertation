@@ -1,6 +1,6 @@
 # Episode 1: The story of the talk
 
-*The whole talk in one go: the question, the seven slides and their timings, and the backups. About 7 minutes.*
+*The whole talk in one go: the question, the seven slides and their timings, and the backups. About 8 minutes.*
 
 **Emma:** Hello, and welcome to your revision podcast for Monday's talk. I'm Emma.
 

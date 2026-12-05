@@ -1,6 +1,6 @@
 # Episode 2: The graph, the diameter and betweenness
 
-*Slides 2 and 3: how the timetable becomes a graph, degrees against Poisson, the weights, shortest paths, the diameter and betweenness. About 11 minutes.*
+*Slides 2 and 3: how the timetable becomes a graph, degrees against Poisson, the weights, shortest paths, the diameter and betweenness. About 13 minutes.*
 
 **Emma:** Episode two: the graph itself, and the first measures. That's slides two and three.
 

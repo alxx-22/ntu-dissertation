@@ -756,7 +756,7 @@ OpenStreetMap stores each tram line in each direction as a route relation listin
 
 **Why stops as nodes rather than routes?** We use both. Stops as nodes (L-space) describe the physical network: roads, chains and the river. Routes (P-space) describe the passenger's view, the number of changes. They answer different questions.
 
-**Why merge stops within 200 m?** The feed has a separate point for each side of the road and each stand. Unmerged, one place becomes several nodes and paths look longer than they are. Merging same-named points within 200 m joins them without joining different places, and the top of the betweenness ranking was the same under other merging rules.
+**Why merge stops within 200 m?** The feed has a separate point for each side of the road and each stand. Unmerged, one place becomes several nodes and paths look longer than they are. Merging same-named points within 200 m joins them without joining different places. Under two other rules (merging everything within 100 m, and no merging) the exact top ten changes, but stops on the corridor from the city centre over Trent Bridge lead every time (`outputs/first_look/summary.md`).
 
 **σ = 26, so isn't it a small world?** No. σ is big only because a random graph's clustering is almost zero, while the paths are 4.5 times longer than random. Stop to stop it is a large world; route to route, with 1.67 changes on average, it is a small one.
 

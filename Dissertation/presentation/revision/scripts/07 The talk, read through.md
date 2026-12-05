@@ -1,6 +1,6 @@
 # Episode 7: The talk, read through
 
-*Slides 1 to 7, read from the speaker notes, so you can hear how the talk flows. About 9 minutes. Listen once, then try saying each slide yourself before George does.*
+*Slides 1 to 7, read from the speaker notes, so you can hear how the talk flows. About 10 minutes. Listen once, then try saying each slide yourself before George does.*
 
 **Emma:** Episode seven: the talk itself. George will read the script from your speaker notes, slide by slide, the way you might deliver it. On the day you'll be pointing at figures too, so you'll take a bit longer than he does. A good way to use this episode: the second time through, pause after I announce each slide, say it yourself in your head, then play George's version.
 

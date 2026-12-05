@@ -1,6 +1,6 @@
 # Episode 6: The quotient graph, the plan and the bigger picture
 
-*Slide 7 and backup 8: the quotient graph and why it keeps Q, the resolution limit, the plan and its maths, the caveats to say out loud, why the work matters, and how to handle questions. About 10 minutes.*
+*Slide 7 and backup 8: the quotient graph and why it keeps Q, the resolution limit, the plan and its maths, the caveats to say out loud, why the work matters, and how to handle questions. About 8 minutes.*
 
 **Emma:** Episode six. We'll cover the quotient graph, which is your first backup slide, then the plan on slide seven, and finish with how to handle the questions.
 

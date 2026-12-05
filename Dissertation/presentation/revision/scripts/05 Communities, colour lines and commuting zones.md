@@ -1,6 +1,6 @@
 # Episode 5: Communities, colour lines and commuting zones
 
-*Slide 6, with backups 8, 9 and 10: modularity, Louvain and Leiden, why random graphs score high too, comparing splits fairly, NMI, NCT's colour lines, the census commuting zones and the workplace catchments. About 12 minutes.*
+*Slide 6, with backups 8, 9 and 10: modularity, Louvain and Leiden, why random graphs score high too, comparing splits fairly, NMI, NCT's colour lines, the census commuting zones and the workplace catchments. About 13 minutes.*
 
 **Emma:** Episode five: communities. This is slide six, the longest slide and the climax of the talk.
 

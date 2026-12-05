@@ -1,6 +1,6 @@
 # Episode 4: Real against random
 
-*Slide 5, with backups 13, 14 and 15: paths, clustering, the busiest link, algebraic connectivity, random failures and the percolation theory behind them, and P-space as a small world. About 10 minutes.*
+*Slide 5, with backups 13, 14 and 15: paths, clustering, the busiest link, algebraic connectivity, random failures and the percolation theory behind them, and P-space as a small world. About 11 minutes.*
 
 **Emma:** Episode four: the real network against the random graphs. Slide five, plus the backups behind it.
 

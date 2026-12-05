@@ -8,7 +8,7 @@ This pack goes with the eight podcast episodes in `podcast/`. It has every slide
 
 Download these to your phone while you still have a connection:
 
-- [ ] The eight MP3s in `presentation/revision/podcast/` (about 90 minutes in total; any music or podcast app plays them offline).
+- [ ] The eight MP3s in `presentation/revision/podcast/` (1 hour 41 minutes in total; any music or podcast app plays them offline).
 - [ ] This PDF.
 - [ ] The deck, `presentation/Nottingham buses against random graphs - 7 slides.pptx`. The PowerPoint app opens it offline, speaker notes included; section 3 of this pack also has a picture of every slide.
 
@@ -18,13 +18,13 @@ Also take headphones, and a pen and paper for the exercises in section 7.
 
 | Time | What |
 | --- | --- |
-| 0:00–0:35 | Episodes 1–3: the story, the graph and betweenness, the maths (30 min). Then read section 3 |
-| 0:35–1:15 | Episodes 4–6: real against random, communities, the plan (32 min). Then skim section 4 |
-| 1:15–2:00 | Section 5 with a pen: redo the derivations yourself. Then the exercises in section 7 |
-| 2:00–2:35 | Episode 8, the question drill. Tick the questions you got wrong in section 6 |
-| 2:35–3:05 | Re-read the answers you ticked. Play episode 8 again if there were many |
-| 3:05–3:45 | Episode 7, the talk read through. Then go through section 3 slide by slide, saying each one in your head against a stopwatch |
-| 3:45–4:00 | Rest. Read section 3 and section 8 once more |
+| 0:00–0:45 | Episodes 1–3: the story, the graph and betweenness, the maths (33 min). Then look through section 3 |
+| 0:45–1:25 | Episodes 4–6: real against random, communities, the plan (32 min). Then skim section 4 |
+| 1:25–2:05 | Section 5 with a pen: redo the derivations yourself. Then the exercises in section 7 |
+| 2:05–2:35 | Episode 8, the question drill (26 min). Tick the questions you got wrong in section 6 |
+| 2:35–3:00 | Re-read the answers you ticked. Play episode 8 again if there were many |
+| 3:00–3:45 | Episode 7, the talk read through (10 min). Then go through section 3 slide by slide, saying each one in your head against a stopwatch |
+| 3:45–4:00 | Rest. Read sections 3 and 8 once more |
 
 ## 3. The talk, slide by slide
 
@@ -285,7 +285,7 @@ A vertex is a bus stop, with the two sides of a road merged into one stop. An ed
 
 **Q2. Why merge stops within 200 metres?**
 
-The timetable has a separate point for each side of the road and each stand. Unmerged, one place becomes several vertices and paths look longer than they are. Merging points with the same name within 200 metres joins them without joining different places, and the top of the betweenness ranking was the same under other merging rules.
+The timetable has a separate point for each side of the road and each stand. Unmerged, one place becomes several vertices and paths look longer than they are. Merging points with the same name within 200 metres joins them without joining different places. I checked two other rules, merging everything within 100 metres and not merging at all: the exact top ten changes, but every time it is led by stops on the corridor from the city centre over Trent Bridge.
 
 **Q3. Why do 63% of stops have exactly two neighbours, and what would a random graph give?**
 
