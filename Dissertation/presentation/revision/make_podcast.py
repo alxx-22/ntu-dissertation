@@ -8,8 +8,9 @@ written pack always match.
 
 The written scripts keep the right spelling. The voice reads a copy made by `say` below:
 numbers become words ("1,496" is read "one thousand four hundred and ninety-six", "0.93" is
-"nought point nine three", "2011" is "twenty eleven"), and a few names are respelled (SAY),
-for example Laplacian as "Laplace-ian".
+"nought point nine three", "2011" is "twenty eleven", but "0.001" is "zero point zero zero one",
+because the voice tends to add an extra "nought" to "nought nought"), and a few names are
+respelled (SAY), for example Laplacian as "Laplace-ian".
 
 The voices are Pocket TTS's `anna` (Emma) and `stuart_bell` (George). The model is random, so
 every line has its own fixed seed: the same text always gives the same audio. A line whose
@@ -103,9 +104,11 @@ def spoken_number(m: re.Match) -> str:
     n = int(whole.replace(",", ""))
     if frac is None and not pct and len(whole) == 4 and 1100 <= n <= 2099:
         return year(n)
-    s = "nought" if n == 0 and frac else words(n)
-    if frac:                                      # 0.70 is read "nought point seven"
-        s += " point " + " ".join(DIGITS[int(d)] for d in (frac.rstrip("0") or "0"))
+    frac = frac and (frac.rstrip("0") or "0")      # 0.70 is read "nought point seven"
+    zero = "zero" if frac and "00" in frac else "nought"   # the voice adds an extra "nought" to "nought nought"
+    s = zero if n == 0 and frac else words(n)
+    if frac:
+        s += " point " + " ".join(zero if d == "0" else DIGITS[int(d)] for d in frac)
     return s + (" per cent" if pct else "")
 
 
