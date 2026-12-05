@@ -9,3 +9,4 @@ Dissertation/data/raw/** -text
 *.docx binary
 *.pptx binary
 *.xlsx binary
+*.mp3 binary
