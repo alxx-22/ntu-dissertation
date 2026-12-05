@@ -34,7 +34,7 @@ Offline revision for the flight home on 6 December: a podcast in eight episodes 
 
 - Every number comes from the deck's speaker notes and the `summary.md` files in `../../outputs/`. The worked answers in section 7 of the pack were checked by hand.
 - The audio was checked by turning slices of it back into text with a speech-recognition model (Whisper) and comparing that with the scripts.
-- For the voice only, a few names are respelled or given their sounds directly (Poisson, Louvain, Leiden, Laplacian, Erdős–Rényi, Dijkstra, Brandes); the written scripts keep the right spelling.
+- For the voice only, numbers are written out as words and a few names are respelled (Laplacian, Erdős–Rényi, Dijkstra, Brandes, Sneinton, Barthélemy); the written scripts keep the right spelling.
 - **None of the references in section 9 of the pack has been checked.** Two of them, Brandes (2001) and Callaway et al. (2000), are in the pack but not on the slides.
 - The scripts, the pack and the voices were all made with AI. They are revision material, not part of the submission, but if the presentation's AI usage form asks how you prepared, include them.
 
@@ -44,21 +44,31 @@ Edit a script or the pack, then rebuild from the `Dissertation` folder. The comm
 
 ### The podcast
 
-Needs Python with `kokoro-onnx` and `soundfile`, and `ffmpeg` on the PATH. It also needs two model files, about 340 MB, which are not in the repo: `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the `model-files-v1.0` release of `thewh1teagle/kokoro-onnx` on GitHub. Put both in one folder outside the repo.
+Needs Python 3.10 or later with `pocket-tts` and `soundfile`, and `ffmpeg` on the PATH. `pocket-tts` brings PyTorch with it; the CPU version is enough. The first run downloads the voice model, about 340 MB, from Hugging Face into its cache folder, outside the repo. No account is needed.
+
+On Linux, install the CPU version of PyTorch first, because the default one is several gigabytes bigger. On Windows the default one is already the CPU version, so only the second command is needed.
 
 ```bash
-python3 -m venv /tmp/tts && /tmp/tts/bin/pip install kokoro-onnx soundfile
+python3 -m venv /tmp/ptts && /tmp/ptts/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu
 ```
 
 ```bash
-/tmp/tts/bin/python -I presentation/revision/make_podcast.py --models /path/to/model/folder
+/tmp/ptts/bin/pip install pocket-tts soundfile
 ```
 
-- `--only 03 08` renders just those episodes; `--check` prints what the voice will read, without audio.
+```bash
+/tmp/ptts/bin/python -I presentation/revision/make_podcast.py
+```
+
+- `--only 03 08` renders just those episodes; `--check` prints what the voice will read, without audio; `--workers 2` makes two lines at a time instead of up to four.
+- Each line is saved in a cache folder (`revision-podcast-cache` in the system's temporary folder; `--cache` changes it), so after editing a script only the changed lines are made again. The model is random, but every line has its own fixed seed, so the same text always gives the same audio.
+- A line whose length is far from what its word count predicts, or that stalls in the middle, is made again with the next seed, up to four times.
 - Episode 8 takes its questions from section 6 of `Revision pack.md`, so re-render it after editing the questions.
-- A word the voice gets wrong can be respelled in `SAY` or given its sounds in `PHONEMES`, both near the top of `make_podcast.py`.
-- The voices are `bf_emma` and `bm_george` from Kokoro-82M (Apache 2.0 licence), British English. All eight episodes took 34 minutes on the cloud machine's CPU. The cover picture is `outputs/talk_figures/cover_network.png`, cropped square.
-- Built with kokoro-onnx 0.6.1, onnxruntime 1.32.0, soundfile 0.14.0, numpy 2.5.5 and ffmpeg 6.1.1.
+- The voice reads a copy of the text: numbers are written out as words, British style ("1,496" is "one thousand four hundred and ninety-six", "0.93" is "nought point nine three", "2011" is "twenty eleven"), and a word it gets wrong can be respelled in `SAY`, near the top of `make_podcast.py`.
+- The voices are `anna` (Emma) and `stuart_bell` (George) from Kyutai's Pocket TTS, a 100-million-parameter model that runs on an ordinary CPU. All eight episodes took about 20 minutes on the cloud machine's four CPU cores. The cover picture is `outputs/talk_figures/cover_network.png`, cropped square.
+- Licences (also in each MP3's comment tag): the Pocket TTS code is MIT and its model is CC BY 4.0 (Kyutai). `anna` comes from speaker p228 of the CSTR VCTK Corpus (University of Edinburgh, CC BY 4.0). `stuart_bell` comes from Voice-Zero, a set of LibriVox narrators' voices (CC0).
+- Built with pocket-tts 4.0.1, torch 2.15.0 (CPU), soundfile 0.14.0, numpy 2.5.5 and ffmpeg 6.1.1, on Python 3.13.
+- The first version of the podcast (5 December) used the Kokoro-82M voices `bf_emma` and `bm_george`, which sounded flat. It is still in the git history, with the Kokoro version of `make_podcast.py`, at commit `7b28f68`.
 
 ### The PDF
 
