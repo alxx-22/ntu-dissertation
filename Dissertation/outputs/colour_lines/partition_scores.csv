@@ -9,6 +9,6 @@ colour_lines,NCT colour lines,16,0.8735,0.1052,0.7683,0.8101,0.8948,0.5697,0.186
 colour_lines_split,"NCT colour lines, each uncoloured route on its own",37,0.8569,0.0535,0.8034,0.8136,0.9465,0.6605,0.3197,0.8904,0.4162,0.5847
 communities_buses,Louvain communities weighted by buses a day,32,0.9341,0.0387,0.8954,0.9037,0.9613,0.7813,0.5021,0.6537,0.4811,0.7013
 commuting_bus,Bus-commuting zones (2011 census flows),5,0.9466,0.2498,0.6968,0.6359,0.7502,0.4713,0.1453,0.3399,1.0000,0.4887
-louvain_5,Louvain forced to 5 communities,8,0.9875,0.1617,0.8258,0.7835,0.8383,0.6704,0.2923,0.5241,0.5280,0.6012
+louvain_5,Louvain forced to 5 communities,5,0.9903,0.2433,0.7470,0.6864,0.7567,0.5703,0.1881,0.4135,0.4612,0.5285
 kmeans_5,"k-means, 5 regions",5,0.9830,0.3771,0.6059,0.5297,0.6229,0.4323,0.0951,0.2832,0.4175,0.4094
 districts,Local authority districts,7,0.9681,0.3312,0.6369,0.4771,0.6688,0.4453,0.0997,0.3024,0.5621,0.4813

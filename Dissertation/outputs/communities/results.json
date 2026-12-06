@@ -367,26 +367,26 @@
           "stability_mean_nmi_between_runs": 0.8303926129510714
         },
         "nmi_louvain_vs_leiden": 0.9682446866491176,
-        "resolution_for_same_number_of_bus_communities": 0.07,
-        "bus_communities_at_that_resolution": 8,
+        "resolution_for_same_number_of_bus_communities": 0.04,
+        "bus_communities_at_that_resolution": 5,
         "stop_level": {
           "nmi_with_bus_louvain": 0.4712731615384658,
           "ari_with_bus_louvain": 0.14531559818085138,
-          "nmi_with_bus_louvain_same_size": 0.5280319835042848,
-          "ari_with_bus_louvain_same_size": 0.3998901037219498,
+          "nmi_with_bus_louvain_same_size": 0.4612303750786648,
+          "ari_with_bus_louvain_same_size": 0.30473704890652814,
           "nmi_with_districts": 0.5620617129105457,
           "nmi_with_kmeans_same_size": 0.41749942758986647,
-          "nmi_bus_same_size_with_kmeans_same_size": 0.4824331265900486
+          "nmi_bus_same_size_with_kmeans_same_size": 0.3878275410400142
         },
         "Q_on_bus_graph": {
           "commuting_communities": 0.696847047613695,
-          "bus_communities_same_size": 0.8258056789805572,
+          "bus_communities_same_size": 0.7469873425745782,
           "kmeans_same_size": 0.6059168137637084
         },
         "Q_on_commuting_graph": {
           "commuting_communities": 0.1070337309452633,
           "bus_communities_by_majority_of_stops": -0.026172580288070464,
-          "bus_communities_same_size_by_majority": 0.058390922168390695
+          "bus_communities_same_size_by_majority": 0.046816786151007386
         }
       },
       "all": {
@@ -412,26 +412,26 @@
           "stability_mean_nmi_between_runs": 0.9175535793558202
         },
         "nmi_louvain_vs_leiden": 0.9595580437664426,
-        "resolution_for_same_number_of_bus_communities": 0.03,
-        "bus_communities_at_that_resolution": 5,
+        "resolution_for_same_number_of_bus_communities": 0.04,
+        "bus_communities_at_that_resolution": 4,
         "stop_level": {
           "nmi_with_bus_louvain": 0.43706442233895987,
           "ari_with_bus_louvain": 0.10242224415786126,
-          "nmi_with_bus_louvain_same_size": 0.5104997822638926,
-          "ari_with_bus_louvain_same_size": 0.3471953353873501,
+          "nmi_with_bus_louvain_same_size": 0.5324005815446532,
+          "ari_with_bus_louvain_same_size": 0.4067458890544558,
           "nmi_with_districts": 0.5455026062210572,
           "nmi_with_kmeans_same_size": 0.5436393467688154,
-          "nmi_bus_same_size_with_kmeans_same_size": 0.44713018926325776
+          "nmi_bus_same_size_with_kmeans_same_size": 0.3912369046371204
         },
         "Q_on_bus_graph": {
           "commuting_communities": 0.626677919236372,
-          "bus_communities_same_size": 0.715867985823788,
+          "bus_communities_same_size": 0.7147196649520413,
           "kmeans_same_size": 0.591069842612156
         },
         "Q_on_commuting_graph": {
           "commuting_communities": 0.22326143683244123,
           "bus_communities_by_majority_of_stops": 0.08084081036021325,
-          "bus_communities_same_size_by_majority": 0.1651878230027624
+          "bus_communities_same_size_by_majority": 0.1839223628948555
         }
       }
     }

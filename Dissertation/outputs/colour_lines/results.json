@@ -139,17 +139,17 @@
    "nmi_with_catchments": 0.4887241946161865
   },
   "louvain_5": {
-   "parts": 8,
-   "inside": 0.9874696847210994,
-   "expected": 0.16166400574054238,
-   "Q": 0.8258056789805572,
-   "Q_buses_a_day": 0.7834707115051776,
-   "Q_if_no_link_crossed": 0.8383359942594576,
-   "nmi_with_communities": 0.6703569730195479,
-   "ari_with_communities": 0.2922525615350893,
-   "nmi_with_colour_lines": 0.5240924940436031,
-   "nmi_with_commuting_zones": 0.5280319835042847,
-   "nmi_with_catchments": 0.6011636700121817
+   "parts": 5,
+   "inside": 0.9902991107518189,
+   "expected": 0.24331176817724057,
+   "Q": 0.7469873425745782,
+   "Q_buses_a_day": 0.686372344537485,
+   "Q_if_no_link_crossed": 0.7566882318227595,
+   "nmi_with_communities": 0.5702834969902155,
+   "ari_with_communities": 0.18809812265661677,
+   "nmi_with_colour_lines": 0.41345892055254285,
+   "nmi_with_commuting_zones": 0.4612303750786648,
+   "nmi_with_catchments": 0.5285180483323256
   },
   "kmeans_5": {
    "parts": 5,

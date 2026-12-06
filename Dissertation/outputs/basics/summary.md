@@ -59,7 +59,7 @@ b(v) = Σ σ_st(v)/σ_st over pairs s, t, divided by (n − 1)(n − 2)/2: the s
 | 9 | Trent Bridge, Victoria Embknt | 0.188 | 0.188 | 401 | 5 | 1.7 |
 | 10 | Western Blvd, The Crown | 0.186 | 0.071 | 125 | 4 | 2.8 |
 
-- The busiest stops (Woodborough Road (2), 999 buses a day each) have betweenness 0.020.
+- The busiest stop (Woodborough Road (2), 999 buses a day) has betweenness 0.020.
 - Spearman correlation of betweenness with buses a day: 0.25; with distance from the centre: -0.12; with betweenness in stops: 0.60; with the first look's betweenness: 0.91.
 - Gini coefficient 0.70; 3.0% of stops have betweenness above 0.1.
 

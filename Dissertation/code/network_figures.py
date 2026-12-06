@@ -77,8 +77,10 @@ def main():
             break
     tf.place_labels(m, [(x, y, t.replace("Trent Bridge, Victoria Embknt", "Trent Bridge").replace("City, ", "")) for x, y, t in items],
                     tf.CARD, placed, fs=22)
-    title(fig, w, h, "A quarter of all shortest paths use one corridor",
-          "Victoria Centre to Trent Bridge; edge betweenness by road distance, top 12% of links")
+    i_top = int(np.argmax(eb))
+    top_link = f"{name[E['u'][i_top]]} – {name[E['v'][i_top]]}".replace("City, ", "")
+    title(fig, w, h, f"One link carries {eb.max():.0%} of all shortest paths",
+          f"{top_link}; edge betweenness by road distance, top 12% of links")
     tf.save(fig, out / "fig_edge_betweenness.png", sizes, w, h)
 
     # ------------------------------------------------------------ 2. communities beside NCT colour corridors

@@ -292,11 +292,16 @@ def main():
         P[f"commuting_{mode}"] = stop_comm
         k_target = int(cm.max() + 1)
         # bus communities with the same number of parts: lower Louvain's resolution until the counts match
+        # A run at one resolution can give a different count from another run at the same resolution, so keep
+        # every run, at every resolution on the grid, that has exactly k_target parts, and take the one with the
+        # highest (ordinary) modularity. Only if no run hits k_target exactly, take the closest count.
         grid = np.round(np.r_[np.arange(0.02, 0.2, 0.01), np.arange(0.2, 1.01, 0.05)], 3)
-        counts = {g: int(runs(h, "louvain", resolution=g, n=5, seed=a.seed)[0].max() + 1) for g in grid}
-        g_best = min(grid, key=lambda g: (abs(counts[g] - k_target), -g))
-        coarse_runs = runs(h, "louvain", resolution=g_best, seed=a.seed)
-        coarse = coarse_runs[int(np.argmax([h.modularity(p, resolution=g_best) for p in coarse_runs]))]
+        tried = [(g, p) for g in grid for p in runs(h, "louvain", resolution=g, n=5, seed=a.seed)]
+        exact = [(g, p) for g, p in tried if int(p.max() + 1) == k_target]
+        if not exact:
+            gap = min(abs(int(p.max() + 1) - k_target) for _, p in tried)
+            exact = [(g, p) for g, p in tried if abs(int(p.max() + 1) - k_target) == gap]
+        g_best, coarse = max(exact, key=lambda gp: h.modularity(gp[1]))
         P[f"louvain_coarse_{mode}"] = coarse
         k_geo = kmeans_labels(km_xy, k_target)
         P[f"kmeans_{k_target}_{mode}"] = k_geo

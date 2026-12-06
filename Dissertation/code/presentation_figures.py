@@ -60,7 +60,7 @@ def weighted_graph(gtfs, metrics, out):
     n_bus_in = sum(strict(pos[u]) and strict(pos[v]) for u, v, _ in bus_e)
     ax.legend(handles=[Line2D([], [], color="#2A78D6", lw=4.2 * tf.PT, label="bus link: weight = scheduled minutes"),
                        Line2D([], [], color="#B9BFC9", lw=2 * tf.PT, label="walking link: up to 10 minutes on foot (800 m)"),
-                       Line2D([], [], color=DOT, marker="o", lw=0, ms=4, label="stop (both sides of the road merged)")],
+                       Line2D([], [], color=DOT, marker="o", lw=0, ms=4, label=f"stop (same-name points within {nn.MERGE_RADIUS_M:.0f} m merged)")],
               loc="lower left", frameon=True, facecolor=tf.CARD, edgecolor="none", fontsize=20 * tf.PT)
     x1, y0 = box[1] - 0.12, box[2] + 0.12                        # 500 m scale bar, bottom right
     ax.plot([x1 - 0.5, x1], [y0, y0], color=tf.INK, lw=4 * tf.PT, solid_capstyle="butt", zorder=5)

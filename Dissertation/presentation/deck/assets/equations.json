@@ -19,14 +19,14 @@
  },
  "spearman": {
   "file": "eq_spearman.png",
-  "w": 1616,
-  "h": 508,
+  "w": 2820,
+  "h": 664,
   "em": 160
  },
  "er_mean": {
   "file": "eq_er_mean.png",
   "w": 3992,
-  "h": 532,
+  "h": 536,
   "em": 160
  },
  "nu": {
@@ -38,25 +38,25 @@
  "loops": {
   "file": "eq_loops.png",
   "w": 2672,
-  "h": 564,
+  "h": 560,
   "em": 160
  },
  "p_simple": {
   "file": "eq_p_simple.png",
   "w": 2640,
-  "h": 304,
+  "h": 308,
   "em": 160
  },
  "mean_path": {
   "file": "eq_mean_path.png",
   "w": 1536,
-  "h": 540,
+  "h": 536,
   "em": 160
  },
  "path_random": {
   "file": "eq_path_random.png",
   "w": 2708,
-  "h": 480,
+  "h": 484,
   "em": 160
  },
  "clustering": {
@@ -74,19 +74,13 @@
  "modularity": {
   "file": "eq_modularity.png",
   "w": 2128,
-  "h": 620,
+  "h": 616,
   "em": 160
  },
  "binomial_limit": {
   "file": "eq_binomial_limit.png",
   "w": 4452,
   "h": 516,
-  "em": 160
- },
- "directed_modularity": {
-  "file": "eq_directed_modularity.png",
-  "w": 3108,
-  "h": 648,
   "em": 160
  },
  "critical_fraction": {
@@ -98,7 +92,7 @@
  "nmi": {
   "file": "eq_nmi.png",
   "w": 2536,
-  "h": 492,
+  "h": 496,
   "em": 160
  },
  "er_column": {
@@ -121,14 +115,14 @@
  },
  "triangles": {
   "file": "eq_triangles.png",
-  "w": 3064,
+  "w": 3564,
   "h": 568,
   "em": 160
  },
  "excess": {
   "file": "eq_excess.png",
   "w": 4100,
-  "h": 580,
+  "h": 576,
   "em": 160
  },
  "loops_mean": {

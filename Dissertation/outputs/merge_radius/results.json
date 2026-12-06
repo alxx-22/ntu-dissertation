@@ -1,0 +1,118 @@
+{
+  "date": "20261125",
+  "points_served": 2414,
+  "points_sharing_a_name": 1848,
+  "merge_radius_used_m": 35.0,
+  "nearest_same_name": {
+    "no cap": {
+      "points": 1848,
+      "median_m": 36.73744433252547,
+      "quartiles_m": [
+        18.73456882136325,
+        65.89558893387974
+      ]
+    },
+    "partners within 500 m": {
+      "points": 1824,
+      "median_m": 35.79887356742291,
+      "quartiles_m": [
+        18.533475048274955,
+        64.43063046764246
+      ]
+    },
+    "partners within 200 m": {
+      "points": 1805,
+      "median_m": 35.41739058473984,
+      "quartiles_m": [
+        18.422370333476305,
+        62.939231971084304
+      ]
+    }
+  },
+  "sweep": [
+    {
+      "radius_m": 0,
+      "stops": 2414,
+      "links": 2708,
+      "mean_degree": 2.243579121789561,
+      "share_degree_2": 0.8305716652858326,
+      "clustering": 0.006739785115924304,
+      "triangles": 14,
+      "pieces": 1,
+      "diameter": 111,
+      "mean_path": 37.10240443661457
+    },
+    {
+      "radius_m": 35,
+      "stops": 1964,
+      "links": 2474,
+      "mean_degree": 2.519348268839104,
+      "share_degree_2": 0.6736252545824847,
+      "clustering": 0.028484951346458474,
+      "triangles": 54,
+      "pieces": 1,
+      "diameter": 102,
+      "mean_path": 34.21335957577713
+    },
+    {
+      "radius_m": 50,
+      "stops": 1815,
+      "links": 2325,
+      "mean_degree": 2.56198347107438,
+      "share_degree_2": 0.6435261707988981,
+      "clustering": 0.04075286513303042,
+      "triangles": 74,
+      "pieces": 1,
+      "diameter": 102,
+      "mean_path": 34.0105928483998
+    },
+    {
+      "radius_m": 75,
+      "stops": 1666,
+      "links": 2149,
+      "mean_degree": 2.5798319327731094,
+      "share_degree_2": 0.6206482593037215,
+      "clustering": 0.06320814039901675,
+      "triangles": 101,
+      "pieces": 1,
+      "diameter": 102,
+      "mean_path": 33.933246091229286
+    },
+    {
+      "radius_m": 100,
+      "stops": 1588,
+      "links": 2036,
+      "mean_degree": 2.5642317380352644,
+      "share_degree_2": 0.6221662468513854,
+      "clustering": 0.07930160729279116,
+      "triangles": 116,
+      "pieces": 1,
+      "diameter": 102,
+      "mean_path": 33.874054622015464
+    },
+    {
+      "radius_m": 150,
+      "stops": 1519,
+      "links": 1942,
+      "mean_degree": 2.556945358788677,
+      "share_degree_2": 0.6280447662936142,
+      "clustering": 0.10193579736041881,
+      "triangles": 139,
+      "pieces": 1,
+      "diameter": 102,
+      "mean_path": 33.800195329948885
+    },
+    {
+      "radius_m": 200,
+      "stops": 1496,
+      "links": 1911,
+      "mean_degree": 2.554812834224599,
+      "share_degree_2": 0.6303475935828877,
+      "clustering": 0.10702879636703166,
+      "triangles": 143,
+      "pieces": 1,
+      "diameter": 102,
+      "mean_path": 33.50941552054084
+    }
+  ]
+}

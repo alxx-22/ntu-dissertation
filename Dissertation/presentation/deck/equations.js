@@ -9,12 +9,12 @@ const T = String.raw;
 module.exports = {
   // slide 3: degrees
   mean_degree: {
-    tex: T`\langle k\rangle=\frac{1}{n}\sum_{v}k_v=\frac{2m}{n}=\frac{2\times 1911}{1496}=2.55`,
-    alt: "Mean degree: the sum of all degrees divided by n, which is 2m over n: 2 times 1,911 over 1,496, or 2.55.",
+    tex: T`\langle k\rangle=\frac{1}{n}\sum_{v}k_v=\frac{2m}{n}=\frac{2\times 2474}{1964}=2.52`,
+    alt: "Mean degree: the sum of all degrees divided by n, which is 2m over n: 2 times 2,474 over 1,964, or 2.52.",
   },
   poisson: {
-    tex: T`p_k=\binom{n-1}{k}p^{k}(1-p)^{n-1-k}\;\approx\;e^{-\lambda}\,\frac{\lambda^{k}}{k!},\qquad \lambda=(n-1)\,p=2.55`,
-    alt: "In a random graph the chance of degree k is binomial, n minus 1 choose k, times p to the k, times 1 minus p to the n minus 1 minus k, which is close to the Poisson e to the minus lambda, lambda to the k, over k factorial, with lambda = (n − 1)p = 2.55.",
+    tex: T`p_k=\binom{n-1}{k}p^{k}(1-p)^{n-1-k}\;\approx\;e^{-\lambda}\,\frac{\lambda^{k}}{k!},\qquad \lambda=(n-1)\,p=2.52`,
+    alt: "In a random graph the chance of degree k is binomial, n minus 1 choose k, times p to the k, times 1 minus p to the n minus 1 minus k, which is close to the Poisson e to the minus lambda, lambda to the k, over k factorial, with lambda = (n − 1)p = 2.52.",
   },
   // slide 4: betweenness
   betweenness: {
@@ -23,8 +23,8 @@ module.exports = {
   },
   // slide 5: rank correlation
   spearman: {
-    tex: T`\rho=1-\frac{6\sum_{i}d_i^{2}}{n\,(n^{2}-1)}`,
-    alt: "Spearman's rank correlation: 1 minus 6 times the sum of the squared rank differences, over n times (n squared minus 1).",
+    tex: T`\rho=\frac{\sum_{i}(R_i-\bar R)(S_i-\bar S)}{\sqrt{\sum_{i}(R_i-\bar R)^{2}\,\sum_{i}(S_i-\bar S)^{2}}}`,
+    alt: "Spearman's rank correlation: the ordinary correlation of the two rankings R and S, where tied stops share the average rank. The sum over stops of (R_i minus its mean) times (S_i minus its mean), over the square root of the product of the two sums of squares.",
   },
   // slide 6: the random-graph models
   er_mean: {
@@ -32,16 +32,16 @@ module.exports = {
     alt: "In G(n, m) the number of links m is fixed, so the degrees always add up to 2m and the mean degree is exactly 2m over n.",
   },
   nu: {
-    tex: T`\nu=\frac{\sum_{v}k_v(k_v-1)}{\sum_{v}k_v}=\frac{\langle k^{2}\rangle}{\langle k\rangle}-1=1.95`,
-    alt: "nu equals the sum over stops of k times (k − 1), divided by the sum of k: the mean of k squared over the mean of k, minus 1. Here 1.95.",
+    tex: T`\nu=\frac{\sum_{v}k_v(k_v-1)}{\sum_{v}k_v}=\frac{\langle k^{2}\rangle}{\langle k\rangle}-1=1.89`,
+    alt: "nu equals the sum over stops of k times (k − 1), divided by the sum of k: the mean of k squared over the mean of k, minus 1. Here 1.89.",
   },
   loops: {
     tex: T`\begin{aligned}\#\,\text{self-loops}&\approx\operatorname{Poisson}(\nu/2)\\ \#\,\text{double links}&\approx\operatorname{Poisson}(\nu^{2}/4)\end{aligned}`,
     alt: "The number of self-loops is roughly Poisson with mean nu over 2, and the number of double links roughly Poisson with mean nu squared over 4.",
   },
   p_simple: {
-    tex: T`P(\text{simple})\approx e^{-\nu/2-\nu^{2}/4}=0.146`,
-    alt: "The chance that stub matching gives a simple graph is about e to the minus (nu over 2 plus nu squared over 4), which is 0.146.",
+    tex: T`P(\text{simple})\approx e^{-\nu/2-\nu^{2}/4}=0.159`,
+    alt: "The chance that stub matching gives a simple graph is about e to the minus (nu over 2 plus nu squared over 4), which is 0.159.",
   },
   // slide 7: real against random
   mean_path: {
@@ -49,16 +49,16 @@ module.exports = {
     alt: "Mean shortest path: the average of the distance d(s, t) over all pairs of stops.",
   },
   path_random: {
-    tex: T`\ell_{\text{random}}\approx\frac{\ln n}{\ln\langle k\rangle}=\frac{\ln 1496}{\ln 2.55}\approx 7.8`,
-    alt: "In a random graph the mean path is about log n over log of the mean degree: log 1,496 over log 2.55, about 7.8.",
+    tex: T`\ell_{\text{random}}\approx\frac{\ln n}{\ln\langle k\rangle}=\frac{\ln 1964}{\ln 2.52}\approx 8.2`,
+    alt: "In a random graph the mean path is about log n over log of the mean degree: log 1,964 over log 2.52, about 8.2. This is an estimate.",
   },
   clustering: {
     tex: T`C=\frac{1}{n}\sum_{i}\frac{t_i}{\binom{k_i}{2}}`,
     alt: "Clustering: for each stop, the number of triangles t_i through it divided by the number of pairs of its neighbours, k_i choose 2; averaged over the stops.",
   },
   clustering_random: {
-    tex: T`C_{\text{random}}\approx p=\frac{\langle k\rangle}{n-1}=0.0017`,
-    alt: "In a random graph the clustering is about p, the mean degree over n − 1: 0.0017.",
+    tex: T`C_{\text{random}}\approx p=\frac{\langle k\rangle}{n-1}=0.0013`,
+    alt: "In a random graph the clustering is about p, the mean degree over n − 1: 0.0013.",
   },
   // slide 8: communities
   modularity: {
@@ -70,21 +70,17 @@ module.exports = {
     tex: T`\binom{n-1}{k}\Big(\frac{\lambda}{n-1}\Big)^{k}\Big(1-\frac{\lambda}{n-1}\Big)^{n-1-k}\;\xrightarrow[\;n\to\infty\;]{}\;e^{-\lambda}\,\frac{\lambda^{k}}{k!}`,
     alt: "With p = lambda over (n − 1), the binomial probability tends to the Poisson probability e to the minus lambda, lambda to the k, over k factorial, as n grows.",
   },
-  directed_modularity: {
-    tex: T`Q_{d}=\frac{1}{m}\sum_{i,j}\left[A_{ij}-\frac{k_i^{\text{out}}\,k_j^{\text{in}}}{m}\right]\delta(c_i,c_j)`,
-    alt: "Directed modularity: one over m times the sum over pairs i, j in the same community of A_ij minus k_i out times k_j in over m.",
-  },
   critical_fraction: {
-    tex: T`\begin{aligned}f_c&=1-\frac{1}{\kappa-1}=0.49,\\ \kappa&=\frac{\langle k^{2}\rangle}{\langle k\rangle}=2.95\end{aligned}`,
-    alt: "The critical fraction f_c is 1 minus 1 over (kappa minus 1), 0.49, where kappa, the mean of k squared over the mean of k, is 2.95.",
+    tex: T`\begin{aligned}f_c&=1-\frac{1}{\kappa-1}=0.47,\\ \kappa&=\frac{\langle k^{2}\rangle}{\langle k\rangle}=2.89\end{aligned}`,
+    alt: "The critical fraction f_c is 1 minus 1 over (kappa minus 1), 0.47, where kappa, the mean of k squared over the mean of k, is 2.89.",
   },
   nmi: {
     tex: T`\mathrm{NMI}(X,Y)=\frac{2\,I(X;Y)}{H(X)+H(Y)}`,
     alt: "Normalised mutual information of two splits X and Y: twice their mutual information over the sum of their entropies.",
   },
   er_column: {
-    tex: T`\langle k\rangle=\frac{2m}{n}=2.55,\qquad p_k\approx e^{-2.55}\,\frac{2.55^{k}}{k!}`,
-    alt: "Mean degree 2m over n, 2.55; the chance of degree k is about the Poisson e to the minus 2.55, times 2.55 to the k, over k factorial.",
+    tex: T`\langle k\rangle=\frac{2m}{n}=2.52,\qquad p_k\approx e^{-2.52}\,\frac{2.52^{k}}{k!}`,
+    alt: "Mean degree 2m over n, 2.52; the chance of degree k is about the Poisson e to the minus 2.52, times 2.52 to the k, over k factorial.",
   },
   swap_rule: {
     tex: T`\{a,b\},\,\{c,d\}\;\longrightarrow\;\{a,d\},\,\{c,b\}`,
@@ -95,8 +91,8 @@ module.exports = {
     alt: "Each swap is exactly as likely as the swap back, so the chain's long-run distribution is uniform over the simple graphs with these degrees.",
   },
   triangles: {
-    tex: T`\begin{aligned}\text{triangles, same size: }&\ \tfrac{1}{6}\langle k\rangle^{3}\approx 2.8\\ \text{triangles, same degrees: }&\ \tfrac{1}{6}\nu^{3}\approx 1.2\end{aligned}`,
-    alt: "Expected number of triangles: a sixth of the mean degree cubed, about 2.8, in G(n, m); a sixth of nu cubed, about 1.2, with the same degrees.",
+    tex: T`\begin{aligned}\text{same size: }&\ \mathbb{E}[T]\approx\tbinom{n}{3}p^{3}\approx\tfrac{1}{6}\langle k\rangle^{3}=2.7\\ \text{same degrees: }&\ \mathbb{E}[T]\approx\tfrac{1}{6}\nu^{3}=1.1\end{aligned}`,
+    alt: "Expected number of triangles: in G(n, m), about n choose 3 times p cubed, which is about a sixth of the mean degree cubed: 2.7; with the same degrees, about a sixth of nu cubed: 1.1. Both are estimates.",
   },
   excess: {
     tex: T`q_k=\frac{(k+1)\,p_{k+1}}{\langle k\rangle},\qquad \sum_{k}k\,q_k=\frac{\langle k^{2}\rangle-\langle k\rangle}{\langle k\rangle}=\nu`,

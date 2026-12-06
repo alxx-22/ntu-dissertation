@@ -59,22 +59,22 @@ Each district's share of the modularity, Q_c = l_c/m − (d_c/2m)², is in `dist
 | Comparison over stops | NMI |
 | --- | --- |
 | Commuting communities against bus communities (34) | 0.471 |
-| … against bus communities with the same number of parts (resolution 0.07) | 0.528 |
+| … against bus communities with the same number of parts (resolution 0.04) | 0.461 |
 | … against local authority districts | 0.562 |
 | … against k-means regions with the same number of parts | 0.417 |
-| Bus communities (same number of parts) against those k-means regions | 0.482 |
+| Bus communities (same number of parts) against those k-means regions | 0.388 |
 
-Modularity on the bus graph: commuting communities 0.697, bus communities of the same size 0.826, k-means 0.606. On the commuting graph: commuting communities 0.107; bus communities, each MSOA taking the community of most of its stops, -0.026 (34 communities) and 0.058 (same number of parts).
+Modularity on the bus graph: commuting communities 0.697, bus communities of the same size 0.747, k-means 0.606. On the commuting graph: commuting communities 0.107; bus communities, each MSOA taking the community of most of its stops, -0.026 (34 communities) and 0.047 (same number of parts).
 
 **All commuters** (161,497 journeys): Louvain finds 4 communities (Q = 0.223; Leiden agrees, NMI 0.96).
 
 | Comparison over stops | NMI |
 | --- | --- |
 | Commuting communities against bus communities (34) | 0.437 |
-| … against bus communities with the same number of parts (resolution 0.03) | 0.510 |
+| … against bus communities with the same number of parts (resolution 0.04) | 0.532 |
 | … against local authority districts | 0.546 |
 | … against k-means regions with the same number of parts | 0.544 |
-| Bus communities (same number of parts) against those k-means regions | 0.447 |
+| Bus communities (same number of parts) against those k-means regions | 0.391 |
 
-Modularity on the bus graph: commuting communities 0.627, bus communities of the same size 0.716, k-means 0.591. On the commuting graph: commuting communities 0.223; bus communities, each MSOA taking the community of most of its stops, 0.081 (34 communities) and 0.165 (same number of parts).
+Modularity on the bus graph: commuting communities 0.627, bus communities of the same size 0.715, k-means 0.591. On the commuting graph: commuting communities 0.223; bus communities, each MSOA taking the community of most of its stops, 0.081 (34 communities) and 0.184 (same number of parts).
 

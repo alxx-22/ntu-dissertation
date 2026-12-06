@@ -14,10 +14,10 @@ Q = (share of links inside the parts) − (share expected by chance, Σ(d_c/2m)�
 | k-means, 34 regions (plain distance) | 34 | 0.915 | 0.044 | 0.871 | 0.839 | 0.956 | 0.75 | 0.47 | 0.52 | 0.52 | 0.70 |
 | k-means, 16 regions (plain distance) | 16 | 0.953 | 0.095 | 0.858 | 0.792 | 0.905 | 0.68 | 0.35 | 0.46 | 0.57 | 0.67 |
 | Catchments of the workplace destinations | 34 | 0.896 | 0.060 | 0.836 | 0.806 | 0.940 | 0.69 | 0.32 | 0.52 | 0.49 | 1.00 |
-| Louvain forced to 5 communities | 8 | 0.987 | 0.162 | 0.826 | 0.783 | 0.838 | 0.67 | 0.29 | 0.52 | 0.53 | 0.60 |
 | NCT colour lines, each uncoloured route on its own | 37 | 0.857 | 0.053 | 0.803 | 0.814 | 0.947 | 0.66 | 0.32 | 0.89 | 0.42 | 0.58 |
 | NCT colour lines | 16 | 0.873 | 0.105 | 0.768 | 0.810 | 0.895 | 0.57 | 0.19 | 1.00 | 0.34 | 0.52 |
 | Census areas (MSOAs) | 83 | 0.774 | 0.015 | 0.759 | 0.712 | 0.985 | 0.73 | 0.33 | 0.52 | 0.47 | 0.70 |
+| Louvain forced to 5 communities | 5 | 0.990 | 0.243 | 0.747 | 0.686 | 0.757 | 0.57 | 0.19 | 0.41 | 0.46 | 0.53 |
 | Bus-commuting zones (2011 census flows) | 5 | 0.947 | 0.250 | 0.697 | 0.636 | 0.750 | 0.47 | 0.15 | 0.34 | 1.00 | 0.49 |
 | Local authority districts | 7 | 0.968 | 0.331 | 0.637 | 0.477 | 0.669 | 0.45 | 0.10 | 0.30 | 0.56 | 0.48 |
 | k-means, 5 regions | 5 | 0.983 | 0.377 | 0.606 | 0.530 | 0.623 | 0.43 | 0.10 | 0.28 | 0.42 | 0.41 |
@@ -32,7 +32,7 @@ For reference, the best Q that Louvain finds in random graphs: 0.719 (G(n, m)) a
 - **A fairer version of the branding.** Giving each uncoloured route its own class instead of one big "no colour" class: 37 parts, Q = 0.803, NMI with the communities 0.66. Still below plain distance.
 - **Weighted by buses a day** (as in the first look of 29 November), the colour lines score 0.810, against 0.904 for the communities found on that weighted graph and 0.792 for the 16 k-means regions. The busiest links run inside lines, so the branding fits where the buses run better than it fits the shape of the network; NMI with those communities 0.65.
 - **Lines are split, communities are mixed.** 12 of the 15 colours have at least 5 stops in each of 3 or more communities: a line's branches on different sides of the city fall into different communities. 22 of the 34 communities have at least 5 stops on each of 2 or more lines.
-- **Commuting zones.** The 2011 census bus-commuting zones (5 parts) score Q = 0.697 on the bus graph, against 0.826 for Louvain forced to 5 communities and 0.606 for 5 k-means regions. Their NMI is 0.34 with the colour lines and 0.47 with the communities. The catchments of the official workplace destinations score 0.836 (NMI with the colour lines 0.52).
+- **Commuting zones.** The 2011 census bus-commuting zones (5 parts) score Q = 0.697 on the bus graph, against 0.747 for Louvain forced to 5 communities and 0.606 for 5 k-means regions. Their NMI is 0.34 with the colour lines and 0.47 with the communities. The catchments of the official workplace destinations score 0.836 (NMI with the colour lines 0.52).
 
 ## 3. Each colour line across the communities
 

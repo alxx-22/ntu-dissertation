@@ -80,7 +80,7 @@ def scatter(cen: pd.DataFrame, path, sizes):
     trent = cen[cen.name == "Trent Bridge, Victoria Embknt"]
     mark(trent, "Trent Bridge", (40 * tf.PT, 0), "left")
     busiest = cen[cen.buses_per_day >= cen.buses_per_day.max()]
-    mark(busiest, f"{len(busiest)} busiest stops", (-34 * tf.PT, 76 * tf.PT), "right")
+    mark(busiest, "Busiest stop" if len(busiest) == 1 else f"{len(busiest)} busiest stops", (-34 * tf.PT, 76 * tf.PT), "right")
     tf.save(fig, path, sizes, w, h)
 
 
@@ -213,8 +213,10 @@ def write_summary(out: Path, R: dict):
     for i, r in enumerate(b["top_by_minutes"], 1):
         L.append(f"| {i} | {r['stop']} | {r['betweenness']:.3f} | {r['first_look']:.3f} | {r['buses_per_day']:,.0f} | {r['degree']} | {r['km_from_centre']:.1f} |")
     L += ["",
-          f"- The busiest stops ({', '.join(x['stop'] for x in b['busiest_stops'])}, {b['busiest_stops'][0]['buses_per_day']:,.0f} buses a day each) "
-          f"have betweenness {', '.join(f'{x['betweenness']:.3f}' for x in b['busiest_stops'])}.",
+          (f"- The busiest stop ({b['busiest_stops'][0]['stop']}, {b['busiest_stops'][0]['buses_per_day']:,.0f} buses a day) has betweenness "
+           f"{b['busiest_stops'][0]['betweenness']:.3f}." if len(b['busiest_stops']) == 1 else
+           f"- The busiest stops ({', '.join(x['stop'] for x in b['busiest_stops'])}, {b['busiest_stops'][0]['buses_per_day']:,.0f} buses a day each) "
+           f"have betweenness {', '.join(f'{x['betweenness']:.3f}' for x in b['busiest_stops'])}."),
           f"- Spearman correlation of betweenness with buses a day: {b['spearman_with_buses_per_day']:.2f}; with distance from the "
           f"centre: {b['spearman_with_km_from_centre']:.2f}; with betweenness in stops: {b['spearman_with_stops_betweenness']:.2f}; with the "
           f"first look's betweenness: {b['spearman_with_first_look']:.2f}.",
