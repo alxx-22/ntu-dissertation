@@ -1,21 +1,28 @@
-// build_deck.js - the 7-slide PowerPoint for the presentation on Monday 7 December 2026.
+// build_deck.js - the 9-slide PowerPoint for the presentation on Monday 7 December 2026.
 //
-// Same look as the 23 November deck (navy and paper, orange labels, cards). Slides 1-7 are the talk
-// (10 minutes); slides 8-16 are backups for questions and alternatives (drag one into the talk in PowerPoint
-// to swap it in). Speaker notes carry what to say and the timings.
-// Numbers come from the outputs' summary.md files (see "outline - 7 slides.md"); the two charts read
-// outputs/basics/results.json and outputs/colour_lines/results.json directly.
+// Same look as the 23 November deck (navy and paper, orange labels, cards). Slides 1-9 are the talk (10 minutes,
+// about a minute a slide): a high-level first look (the graph, its shape, which stops matter, central against busy),
+// then the maths (random graphs), the two results and what comes next. Slides 10-20 are backups for questions
+// (drag one into the talk in PowerPoint to swap it in); the ones marked WHAT'S NEXT are work that has started.
+// Speaker notes carry what to say and the timings.
 //
-// Run from the Dissertation folder, after make_assets.py (needs pptxgenjs: npm install pptxgenjs):
+// Formulas are LaTeX, typeset by make_equations.js from equations.js into assets/eq_*.png.
+// Numbers come from the outputs' summary.md files; the charts read outputs/basics/results.json,
+// outputs/null_models/results.json and outputs/colour_lines/results.json directly.
+//
+// Run from the Dissertation folder, after make_assets.py and make_equations.js (needs pptxgenjs):
 //   NODE_PATH=<folder with node_modules> node presentation/deck/build_deck.js <path to the pptx skill's apply_theme.js>
 const fs = require("fs");
 const path = require("path");
 const pptxgen = require("pptxgenjs");
 
-const OUT = "presentation/Nottingham buses against random graphs - 7 slides.pptx";
+const OUT = "presentation/Nottingham buses against random graphs - 9 slides.pptx";
 const A = (f) => path.join("presentation/deck/assets", f);
 const BASICS = JSON.parse(fs.readFileSync("outputs/basics/results.json", "utf8"));
+const NULLS = JSON.parse(fs.readFileSync("outputs/null_models/results.json", "utf8")).battery;
 const LINES = JSON.parse(fs.readFileSync("outputs/colour_lines/results.json", "utf8"));
+const EQS = JSON.parse(fs.readFileSync(A("equations.json"), "utf8"));
+const EQ_SRC = require(path.resolve("presentation/deck/equations.js"));
 const THEME = {
   name: "Nottingham buses",
   headFontFace: "Arial",
@@ -87,6 +94,15 @@ function picture(slide, name, file, px, py, x, y, w, h, align = "center") {
   slide.addImage({ objectName: name, path: A(file), x: ix, y: y + (h - ih) / 2, w: iw, h: ih });
   return { x: ix, y: y + (h - ih) / 2, w: iw, h: ih };
 }
+// a LaTeX formula (typeset by make_equations.js) at a font size in points; left-aligned at x, or centred in opts.w
+function eq(slide, key, x, y, pt, opts = {}) {
+  const e = EQS[key];
+  const s = pt / 72 / e.em;   // inches per pixel
+  const w = e.w * s, h = e.h * s;
+  const ix = opts.w ? x + (opts.w - w) / 2 : x;
+  slide.addImage({ objectName: "formula: " + key, path: A(e.file), x: ix, y, w, h, altText: EQ_SRC[key].alt });
+  return { x: ix, y, w, h };
+}
 // a big number with a short label under it
 function stat(slide, name, x, y, w, big, label, opts = {}) {
   slide.addText(big, { objectName: name + " number", isTextBox: true, x, y, w, h: opts.bigH || 0.62, fontSize: opts.size || 34, bold: true, color: opts.color || C.text1, margin: 0, valign: "bottom", fit: "none" });
@@ -98,21 +114,28 @@ function texts(slide, name, x, y, w, h, runs, opts = {}) {
 function caption(slide, name, text, x, y, w, h) {
   slide.addText(text, { objectName: name, isTextBox: true, x, y, w, h, fontSize: 11, color: C.accent6, margin: 0, valign: "top" });
 }
-const sup = (t) => ({ text: t, options: { superscript: true } });
-const sub = (t, extra = {}) => ({ text: t, options: { subscript: true, ...extra } });
-const b = (t, extra = {}) => ({ text: t, options: { bold: true, color: C.text1, ...extra } });
+const sup = (s, extra = {}) => ({ text: s, options: { superscript: true, ...extra } });
+const sub = (s, extra = {}) => ({ text: s, options: { subscript: true, ...extra } });
+const b = (s, extra = {}) => ({ text: s, options: { bold: true, color: C.text1, ...extra } });
 const t = (s, extra = {}) => ({ text: s, options: extra });
-// Q = Σ_c [ l_c/m − (d_c/2m)² ], bold, for a run list
-const MODULARITY = [
-  b("Q = Σ"), sub("c", { bold: true, color: C.text1 }), b(" [ l"), sub("c", { bold: true, color: C.text1 }),
-  b("/m − (d"), sub("c", { bold: true, color: C.text1 }), b("/2m)² ]"),
-];
 // chart text in the theme's body font, quiet axes
 const CHART_TEXT = { catAxisLabelFontFace: "+mn-lt", valAxisLabelFontFace: "+mn-lt", dataLabelFontFace: "+mn-lt", legendFontFace: "+mn-lt", titleFontFace: "+mn-lt" };
+// a one-series bar chart, one colour per bar, values printed on the bars
+function bars(slide, name, labels, values, colours, x, y, w, h, opts = {}) {
+  slide.addChart(pres.charts.BAR, [{ name, labels, values }], {
+    objectName: name, x, y, w, h, ...CHART_TEXT,
+    barDir: opts.barDir || "col", barGapWidthPct: opts.gap || 50, chartColors: colours, catAxisOrientation: opts.barDir === "bar" ? "maxMin" : "minMax",
+    showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: opts.format || "0.0", dataLabelColor: HEX.dk1, dataLabelFontSize: 11, dataLabelFontBold: true,
+    showTitle: !!opts.title, title: opts.title || "", titleFontSize: 12, titleColor: HEX.dk1, titleBold: true,
+    showLegend: false, catAxisLabelColor: HEX.dk2, catAxisLabelFontSize: opts.labelSize || 10, catAxisLineShow: true, catAxisLineColor: "C3C2B7",
+    valAxisHidden: true, valAxisMinVal: 0, valAxisMaxVal: opts.max, valGridLine: { style: "none" }, catGridLine: { style: "none" },
+  });
+}
+const notes = (...paras) => paras.join("\n\n");
 
 // ================================================================== the talk
-pres.addSection({ title: "Talk (10 minutes)" });
 const TALK = "Talk (10 minutes)";
+pres.addSection({ title: TALK });
 
 // 1. cover ----------------------------------------------------------
 {
@@ -124,240 +147,333 @@ const TALK = "Talk (10 minutes)";
   s.addText("[Your name]  ·  Supervisor: [supervisor's name]  ·  7 December 2026", { placeholder: "byline" });
   s.addText("Data: Nottingham City Transport's open timetable (GTFS) for Wednesday 25 November 2026: 4,966 bus trips on 95 routes.", {
     objectName: "data line", isTextBox: true, x: 0.6, y: 6.62, w: 7.6, h: 0.35, fontSize: 11, color: SOFT_ON_NAVY, margin: 0, valign: "top" });
-  s.addNotes([
-    "About 30 seconds.",
-    "Every weekday Nottingham City Transport runs about 5,000 bus trips on 95 routes. Turn the timetable into a graph and you can measure it: how long its paths are, which stops carry them, how it splits into communities.",
-    "To know which of those features are special, you need something to compare with: random graphs that keep only the network's size, or only every stop's number of links. Then one more question: do the network's communities follow the colour lines NCT brands its routes with?",
-  ].join("\n\n"));
+  s.addNotes(notes(
+    "About 25 seconds.",
+    "Every weekday Nottingham City Transport runs about 5,000 bus trips on 95 routes. I turn the timetable into a graph and ask two questions. Which of its features are special, compared with random graphs? And do its communities follow NCT's colour lines?",
+    "First a high-level look at the network, then the maths, then two results and what comes next.",
+  ));
 }
 
-// 2. the graph -----------------------------------------------------------
+// 2. from timetable to graph ------------------------------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
-  s.addText("THE GRAPH", { placeholder: "eyebrow" });
-  s.addText("Nottingham's buses as a graph", { placeholder: "title" });
-  card(s, "map card", 0.6, 1.55, 4.55, 5.3);
-  picture(s, "the network in NCT route colours", "map_routes.png", 1840, 2160, 0.72, 1.63, 4.31, 5.14);
-  const stats = [
-    ["1,496", "stops (vertices); the two sides of a road are one stop"],
-    ["1,911", "bus links (edges): consecutive stops on a trip"],
-    ["2.55", "neighbours per stop on average (mean degree); most 9"],
-    ["60%", "of links are served in one direction only"],
+  s.addText("THE DATA · FROM TIMETABLE TO GRAPH", { placeholder: "eyebrow" });
+  s.addText("From a bus timetable to a weighted graph", { placeholder: "title" });
+  card(s, "map card", 0.6, 1.55, 3.95, 5.3);
+  picture(s, "the network in NCT route colours", "map_routes.png", 1840, 2160, 0.7, 1.63, 3.75, 4.6);
+  caption(s, "map caption", "The whole network: 95 routes in NCT's own colours; thicker = more buses.", 0.78, 6.3, 3.6, 0.45);
+  const steps = [
+    ["1,496", "stops (vertices). Points with the same name within 200 m are one stop, so both sides of a road count once", C.text1],
+    ["1,911", "links (edges): consecutive stops on any trip. Undirected, though 60% are served one way only (backup)", C.text1],
+    ["minutes", "each link's weight: its scheduled time, with the timetable's whole minutes spread along the road", C.text1],
+    ["10,088", "walking links between stops up to 10 minutes apart on foot: built, and the next layer to add", C.accent1],
   ];
-  stats.forEach(([big, label], i) => stat(s, "stat " + (i + 1), 5.45 + i * 1.84, 1.55, 1.7, big, label, { size: 30, bigH: 0.55, labelH: 0.62, labelSize: 12 }));
+  steps.forEach(([big, label, colour], i) => stat(s, "step " + (i + 1), 4.8 + i * 2.0, 1.55, 1.85, big, label,
+    { size: 26, bigH: 0.48, labelH: 1.35, labelSize: 12, color: colour }));
+  card(s, "close-up card", 4.8, 3.55, 7.93, 3.3);
+  picture(s, "weighted graph, city centre", "weighted_graph.png", 2800, 1710, 4.9, 3.62, 5.25, 3.16);
+  texts(s, "close-up text", 10.3, 3.72, 2.3, 3.0, [
+    b("City centre, close up. ", { breakLine: true }),
+    t("Coloured: bus links, weighted by scheduled minutes. Grey: walking links.", { breakLine: true }),
+    b("Why minutes: "), t("shortest paths should follow travel time. The timetable rounds to whole minutes, so 26% of links showed 0 s; now 0.3% are under 10 s."),
+  ], { fontSize: 12, paraSpaceAfter: 8 });
+  s.addText("NCT GTFS timetable, Wed 25 Nov 2026. Walking distances along OpenStreetMap paths: © OpenStreetMap contributors (ODbL).", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 1 minute 10.",
+    "The data is NCT's open timetable for one weekday: 4,966 trips on 95 routes, shown on the left in NCT's own colours.",
+    "A vertex is a stop. A road usually has a stop on each side with the same name, so points with the same name within 200 metres are merged: 1,496 stops. A junction like Trent Bridge becomes one stop rather than four.",
+    "An edge joins two stops that are consecutive on any trip: 1,911 links. 60% are served one way only, because of one-way streets and loops. I treat the links as undirected: the questions are about which stops are joined, and the directed version gives almost the same communities. Direction matters mainly for journey times (backup slide 10).",
+    "Each link is weighted by its scheduled minutes, so shortest paths follow travel time. The timetable rounds to whole minutes, so I spread each trip's minutes along the road.",
+    "I have also built 10,088 walking links between stops up to ten minutes apart on foot. Adding them is the next step.",
+  ));
+}
+
+// 3. first look: shape and distance ---------------------------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
+  s.addText("FIRST LOOK · SHAPE AND DISTANCE", { placeholder: "eyebrow" });
+  s.addText("Long chains along roads", { placeholder: "title" });
   // degree distribution against the Poisson degrees of G(n, m), native chart
   const share = BASICS.degree.share, pois = BASICS.degree.poisson_share;
   const ks = [0, 1, 2, 3, 4, 5, 6];
   const labels = [...ks.map(String), "7+"];
   const real = [...ks.map((k) => share[k]), 1 - ks.reduce((a, k) => a + share[k], 0)];
   const rand = [...ks.map((k) => pois[k]), 1 - ks.reduce((a, k) => a + pois[k], 0)];
-  card(s, "degree card", 5.45, 3.0, 4.6, 2.7);
+  card(s, "degree card", 0.6, 1.55, 6.35, 3.45);
   s.addChart([
-    { type: pres.charts.BAR, data: [{ name: "Nottingham", labels, values: real }],
+    { type: pres.charts.BAR, data: [{ name: "Nottingham: share of stops with k neighbours", labels, values: real }],
       options: { barDir: "col", barGapWidthPct: 45, chartColors: [HEX.accent2], showValue: false } },
     { type: pres.charts.LINE, data: [{ name: "Random graph G(n, m): Poisson, mean 2.55", labels, values: rand }],
       options: { chartColors: [HEX.accent3], lineSize: 2, lineDataSymbol: "circle", lineDataSymbolSize: 6, showValue: false } },
   ], {
-    objectName: "degree distribution chart", x: 5.55, y: 3.07, w: 4.4, h: 2.56, ...CHART_TEXT,
-    showTitle: true, title: "Share of stops with k neighbours", titleFontSize: 12, titleColor: HEX.dk1, titleBold: true,
+    objectName: "degree distribution chart", x: 0.7, y: 1.62, w: 6.15, h: 3.3, ...CHART_TEXT,
+    showTitle: true, title: "63% of stops have exactly two neighbours", titleFontSize: 13, titleColor: HEX.dk1, titleBold: true,
     showLegend: true, legendPos: "b", legendFontSize: 10, legendColor: HEX.dk2,
     catAxisLabelColor: HEX.dk2, catAxisLabelFontSize: 10, catAxisLineShow: true, catAxisLineColor: "C3C2B7",
+    showCatAxisTitle: true, catAxisTitle: "k, the number of neighbours (degree)", catAxisTitleFontSize: 10, catAxisTitleColor: HEX.dk2,
     valAxisMinVal: 0, valAxisMaxVal: 0.7, valAxisMajorUnit: 0.2, valAxisLabelFormatCode: "0%", valAxisLabelColor: HEX.dk2, valAxisLabelFontSize: 9,
     valAxisLineShow: false, valGridLine: { color: HAIRLINE, size: 0.5 }, catGridLine: { style: "none" },
   });
-  texts(s, "degree message", 10.3, 3.0, 2.43, 2.7, [
-    b("63% of stops have exactly 2 neighbours: ", { breakLine: false }), t("the network is chains along roads.", { breakLine: true }),
-    t("A random graph with the same mean, G(n, m), has Poisson degrees: 25% with 2 neighbours, and 8% with none."),
-  ], { fontSize: 13, paraSpaceAfter: 8 });
-  texts(s, "weights", 5.45, 5.85, 7.28, 1.0, [
-    b("Weights, for distances. "),
-    t("A bus link gets its scheduled minutes. The timetable rounds to whole minutes, so each trip's minutes are spread along the road (links under 10 s: 26% → 0.3%). Walking links join stops up to 10 minutes apart on foot: 10,088 of them."),
-  ], { fontSize: 13 });
-  s.addText("NCT GTFS timetable, Wed 25 Nov 2026. Map: every bus link in NCT's route colours, thicker = more buses. Walking distances: © OpenStreetMap contributors (ODbL).", { placeholder: "source" });
-  s.addNotes([
-    "About 1 minute 30.",
-    "A vertex is a stop. The two sides of a road count as one stop: points with the same name within 200 metres are merged, which gives 1,496 stops. An edge joins two stops that are consecutive on some trip: 1,911 links. The map shows them in NCT's own route colours, which come back at the end.",
-    "Most stops, 63%, have exactly two neighbours: the network is long chains along roads, with a few junctions (at most 9 neighbours). Compare a random graph with the same number of links, G(n, m): its degrees are Poisson with mean 2.55, so only a quarter of stops have two neighbours, a fifth have one, and 8% have none at all. That difference drives much of what follows.",
-    "60% of links (1,152 of 1,911) are served in one direction only, because of one-way streets and loops. The talk treats the network as undirected; directed modularity changes little (0.916 against 0.927).",
-    "For distances each bus link is weighted by its scheduled time. The timetable only gives whole minutes, so a quarter of links came out as zero seconds; I spread each trip's minutes along the road distance, which leaves 0.3% under 10 seconds. Walking links join stops up to 10 minutes apart on foot, measured along OpenStreetMap paths.",
-  ].join("\n\n"));
+  card(s, "poisson card", 0.6, 5.15, 6.35, 1.7);
+  texts(s, "poisson heading", 0.8, 5.23, 5.95, 0.3, [b("Why Poisson, not binomial?")], { fontSize: 12.5 });
+  eq(s, "poisson", 0.8, 5.53, 12);
+  texts(s, "poisson text", 0.8, 6.12, 5.95, 0.7, [
+    t("Each stop links to each of the other n − 1 stops with chance p = 0.0017, so its degree is binomial. With n large and p small that tends to the Poisson with the same mean; here they differ by at most 0.0002 (backup)."),
+  ], { fontSize: 11 });
+  card(s, "diameter card", 7.15, 1.55, 5.58, 5.3);
+  picture(s, "the diameter", "diameter.png", 1660, 1484, 7.25, 1.62, 5.38, 3.75);
+  [["102", "stops on the longest shortest path: the diameter"], ["33.5", "stops on an average shortest path"],
+   ["29.9", "minutes on an average journey, with no waiting"]].forEach(([big, label], i) =>
+    stat(s, "path stat " + (i + 1), 7.4 + i * 1.78, 5.45, 1.6, big, label, { size: 26, bigH: 0.48, labelH: 0.85, labelSize: 11.5 }));
+  s.addText("Shortest paths by scheduled time, with no waiting. In km and minutes the diameter ends at Fernwood, near Newark (61.6 km, 97 min). Random graphs: Erdős and Rényi (1959).", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 1 minute 10.",
+    "A stop's degree is its number of neighbours. 63% of stops have exactly two: you arrive from one stop and leave to the next. So the network is long chains along roads, joined at junctions.",
+    "The orange line is a random graph with the same number of stops and links, the Erdős–Rényi graph. Its degrees are Poisson with mean 2.55: only a quarter of stops would have two neighbours, and 8% would have none, which a bus network cannot have.",
+    "Why Poisson and not binomial? In a random graph each stop links to each of the other 1,495 stops with a small chance p, so its degree is binomial. With n large and p small that tends to the Poisson with the same mean; here they differ by at most 0.0002.",
+    "Right: the diameter, the longest shortest path, is 102 stops, from Loughborough to Miners Welfare. An average shortest path is 33.5 stops, about 30 minutes without waiting: Clifton to Arnold, for example, is 34 stops.",
+    "If asked: strictly, in G(n, m) a degree is hypergeometric, because m is fixed; binomial is the G(n, p) version. All three agree to 4 decimal places here (backup slide 11).",
+  ));
 }
 
-// 3. first measures: diameter and betweenness --------------------------------
+// 4. which stops matter: betweenness --------------------------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
-  s.addText("FIRST MEASURES · PATHS AND BETWEENNESS", { placeholder: "eyebrow" });
-  s.addText("Long paths, and two corridors that carry them", { placeholder: "title" });
-  card(s, "diameter card", 0.6, 1.55, 4.3, 5.3);
-  picture(s, "the diameter", "diameter.png", 1660, 1484, 0.72, 1.63, 4.06, 3.63);
-  stat(s, "diameter", 0.8, 5.35, 1.85, "102", "stops on the longest shortest path (the diameter)", { size: 30, bigH: 0.5, labelH: 0.8, labelSize: 12 });
-  stat(s, "mean path", 2.85, 5.35, 1.9, "33.5", "stops on an average shortest path (29.9 min)", { size: 30, bigH: 0.5, labelH: 0.8, labelSize: 12 });
-  card(s, "betweenness card", 5.1, 1.55, 4.1, 5.3);
-  picture(s, "betweenness map", "betweenness_map.png", 1840, 2160, 5.2, 1.62, 3.9, 4.6);
-  caption(s, "betweenness caption", "Bigger, darker stop = more shortest paths (by travel time) pass through it.", 5.3, 6.3, 3.7, 0.45);
-  texts(s, "betweenness formula", 9.45, 1.55, 3.28, 1.05, [
-    b("b(v) = Σ"), sub("s≠v≠t", { bold: true, color: C.text1 }), b(" σ"), sub("st", { bold: true, color: C.text1 }), b("(v) / σ"), sub("st", { bold: true, color: C.text1, breakLine: true }),
-    t("the share of shortest paths between other stops that pass through v", { fontSize: 12 }),
-  ], { fontSize: 15 });
-  stat(s, "ring road and Trent Bridge", 9.45, 2.65, 3.28, "0.25", "Western Blvd (ring road) and Trent Bridge: a quarter of all shortest paths pass through each", { size: 30, bigH: 0.55, labelH: 0.8, labelSize: 12 });
-  stat(s, "busiest stops", 9.45, 4.1, 3.28, "0.02–0.04", "the three busiest stops, 1,140 buses a day each", { size: 30, bigH: 0.55, labelH: 0.5, labelSize: 12 });
-  texts(s, "betweenness message", 9.45, 5.35, 3.28, 1.45, [
-    b("Central is not busy: "), t("rank correlation with buses a day only 0.33. The top ring-road stop has 65 buses a day."),
-  ], { fontSize: 13 });
-  s.addText("Shortest paths by scheduled time, with no waiting. In km and minutes the diameter ends at Fernwood, near Newark (61.6 km, 97 min). Betweenness: Freeman (1977).", { placeholder: "source" });
-  s.addNotes([
-    "About 1 minute 30.",
-    "Left: the diameter, the longest of all the shortest paths. It runs 102 stops, from Loughborough on route 1 to Miners Welfare at the end of county route 747. An average shortest path between two stops is 33.5 stops, or about 30 minutes on the bus, ignoring waiting.",
-    "Right: betweenness. b(v) is the share of all shortest paths between other stops that pass through v; here paths are measured in travel time. Two corridors stand out: the outer ring road, Western Boulevard and Valley Road, and the Trent Bridge crossing. About a quarter of all shortest paths pass through each. The ring road is the quick way between suburbs that avoids the centre; Trent Bridge is the main way over the river.",
-    "These are not the busiest stops. The three busiest, Forest Recreation Ground, Huntingdon Street and Woodborough Road, have 1,140 buses a day each, but betweenness of only 0.02 to 0.04; the top ring-road stop has 65 buses a day. Across all stops the rank correlation with buses a day is only 0.33. Betweenness says where paths could go, not where the buses run. (With no waiting time, a link with 65 buses a day counts as fast as one with 1,000, which flatters the ring road.)",
-    "If asked: the first look of 23 November used the timetable's whole minutes and put Trent Bridge first (0.27); with the corrected times the rankings agree closely (Spearman 0.91). The diameter in stops does not depend on the weights.",
-  ].join("\n\n"));
-}
-
-// 4. random graphs (the maths) ----------------------------------------
-{
-  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
-  s.addText("THE MATHS", { placeholder: "eyebrow" });
-  s.addText("Random graphs to compare with", { placeholder: "title" });
-  card(s, "figure card", 0.6, 1.55, 12.13, 3.55);
-  picture(s, "three random graph models", "random_graphs.png", 3600, 1400, 0.75, 1.62, 11.83, 3.41);
-  const cols = [
-    ["Erdős–Rényi G(n, m)", [
-      t("Keeps only the size: n = 1,496 stops and m = 1,911 links. Every graph with that n and m is equally likely, so the mean degree (2.55) matches the real network.")]],
-    ["Configuration model: stub matching", [
-      t("ν = Σk(k−1) / Σk = 1.95. Self-loops ≈ Poisson(ν/2) and double links ≈ Poisson(ν²/4), so P(simple) ≈ e"), sup("−ν/2 − ν²/4"),
-      t(" = 0.146. "), b("20,000 runs: 0.148."), t(" In P-space ν = 111, so P(simple) ≈ 10"), sup("−1,369"), t(".")]],
-    ["Configuration model: edge swaps", [
-      t("Each swap keeps every degree. The chain is symmetric, so its long-run distribution is uniform over the simple graphs with these degrees. 10m swaps per sample, 10 samples.")]],
-  ];
-  cols.forEach(([head, runs], i) => {
-    const x = 0.6 + i * 4.13;
-    texts(s, "maths " + (i + 1), x, 5.27, 3.87, 1.6, [b(head, { breakLine: true }), ...runs], { fontSize: 13, paraSpaceAfter: 3 });
+  s.addText("FIRST LOOK · WHICH STOPS MATTER", { placeholder: "eyebrow" });
+  s.addText("Two corridors carry the shortest paths", { placeholder: "title" });
+  card(s, "map card", 0.6, 1.55, 4.6, 5.3);
+  const m = picture(s, "betweenness map", "betweenness_map.png", 1840, 2160, 0.7, 1.62, 4.4, 5.16);
+  s.addText("Outer ring road (A6514)", { objectName: "ring road label", isTextBox: true, x: m.x + 0.4 * m.w, y: m.y + 0.305 * m.h, w: 1.45, h: 0.24,
+    fontSize: 10.5, bold: true, color: C.accent1, fill: { color: C.background1, transparency: 10 }, margin: 0.02, align: "center", valign: "middle" });
+  // the definition, with a toy example
+  texts(s, "betweenness heading", 5.45, 1.55, 3.6, 0.3, [b("Betweenness of a stop v")], { fontSize: 13 });
+  eq(s, "betweenness", 5.45, 1.9, 17);
+  texts(s, "betweenness symbols", 5.45, 3.0, 3.6, 1.05, [
+    t("σ"), sub("st"), t(": the number of shortest paths from s to t; σ"), sub("st"), t("(v): how many of them pass through v. Dividing by the number of pairs makes b(v) a share from 0 to 1."),
+  ], { fontSize: 12 });
+  const xs = [5.75, 6.45, 7.15, 7.85, 8.55], yc = 4.38, d = 0.34;
+  s.addShape(pres.shapes.LINE, { objectName: "toy road", x: xs[0], y: yc, w: xs[4] - xs[0], h: 0, line: { color: HEX.dk1, width: 1.5 } });
+  "ABCDE".split("").forEach((L, i) => {
+    s.addShape(pres.shapes.OVAL, { objectName: "toy stop " + L, x: xs[i] - d / 2, y: yc - d / 2, w: d, h: d, fill: { color: i === 2 ? C.accent3 : C.text1 }, line: { color: C.background1, width: 1 } });
+    s.addText(L, { objectName: "toy label " + L, isTextBox: true, x: xs[i] - d / 2, y: yc - d / 2, w: d, h: d, fontSize: 11, bold: true, color: C.background1, align: "center", valign: "middle", margin: 0 });
   });
-  s.addText("Erdős and Rényi (1959); Molloy and Reed (1995); van der Hofstad (2017), ch. 7; Fosdick et al. (2018).", { placeholder: "source" });
-  s.addNotes([
-    "About 1 minute 30. This is the maths slide.",
-    "G(n, m) picks one graph from all graphs with n vertices and m edges, each equally likely. It keeps only the size: the same 1,496 stops and 1,911 links. Its degrees are the Poisson line on the previous slide.",
-    "The configuration model keeps every vertex's degree. Stub matching cuts every edge into two half-edges and rejoins the half-edges at random. That can make self-loops (a loop on one stop) and double links (a loop through two stops). For large graphs their numbers are approximately Poisson, with means ν/2 and ν²/4, where ν = Σk(k−1)/Σk. Here ν = 1.95, which predicts no loops at all in 14.6% of matchings; 20,000 simulations give 14.8%.",
-    "If asked about P-space (stops joined when one route serves both): there ν = 111, so a simple graph turns up about once in 10^1,369 tries, and only swaps work.",
-    "The Markov-chain method swaps the ends of two edges and rejects any swap that makes a loop or a double link. Every degree is kept. The chain is symmetric, so its long-run distribution is uniform over the simple graphs with these degrees. I take 10 samples, each after 10 m swaps, and run every test on each.",
-  ].join("\n\n"));
+  texts(s, "toy example", 5.45, 4.72, 3.6, 1.2, [
+    b("Five stops on a road: "), t("C is on the paths A–D, A–E, B–D and B–E, 4 of the 6 pairs of other stops, so b(C) = 4/6. An end stop scores 0."),
+  ], { fontSize: 12 });
+  // what it shows
+  stat(s, "ring road", 9.4, 1.55, 3.33, "0.25", "Western Blvd, on the outer ring road (A6514) 3 km north-west of the centre: a quarter of all shortest paths pass through it",
+    { size: 30, bigH: 0.55, labelH: 1.05, labelSize: 12 });
+  stat(s, "Trent Bridge", 9.4, 3.3, 3.33, "0.25", "Trent Bridge: the main way over the river to West Bridgford and the south", { size: 30, bigH: 0.55, labelH: 0.8, labelSize: 12 });
+  texts(s, "why", 9.4, 4.85, 3.33, 1.95, [
+    b("Why: "), t("the ring road is the quick way between suburbs that avoids the city centre, and journeys between north and south must cross the Trent. Close either and many journeys get longer."),
+  ], { fontSize: 12 });
+  s.addText("Shortest paths by scheduled time, with no waiting. Map: bigger, darker stop = higher betweenness. Betweenness: Freeman (1977).", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 1 minute 5.",
+    "Which stops matter for getting around? Betweenness: for every pair of other stops, take the shortest paths between them by travel time, and count the share that pass through v. Dividing by the number of pairs makes it a share from 0 to 1.",
+    "A toy example: five stops on a road. The middle stop C lies on the paths A–D, A–E, B–D and B–E: 4 of the 6 pairs, so b(C) is 4 over 6. An end stop scores zero.",
+    "In Nottingham two corridors stand out: the outer ring road, the A6514, the dark arc to the north-west and north of the centre; and the Trent Bridge crossing. About a quarter of all shortest paths pass through each.",
+    "The ring road is the quick way between suburbs that avoids the centre; Trent Bridge is the main way over the river to the south. Close either and many journeys get longer.",
+  ));
 }
 
-// 5. real against random: paths and robustness --------------------------
+// 5. central is not busy: rank correlation ------------------------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
+  s.addText("FIRST LOOK · CENTRAL IS NOT BUSY", { placeholder: "eyebrow" });
+  s.addText("The central stops are not the busy stops", { placeholder: "title" });
+  card(s, "scatter card", 0.6, 1.55, 7.55, 4.2);
+  picture(s, "buses a day against betweenness", "busy_vs_betweenness.png", 1616, 840, 0.7, 1.65, 7.35, 4.0);
+  texts(s, "why", 0.6, 5.95, 7.55, 0.9, [
+    b("Why: "), t("betweenness counts where shortest paths could go; buses a day count where NCT runs its buses. With no waiting time, a link with 65 buses a day is as fast as one with 1,000, which flatters the ring road. Waiting times are next."),
+  ], { fontSize: 12.5 });
+  texts(s, "spearman heading", 8.45, 1.55, 4.28, 0.3, [b("Spearman's rank correlation")], { fontSize: 13 });
+  eq(s, "spearman", 8.45, 1.92, 18);
+  texts(s, "spearman text", 8.45, 2.85, 4.28, 1.4, [
+    t("Rank the 1,496 stops twice: by betweenness and by buses a day. d"), sub("i"), t(" is the gap between stop i's two ranks. ρ = 1: the same order; ρ = 0: no relation. Ranks, not values, because both are very skewed."),
+  ], { fontSize: 12 });
+  const S = BASICS.betweenness;
+  [[S.spearman_with_buses_per_day, "with buses a day: weak"], [S.spearman_with_first_look, "with the first look's betweenness: robust"],
+   [S.spearman_with_km_from_centre, "with distance from the centre: none"]].forEach(([v, label], i) =>
+    stat(s, "rank stat " + (i + 1), 8.45 + i * 1.47, 4.3, 1.35, v.toFixed(2).replace("-", "−"), label, { size: 24, bigH: 0.45, labelH: 0.8, labelSize: 11 }));
+  texts(s, "busiest", 8.45, 5.7, 4.28, 1.15, [
+    b("The busiest stops "), t("(Forest Recreation Ground, Huntingdon St, Woodborough Rd: 1,140 buses a day each) score 0.02–0.04; the top ring-road stop scores 0.25 with 65 buses a day."),
+  ], { fontSize: 12 });
+  s.addText("Buses a day: departures in the timetable for Wed 25 Nov 2026. Betweenness by scheduled time (code/basics_figures.py).", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 55 seconds.",
+    "Are these the busy stops? No. The busiest stops, such as Forest Recreation Ground, have 1,140 buses a day but betweenness of only 0.02 to 0.04. The top ring-road stop has 65 buses a day.",
+    "Across all stops I use Spearman's rank correlation: rank the stops both ways and correlate the ranks. It is 0.33, a weak relation. Ranks, because both measures are very skewed.",
+    "It is robust: with the first look's whole-minute times the ranking hardly changes (0.91).",
+    "Why: betweenness counts where shortest paths could go; buses a day count where NCT runs buses. With no waiting time, a link with 65 buses a day counts as fast as one with 1,000. Adding waiting times is next. For an operator, high betweenness with few buses marks a weak point.",
+  ));
+}
+
+// 6. random graphs (the maths) ---------------------------------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
+  s.addText("THE MATHS · RANDOM GRAPHS TO COMPARE WITH", { placeholder: "eyebrow" });
+  s.addText("Three ways to make a random Nottingham", { placeholder: "title" });
+  const cols = [
+    { head: "Erdős–Rényi G(n, m)", keeps: "KEEPS THE SIZE: n AND m", pic: "rg_er.png", eqs: [["er_column", 12]], text: [
+      t("Every graph with n = 1,496 stops and m = 1,911 links is equally likely: choose m of the n(n − 1)/2 pairs at random. m is fixed, so the degrees always add up to 2m and the mean is exactly 2.55. One stop's degree is binomial, close to Poisson (slide 3)."),
+    ] },
+    { head: "Configuration model: stub matching", keeps: "KEEPS EVERY DEGREE", pic: "rg_stubs.png", eqs: [["nu", 12], ["loops", 11.5], ["p_simple", 12]], text: [
+      t("Cut each link into two stubs and pair all 3,822 at random. A self-loop adds 2 to its stop's degree, so degrees are kept, but the graph may not be simple: redo until it is (14.8% of tries)."),
+    ] },
+    { head: "Configuration model: edge swaps", keeps: "KEEPS EVERY DEGREE, ALWAYS SIMPLE", pic: "rg_swaps.png", eqs: [["swap_rule", 13], ["swap_uniform", 12]], text: [
+      t("Rewire two links a–b and c–d to a–d and c–b; skip a swap that would make a loop or a double link. Degrees never change. Each swap is as likely as the swap back, so in the long run every simple graph with these degrees is equally likely. 10 swaps per link; 10 samples of each model."),
+    ] },
+  ];
+  cols.forEach((c, i) => {
+    const x = 0.6 + i * 4.1, w = 3.93, ix = x + 0.18, iw = w - 0.36;
+    card(s, "model card " + (i + 1), x, 1.55, w, 5.3);
+    s.addText(c.head, { objectName: "model " + (i + 1) + " title", isTextBox: true, x: ix, y: 1.66, w: iw, h: 0.3, fontSize: 14, bold: true, color: C.text1, margin: 0, valign: "top" });
+    s.addText(c.keeps, { objectName: "model " + (i + 1) + " keeps", isTextBox: true, x: ix, y: 1.98, w: iw, h: 0.25, fontSize: 10.5, bold: true, color: C.accent1, charSpacing: 1, margin: 0, valign: "top" });
+    picture(s, c.head, c.pic, 1200, 960, ix, 2.28, iw, 2.05);
+    let y = 4.43;
+    c.eqs.forEach(([key, pt]) => { y += eq(s, key, ix, y, pt, { w: iw }).h + 0.06; });
+    texts(s, "model " + (i + 1) + " text", ix, y + 0.04, iw, 6.8 - y, c.text, { fontSize: 11 });
+  });
+  s.addText("Erdős and Rényi (1959); Molloy and Reed (1995); Fosdick et al. (2018). Simulations: code/null_models.py.", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 1 minute 30. This is the maths slide.",
+    "To know which features are special I need random graphs to compare with. Three of them.",
+    "Erdős–Rényi G(n, m): every graph with 1,496 stops and 1,911 links is equally likely. m is fixed, so the degrees add up to 2m and the mean degree is exactly 2.55.",
+    "The configuration model keeps every stop's own degree. Stub matching: cut each link into two half-links, or stubs, 3,822 of them, and pair them at random. A stop can be paired with itself, a self-loop, which still counts 2 towards its degree, so degrees are kept, but the graph may not be simple. The numbers of self-loops and double links are about Poisson, with means ν over 2 and ν squared over 4, where ν is 1.95. So the chance of a simple graph is about 0.146; in 20,000 runs I got 0.148. I keep only the simple ones.",
+    "Edge swaps: rewire two links a–b and c–d to a–d and c–b, skipping any swap that makes a loop or a double link. Degrees never change, and each swap is as likely as the swap back, so in the long run every simple graph with these degrees is equally likely. 10 swaps per link, 10 samples of each model.",
+    "If asked about ν: arrive at a stop along a random link; ν = ⟨k²⟩/⟨k⟩ − 1 is the mean number of onward links (backup slide 12).",
+    "If asked about direction: these are the undirected versions. A directed configuration model pairs each out-stub with an in-stub (backup slide 12).",
+  ));
+}
+
+// 7. real against random: paths and triangles -----------------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
   s.addText("RESULT 1 · REAL AGAINST RANDOM", { placeholder: "eyebrow" });
-  s.addText("Long, clustered and fragile, unlike random graphs", { placeholder: "title" });
-  card(s, "figure card", 0.6, 1.55, 8.55, 5.25);
-  picture(s, "eight measures, real against random", "battery.png", 2600, 1170, 0.72, 1.7, 8.31, 4.4);
-  caption(s, "figure caption", "Black line: the real network. Dots: 10 samples each of G(n, m), the configuration model by swaps, and by stub matching.", 0.85, 6.17, 8.1, 0.5);
-  stat(s, "paths", 9.45, 1.55, 3.28, "33.5 vs 7.5", "stops on a mean shortest path, against G(n, m) (configuration 9.9)", { size: 30, labelH: 0.5 });
-  stat(s, "clustering", 9.45, 2.85, 3.28, "≈ 100 ×", "the clustering of random graphs (0.107 against 0.001)", { size: 30, labelH: 0.5 });
-  stat(s, "robustness", 9.45, 4.15, 3.28, "11% vs 29%", "of stops lost at random before the network halves (theory 29%)", { size: 30, labelH: 0.5 });
-  texts(s, "P-space note", 9.45, 5.55, 3.28, 1.25, [
-    b("Stops sharing a route (P-space): "), t("1.67 changes on average; paths only 1.36 × random, clustering 16 × random. A small world."),
-  ], { fontSize: 13 });
-  s.addText("Same degrees, different behaviour: the difference is geography. Theory: Molloy and Reed (1995); small worlds: Watts and Strogatz (1998).", { placeholder: "source" });
-  s.addNotes([
-    "About 1 minute 30.",
-    "Now the measures from the last slide, against the random graphs. On every measure the real network is far from both random models. Mean paths are 33.5 stops against 7.5 for G(n, m) and 9.9 for the configuration model: 3.4 to 4.5 times longer, and the diameter is 102 against 18 and 22. Clustering is about 100 times higher. One link carries 23% of all shortest paths (by travel time), against 3 to 6% in random graphs.",
-    "Robustness: half the network is cut off after 11% of stops fail at random, against 29% for the rewired copies, and configuration-model theory predicts the rewired value exactly. The degrees are the same, so the difference is geography: the network is long chains along roads.",
-    "Join stops that share a route instead (P-space) and it becomes a small world: 1.67 changes on average, paths close to random, with clustering 16 times higher.",
-  ].join("\n\n"));
+  s.addText("Longer paths and far more triangles than chance", { placeholder: "title" });
+  const fam = ["real", "er", "swap", "exact"];
+  const famLabels = ["Nottingham", "Same size: G(n, m)", "Same degrees: swaps", "Same degrees: stubs"];
+  const famColours = [HEX.dk1, GREY_BAR, GREY_BAR, GREY_BAR];
+  const val = (key, f) => (f === "real" ? NULLS[key].real : NULLS[key][f].mean);
+  // paths
+  card(s, "paths card", 0.6, 1.55, 6.0, 5.3);
+  texts(s, "paths heading", 0.8, 1.65, 5.6, 0.3, [b("Mean shortest path, in stops: 4.5 × longer")], { fontSize: 14 });
+  bars(s, "mean shortest path chart", famLabels, fam.map((f) => val("mean_path_stops", f)), famColours, 0.75, 1.95, 5.7, 2.75, { max: 40, format: "0.0" });
+  eq(s, "mean_path", 0.8, 4.78, 14);
+  eq(s, "path_random", 2.95, 4.81, 14);
+  texts(s, "paths text", 0.8, 5.55, 5.6, 1.25, [
+    t("A random graph spreads out fast: the stops within d links grow like 2.55"), sup("d"), t(", so about ln n / ln⟨k⟩ ≈ 8 links reach everyone. Along roads they grow like d (a line) or d"), sup("2"),
+    t(" (a map), so paths grow more like √n ≈ 39. Clifton Library to Arnold High Street: 34 stops."),
+  ], { fontSize: 12 });
+  // triangles
+  card(s, "triangles card", 6.73, 1.55, 6.0, 5.3);
+  texts(s, "triangles heading", 6.93, 1.65, 5.6, 0.3, [b("Clustering: about 100 × more triangles")], { fontSize: 14 });
+  bars(s, "clustering chart", famLabels, fam.map((f) => val("avg_clustering", f)), famColours, 6.88, 1.95, 5.7, 2.75, { max: 0.13, format: "0.000" });
+  eq(s, "clustering", 6.93, 4.78, 14);
+  eq(s, "triangles", 8.85, 4.8, 12);
+  texts(s, "triangles text", 6.93, 5.55, 5.6, 1.25, [
+    t("C: of the pairs of a stop's neighbours, the share that are linked themselves (t"), sub("i"), t(" triangles at stop i). Nottingham has 143 triangles, mostly loops at termini and town centres: Arnold High St, Croft Rd and Front St; Rise Park terminus; Queens Drive Park and Ride."),
+  ], { fontSize: 12 });
+  s.addText("Grey bars: means of 10 random graphs of each kind. Same degrees, different behaviour: the difference is geography. Small worlds: Watts and Strogatz (1998).", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 1 minute.",
+    "Now the real network against them. Mean shortest path: 33.5 stops, against 7.5 in G(n, m) and 9.9 with the same degrees, up to 4.5 times longer.",
+    "Why: in a random graph the number of stops within d links grows like 2.55 to the power d, so about 8 links reach everyone. Along roads it grows like d, or d squared on a map, so paths grow more like the square root of n.",
+    "Clustering: of the pairs of a stop's neighbours, the share that are linked themselves. Real 0.107, random about 0.001. Nottingham has 143 triangles, against about 3, or 1 with the same degrees, expected by chance: mostly loops at termini and town centres, such as Arnold High Street or the Queens Drive park and ride.",
+    "Same degrees, different behaviour: the difference is geography.",
+    "If asked about robustness: the real network also falls apart faster under random failures (half the network after 11% of stops, against 29% for random graphs with the same degrees). That is next, with targeted closures (backup slide 16).",
+  ));
 }
 
-// 6. communities against NCT's colour lines and the commuting zones ----------------
+// 8. communities against NCT's colour lines ---------------------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: TALK });
-  s.addText("RESULT 2 · COMMUNITIES, COLOUR LINES AND COMMUTING", { placeholder: "eyebrow" });
+  s.addText("RESULT 2 · COMMUNITIES AGAINST NCT'S COLOUR LINES", { placeholder: "eyebrow" });
   s.addText("Real communities, but not NCT's colour lines", { placeholder: "title" });
-  card(s, "maps card", 0.6, 1.55, 7.3, 3.8);
-  [["NCT's colour lines: Q = " + LINES.scores.colour_lines.Q.toFixed(2), 0.7], ["The 34 communities: Q = " + LINES.scores.communities.Q.toFixed(2), 4.25]].forEach(([head, x], i) =>
-    s.addText(head, { objectName: "map title " + (i + 1), isTextBox: true, x, y: 1.64, w: 3.55, h: 0.3, fontSize: 13, bold: true, color: C.text1, align: "center", margin: 0, valign: "top" }));
-  picture(s, "colour lines and communities", "colour_lines_maps.png", 3600, 1664, 0.7, 1.98, 7.1, 3.3);
-  caption(s, "maps caption", "Left: each stop in the colour of its busiest route (grey: routes with no colour). Right: each community in the colour of the line most of its stops are on; darker shades for further communities on the same line.", 0.7, 5.43, 7.1, 0.45);
-  texts(s, "modularity and message", 0.6, 5.95, 7.3, 0.95, [
-    ...MODULARITY, t(": links inside the parts, minus the share expected by chance.", { breakLine: true }),
-    b("Lines are split, communities mixed: "), t("12 of the 15 colours fall into 3 or more communities; 280 links join two lines (72 join two communities). Agreement NMI 0.58."),
-  ], { fontSize: 13, paraSpaceAfter: 4 });
-  // Q of each real-world split against Louvain and k-means with the same number of parts, native chart
-  const S = LINES.scores;
-  const groups = [
-    ["Workplace catchments (34)", "communities", "kmeans_34", "catchments"],
-    ["NCT colour lines (16)", "louvain_K", "kmeans_K", "colour_lines"],
-    ["Bus-commuting zones (5)", "louvain_5", "kmeans_5", "commuting_bus"],
-  ];
-  const labels = groups.map((g) => g[0]);
-  card(s, "chart card", 8.1, 1.55, 4.63, 5.3);
-  s.addChart(pres.charts.BAR, [
-    { name: "Louvain: the network's own communities", labels, values: groups.map((g) => S[g[1]].Q) },
-    { name: "k-means: plain distance", labels, values: groups.map((g) => S[g[2]].Q) },
-    { name: "The real-world split", labels, values: groups.map((g) => S[g[3]].Q) },
-  ], {
-    objectName: "modularity of each split chart", x: 8.18, y: 1.62, w: 4.47, h: 4.45, ...CHART_TEXT,
-    barDir: "bar", barGrouping: "clustered", barGapWidthPct: 45, catAxisOrientation: "maxMin", chartColors: [HEX.dk1, GREY_BAR, HEX.accent3],
-    showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.00", dataLabelColor: HEX.dk1, dataLabelFontSize: 10, dataLabelFontBold: true,
-    showTitle: true, title: "Modularity Q of each split", titleFontSize: 12, titleColor: HEX.dk1, titleBold: true,
-    showLegend: true, legendPos: "b", legendFontSize: 10, legendColor: HEX.dk2,
-    catAxisLabelColor: HEX.dk2, catAxisLabelFontSize: 10, catAxisLineShow: true, catAxisLineColor: "C3C2B7",
-    valAxisHidden: true, valAxisMinVal: 0, valAxisMaxVal: 1.05, valGridLine: { style: "none" }, catGridLine: { style: "none" },
+  const S = LINES.scores, R = LINES.random_graph_Q;
+  card(s, "maps card", 0.6, 1.55, 7.3, 3.75);
+  [["NCT's colour lines: Q = " + S.colour_lines.Q.toFixed(2), 0.7], ["The 34 communities: Q = " + S.communities.Q.toFixed(2), 4.25]].forEach(([head, x], i) =>
+    s.addText(head, { objectName: "map title " + (i + 1), isTextBox: true, x, y: 1.63, w: 3.55, h: 0.3, fontSize: 13, bold: true, color: C.text1, align: "center", margin: 0, valign: "top" }));
+  picture(s, "colour lines and communities", "colour_lines_maps.png", 3600, 1664, 0.7, 1.97, 7.1, 3.25);
+  caption(s, "maps caption", "Left: each stop in the colour of its busiest route (grey: no colour). Right: each community in the colour of the line most of its stops are on.", 0.7, 5.36, 7.2, 0.45);
+  // a very short history of the methods
+  const lit = [["2002", "Girvan & Newman", "split by cutting the most-between links"], ["2004", "Newman & Girvan", "modularity Q scores a split"],
+    ["2008", "Blondel et al.", "Louvain: fast, greedy Q"], ["2019", "Traag et al.", "Leiden: always connected"]];
+  lit.forEach(([year, who, what], i) => {
+    const x = 0.6 + i * 1.87;
+    card(s, "history " + (i + 1), x, 5.88, 1.7, 0.97);
+    s.addText([b(year, { color: C.accent1, breakLine: true }), b(who, { breakLine: true }), t(what, { fontSize: 10 })], {
+      objectName: "history " + (i + 1) + " text", isTextBox: true, x: x + 0.1, y: 5.93, w: 1.52, h: 0.88, fontSize: 11, color: C.text2, margin: 0, valign: "top" });
+    if (i < lit.length - 1) s.addText("→", { objectName: "history arrow " + (i + 1), isTextBox: true, x: x + 1.7, y: 6.18, w: 0.17, h: 0.35, fontSize: 13, bold: true, color: C.accent1, align: "center", margin: 0, valign: "middle" });
   });
-  caption(s, "random benchmark", "Number of parts in brackets. The best split Louvain finds in a random graph: 0.71 (same size), 0.77 (same degrees).", 8.3, 6.13, 4.25, 0.65);
-  s.addText("Commuting zones: Louvain on 2011 census bus-commuting flows (ONS, OGL v3.0). Colour names describe the GTFS colour codes. Louvain: Blondel et al. (2008).", { placeholder: "source" });
-  s.addNotes([
-    "About 2 minutes 15.",
-    "Modularity Q is the share of links inside the parts minus the share you would expect by chance with the same degrees. Louvain finds 34 communities with Q = 0.93; the best it finds in random graphs is 0.71 to 0.77, so the communities are real.",
-    "Do they follow NCT's colour lines? NCT gives each group of routes a colour; for example routes 5 to 11 share one green. Give each stop the colour of the route that calls there most often, and the colours become a split of the stops that I can score on the same graph. Left: the colour lines. Right: the communities, each drawn in the colour of its main line.",
-    "They agree only partly (NMI 0.58, where 1 means the same split). The colour lines score Q = 0.75: below plain distance clusters with the same 16 parts (0.85) and Louvain with 16 (0.91). The maps show why: a colour line is long and branches across the city, so the communities cut it into pieces, usually 3 or more, and lines that share roads end up in one community. 280 links join two colour lines, against 72 between communities.",
-    "Commuting zones: Louvain on the 2011 census flows of bus commuters between neighbourhoods gives 5 zones. On the bus graph they score 0.70: better than 5 plain distance regions (0.60), below 5 Louvain communities (0.77). Bus commuting follows the network more than plain geography, but it is not the network's own split. The catchments of the big workplaces (backup slide 9) score 0.83, again below plain distance (0.87).",
-    "If asked about weights: counting buses a day, the colour lines score 0.80 against 0.90 for communities found on that weighted graph. The busiest links run inside lines, so the branding fits where the buses run better than it fits the shape of the network.",
-  ].join("\n\n"));
+  // modularity, Louvain, and the scores with 16 parts
+  eq(s, "modularity", 8.15, 1.5, 17);
+  texts(s, "modularity text", 8.15, 2.5, 4.58, 0.85, [
+    t("l"), sub("c"), t(": links inside community c; d"), sub("c"), t(": its stops' degrees added up. Links inside the 34 communities: 96.2%; expected by chance: 3.5%. Random graphs reach only "),
+    t(R.er.toFixed(2) + "–" + R.configuration.toFixed(2) + "."),
+  ], { fontSize: 12 });
+  texts(s, "louvain", 8.15, 3.4, 4.58, 1.45, [
+    b("How Louvain works. "), t("Each stop starts alone; move a stop into a neighbour's community whenever Q rises, so stops along a road join up. Then squash each community into one vertex and repeat. One run: 1,496 → 576 → 217 → 74 → 37 groups."),
+  ], { fontSize: 12 });
+  bars(s, "Q with 16 parts chart", ["Louvain, forced to 16", "Plain distance: k-means", "NCT colour lines"], [S.louvain_K.Q, S.kmeans_K.Q, S.colour_lines.Q],
+    [HEX.dk1, GREY_BAR, HEX.accent3], 8.1, 4.85, 4.63, 2.0, { barDir: "bar", max: 1.1, format: "0.00", title: "Modularity Q of a split into 16 parts", gap: 40 });
+  s.addText("Colour lines: each stop takes its busiest route's GTFS colour. Girvan and Newman (2002); Newman and Girvan (2004); Blondel et al. (2008); Traag et al. (2019).", { placeholder: "source" });
+  s.addNotes(notes(
+    "About 1 minute 30.",
+    "Communities are groups of stops with many links inside and few between. Modularity Q scores a split: the share of links inside the groups, minus the share expected by chance with the same degrees. 96% of links lie inside the 34 communities, against 3.5% by chance: Q = 0.93. A random graph's best split reaches only 0.71 to 0.77, so these communities are real.",
+    "Louvain finds them: every stop starts alone; move a stop into a neighbour's community whenever Q rises. When no move helps, squash each community into one vertex and repeat: 1,496 stops, then 576 groups, 217, 74, 37.",
+    "It builds on Girvan and Newman, 2002, who cut the links with the highest betweenness, and Newman and Girvan, 2004, who introduced Q. Leiden, 2019, also guarantees connected communities.",
+    "Do the communities follow NCT's colour lines? Give each stop its busiest route's colour and score the colours as a split: Q = 0.75, worse than plain distance clusters with the same 16 parts (0.85) and Louvain forced to 16 (0.91). A colour line is long and crosses many areas, so it gets cut up. The colours group routes by corridor; the communities are areas.",
+    "If asked whether this depends on direction: directed modularity gives 30 communities with Q = 0.916, agreeing closely with these (backup slide 10).",
+  ));
 }
 
-// 7. what it shows and what comes next ------------------------------------------
+// 9. take-home and what's next ------------------------------------------------------
 {
   const s = pres.addSlide({ masterName: "DARK", sectionTitle: TALK });
-  s.addText("TAKE-HOME AND PLAN", { placeholder: "eyebrow" });
+  s.addText("TAKE-HOME AND NEXT", { placeholder: "eyebrow" });
   s.addText("What it shows, and what comes next", { placeholder: "title" });
   const points = [
-    "Stop to stop, the network is long chains (diameter 102 stops) whose shortest paths squeeze through the ring road and Trent Bridge. Random graphs with the same size or degrees look nothing like it: the difference is geography.",
-    "Its communities are real (Q 0.93 against at most 0.77 for random graphs) and geographic. NCT's colour lines (0.75) and the commuting zones (0.70) fit the network less well than plain distance.",
-    "Route to route it is a small world: 1.67 changes on average.",
+    "Stop to stop, Nottingham's buses are long chains along roads: paths 4.5 × longer and 100 × more triangles than random graphs with the same size or degrees. The difference is geography.",
+    "Shortest paths squeeze through two corridors, the ring road and Trent Bridge (a quarter of all paths each), and those are not the busy stops.",
+    "The network has real, geographic communities (Q 0.93); NCT's colour lines group routes by corridor, not by area (0.75).",
   ];
   points.forEach((p, i) => {
-    const y = 1.7 + i * 1.62;
+    const y = 1.7 + i * 1.42;
     s.addText(String(i + 1), { objectName: `point ${i + 1} number`, isTextBox: true, x: 0.6, y, w: 0.55, h: 0.7, fontSize: 36, bold: true, color: C.accent5, margin: 0, valign: "top" });
-    s.addText(p, { objectName: `point ${i + 1}`, isTextBox: true, x: 1.25, y: y + 0.05, w: 5.75, h: 1.45, fontSize: 15, color: C.background2, margin: 0, valign: "top" });
+    s.addText(p, { objectName: `point ${i + 1}`, isTextBox: true, x: 1.25, y: y + 0.05, w: 5.65, h: 1.3, fontSize: 15, color: C.background2, margin: 0, valign: "top" });
   });
-  // plan: a dated timeline
-  s.addText("NEXT", { objectName: "plan heading", isTextBox: true, x: 7.55, y: 1.65, w: 4, h: 0.35, fontSize: 12, bold: true, color: C.accent5, charSpacing: 2, margin: 0 });
-  const plan = [
-    ["Dec–Jan", "Add the NET tram as a second layer: how many journeys get faster, and how much more robust is it?"],
-    ["January", "Time of day, and waiting times at changes, so a change costs minutes"],
-    ["Jan–Feb", "Write up the proofs: Poisson loop counts, the uniform swap chain, why the quotient graph keeps Q"],
-    ["February", "Weight the destinations by jobs; the hierarchy of quotient graphs"],
-    ["5 Mar · 14 Apr", "Poster · dissertation"],
+  s.addText([b("For an operator: ", { color: C.accent5 }), t("stops with high betweenness but few buses, and the 72 links between communities, are where a closure hurts most and where interchanges could go.")], {
+    objectName: "so what", isTextBox: true, x: 0.6, y: 5.95, w: 6.3, h: 0.62, fontSize: 12.5, color: SOFT_ON_NAVY, margin: 0, valign: "top" });
+  s.addText("Thank you. Questions?", { objectName: "closing", isTextBox: true, x: 0.6, y: 6.65, w: 5, h: 0.35, fontSize: 16, color: SOFT_ON_NAVY, margin: 0 });
+  s.addText("NEXT", { objectName: "next heading", isTextBox: true, x: 7.45, y: 1.65, w: 4, h: 0.35, fontSize: 12, bold: true, color: C.accent5, charSpacing: 2, margin: 0 });
+  const next = [
+    ["The walking layer", "10,088 walking links: journeys, betweenness, communities"],
+    ["Waiting and transfer times", "time of day, and waiting at changes"],
+    ["Communities, further", "quotient graph, census commuting zones, directed case"],
+    ["Comparing splits", "how far two splits agree: NMI and the adjusted Rand index"],
+    ["Random failures and closures", "how fast the network falls apart, against theory"],
+    ["Proofs", "Poisson loop counts, the swap chain, the quotient graph's Q"],
   ];
-  s.addShape(pres.shapes.LINE, { objectName: "timeline line", x: 7.68, y: 2.29, w: 0, h: 0.9 * (plan.length - 1), line: { color: SOFT_ON_NAVY, width: 1 } });   // dot centre to dot centre
-  plan.forEach(([when, what], i) => {
-    const y = 2.15 + i * 0.9;
-    s.addShape(pres.shapes.OVAL, { objectName: `timeline dot ${i + 1}`, x: 7.6, y: y + 0.06, w: 0.16, h: 0.16, fill: { color: i === plan.length - 1 ? C.accent5 : C.background2 }, line: { color: HEX.dk1, width: 0 } });
-    s.addText(when, { objectName: `plan ${i + 1} when`, isTextBox: true, x: 7.95, y, w: 1.45, h: 0.3, fontSize: 13, bold: true, color: C.accent5, margin: 0, valign: "top" });
-    s.addText(what, { objectName: `plan ${i + 1}`, isTextBox: true, x: 9.45, y, w: 3.3, h: 0.8, fontSize: 13, color: C.background2, margin: 0, valign: "top" });
+  next.forEach(([head, what], i) => {
+    const y = 2.1 + i * 0.78;
+    s.addShape(pres.shapes.OVAL, { objectName: `next dot ${i + 1}`, x: 7.47, y: y + 0.08, w: 0.13, h: 0.13, fill: { color: C.accent5 }, line: { color: HEX.dk1, width: 0 } });
+    s.addText(head, { objectName: `next ${i + 1} heading`, isTextBox: true, x: 7.75, y, w: 4.98, h: 0.28, fontSize: 13, bold: true, color: C.background2, margin: 0, valign: "top" });
+    s.addText(what, { objectName: `next ${i + 1}`, isTextBox: true, x: 7.75, y: y + 0.29, w: 4.98, h: 0.42, fontSize: 11.5, color: SOFT_ON_NAVY, margin: 0, valign: "top" });
   });
-  s.addText("Thank you. Questions?", { objectName: "closing", isTextBox: true, x: 0.6, y: 6.6, w: 5, h: 0.4, fontSize: 16, color: SOFT_ON_NAVY, margin: 0 });
-  s.addNotes([
+  s.addNotes(notes(
     "About 45 seconds.",
-    "Three things to remember. One: stop to stop, the network is long chains whose shortest paths squeeze through a few corridors, far from random graphs with the same size or degrees; the difference is geography. Two: its communities are real and geographic, and neither NCT's colour lines nor the commuting zones match them as well as plain distance does. Three: route to route it is a small world.",
-    "Next: the NET tram as a second layer, then time of day and waiting times. In parallel, writing up the proofs: the Poisson loop counts, why the swap chain samples uniformly, why the quotient graph keeps Q, and the resolution limit. Poster on 5 March, dissertation on 14 April.",
-  ].join("\n\n"));
+    "Three things to take home. One: the buses are long chains along roads, far from random graphs with the same size or degrees; the difference is geography. Two: shortest paths squeeze through the ring road and Trent Bridge, which are not the busy stops. Three: the communities are real and geographic, and NCT's colour lines do not follow them.",
+    "For an operator, high-betweenness stops with few buses, and the 72 links between communities, are where a closure would hurt most.",
+    "Next: the walking layer, waiting times, the quotient graph and commuting zones, comparing splits, random failures, and the proofs. Thank you.",
+  ));
 }
 
 // ================================================================== backups
 const BACKUP = "Backup slides";
 pres.addSection({ title: BACKUP });
-function backup(title, eyebrow, file, px, py, text, source, notes) {
+function backup(title, eyebrow, file, px, py, text, source, noteText) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText(eyebrow, { placeholder: "eyebrow" });
   s.addText(title, { placeholder: "title" });
@@ -365,67 +481,164 @@ function backup(title, eyebrow, file, px, py, text, source, notes) {
   picture(s, title, file, px, py, 0.72, 1.67, 8.06, 5.01);
   texts(s, "text", 9.2, 1.6, 3.53, 5.1, text, { fontSize: 14, paraSpaceAfter: 10 });
   s.addText(source, { placeholder: "source" });
-  s.addNotes(notes);
+  s.addNotes(noteText);
   return s;
 }
+// a small native table: first row is the header
+function table(slide, name, rows, x, y, colW, opts = {}) {
+  const fs_ = opts.fontSize || 11;
+  slide.addTable(rows.map((r, i) => r.map((cell, j) => ({
+    text: cell, options: { bold: i === 0 || (opts.boldFirstCol && j === 0), color: i === 0 ? C.text1 : C.text2, fill: { color: i === 0 ? HEX.lt2 : HEX.lt1 },
+      align: j === 0 ? "left" : "center", valign: "middle" } }))), {
+    objectName: name, x, y, w: colW.reduce((a, c) => a + c, 0), colW, fontSize: fs_, margin: 0.05,
+    border: { type: "solid", pt: 0.5, color: HAIRLINE }, rowH: opts.rowH || 0.32 });
+}
 
-// 8. communities and the quotient graph (the supervisor's list) -----------------
+// 10. two modelling choices: merging stops, and direction ---------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
-  s.addText("BACKUP · COMMUNITIES AND THE QUOTIENT GRAPH", { placeholder: "eyebrow" });
-  s.addText("Strong communities, and the communities as one graph", { placeholder: "title" });
+  s.addText("BACKUP · MODELLING CHOICES", { placeholder: "eyebrow" });
+  s.addText("Two modelling choices: merging stops, and direction", { placeholder: "title" });
+  card(s, "merging card", 0.6, 1.55, 6.0, 5.3);
+  texts(s, "merging heading", 0.8, 1.65, 5.6, 0.3, [b("Merging stops")], { fontSize: 14 });
+  table(s, "merging table", [
+    ["Rule", "Stops", "Links", "Diameter", "Mean path", "Clustering"],
+    ["Same name ≤ 200 m (used)", "1,496", "1,911", "102", "33.5", "0.107"],
+    ["No merging", "2,414", "2,708", "111", "37.1", "0.007"],
+    ["Also any stops ≤ 100 m", "1,172", "1,435", "97", "30.5", "0.111"],
+  ], 0.8, 2.05, [1.84, 0.6, 0.6, 0.76, 0.82, 0.98], { fontSize: 10.5, rowH: 0.36 });
+  texts(s, "merging text", 0.8, 4.0, 5.6, 2.8, [
+    b("Why merge: "), t("a passenger thinks of the two sides of a road as one place. Unmerged, a two-way road becomes two strands that meet only at the ends, so triangles vanish (clustering 0.007) and paths lengthen.", { breakLine: true }),
+    b("Conservative: "), t("stands with different names stay apart (Bulwell Bus Station stands A–H); merging any stops within 100 m as well changes little.", { breakLine: true }),
+    b("Robust: "), t("under every rule the corridor from the city centre over Trent Bridge leads betweenness."),
+  ], { fontSize: 12, paraSpaceAfter: 8 });
+  card(s, "direction card", 6.73, 1.55, 6.0, 5.3);
+  texts(s, "direction heading", 6.93, 1.65, 5.6, 0.3, [b("Direction")], { fontSize: 14 });
+  table(s, "direction table", [
+    ["", "Undirected (the talk)", "Directed"],
+    ["Links", "1,911", "2,670 arcs; 60% of links one way"],
+    ["Connected", "1 piece", "3 strong pieces; largest 1,494"],
+    ["Mean journey", "29.9 min", "39.3 min"],
+    ["Communities", "Q = 0.927, 34", "Q_d = 0.916, 30; NMI 0.85"],
+  ], 6.93, 2.05, [1.25, 1.65, 2.7], { boldFirstCol: true, rowH: 0.34 });
+  eq(s, "directed_modularity", 6.93, 3.85, 14, { w: 5.6 });
+  texts(s, "direction text", 6.93, 4.72, 5.6, 2.05, [
+    b("Why undirected in the talk: "), t("the questions are about shape (which stops are joined), and the random-graph models and Louvain are standard in undirected form. The directed check (Leicht and Newman's Q"), sub("d"),
+    t(") changes the communities little. Direction matters for journey times: one-way loops add about 9 minutes to an average journey."),
+  ], { fontSize: 12 });
+  s.addText("Merging: code/first_look.py (sensitivity). Direction: code/communities.py and code/null_models.py. Directed modularity: Leicht and Newman (2008).", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked why stops are merged, or why the graph is undirected when 60% of links are one way.",
+    "Merging: the two sides of a road carry the same name, and for a passenger they are one place. Without merging, a two-way road becomes two strands that meet only at the ends, so triangles vanish (clustering 0.007) and paths get longer (diameter 111). The rule is conservative: bus-station stands with different names stay separate; merging any stops within 100 m as well gives 1,172 stops and similar measures. The leading corridor, from the centre over Trent Bridge, leads under every rule.",
+    "Direction: 1,152 of the 1,911 links are served one way only. Treated as arcs there are 2,670; the network splits into 3 strongly connected pieces, but the largest holds 1,494 of the 1,496 stops. Directed modularity Q_d (Leicht and Newman 2008) compares arcs with k_out times k_in over m; directed Louvain gives 30 communities, Q_d = 0.916, NMI 0.85 with the undirected ones, and the undirected communities score 0.913 on the directed measure. So the communities hardly depend on direction. Journey times do: 39.3 minutes in the direction of travel against 29.9 either way.",
+  ));
+}
+
+// 11. why Poisson, not binomial ---------------------------------------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
+  s.addText("BACKUP · POISSON AGAINST BINOMIAL", { placeholder: "eyebrow" });
+  s.addText("Why Poisson, not binomial?", { placeholder: "title" });
+  card(s, "limit card", 0.6, 1.55, 12.13, 1.2);
+  eq(s, "binomial_limit", 0.6, 1.75, 18, { w: 12.13 });
+  card(s, "table card", 0.6, 2.95, 5.4, 3.9);
+  texts(s, "table heading", 0.8, 3.05, 5.0, 0.3, [b("Share of stops with degree k")], { fontSize: 13 });
+  const pk = [[0.0775, 0.0777], [0.1984, 0.1985], [0.2537, 0.2536], [0.2162, 0.2160], [0.1380, 0.1379], [0.0705, 0.0705], [0.0300, 0.0300], [0.0109, 0.0110]];
+  table(s, "binomial against Poisson table", [
+    ["k", "Binomial(1495, p)", "Poisson(2.55)", "Nottingham"],
+    ...pk.map(([bi, po], k) => [String(k), bi.toFixed(4), po.toFixed(4), BASICS.degree.share[k].toFixed(3)]),
+  ], 0.8, 3.42, [0.5, 1.6, 1.4, 1.3], { rowH: 0.36 });
+  texts(s, "reasons", 6.3, 3.0, 6.43, 3.85, [
+    b("Exact: "), t("in G(n, p) a stop's degree is Binomial(n − 1, p); in G(n, m) it is hypergeometric, which is closer still.", { breakLine: true }),
+    b("1. The same numbers. "), t("With n = 1,496 and p = 0.0017 the two differ by at most 0.0002 (table).", { breakLine: true }),
+    b("2. One parameter. "), t("The Poisson needs only the mean λ = 2.55; n and p drop out in the limit.", { breakLine: true }),
+    b("3. Cleaner theory. "), t("For Poisson degrees ν = λ, so a random graph has a giant component exactly when λ > 1; sums of independent Poissons are Poisson.", { breakLine: true }),
+    b("4. The proof in two lines. "), t("With p = λ/(n − 1): C(n − 1, k)/(n − 1)"), sup("k"), t(" → 1/k! and (1 − λ/(n − 1))"), sup("n−1−k"), t(" → e"), sup("−λ"), t("."),
+  ], { fontSize: 12.5, paraSpaceAfter: 9 });
+  s.addText("p = m / C(n, 2) = 0.0017089, so (n − 1)p = 2m/n = 2.555. Poisson limit (law of small numbers); random graphs: Erdős and Rényi (1959).", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked why the comparison on slide 3 is Poisson rather than binomial.",
+    "In a random graph each of the other n − 1 stops is linked to a given stop independently with chance p, so the degree is exactly binomial (in G(n, m), with m fixed, it is hypergeometric, which is even closer). With p = λ/(n − 1) and n large, the binomial coefficient over (n − 1)^k tends to 1/k!, and (1 − λ/(n − 1))^(n−1−k) tends to e^(−λ), which gives the Poisson.",
+    "Here n = 1,496 and p = 0.0017, so the largest difference over all k is 0.0002: the table shows they are the same to three decimals. The Poisson is used because it needs only the mean, and the theory is cleaner: for Poisson degrees ν equals the mean, so a giant component appears exactly when the mean degree passes 1.",
+  ));
+}
+
+// 12. stub matching and nu ----------------------------------------------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
+  s.addText("BACKUP · STUB MATCHING AND ν", { placeholder: "eyebrow" });
+  s.addText("Stub matching: theory against 20,000 runs", { placeholder: "title" });
+  card(s, "figure card", 0.6, 1.55, 7.6, 3.15);
+  picture(s, "self-loops and double links against Poisson", "stub_matching.png", 2000, 690, 0.7, 1.63, 7.4, 2.75);
+  caption(s, "figure caption", "Green: counts in 20,000 stub matchings of the real degrees. Grey: Poisson with means ν/2 = 0.97 and ν²/4 = 0.95. P(simple) = 0.148 (theory 0.146).", 0.75, 4.75, 7.3, 0.5);
+  card(s, "formula card", 0.6, 5.3, 7.6, 1.55);
+  eq(s, "loops_mean", 0.8, 5.36, 12.5);
+  eq(s, "excess", 0.8, 6.0, 12.5);
+  texts(s, "explanation", 8.45, 1.55, 4.28, 5.3, [
+    b("What ν means. "), t("Follow a random link to a stop. A stop with k links is reached k times as often, and has k − 1 links onwards. So the mean number of onward links is ν = 1.95: how many new stops one more step reaches. ν > 1 means a giant component (Molloy and Reed 1995).", { breakLine: true }),
+    b("Self-loops. "), t("A stop with k stubs has k(k − 1)/2 pairs of its own stubs, each matched together with chance 1/(2m − 1). Adding up gives ν/2. A self-loop adds 2 to its stop's degree, so degrees are kept; deleting it would change them, so we redo instead.", { breakLine: true }),
+    b("Double links: "), t("two stops each need a pair of stubs matched across, about (ν/2)² = ν²/4.", { breakLine: true }),
+    b("Directed: "), t("pair out-stubs with in-stubs; the mean number of loops becomes Σ k"), sub("in"), t("k"), sub("out"), t("/m."),
+  ], { fontSize: 12, paraSpaceAfter: 9 });
+  s.addText("code/null_models.py: 20,000 stub matchings of the real degree sequence. Molloy and Reed (1995); van der Hofstad (2017).", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked for more on ν, stub matching or self-loops.",
+    "ν is the mean excess degree: arrive at a stop along a random link; stops with more links are reached more often (in proportion to k), and the arriving link is not onward, so the mean onward degree is Σ k(k − 1) p_k / ⟨k⟩ = ⟨k²⟩/⟨k⟩ − 1. It is the branching factor of a breadth-first search, which is why ν > 1 gives a giant component.",
+    "Self-loops: each pair of a stop's own stubs is matched together with chance 1/(2m − 1); summing over stops gives Σ k(k − 1)/(2(2m − 1)) ≈ ν/2. A self-loop uses two of the stop's stubs, so it adds 2 to the degree: the multigraph keeps every degree exactly. Erasing loops would change degrees, which is why the method rejects and redoes (or uses swaps). The counts of loops and double links are approximately independent Poisson variables, so P(simple) ≈ e^(−ν/2 − ν²/4).",
+  ));
+}
+
+// 13. what's next: communities with walking, and commuting zones ---------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
+  s.addText("WHAT'S NEXT · COMMUNITIES WITH WALKING AND COMMUTING", { placeholder: "eyebrow" });
+  s.addText("First looks: walking links and commuting zones", { placeholder: "title" });
+  [["walking card", "walking_communities.png", 0.6], ["commuting card", "commuting_communities.png", 6.76]].forEach(([name, file, x]) => {
+    card(s, name, x, 1.55, 5.97, 3.6);
+    picture(s, name.replace(" card", " maps"), file, 2400, 1350, x + 0.1, 1.62, 5.77, 3.46);
+  });
+  texts(s, "walking text", 0.6, 5.3, 5.97, 1.55, [
+    b("The walking layer: "), t("adding walks of up to 10 minutes merges neighbouring communities, 34 → 22 (Q 0.85; NMI 0.79 with the bus-only split). Next: the full two-layer network, with journeys and betweenness."),
+  ], { fontSize: 12.5 });
+  texts(s, "commuting text", 6.76, 5.3, 5.97, 1.55, [
+    b("Commuting zones: "), t("Louvain on 2011 census bus-commuting flows gives 5 zones. On the bus graph they score Q = 0.70, between 5 plain-distance regions (0.60) and 5 Louvain communities (0.77). Next: compare them properly."),
+  ], { fontSize: 12.5 });
+  s.addText("Commuting: ONS 2011 Census (WU03EW), Open Government Licence v3.0. Walking distances: © OpenStreetMap contributors (ODbL). code/communities.py.", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked about walking or commuting (both on the supervisor's list, and both next).",
+    "Walking: with walks of up to 10 minutes added, Louvain finds 22 communities instead of 34 (Q 0.853); neighbouring communities merge, and the split agrees with the bus-only one at NMI 0.79. With walks of up to 5 minutes it finds 35 (NMI 0.84).",
+    "Commuting: Louvain on the census flows of bus commuters between neighbourhoods gives 5 zones. On the bus graph they score 0.70: better than 5 plain-distance regions (0.60), below 5 Louvain communities (0.77). Bus commuting follows the network more than plain geography, but it is not the network's own split.",
+  ));
+}
+
+// 14. what's next: the quotient graph -------------------------------------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
+  s.addText("WHAT'S NEXT · THE QUOTIENT GRAPH", { placeholder: "eyebrow" });
+  s.addText("The communities as one graph", { placeholder: "title" });
   card(s, "communities card", 0.6, 1.55, 4.55, 5.25);
   picture(s, "Louvain communities", "louvain_map.png", 1200, 1370, 0.72, 1.65, 4.31, 5.05);
   card(s, "quotient card", 5.35, 1.55, 4.75, 5.25);
   picture(s, "quotient graph", "quotient_bus.png", 1800, 1660, 5.47, 1.65, 4.51, 4.6);
   caption(s, "quotient caption", "Each community becomes one vertex; darker = bigger share of Q.", 5.55, 6.3, 4.4, 0.4);
-  texts(s, "modularity", 10.35, 1.55, 2.38, 0.9, [...MODULARITY.slice(0, -1), b("/2m)² ]", { breakLine: true }),
-    t("links inside minus the share expected by chance", { fontSize: 11 })], { fontSize: 14 });
-  stat(s, "real Q", 10.35, 2.45, 2.38, "0.93", "Louvain, 34 communities (Leiden 0.93, 37; agreement NMI 0.89)", { size: 30, labelH: 0.75, labelSize: 12 });
-  stat(s, "random Q", 10.35, 3.9, 2.38, "0.71–0.77", "random graphs, where the two methods disagree (NMI 0.53–0.59)", { size: 26, labelH: 0.75, labelSize: 12 });
-  texts(s, "quotient facts", 10.35, 5.35, 2.38, 1.45, [
+  eq(s, "modularity", 10.35, 1.55, 12.5);
+  stat(s, "real Q", 10.35, 2.45, 2.38, "0.93", "Louvain, 34 communities (Leiden 0.93, 37)", { size: 30, labelH: 0.55, labelSize: 12 });
+  stat(s, "random Q", 10.35, 3.75, 2.38, "0.71–0.77", "the best split in random graphs", { size: 26, labelH: 0.5, labelSize: 12 });
+  texts(s, "quotient facts", 10.35, 5.0, 2.38, 1.8, [
     b("Quotient graph: "), t("34 vertices, 54 edges. Self-loops keep Q exactly (0.9274); the city centre is the hub; every merge lowers Q."),
   ], { fontSize: 12 });
-  s.addText("Louvain: Blondel et al. (2008). Leiden: Traag et al. (2019). Modularity: Newman and Girvan (2004).", { placeholder: "source" });
-  s.addNotes([
-    "The supervisor's list asked for the quotient graph, so this is the first backup to swap in (for example in place of slide 3, or as an eighth slide).",
-    "Modularity Q is the share of links inside groups minus the share you would expect by chance with the same degrees. Louvain finds 34 communities with Q = 0.927; Leiden finds 37 with 0.929, and the two agree closely (NMI 0.89). On random graphs they disagree (NMI about 0.55), because there is no real structure to find, and the best they reach is Q = 0.71 to 0.77. With 10-minute walks added, neighbouring communities merge into 22 (NMI 0.79 with the bus-only ones). The directed network gives Q = 0.916.",
-    "Right: the quotient graph. Each community becomes one vertex, the edge between two communities is weighted by the number of bus links between them, and a self-loop holds the links inside. Each vertex then has strength d_c and the total weight is still m, so the quotient graph has exactly the same modularity, 0.9274. The city centre is the hub (betweenness 0.39), and merging any two neighbouring communities would lower Q, so the partition is a local optimum. This is exactly the step Louvain repeats: in one run its levels went 1,496 stops, 576, 217, 74, then 37 groups (the best of 20 runs ends at 34).",
+  s.addText("Louvain: Blondel et al. (2008). Leiden: Traag et al. (2019). Modularity: Newman and Girvan (2004). code/quotient_graph.py.", { placeholder: "source" });
+  s.addNotes(notes(
+    "Next on the supervisor's list: the quotient graph.",
+    "Each community becomes one vertex, the edge between two communities is weighted by the number of bus links between them, and a self-loop holds the links inside. Each vertex then has strength d_c and the total weight is still m, so the quotient graph has exactly the same modularity, 0.9274. The city centre is the hub (betweenness 0.39), and merging any two neighbouring communities would lower Q, so the split is a local optimum. This is exactly the step Louvain repeats: in one run its levels went 1,496 stops, 576, 217, 74, then 37 groups (the best of 20 runs ends at 34).",
     "If asked: the merge gain is ΔQ = e_cd/m − d_c d_d/(2m²). It depends on m, the size of the whole network, which is the mechanism behind modularity's resolution limit (Fortunato and Barthélemy 2007).",
-  ].join("\n\n"));
+  ));
 }
 
-// 9. do the communities follow where people work? ---------------------------
+// 15. what's next: comparing splits -------------------------------------------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
-  s.addText("BACKUP · REGIONS AROUND WORKPLACES", { placeholder: "eyebrow" });
-  s.addText("Do the communities follow where people work?", { placeholder: "title" });
-  card(s, "destinations card", 0.6, 1.55, 5.15, 5.25);
-  picture(s, "official destinations", "destinations_map.png", 2060, 1930, 0.7, 1.62, 4.95, 4.62);
-  caption(s, "destinations caption", "36 destinations: the census workplace zones with at least 750 commuters, coloured by the ONS workplace classification.", 0.8, 6.27, 4.75, 0.48);
-  card(s, "regions card", 5.95, 1.55, 6.78, 3.05);
-  picture(s, "catchments, communities, k-means", "regions_panels.png", 3600, 1500, 6.05, 1.62, 6.58, 2.9);
-  stat(s, "Q catchments", 5.95, 4.75, 2.1, "0.83", "Q: each stop joins the destination it reaches soonest", { size: 30, labelH: 0.75, labelSize: 12 });
-  stat(s, "Q kmeans", 8.3, 4.75, 2.1, "0.87", "Q: 36 plain distance clusters (k-means)", { size: 30, labelH: 0.75, labelSize: 12 });
-  stat(s, "Q communities", 10.65, 4.75, 2.08, "0.93", "Q: the bus network's own 34 communities", { size: 30, labelH: 0.75, labelSize: 12 });
-  texts(s, "message", 5.95, 6.25, 6.78, 0.6, [
-    b("Communities follow geography, not destinations: "), t("they match the catchments no better than k-means (NMI 0.73 against 0.74)."),
-  ], { fontSize: 13 });
-  s.addText("Source: ONS, 2011 Census (WP703EW, workplace zones, COWZ), OGL v3.0. Contains OS data © Crown copyright and database right. Names: © OpenStreetMap contributors.", { placeholder: "source" });
-  s.addNotes([
-    "If asked where the workplace catchments on slide 6 come from (about 1 minute 30 if swapped into the talk).",
-    "For the destinations I used official data only: the 2011 Census workplace zones from the ONS. The census counts everyone who works in each zone and how they travel there, and the ONS classifies each zone as, for example, healthcare, large scale education, offices or retail.",
-    "One rule picks the destinations: a workplace zone with at least 750 commuters, which is a single big site or a dense block of jobs; touching zones are merged. That gives 36 destinations, including QMC and University Park, City Hospital, the city-centre offices, Victoria Centre, NTU's campuses and the business parks. They take 28% of commuters and 32% of bus commuters near the network.",
-    "Each stop joins the destination it reaches soonest by bus and walking. These catchments score Q = 0.83. But 36 plain k-means regions score 0.87, and both agree with the communities equally (NMI 0.73 against 0.74). The same holds for any threshold from 500 to 1,500 commuters. So the communities are about geography, not destinations.",
-    "If asked why the panel says 34 catchments: the two destinations in Loughborough are no stop's nearest, so 34 of the 36 get stops. k-means uses 36 regions, so it is not helped by having fewer parts.",
-    "If asked why 2011: the 2021 census was taken during a lockdown, so the ONS advises care with its travel-to-work data. Workplace data count workers, not students, so campuses appear through their staff.",
-  ].join("\n\n"));
-}
-
-// 10. every split, scored on the same graph ------------------------------------
-{
-  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
-  s.addText("BACKUP · EVERY SPLIT", { placeholder: "eyebrow" });
+  s.addText("WHAT'S NEXT · COMPARING SPLITS", { placeholder: "eyebrow" });
   s.addText("Every split of the stops, scored on the same graph", { placeholder: "title" });
   const S = LINES.scores, R = LINES.random_graph_Q;
   const rows = [
@@ -445,55 +658,75 @@ function backup(title, eyebrow, file, px, py, text, source, notes) {
     ["k-means, plain distance (5)", S.kmeans_5.Q, GREY_BAR],
   ].sort((p, q) => q[1] - p[1]);
   card(s, "chart card", 0.6, 1.55, 8.3, 5.25);
-  s.addChart(pres.charts.BAR, [{ name: "Modularity Q", labels: rows.map((r) => r[0]), values: rows.map((r) => r[1]) }], {
-    objectName: "every split chart", x: 0.7, y: 1.62, w: 8.1, h: 5.1, ...CHART_TEXT,
-    barDir: "bar", barGapWidthPct: 35, chartColors: rows.map((r) => r[2]), catAxisOrientation: "maxMin",
-    showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.00", dataLabelColor: HEX.dk1, dataLabelFontSize: 10, dataLabelFontBold: true,
-    showLegend: false, catAxisLabelColor: HEX.dk2, catAxisLabelFontSize: 10, catAxisLineShow: false,
-    valAxisHidden: true, valAxisMinVal: 0, valAxisMaxVal: 1.05, valGridLine: { style: "none" }, catGridLine: { style: "none" },
-  });
-  texts(s, "text", 9.2, 1.6, 3.53, 5.1, [
-    ...MODULARITY, t(" scores any split of the stops on the same 1,911 links (number of parts in brackets).", { breakLine: true }),
-    b("Few big parts score low. "), t("Districts keep 97% of links inside, but Nottingham city is half the network, so chance alone puts 33% inside: Q = 0.64.", { breakLine: true }),
-    b("Pale bars: "), t("the best split Louvain finds in random graphs. NCT's colour lines score inside that range; the network's own communities far above it."),
-  ], { fontSize: 13, paraSpaceAfter: 10 });
-  s.addText("Every Q from code/colour_lines.py (outputs/colour_lines/partition_scores.csv); random graphs from code/null_models.py.", { placeholder: "source" });
-  s.addNotes("If asked how the other splits compare, including the official areas from the supervisor's list (districts and MSOAs). Q depends on the number and size of the parts, so the fair comparisons are at the same number of parts, as on slide 6. Q weighted by buses a day is in outputs/colour_lines/summary.md.");
+  bars(s, "every split chart", rows.map((r) => r[0]), rows.map((r) => r[1]), rows.map((r) => r[2]), 0.7, 1.62, 8.1, 5.1,
+    { barDir: "bar", max: 1.05, format: "0.00", gap: 35, labelSize: 10 });
+  eq(s, "modularity", 9.2, 1.55, 12.5);
+  texts(s, "text", 9.2, 2.35, 3.53, 2.4, [
+    b("Q scores any split "), t("on the same 1,911 links (number of parts in brackets).", { breakLine: true }),
+    b("Few big parts score low. "), t("Districts keep 97% of links inside, but Nottingham city is half the network, so chance alone puts 33% inside: Q = 0.64."),
+  ], { fontSize: 12, paraSpaceAfter: 8 });
+  texts(s, "next heading", 9.2, 4.8, 3.53, 0.3, [b("Next: how far two splits agree", { color: C.accent1 })], { fontSize: 12 });
+  eq(s, "nmi", 9.2, 5.12, 12.5);
+  texts(s, "nmi text", 9.2, 5.75, 3.53, 1.1, [
+    t("1 = the same split, 0 = unrelated. First values: colour lines against communities 0.58. The adjusted Rand index counts pairs of stops instead."),
+  ], { fontSize: 11 });
+  s.addText("Every Q from code/colour_lines.py (outputs/colour_lines/partition_scores.csv); random graphs from code/null_models.py. NMI: Danon et al. (2005).", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked how the other splits compare, including the official areas on the supervisor's list (districts and MSOAs). Q depends on the number and size of the parts, so the fair comparisons are at the same number of parts, as on slide 8.",
+    "Next: measure how far two splits agree. NMI, normalised mutual information, is 1 for identical splits and 0 for unrelated ones; the adjusted Rand index counts the pairs of stops that two splits put together or apart, corrected for chance. First values: NCT's colour lines against the communities, NMI 0.58 (ARI 0.20).",
+  ));
 }
 
-// 11. betweenness is not busyness -------------------------------------------------
-backup("Central is not busy", "BACKUP · BETWEENNESS AGAINST BUSES A DAY", "busy_vs_betweenness.png", 1616, 840, [
-  b("Each dot is a stop: "), t("buses a day through it against its betweenness by travel time.", { breakLine: true }),
-  b("Rank correlation 0.33. "), t("The three busiest stops (1,140 buses a day) have 0.02–0.04; the top ring-road stop has 0.25 with 65 buses a day.", { breakLine: true }),
-  b("Why: "), t("betweenness counts where shortest paths could go; buses a day counts where NCT runs buses. With no waiting time, a link with 65 buses a day is as fast as one with 1,000."),
-], "Betweenness from code/basics_figures.py (smoothed scheduled times, no waiting).",
-"If asked whether the central stops are the busy ones: no. The first look of 23 November, with the timetable's whole minutes, put Trent Bridge first (0.27); with the corrected times the ranking is almost the same (Spearman 0.91) but the ring road (Western Boulevard, Valley Road) edges ahead. Adding waiting times (January's plan) would penalise the thinly served ring road.");
-
-// 12. from timetable to weighted graph: the city centre ---------------------------
+// 16. what's next: random failures --------------------------------------------------------------
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
-  s.addText("BACKUP · WEIGHTS", { placeholder: "eyebrow" });
-  s.addText("From timetable to weighted graph", { placeholder: "title" });
-  stat(s, "stops", 0.6, 1.6, 4.1, "1,496", "stops (vertices): the two sides of a road count as one stop", { labelH: 0.45 });
-  stat(s, "bus links", 0.6, 2.8, 4.1, "1,911", "bus links: consecutive stops on a trip (2,670 one-way)", { labelH: 0.45 });
-  stat(s, "walk links", 0.6, 4.0, 4.1, "10,088", "walking links: stops up to 10 minutes apart on foot (800 m)", { labelH: 0.45 });
-  texts(s, "weights", 0.6, 5.25, 4.1, 1.55, [
-    b("Weights. "), t("A bus link gets the scheduled minutes between the stops; a walking link, the walking time. The timetable rounds to whole minutes, so 26% of links showed 0 s. Spreading each trip's minutes along the road fixes this (0.3% under 10 s).", { breakLine: true }),
-    b("Mean journey between two stops: "), t("39 min by bus, 34 min with walking."),
-  ], { fontSize: 13 });
-  card(s, "figure card", 5.05, 1.6, 7.68, 5.2);
-  picture(s, "weighted graph, city centre", "weighted_graph.png", 2800, 1710, 5.2, 1.72, 7.38, 4.55);
-  caption(s, "figure caption", "Nottingham city centre: bus links in NCT route colours, walking links grey.", 5.3, 6.33, 7.2, 0.35);
-  s.addText("NCT GTFS timetable, Wed 25 Nov 2026. Walking distances along OpenStreetMap paths: © OpenStreetMap contributors (ODbL).", { placeholder: "source" });
-  s.addNotes([
-    "If asked about the weights in more detail (the supervisor's first note).",
-    "Each bus link is weighted by its scheduled time. The timetable only gives whole minutes, so a quarter of links came out as zero seconds; I spread each trip's minutes along the road distance, which leaves 0.3% under 10 seconds.",
-    "Walking links join stops up to 10 minutes apart on foot, measured along OpenStreetMap paths: 10,088 of them.",
-    "With these weights the mean journey between two stops is 39 minutes by bus in the direction of travel, and 34 if you can also walk (no waiting time).",
-  ].join("\n\n"));
+  s.addText("WHAT'S NEXT · RANDOM FAILURES", { placeholder: "eyebrow" });
+  s.addText("Random failures: real against theory", { placeholder: "title" });
+  card(s, "figure card", 0.6, 1.55, 8.3, 5.25);
+  picture(s, "random failures", "robustness.png", 1300, 840, 0.72, 1.67, 8.06, 5.01);
+  texts(s, "text", 9.2, 1.6, 3.53, 2.5, [
+    b("Random failures: "), t("remove stops at random and track the largest connected piece.", { breakLine: true }),
+    b("Real network: "), t("halves after 11% of stops are removed.", { breakLine: true }),
+    b("Rewired copies (same degrees): "), t("about 29%, just what configuration-model theory predicts. Collapse:"),
+  ], { fontSize: 13, paraSpaceAfter: 8 });
+  eq(s, "critical_fraction", 9.2, 3.45, 14);
+  texts(s, "next", 9.2, 4.9, 3.53, 1.6, [
+    b("Next: ", { color: C.accent1 }), t("targeted closures (3% by highest degree, 5% by betweenness halve it), real corridors such as Trent Bridge, and whether walking links help."),
+  ], { fontSize: 12 });
+  s.addText("Theory: Molloy and Reed (1995); Cohen et al. (2000). code/null_models.py (30 random orders per curve).", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked about robustness (next on the list).",
+    "The theory is right for random graphs with these degrees: from κ = ⟨k²⟩/⟨k⟩ = 2.95 it predicts total collapse at f_c = 1 − 1/(κ − 1) = 0.49 and half the network gone at 29%, which the rewired copies match. The real network halves after only 11% because of its chains along roads. Targeted removal is worse: 3% by highest degree, 5% by highest betweenness. Next: closures of real corridors (Trent Bridge, the ring road), and whether walking links make the network more robust.",
+  ));
 }
 
-// 13-15. links, P-space, robustness ------------------------------------------------
+// 17. do the communities follow where people work? ---------------------------
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
+  s.addText("BACKUP · REGIONS AROUND WORKPLACES", { placeholder: "eyebrow" });
+  s.addText("Do the communities follow where people work?", { placeholder: "title" });
+  card(s, "destinations card", 0.6, 1.55, 5.15, 5.25);
+  picture(s, "official destinations", "destinations_map.png", 2060, 1930, 0.7, 1.62, 4.95, 4.62);
+  caption(s, "destinations caption", "36 destinations: the census workplace zones with at least 750 commuters, coloured by the ONS workplace classification.", 0.8, 6.27, 4.75, 0.48);
+  card(s, "regions card", 5.95, 1.55, 6.78, 3.05);
+  picture(s, "catchments, communities, k-means", "regions_panels.png", 3600, 1500, 6.05, 1.62, 6.58, 2.9);
+  stat(s, "Q catchments", 5.95, 4.75, 2.1, "0.83", "Q: each stop joins the destination it reaches soonest", { size: 30, labelH: 0.75, labelSize: 12 });
+  stat(s, "Q kmeans", 8.3, 4.75, 2.1, "0.87", "Q: 36 plain distance clusters (k-means)", { size: 30, labelH: 0.75, labelSize: 12 });
+  stat(s, "Q communities", 10.65, 4.75, 2.08, "0.93", "Q: the bus network's own 34 communities", { size: 30, labelH: 0.75, labelSize: 12 });
+  texts(s, "message", 5.95, 6.25, 6.78, 0.6, [
+    b("Communities follow geography, not destinations: "), t("they match the catchments no better than k-means (NMI 0.73 against 0.74)."),
+  ], { fontSize: 13 });
+  s.addText("Source: ONS, 2011 Census (WP703EW, workplace zones, COWZ), OGL v3.0. Contains OS data © Crown copyright and database right. Names: © OpenStreetMap contributors.", { placeholder: "source" });
+  s.addNotes(notes(
+    "If asked whether the communities follow where people work.",
+    "For the destinations I used official data only: the 2011 Census workplace zones from the ONS. The census counts everyone who works in each zone and how they travel there, and the ONS classifies each zone as, for example, healthcare, large scale education, offices or retail.",
+    "One rule picks the destinations: a workplace zone with at least 750 commuters, which is a single big site or a dense block of jobs; touching zones are merged. That gives 36 destinations, including QMC and University Park, City Hospital, the city-centre offices, Victoria Centre, NTU's campuses and the business parks. They take 28% of commuters and 32% of bus commuters near the network.",
+    "Each stop joins the destination it reaches soonest by bus and walking. These catchments score Q = 0.83. But 36 plain k-means regions score 0.87, and both agree with the communities equally (NMI 0.73 against 0.74). The same holds for any threshold from 500 to 1,500 commuters. So the communities are about geography, not destinations.",
+    "If asked why 2011: the 2021 census was taken during a lockdown, so the ONS advises care with its travel-to-work data. Workplace data count workers, not students, so campuses appear through their staff.",
+  ));
+}
+
+// 18-19. links, P-space -------------------------------------------------------------------------
 backup("Which links matter?", "BACKUP · CENTRALITY", "edge_betweenness.png", 2400, 1800, [
   b("Edge betweenness: "), t("the share of all shortest paths that use a link.", { breakLine: true }),
   b("By travel time: "), t("the busiest link carries 23% of shortest paths, against 3% in G(n, m) and 5–6% in the configuration models.", { breakLine: true }),
@@ -505,38 +738,34 @@ backup("P-space is a small world", "BACKUP · ONE SPACE, TWO SPACES", "small_wor
   b("P-space: "), t("stops joined when one route serves both (60,116 links; each route is a clique). Paths 1.36 × random, clustering 16 × random: a small world. A path of k links means k − 1 changes.", { breakLine: true }),
   t("Against random route assignments that keep every route's length: paths 1.37 ×, clustering 1.24 ×."),
 ], "L-space and P-space: von Ferber et al. (2009). Small worlds: Watts and Strogatz (1998).",
-"If the supervisor's 'one space, two space' meant L-space and P-space: this is the same comparison in P-space. Only swaps work there, because stub matching essentially never gives a simple graph (P ≈ 10^-1,369).");
-backup("Random failures: real against theory", "BACKUP · ROBUSTNESS", "robustness.png", 1300, 840, [
-  b("Random failures: "), t("remove stops at random and track the largest connected piece.", { breakLine: true }),
-  t("Real network: halves after 11% of stops are removed.", { breakLine: true }),
-  t("Rewired copies (same degrees): about 29%, exactly what configuration-model theory predicts from κ = Σk² / Σk = 2.95, with collapse at f"),
-  t("c", { subscript: true }), t(" = 1 − 1/(κ − 1) = 0.49."),
-], "Theory: Molloy and Reed (1995).",
-"If asked about robustness: the theory is right for random graphs with these degrees; the real network is more fragile because of its chains along roads.");
+"If the supervisor's 'one space, two space' meant L-space and P-space: this is the same comparison in P-space. Route to route it is a small world: 1.67 changes on average. Only swaps work there, because stub matching essentially never gives a simple graph (ν = 111, so P ≈ 10^-1,369).");
 
-// 16. references
+// 20. references
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("REFERENCES", { placeholder: "eyebrow" });
   s.addText("References", { placeholder: "title" });
   const refs = [
     "Blondel, V. D., Guillaume, J.-L., Lambiotte, R. and Lefebvre, E. (2008) 'Fast unfolding of communities in large networks', Journal of Statistical Mechanics, P10008.",
+    "Cohen, R., Erez, K., ben-Avraham, D. and Havlin, S. (2000) 'Resilience of the Internet to random breakdowns', Physical Review Letters, 85(21), pp. 4626–4628.",
     "Danon, L., Díaz-Guilera, A., Duch, J. and Arenas, A. (2005) 'Comparing community structure identification', Journal of Statistical Mechanics, P09008.",
     "Erdős, P. and Rényi, A. (1959) 'On random graphs I', Publicationes Mathematicae Debrecen, 6, pp. 290–297.",
     "Fortunato, S. and Barthélemy, M. (2007) 'Resolution limit in community detection', PNAS, 104(1), pp. 36–41.",
     "Fosdick, B. K., Larremore, D. B., Nishimura, J. and Ugander, J. (2018) 'Configuring random graph models with fixed degree sequences', SIAM Review, 60(2), pp. 315–355.",
     "Freeman, L. C. (1977) 'A set of measures of centrality based on betweenness', Sociometry, 40(1), pp. 35–41.",
+    "Girvan, M. and Newman, M. E. J. (2002) 'Community structure in social and biological networks', PNAS, 99(12), pp. 7821–7826.",
+    "Leicht, E. A. and Newman, M. E. J. (2008) 'Community structure in directed networks', Physical Review Letters, 100, 118703.",
     "Molloy, M. and Reed, B. (1995) 'A critical point for random graphs with a given degree sequence', Random Structures & Algorithms, 6(2–3), pp. 161–180.",
     "Newman, M. E. J. and Girvan, M. (2004) 'Finding and evaluating community structure in networks', Physical Review E, 69, 026113.",
     "Traag, V. A., Waltman, L. and van Eck, N. J. (2019) 'From Louvain to Leiden: guaranteeing well-connected communities', Scientific Reports, 9, 5233.",
     "van der Hofstad, R. (2017) Random Graphs and Complex Networks, Volume 1. Cambridge University Press.",
     "von Ferber, C., Holovatch, T., Holovatch, Yu. and Palchykov, V. (2009) 'Public transport networks: empirical analysis and modeling', European Physical Journal B, 68, pp. 261–275.",
     "Watts, D. J. and Strogatz, S. H. (1998) 'Collective dynamics of \"small-world\" networks', Nature, 393, pp. 440–442.",
-    "Data: Nottingham City Transport GTFS timetable (25 Nov 2026); Office for National Statistics, 2011 Census (WP703EW; WU03EW; workplace zones; Classification of Workplace Zones), Open Government Licence v3.0; © OpenStreetMap contributors (ODbL).",
+    "Data: Nottingham City Transport GTFS timetable (downloaded 23 Nov 2026; service day Wednesday 25 Nov 2026); Office for National Statistics, 2011 Census (WP703EW; WU03EW; workplace zones; Classification of Workplace Zones), Open Government Licence v3.0, contains OS data © Crown copyright and database right; © OpenStreetMap contributors (ODbL).",
   ];
   s.addText(refs.map((r, i) => ({ text: r, options: { breakLine: i < refs.length - 1 } })), {
-    objectName: "reference list", isTextBox: true, x: 0.6, y: 1.55, w: 12.13, h: 5.35, fontSize: 12, color: C.text2, margin: 0, valign: "top", paraSpaceAfter: 5 });
-  s.addNotes("CHECK EVERY REFERENCE before the talk: none has been verified against the original (authors, year, title, journal, pages).");
+    objectName: "reference list", isTextBox: true, x: 0.6, y: 1.55, w: 12.13, h: 5.35, fontSize: 11, color: C.text2, margin: 0, valign: "top", paraSpaceAfter: 4 });
+  s.addNotes("CHECK EVERY REFERENCE before the talk. See presentation/revision/Flight notes - answers.md for which ones Claude has checked online and which still need checking against the original (authors, year, title, journal, pages).");
 }
 
 // ------------------------------------------------------------------ write, then apply the theme colours

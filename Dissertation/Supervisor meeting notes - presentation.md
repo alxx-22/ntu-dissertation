@@ -80,7 +80,7 @@ The scripts are `code/null_models.py`, `code/communities.py` and `code/presentat
 | 10 | Directed | **Done** | Directed Louvain: Q 0.916 with 30 communities, NMI 0.85 with the undirected ones. The undirected communities score 0.913 on directed modularity, so direction changes little | `outputs/communities/summary.md` |
 | 11 | Quotient graph | **Done** (section 6b) | Link counts as weights, self-loops for internal links, Q_c on each vertex; Q is kept exactly | `outputs/quotient_graph/` |
 | 13 | Commuting communities | **Done** | Bus commuters (2011, 32,899 journeys between 84 MSOAs): 5 communities, but weak (Q 0.11), because flows converge on the city centre. At the same scale (5 bus communities) the NMI is 0.52; 5 k-means regions give only 0.41, so bus commuting follows the bus network more than plain geography. All commuters: Q 0.22, NMI 0.49 against 0.55 for k-means | `fig_commuting.png`, `msoa_commuting_communities.csv` |
-| 5 | Slides | **Done (4 Dec), rebuilt the same day:** PowerPoint, 7 slides plus 9 backups, with speaker notes (sections 7 and 8) | — | `presentation/Nottingham buses against random graphs - 7 slides.pptx` |
+| 5 | Slides | **Done (4 Dec); rebuilt on 6 Dec from the student's flight notes:** PowerPoint, 9 talk slides plus 11 backups, every formula in LaTeX, speaker notes timed at 9:30. The 7-slide version (sections 7 and 8 below) is replaced; the student chose 9 slides | — | `presentation/Nottingham buses against random graphs - 9 slides.pptx`; plan in `presentation/outline - 9 slides.md` |
 
 Caveats to say out loud:
 

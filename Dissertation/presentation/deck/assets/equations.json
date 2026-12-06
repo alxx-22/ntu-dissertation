@@ -1,0 +1,140 @@
+{
+ "mean_degree": {
+  "file": "eq_mean_degree.png",
+  "w": 3452,
+  "h": 532,
+  "em": 160
+ },
+ "poisson": {
+  "file": "eq_poisson.png",
+  "w": 5536,
+  "h": 516,
+  "em": 160
+ },
+ "betweenness": {
+  "file": "eq_betweenness.png",
+  "w": 2120,
+  "h": 696,
+  "em": 160
+ },
+ "spearman": {
+  "file": "eq_spearman.png",
+  "w": 1616,
+  "h": 508,
+  "em": 160
+ },
+ "er_mean": {
+  "file": "eq_er_mean.png",
+  "w": 3992,
+  "h": 532,
+  "em": 160
+ },
+ "nu": {
+  "file": "eq_nu.png",
+  "w": 3200,
+  "h": 516,
+  "em": 160
+ },
+ "loops": {
+  "file": "eq_loops.png",
+  "w": 2672,
+  "h": 564,
+  "em": 160
+ },
+ "p_simple": {
+  "file": "eq_p_simple.png",
+  "w": 2640,
+  "h": 304,
+  "em": 160
+ },
+ "mean_path": {
+  "file": "eq_mean_path.png",
+  "w": 1536,
+  "h": 540,
+  "em": 160
+ },
+ "path_random": {
+  "file": "eq_path_random.png",
+  "w": 2708,
+  "h": 480,
+  "em": 160
+ },
+ "clustering": {
+  "file": "eq_clustering.png",
+  "w": 1304,
+  "h": 540,
+  "em": 160
+ },
+ "clustering_random": {
+  "file": "eq_clustering_random.png",
+  "w": 2556,
+  "h": 460,
+  "em": 160
+ },
+ "modularity": {
+  "file": "eq_modularity.png",
+  "w": 2128,
+  "h": 620,
+  "em": 160
+ },
+ "binomial_limit": {
+  "file": "eq_binomial_limit.png",
+  "w": 4452,
+  "h": 516,
+  "em": 160
+ },
+ "directed_modularity": {
+  "file": "eq_directed_modularity.png",
+  "w": 3108,
+  "h": 648,
+  "em": 160
+ },
+ "critical_fraction": {
+  "file": "eq_critical_fraction.png",
+  "w": 1952,
+  "h": 968,
+  "em": 160
+ },
+ "nmi": {
+  "file": "eq_nmi.png",
+  "w": 2536,
+  "h": 492,
+  "em": 160
+ },
+ "er_column": {
+  "file": "eq_er_column.png",
+  "w": 3348,
+  "h": 464,
+  "em": 160
+ },
+ "swap_rule": {
+  "file": "eq_swap_rule.png",
+  "w": 2676,
+  "h": 280,
+  "em": 160
+ },
+ "swap_uniform": {
+  "file": "eq_swap_uniform.png",
+  "w": 2216,
+  "h": 280,
+  "em": 160
+ },
+ "triangles": {
+  "file": "eq_triangles.png",
+  "w": 3064,
+  "h": 568,
+  "em": 160
+ },
+ "excess": {
+  "file": "eq_excess.png",
+  "w": 4100,
+  "h": 580,
+  "em": 160
+ },
+ "loops_mean": {
+  "file": "eq_loops_mean.png",
+  "w": 4348,
+  "h": 600,
+  "em": 160
+ }
+}

@@ -1,42 +1,89 @@
 # The PowerPoint deck for 7 December 2026
 
-The deck is `../Nottingham buses against random graphs - 7 slides.pptx`. Slides 1 to 7 are the talk (10 minutes): the graph, diameter and betweenness, the random-graph models, real against random, communities against NCT's colour lines and the commuting zones, and the plan. Slides 8 to 16 are backups and alternatives: the quotient graph, the workplace destinations, every split scored on one graph, betweenness against buses a day, the weighted city-centre close-up, edge betweenness, P-space, random failures, and the references. `../outline - 7 slides.md` has the menu of parts and how to swap one into the talk. Every slide's speaker notes say what to say and how long to take. `previews/` has a picture of each slide, so you can check it on GitHub or a phone.
+The deck is `../Nottingham buses against random graphs - 9 slides.pptx`. It was rebuilt on 6 December from the student's flight notes.
+
+**Slides 1 to 9 are the talk (10 minutes):**
+
+1. the cover;
+2. from timetable to weighted graph;
+3. long chains along roads (degrees against Poisson, the diameter);
+4. two corridors carry the shortest paths (betweenness);
+5. the central stops are not the busy stops (Spearman's rank correlation);
+6. three ways to make a random Nottingham (the maths);
+7. longer paths and far more triangles than chance;
+8. real communities, but not NCT's colour lines;
+9. the take-home and next steps.
+
+**Slides 10 to 20 are backups:**
+
+- 10: the two modelling choices (merging stops, and direction);
+- 11: Poisson against binomial;
+- 12: stub matching and ν;
+- 13–16: four "what's next" slides (walking and commuting, the quotient graph, comparing splits, random failures);
+- 17: workplaces;
+- 18: edge betweenness;
+- 19: P-space;
+- 20: the references.
+
+`../outline - 9 slides.md` says when to use each backup. Every talk slide's speaker notes give the script and how long to take; the timings add up to 9:30. `previews/` has a picture of each slide, so you can check it on GitHub or a phone.
+
+**Every formula is LaTeX.** `equations.js` holds the LaTeX source of each one. `make_equations.js` typesets them with KaTeX (the same fonts and layout as LaTeX) into transparent pictures in `assets/eq_*.png`. The deck places those pictures at a chosen font size, with alternative text for screen readers. To get an editable formula in PowerPoint, use Insert › Equation, switch the input to LaTeX and paste the source from `equations.js`. The same source goes straight into the written report inside `\[ … \]`.
 
 **Before the talk:**
 
-- Put your name and your supervisor's name on slide 1. Both are `[Your name]` and `[supervisor's name]` placeholders. Also set the author under File › Info.
-- Check every reference on slide 16 against the original. None has been verified.
-- Open the deck in PowerPoint and look at every slide. The previews come from LibreOffice, which can wrap text slightly differently. The two charts on slides 2 and 6 (and the one on slide 10) are native PowerPoint charts, so you can click them to change colours or numbers.
+- **Slide 1:** put your name and your supervisor's name in the `[Your name]` and `[supervisor's name]` placeholders. Also set the author under File › Info.
+- **Slide 20:** check every reference against the original. `../outline - 9 slides.md` says which details Claude checked online on 6 December. You must still check them yourself.
+- **Every slide:** open the deck in PowerPoint and look at each one. The previews come from LibreOffice, which can wrap text slightly differently. The charts on slides 3, 7, 8 and 15 and the tables on slides 10 and 11 are native PowerPoint objects: click one to change its colours or numbers.
 
 | File | What |
 | --- | --- |
-| `build_deck.js` | Builds the deck with pptxgenjs: theme, three layouts (cover, content, dark), sections, charts, speaker notes |
+| `build_deck.js` | Builds the deck with pptxgenjs: theme, three layouts (cover, content, dark), sections, charts, tables, formulas and speaker notes |
+| `equations.js` | Every formula in the deck, in LaTeX, with its alternative text |
+| `make_equations.js` | Typesets `equations.js` with KaTeX in a headless browser and writes `assets/eq_*.png` and `assets/equations.json` (each picture's size) |
 | `make_assets.py` | Crops the analysis figures from `../../outputs/` into `assets/` (the slide title and text replace the figures' own titles) and tints white backgrounds to the card colour |
-| `assets/` | The cropped figures the deck uses |
-| `previews/` | One picture per slide (`slide-01.jpg` to `slide-16.jpg`), rendered by LibreOffice |
+| `assets/` | The cropped figures and formula pictures the deck uses |
+| `previews/` | One picture per slide (`slide-01.jpg` to `slide-20.jpg`), rendered by LibreOffice |
 
 ## Rebuilding it
 
-Run from the `Dissertation` folder, after the analyses. First crop the figures:
+Run every step from the `Dissertation` folder, after the analyses.
 
-```bash
-.venv/bin/python -I presentation/deck/make_assets.py
-```
+1. Crop the figures:
 
-Install pptxgenjs once, in a folder outside the repo:
+   ```bash
+   .venv/bin/python -I presentation/deck/make_assets.py
+   ```
 
-```bash
-npm install --prefix /tmp/node_deck pptxgenjs
-```
+2. Install pptxgenjs and KaTeX once, in a folder outside the repo:
 
-Then build the deck:
+   ```bash
+   npm install --prefix /tmp/node_deck pptxgenjs katex
+   ```
 
-```bash
-NODE_PATH=/tmp/node_deck/node_modules node presentation/deck/build_deck.js <path to apply_theme.js>
-```
+3. Typeset the formulas. This needs Playwright and its Chromium browser. The cloud machine has them; on a PC, run `npm install --prefix /tmp/node_deck playwright` and then `npx --prefix /tmp/node_deck playwright install chromium`. Then run:
 
-The charts read their numbers from `outputs/basics/results.json` and `outputs/colour_lines/results.json`, so re-running those analyses and rebuilding updates them.
+   ```bash
+   NODE_PATH=/tmp/node_deck/node_modules node presentation/deck/make_equations.js
+   ```
 
-`apply_theme.js` comes with the PowerPoint skill that Claude Code used. It writes the theme colours (navy, paper, orange) into the file. Without it the deck still builds, but the colours fall back to Office's standard palette. Re-running overwrites the `.pptx`, so close it in PowerPoint first.
+   On the cloud machine Playwright is installed globally, so add its folder: `NODE_PATH=/tmp/node_deck/node_modules:/opt/node22/lib/node_modules`.
+
+4. Build the deck:
+
+   ```bash
+   NODE_PATH=/tmp/node_deck/node_modules node presentation/deck/build_deck.js <path to apply_theme.js>
+   ```
+
+The charts read their numbers from:
+
+- `outputs/basics/results.json`;
+- `outputs/null_models/results.json`;
+- `outputs/colour_lines/results.json`.
+
+So re-running those analyses and rebuilding updates the charts. Formulas that quote a number, such as ν = 1.95, are typed into `equations.js`, so change them there if a result changes.
+
+`apply_theme.js` comes with the PowerPoint skill that Claude Code used. It writes the theme colours (navy, paper and orange) into the file. Without it the deck still builds, but the colours fall back to Office's standard palette.
+
+Re-running overwrites the `.pptx`, so close it in PowerPoint first.
 
 To change a number or a sentence, edit `build_deck.js` and rebuild. Every slide is one block, marked with a comment. You can also edit the `.pptx` directly in PowerPoint, but a rebuild would overwrite those edits.

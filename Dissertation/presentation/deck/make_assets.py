@@ -29,6 +29,13 @@ CROPS = {
     "edge_betweenness.png": ("outputs/network_metrics/fig_edge_betweenness.png", None),
     "small_world.png": ("outputs/null_models_pspace/fig_small_world.png", None),
     "robustness.png": ("outputs/null_models/fig_robustness.png", None),
+    # the three random-graph panels on their own (the slide gives each its title and text)
+    "rg_er.png": ("outputs/presentation_figures/fig_random_graphs.png", (0, 255, 1200, 1215)),
+    "rg_stubs.png": ("outputs/presentation_figures/fig_random_graphs.png", (1200, 255, 2400, 1215)),
+    "rg_swaps.png": ("outputs/presentation_figures/fig_random_graphs.png", (2400, 255, 3600, 1215)),
+    "stub_matching.png": ("outputs/null_models/fig_stub_matching.png", (0, 70, 2000, 760)),
+    "walking_communities.png": ("outputs/communities/fig_walking_communities.png", (0, 290, 2400, 1640)),
+    "commuting_communities.png": ("outputs/communities/fig_commuting.png", (0, 290, 2400, 1640)),
 }
 
 
