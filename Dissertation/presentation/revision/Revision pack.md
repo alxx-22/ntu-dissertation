@@ -2,148 +2,276 @@
 
 **Nottingham's bus network against random graphs** · Monday 7 December 2026 · 10 minutes plus 2–3 minutes of questions
 
-This pack goes with the eight podcast episodes in `podcast/`. It has every slide with a picture and what to say, the numbers to know, the maths step by step, every likely question with a model answer (the quiz episode reads these), exercises to do on paper, and the caveats and references. Every number comes from the deck, its speaker notes and the `summary.md` files in `outputs/`.
+*Updated on 6 December for the 9-slide deck and your flight notes.* This pack goes with the podcast in `podcast/`. It has:
 
-## 1. Before you fly
+- every slide, with a picture and what to say;
+- the numbers to know;
+- the maths, step by step;
+- the likely questions, with model answers (the drill episode reads these);
+- exercises to do on paper;
+- the caveats and references.
 
-Download these to your phone while you still have a connection:
+Every number comes from the deck, its speaker notes and the `summary.md` files in `outputs/`. Your flight notes are answered one by one, with the maths in LaTeX, in `Flight notes - answers.md`, next to this pack.
 
-- [ ] The eight MP3s in `presentation/revision/podcast/` (1 hour 41 minutes in total; any music or podcast app plays them offline).
-- [ ] This PDF.
-- [ ] The deck, `presentation/Nottingham buses against random graphs - 7 slides.pptx`. The PowerPoint app opens it offline, speaker notes included; section 3 of this pack also has a picture of every slide.
+## 1. Before Monday
 
-Also take headphones, and a pen and paper for the exercises in section 7.
+- [ ] Put your name and your supervisor's on slide 1 of `presentation/Nottingham buses against random graphs - 9 slides.pptx`.
+- [ ] Check every reference (section 9).
+- [ ] Open the deck in PowerPoint and look at every slide. The pictures in this pack come from LibreOffice, which can wrap text slightly differently.
+- [ ] Say the talk out loud once against a stopwatch. Aim for 9:30.
+- [ ] Take the deck on a USB stick as well as online.
 
-## 2. The four-hour flight plan
+The podcast episodes:
 
-| Time | What |
+- **Episodes 7 and 8 are new for the 9-slide deck:** the talk read through, and the question drill.
+- **Episodes 1–6 were recorded for the 7-slide deck.** Their content is still right, but they use the old slide numbers (the table at the top of `Flight notes - answers.md` converts them). They also still mention the tram and the January dates, which the plan no longer has.
+
+## 2. A plan for Sunday evening and Monday morning
+
+| When | What |
 | --- | --- |
-| 0:00–0:45 | Episodes 1–3: the story, the graph and betweenness, the maths (33 min). Then look through section 3 |
-| 0:45–1:25 | Episodes 4–6: real against random, communities, the plan (32 min). Then skim section 4 |
-| 1:25–2:05 | Section 5 with a pen: redo the derivations yourself. Then the exercises in section 7 |
-| 2:05–2:35 | Episode 8, the question drill (26 min). Tick the questions you got wrong in section 6 |
-| 2:35–3:00 | Re-read the answers you ticked. Play episode 8 again if there were many |
-| 3:00–3:45 | Episode 7, the talk read through (10 min). Then go through section 3 slide by slide, saying each one in your head against a stopwatch |
-| 3:45–4:00 | Rest. Read sections 3 and 8 once more |
+| Sunday evening | Read `Flight notes - answers.md`. Notes 1, 3, 5, 7, 16 and 23 are the ones most likely to come up |
+| Sunday evening | Episode 8, the question drill (about 25 minutes). Tick the questions you missed in section 6 and read their answers |
+| Sunday evening | Go through section 3 against the deck, then say the talk once against a stopwatch |
+| Monday morning | Episode 7, the talk read through (about 9 minutes). Then sections 3 and 8 once more |
 
 ## 3. The talk, slide by slide
 
-**1 · Title and question · 0:30**
+**1 · Nottingham's bus network against random graphs · 0:25**
 
 ![Slide 1](../deck/previews/slide-01.jpg)
 
-- **Say:** a timetable is a graph; random graphs show which of its features are special; do its communities follow NCT's colour lines?
+- **Say:** I turn NCT's timetable into a graph and ask which of its features are special against random graphs, and whether its communities follow NCT's colour lines.
 - **Numbers:** 4,966 trips on 95 routes, Wednesday 25 November 2026.
 
-**2 · Nottingham's buses as a graph · 1:30**
+**2 · From a bus timetable to a weighted graph · 1:10**
 
 ![Slide 2](../deck/previews/slide-02.jpg)
 
-- **Say:** stops are vertices and consecutive stops are edges. Most stops have two neighbours: chains along roads, unlike the Poisson degrees of a random graph.
-- **Numbers:** 1,496 stops; 1,911 links; mean degree 2.55 (most 9); 63% have degree 2 (Poisson 25%, and 8% with none); 60% of links one way; links under 10 s: 26% → 0.3%.
+- **Say:**
+    - A vertex is a stop: points with the same name within 200 m are merged.
+    - A link joins consecutive stops on a trip.
+    - Links are weighted by scheduled minutes, smoothed along the road.
+    - The walking links are built and come next.
+- **Numbers:**
+    - 1,496 stops.
+    - 1,911 links, 60% served one way only (treated as undirected; backup 10).
+    - Links under 10 s: 26% → 0.3%.
+    - 10,088 walking links of up to 10 minutes (800 m).
 
-**3 · Long paths, and two corridors that carry them · 1:30**
+**3 · Long chains along roads · 1:10**
 
 ![Slide 3](../deck/previews/slide-03.jpg)
 
-- **Say:** the diameter is 102 stops. A quarter of all shortest paths go through the ring road and through Trent Bridge. Central is not busy.
-- **Numbers:** mean path 33.5 stops, 29.9 min; Western Blvd 0.254, Trent Bridge 0.251; busiest stops 0.02–0.04 at 1,140 buses a day; Spearman 0.33.
+- **Say:**
+    - 63% of stops have two neighbours: chains along roads.
+    - A random graph's degrees are binomial, which is Poisson in the limit.
+    - The longest shortest path is 102 stops.
+- **Numbers:**
+    - Mean degree 2.55, at most 9.
+    - Poisson: 25% of stops with two neighbours, 8% with none.
+    - The binomial and the Poisson differ by at most 0.0002.
+    - Diameter 102 stops, Loughborough to Miners Welfare.
+    - Mean shortest path 33.5 stops, 29.9 min.
 
-**4 · Random graphs to compare with (the maths) · 1:30**
+**4 · Two corridors carry the shortest paths · 1:05**
 
 ![Slide 4](../deck/previews/slide-04.jpg)
 
-- **Say:** G(n, m) keeps only the size; the configuration model keeps every degree, built by stub matching or by edge swaps.
-- **Numbers:** ν = 1.95; self-loops ν/2, double links ν²/4; P(simple) 0.146 in theory, 0.148 in 20,000 runs; 10m swaps a sample, 10 samples.
+- **Say:**
+    - Betweenness is the share of shortest paths through a stop. In the toy example, b(C) = 4/6.
+    - The outer ring road (the A6514) and Trent Bridge each carry about a quarter.
+- **Numbers:**
+    - Western Blvd 0.254, Trent Bridge 0.251, Valley Rd 0.236.
+    - 1,116,765 pairs of other stops, so 0.25 is about 283,000 pairs.
 
-**5 · Long, clustered and fragile, unlike random graphs · 1:30**
+**5 · The central stops are not the busy stops · 0:55**
 
 ![Slide 5](../deck/previews/slide-05.jpg)
 
-- **Say:** far from random on every measure; same degrees, so the difference is geography. Route to route it is a small world.
-- **Numbers:** paths 33.5 against 7.5 and 9.9 stops; diameter 102 against 18 and 22; clustering 0.107 against 0.001; top link 23% against 3–6%; halves at 11% against 29% (theory 29%); 1.67 changes.
+- **Say:**
+    - Rank the stops by betweenness and by buses a day: Spearman's ρ is 0.33.
+    - With no waiting time, a quiet link is as fast as a busy one.
+- **Numbers:**
+    - ρ = 0.33 with buses a day, 0.91 with the first look, −0.09 with distance from the centre.
+    - The busiest stops have 1,140 buses a day and betweenness 0.02–0.04.
+    - The top ring-road stop has 0.25 with 65 buses a day.
 
-**6 · Real communities, but not NCT's colour lines · 2:15**
+**6 · Three ways to make a random Nottingham (the maths) · 1:30**
 
 ![Slide 6](../deck/previews/slide-06.jpg)
 
-- **Say:** the communities are real (0.93 against 0.71–0.77 for random graphs). NCT's colour lines and the commuting zones fit worse than plain distance.
-- **Numbers:** 16 parts: Louvain 0.91, k-means 0.85, colour lines 0.75. 5 parts: Louvain 0.77, commuting zones 0.70, k-means 0.60. 34 parts: 0.93, 0.87, catchments 0.83. NMI 0.58; 280 links join two lines, 72 two communities.
+- **Say:**
+    - G(n, m) keeps the size.
+    - The configuration model keeps every degree, built in one of two ways:
+        - stub matching, which makes loops and double links in Poisson numbers;
+        - edge swaps, a symmetric chain, so it samples uniformly.
+- **Numbers:**
+    - 3,822 stubs; ν = 1.95.
+    - Loops: 0.97 expected. Double links: 0.95 expected.
+    - P(simple) = 0.146 (20,000 runs: 0.148).
+    - 10 swaps per link; 10 samples of each model.
 
-**7 · What it shows, and what comes next · 0:45**
+**7 · Longer paths and far more triangles than chance · 1:00**
 
 ![Slide 7](../deck/previews/slide-07.jpg)
 
-- **Say:** (1) long chains whose paths squeeze through a few corridors; (2) communities real and geographic; (3) route to route, a small world. Then the plan.
-- **Numbers:** tram Dec–Jan; waiting times January; proofs Jan–Feb; destinations weighted by jobs February; poster 5 March; dissertation 14 April.
+- **Say:**
+    - Paths up to 4.5 times longer, and a hundred times more triangles, than random graphs with the same size or degrees.
+    - The difference is geography.
+- **Numbers:**
+    - Mean path 33.5 stops, against 7.5 (G(n, m)) and 9.9 (same degrees). Theory: ln n / ln⟨k⟩ ≈ 7.8.
+    - Clustering 0.107 against 0.001.
+    - 143 triangles, against 2.8 and 1.2 expected.
+    - Clifton Library to Arnold High Street: 34 stops.
 
-Total 9:30, so 30 seconds in hand.
+**8 · Real communities, but not NCT's colour lines · 1:30**
+
+![Slide 8](../deck/previews/slide-08.jpg)
+
+- **Say:**
+    - Q is the links inside the groups minus the links expected inside by chance.
+    - Louvain's 34 communities score 0.93, above any random graph.
+    - NCT's colour lines score 0.75, below plain distance.
+- **Numbers:**
+    - 96.2% of links inside, against 3.5% by chance.
+    - Random graphs: 0.71–0.77.
+    - With 16 parts: Louvain 0.91, k-means 0.85, colour lines 0.75.
+    - Louvain's levels: 1,496 → 576 → 217 → 74 → 37.
+
+**9 · What it shows, and what comes next · 0:45**
+
+![Slide 9](../deck/previews/slide-09.jpg)
+
+- **Say:**
+    - Three take-home points.
+    - For an operator: high-betweenness stops with few buses, and the 72 links between communities.
+    - Then six next steps, with no dates.
+- **Next:**
+    1. The walking layer.
+    2. Waiting and transfer times.
+    3. Communities, further: the quotient graph, the commuting zones, the directed case.
+    4. Comparing splits (NMI, ARI).
+    5. Random failures.
+    6. Proofs.
+
+The timings total 9:30, so there are 30 seconds in hand.
 
 ### The backup slides
 
 Show one only when a question calls for it. In the slide show, type its number and press Enter to jump there.
 
-**8 · Communities and the quotient graph**
-
-![Slide 8](../deck/previews/slide-08.jpg)
-
-- **When:** "are the communities real?", "what is the quotient graph?"
-- **Numbers:** Q 0.93 for Louvain's 34 communities (Leiden 0.93 with 37; NMI 0.89 between them), against 0.71–0.77 in random graphs, where the two methods disagree (NMI 0.53–0.59). Quotient graph: 34 vertices, 54 edges; self-loops keep Q exactly (0.9274); the city centre is the hub; every merge lowers Q.
-
-**9 · Regions around workplaces**
-
-![Slide 9](../deck/previews/slide-09.jpg)
-
-- **When:** "do the communities follow where people work?"
-- **Numbers:** 36 destinations, the census workplace zones with at least 750 commuters. Their catchments score Q 0.83, against 0.87 for 36 k-means regions and 0.93 for the 34 communities; NMI with the communities 0.73, k-means 0.74.
-
-**10 · Every split, scored on the same graph**
+**10 · Two modelling choices: merging stops, and direction**
 
 ![Slide 10](../deck/previews/slide-10.jpg)
 
-- **When:** "is that comparison fair?", "what about districts or census areas?"
-- **Numbers:** districts keep 97% of links inside but score only 0.64, because Nottingham city is half the network, so chance alone puts 33% inside. The pale bars, 0.71 and 0.77, are the best splits found in random graphs; the colour lines (0.75) fall in that range.
+- **When:** "why merge stops?", "why undirected, when 60% of links are one way?"
+- **Numbers, merging:**
+    - No merging: 2,414 stops, diameter 111, clustering 0.007.
+    - Also merging any stops within 100 m: 1,172 stops, clustering 0.111.
+- **Numbers, direction:**
+    - Directed: 2,670 arcs, in 3 strongly connected pieces (the largest has 1,494 stops).
+    - 30 communities, Q_d 0.916, NMI 0.85 with the undirected ones.
+    - Mean journey 39.3 min directed, against 29.9 min undirected.
 
-**11 · Central is not busy**
+**11 · Why Poisson, not binomial?**
 
 ![Slide 11](../deck/previews/slide-11.jpg)
 
-- **When:** "are the busiest stops the most central?"
-- **Numbers:** Spearman 0.33. The three busiest stops (1,140 buses a day) have betweenness 0.02–0.04; the top ring-road stop has 0.25 with 65 buses a day. With no waiting time, a link with 65 buses a day is as fast as one with 1,000.
+- **When:** "why Poisson?", "isn't the degree binomial?"
+- **Numbers:**
+    - p = 0.0017089, λ = (n − 1)p = 2.555.
+    - The largest difference is 0.0002.
+    - Variances: hypergeometric 2.547, binomial 2.550, Poisson 2.555.
 
-**12 · From timetable to weighted graph**
+**12 · Stub matching: theory against 20,000 runs**
 
 ![Slide 12](../deck/previews/slide-12.jpg)
 
-- **When:** "how are the links weighted?", "what about walking?"
-- **Numbers:** 1,496 stops, 1,911 bus links (2,670 one-way), 10,088 walking links of up to 10 minutes (800 m). 26% of links showed 0 s; smoothing leaves 0.3% under 10 s. The mean journey here, 39 min by bus and 34 min with walking, follows the direction of travel, which is why it is longer than slide 3's 29.9 min (either direction).
+- **When:** "what is ν?", "where do the loop counts come from?", "what about a directed version?"
+- **Numbers:**
+    - ν = 7,444 / 3,822 = 1.95.
+    - Loops: 0.97 in theory and in the simulations. Double links: 0.95.
+    - Simple: 14.6% in theory, 14.8% simulated.
+    - Directed: Σ k_in k_out / m = 2.04 loops expected.
 
-**13 · Which links matter?**
+**13 · What's next: walking links and commuting zones**
 
 ![Slide 13](../deck/previews/slide-13.jpg)
 
-- **When:** "which links matter most?"
-- **Numbers:** by travel time the busiest link carries 23% of shortest paths, against 3% in G(n, m) and 5–6% in the configuration models. By road distance (the map), each of the four links from Victoria Centre to Trent Bridge carries a quarter.
+- **When:** "have you included walking?", "what about commuting?"
+- **Numbers, walking:**
+    - Walks of up to 10 min: 22 communities, Q 0.853, NMI 0.79 with the bus-only ones.
+    - Walks of up to 5 min: 35 communities, NMI 0.84.
+- **Numbers, commuting:**
+    - Bus commuting (2011) gives 5 zones, which are weak (Q 0.11 on the commuting graph).
+    - NMI 0.52 with 5 bus communities.
 
-**14 · P-space is a small world**
+**14 · What's next: the quotient graph**
 
 ![Slide 14](../deck/previews/slide-14.jpg)
 
-- **When:** "is it a small world?", "what about changing between routes?"
-- **Numbers:** L-space: paths 4.4 × random and clustering 100 × random, so not a small world. P-space (60,116 links; each route a clique): paths 1.36 × and clustering 16 ×, a small world, with 1.67 changes on average. Against random route assignments that keep each route's length: 1.37 × and 1.24 ×.
+- **When:** "what about the quotient graph?"
+- **Numbers:**
+    - 34 vertices, 54 edges.
+    - The self-loops keep Q exactly (0.9274).
+    - The city centre is the hub (betweenness 0.39).
+    - Every merge lowers Q.
 
-**15 · Random failures: real against theory**
+**15 · What's next: comparing splits**
 
 ![Slide 15](../deck/previews/slide-15.jpg)
 
-- **When:** "how robust is it?", "where does the 29% come from?"
-- **Numbers:** halves after 11% of stops fail, against about 29% for the rewired copies, which is what configuration-model theory predicts from κ = 2.95; in theory the giant component is gone at f_c = 1 − 1/(κ − 1) = 0.49.
+- **When:** "how do the official areas compare?", "how alike are the colour lines and the communities?"
+- **Numbers:**
+    - Districts keep 97% of links inside but score only 0.64, because chance alone puts 33% inside.
+    - MSOAs: 0.76 (83 areas).
+    - Colour lines against communities: NMI 0.58, ARI 0.20.
 
-**16 · References**
+**16 · What's next: random failures**
 
 ![Slide 16](../deck/previews/slide-16.jpg)
 
-- **When:** "where does that come from?" None is checked yet (section 9).
+- **When:** "how robust is it?", "what if a stop closes?"
+- **Numbers:**
+    - The network halves after 11% of stops fail, against 29% for the rewired copies (theory: 29%).
+    - f_c = 0.49, from κ = 2.95.
+    - Targeted: removing 3% of stops by degree, or 5% by betweenness, halves it.
+
+**17 · Do the communities follow where people work?**
+
+![Slide 17](../deck/previews/slide-17.jpg)
+
+- **When:** "do the communities follow where people work?"
+- **Numbers:**
+    - 36 destinations: the census workplace zones with at least 750 commuters.
+    - Their catchments score Q 0.83, against 0.87 for 36 k-means regions and 0.93 for the 34 communities.
+    - NMI with the communities: 0.73 for the catchments, 0.74 for k-means.
+
+**18 · Which links matter?**
+
+![Slide 18](../deck/previews/slide-18.jpg)
+
+- **When:** "which links matter most?"
+- **Numbers:**
+    - By travel time, the busiest link carries 23% of shortest paths, against 3% in G(n, m) and 5–6% in the configuration models.
+    - By road distance (the map), each of the four links from Victoria Centre to Trent Bridge carries a quarter.
+
+**19 · P-space is a small world**
+
+![Slide 19](../deck/previews/slide-19.jpg)
+
+- **When:** "is it a small world?", "what about changing between routes?"
+- **Numbers:**
+    - L-space: paths 4.4 × random and clustering 100 × random, so not a small world.
+    - P-space (60,116 links; each route a clique): paths 1.36 × random and clustering 16 ×, a small world, with 1.67 changes on average.
+
+**20 · References**
+
+![Slide 20](../deck/previews/slide-20.jpg)
+
+- **When:** "where does that come from?"
+- Their details were checked online on 6 December (section 9). You still need to check each one yourself.
 
 ## 4. Numbers to know
 
@@ -156,7 +284,7 @@ Show one only when a question calls for it. In the slide show, type its number a
 - One direction only: **1,152 links (60%)**; reciprocity 0.57. 1,494 of 1,496 stops in one strongly connected piece.
 - Rounded minutes: **26%** of links showed 0 s; after smoothing **0.3%** under 10 s; median speed 21 km/h.
 - Walking links: 10,088, up to 10 minutes (800 m) along OpenStreetMap paths.
-- Mean journey: 29.9 min either direction (slide 3); 39 min in the direction of travel (backup 12), 34 min with walking (no waiting).
+- Mean journey: 29.9 min either direction (slide 3); 39 min in the direction of travel (backup 10), 34 min with walking (no waiting).
 
 **Paths and betweenness**
 
@@ -275,191 +403,183 @@ Arrive at a random time. A gap of length H is landed in with probability proport
 
 ## 6. Question bank
 
-The quiz episode reads these questions and answers in this order. The answers are written to be said out loud.
+*Rewritten on 6 December from your flight notes.* The questions you are likely to get are about why the graph is the way it is, why you looked at something, and "have you looked at...?". Trivia and derivations on the spot are less likely, so they are gone. Every answer is written to be said out loud: a clear first sentence, one number, and a backup slide where there is one. The drill episode reads them in this order.
 
-### Slide 2: the graph
+### Why the graph looks the way it does
 
-**Q1. What is a vertex and what is an edge in your graph?**
+**Q1. Why do most stops have exactly two neighbours?**
 
-A vertex is a bus stop, with the two sides of a road merged into one stop. An edge joins two stops that are consecutive on at least one trip. That gives 1,496 stops and 1,911 links. This is called L-space.
+A stop sits on a road, so a bus arrives from the stop before and leaves to the stop after. Only junctions, termini and interchanges have more. So 63% of stops have two neighbours, and the degrees have a variance of only 1.0, against 2.55 for the Poisson degrees of a random graph with the same links.
 
-**Q2. Why merge stops within 200 metres?**
+**Q2. Why does the random graph have stops with no links at all?**
 
-The timetable has a separate point for each side of the road and each stand. Unmerged, one place becomes several vertices and paths look longer than they are. Merging points with the same name within 200 metres joins them without joining different places. I checked two other rules, merging everything within 100 metres and not merging at all: the exact top ten changes, but every time it is led by stops on the corridor from the city centre over Trent Bridge.
+In G(n, m) the 1,911 links land on random pairs, so some stops get none by chance: about 8%, or 116 stops. A real stop exists because a bus calls there, so it always has a link. That is why the random graph is a baseline to compare with, not a model of a bus network.
 
-**Q3. Why do 63% of stops have exactly two neighbours, and what would a random graph give?**
+**Q3. Why is the diameter so long?**
 
-A stop along a road has one stop before it and one after it, so the network is long chains along roads with a few junctions. A random graph with the same number of links has Poisson degrees with mean 2.55: only about 25% of stops with two neighbours, 20% with one, and 8% with none.
+Because the network is chains along roads. The diameter, 102 stops, joins the far ends of two long routes: Loughborough Endowed Schools on route 1, and Miners Welfare on county route 747. It depends on those outlying routes, so the average shortest path, 33.5 stops or about thirty minutes, is the more robust number.
 
-**Q4. Where does the Poisson distribution come from?**
+**Q4. Why do the ring road and Trent Bridge carry so many shortest paths?**
 
-In a random graph with m links, each link touches a given stop with probability about two over n. So a stop's degree is a count of many rare events, which is binomial with many trials and a small probability. In the limit that becomes Poisson, with mean two m over n, which is 2.55.
+The outer ring road, the A6514, is the quick way between suburbs that avoids the centre, and Trent Bridge is the main way over the river to the south. About a quarter of all shortest paths pass through each. There is also a catch: routes end at different city-centre stops that no bus joins, so in the bus-only graph paths go round by the ring road. The walking layer will fix that.
 
-**Q5. Why did you have to fix the timetable times?**
+**Q5. Why are the busiest stops not the most central?**
 
-The timetable gives whole minutes, so when stops are close together the minutes often don't change, and 26% of links came out as zero seconds. I spread each trip's minutes along the road distance between its stops. That leaves 0.3% of links under ten seconds, and a median speed of 21 kilometres an hour.
+Betweenness counts where shortest paths could go; buses a day count where NCT runs its buses. With no waiting time, a link with 65 buses a day counts as fast as one with 1,000, which flatters the ring road. So the rank correlation is only 0.33. Adding waiting times is next, and should pull betweenness towards the busy corridors.
 
-**Q6. Why treat the network as undirected when 60% of links are one way?**
+**Q6. Why are the real paths so much longer than in random graphs?**
 
-For communities and paths between areas, direction changes little: directed modularity is 0.916 against 0.927, and 1,494 of the 1,496 stops can all reach each other in the directed graph. The directed results are in the analysis as checks.
+In a random graph the number of stops within d links grows exponentially, by a factor of about nu, 1.95, at each step, so 8 to 10 links reach everyone. Along roads it grows like a line, or like the area of a map, so paths grow more like the square root of n. Hence 33.5 stops, against 7.5 and 9.9.
 
-**Q7. How did you count buses a day at a stop?**
+**Q7. Why does Nottingham have a hundred times more triangles than chance?**
 
-As half the buses on its links, because each bus passing through uses two of them, one arriving and one leaving. That gives 1,140 buses a day at the busiest stops.
+Buses loop round at termini, town-centre one-way systems and park and ride sites, and each loop closes triangles: Arnold High Street, the Rise Park terminus, Queens Drive. Nottingham has 143 triangles, where a random graph would have about 3, or about 1 with the same degrees. Clustering is 0.107, against 0.001.
 
-### Slide 3: paths and betweenness
+**Q8. Why does the real network fall apart faster under random failures?**
 
-**Q8. Define betweenness, and how did you normalise it?**
+It halves after 11% of stops fail, against 29% for random graphs with exactly the same degrees. Same degrees, so the cause is the wiring: links follow roads in corridors joined at a few points, so there are few ways round a failure. The two-neighbour chains are not the reason; they are no longer than in the rewired copies.
 
-For a stop v, add up over all pairs of other stops the share of their shortest paths that pass through v. Divide by the number of pairs of other stops, n minus one times n minus two over two, so it is a share between zero and one. With travel times, it is about the share of pairs whose quickest route passes through v.
+**Q9. Why do random graphs also have high modularity?**
 
-**Q9. Why do the ring road and Trent Bridge have the highest betweenness?**
+Sparse graphs, with a mean degree of 2.55, can always be cut into chunks with few links between them, even at random. The best split of a random graph reaches 0.71 to 0.77. That is why I compare Q with random graphs, and with other splits of the same size, and never read 0.93 on its own.
 
-The ring road, Western Boulevard and Valley Road, is the quick way between suburbs that avoids the centre. Trent Bridge is the main way over the river, so journeys between the north and the south cross there. Each carries about a quarter of all shortest paths.
+**Q10. Why don't the communities follow NCT's colour lines?**
 
-**Q10. Why are the busiest stops not the most central?**
+A colour line is a corridor brand: it runs out from the centre through several areas, and lines that share a road get merged. A community is an area. Orange, routes 34 to 36, has stops in 9 communities. So with 16 parts the colour lines score 0.75, below plain distance at 0.85 and Louvain at 0.91.
 
-Betweenness counts where shortest paths could go; buses a day counts where NCT runs buses. With no waiting time in the model, a link with 65 buses a day is as fast as one with a thousand. So the busiest stops, at 1,140 buses a day, have only 0.02 to 0.04, and the rank correlation is 0.33. Adding waiting times would push the thinly served ring road down.
+**Q11. Why is the city centre not the most central place?**
 
-**Q11. What is the diameter, and why does it end at Loughborough?**
+Betweenness has no relation with distance from the centre: the rank correlation is minus 0.09. Most routes start or end in the centre, at different stops that no bus joins, so the centre is a set of termini rather than one through junction. With walking links, the centre's stops join up into one community.
 
-The diameter is the longest of all the shortest paths: 102 stops, from Loughborough Endowed Schools at the far end of route 1 to Miners Welfare at the end of county route 747. It is set by one extreme pair, so it depends on the outlying county routes; the average path, 33.5 stops, is the more robust number.
+### Why I did it this way
 
-**Q12. Why is your betweenness ranking different from your first look?**
+**Q12. Why treat the network as undirected, when 60% of links are one way?**
 
-The first look used the timetable's whole minutes, so a quarter of links took zero seconds, and it put Trent Bridge first at 0.27. With the smoothed times the rankings agree closely, a Spearman correlation of 0.91, but the ring road edges ahead, 0.254 against 0.251.
+The talk asks about shape: which stops are joined. One-way links come from one-way streets and loops, so they still join the same area. I checked the directed version: 30 communities with a directed Q of 0.916, close to the undirected ones, and directed betweenness picks the same two corridors. Direction matters for journey times: 39 minutes against 30.
 
-**Q13. How do you compute betweenness efficiently?**
+**Q13. Why merge stops with the same name within 200 metres?**
 
-With Brandes' algorithm: one shortest-path search from each stop, then pass the credit for each path back through the search tree. That costs about n times m operations, plus a log factor with weights, instead of n cubed.
+A passenger thinks of both sides of a road as one place. Unmerged, a two-way road becomes two one-way strands, so triangles vanish, with clustering 0.007, and paths get longer. Matching names keeps different boarding points apart, like Bulwell bus station's stands. Merging any stops within 100 metres as well changes little.
 
-### Slide 4: random graphs
+**Q14. Why weight the links by scheduled minutes, and why smooth them?**
 
-**Q14. Why G(n, m) rather than G(n, p)?**
+Shortest paths should follow travel time, not the number of stops. The timetable gives whole minutes, so 26% of links came out as zero seconds. I spread each trip's minutes along the road distance, which leaves 0.3% under ten seconds, and a median speed of 21 km an hour.
 
-G(n, m) matches the number of links exactly, so any difference from the real network comes from how the links are placed, not how many there are. For large n the two models behave almost the same.
+**Q15. Why compare with random graphs at all?**
 
-**Q15. Why compare with the configuration model as well?**
+To know which features are special. A random graph with the same size, or with the same degrees, shows what you would get by chance from those ingredients. Anything that still differs comes from where the links go, which for buses means geography.
 
-Because G(n, m) has different degrees: Poisson instead of 63% degree two. The configuration model keeps every stop's degree exactly, so anything that still differs, like path length, clustering or robustness, comes from where the links go, which here means geography.
+**Q16. Why G(n, m) and not G(n, p)?**
 
-**Q16. Why does stub matching create self-loops, and how many do you expect?**
+G(n, m) has exactly the same number of links as Nottingham, so the mean degree is exactly 2.55 in every sample. Differences then come from where the links go, not from how many there are. For large n the two models behave almost the same.
 
-Pairing half-edges at random can join two half-edges of the same stop. A stop of degree k has k times k minus one over two pairs of its own half-edges, each matched with probability about one over two m. Summing gives nu over two, about 0.97 here, where nu is the sum of k times k minus one, over the sum of k.
+**Q17. Why two versions of the configuration model?**
 
-**Q17. What is nu, and why does it matter?**
+They check each other. Stub matching has exact theory, but it can make self-loops and double links, so I keep only the simple graphs, about one in seven. Edge swaps always stay simple, and because the chain is symmetric they sample uniformly in the long run. Their results agree on every measure.
 
-Nu is the mean excess degree: follow a random link, and nu is the average number of further links at the stop you reach. Here it is 1.95. It sets the expected self-loops, nu over two, and double links, nu squared over four, and it is also the threshold for a giant component: one exists when nu is above one.
+**Q18. Why compare with a Poisson distribution, not a binomial?**
 
-**Q18. Why is the probability of a simple graph e to the minus nu over two minus nu squared over four?**
+The degree really is binomial, but with 1,495 possible neighbours, each with a chance of 0.0017, it is indistinguishable from the Poisson with the same mean: they differ by at most 0.0002. The Poisson needs one number, the mean, and it is what the theory uses.
 
-For large graphs, the numbers of self-loops and double links behave like independent Poisson variables with those means. The chance that a Poisson variable is zero is e to the minus its mean, so multiply the two. Here that is 0.146, and twenty thousand simulations gave 0.148, with variances equal to the means, as Poisson requires.
+**Q19. Why Spearman's rank correlation and not Pearson's?**
 
-**Q19. Why is the swap chain's long-run distribution uniform?**
+Betweenness and buses a day are both very skewed: a few stops carry most of the paths, or most of the buses. Pearson's correlation would be driven by those few stops. Ranks treat every stop equally, and only ask whether the two orders agree.
 
-A swap and its reverse are chosen with the same probability, so the chain is symmetric. A symmetric transition matrix keeps the uniform distribution fixed. The swaps can reach every simple graph with these degrees, and rejections stop it cycling, so it converges to uniform.
+**Q20. Why Louvain, and not Girvan and Newman's method?**
 
-**Q20. How did you choose the number of swaps?**
+Girvan and Newman cut the most-between link and recompute betweenness after every cut, which is slow, and it does not maximise Q directly. Louvain maximises Q fast and is the standard. As a check, Leiden, which guarantees connected communities, finds 37 communities with Q 0.929, and agrees with Louvain at an NMI of 0.89.
 
-Ten swaps per link, ten m in total, the usual rule of thumb. As a check, after t swaps per link an original link survives with probability about e to the minus two t, and the simulations followed that curve. With ten per link, essentially no original link survives.
+**Q21. Why compare with NCT's colour lines?**
 
-**Q21. Why can't you use stub matching in P-space?**
+They are the operator's own grouping of its routes, public in the colour codes of the timetable file. So they give a real-world split to test the communities against, and a practical question: does the branding follow the network's structure?
 
-In P-space every route is a clique, so the degrees are huge and nu is about 111. Then the chance of a simple graph is about one in ten to the power of 1,369. You would never get one, so only swaps work.
+**Q22. Why compare splits at the same number of parts?**
 
-**Q22. How do you get exactly uniform simple graphs from stub matching?**
+Q depends on the number and size of the parts: a few big parts score lower, because more links fall inside them by chance. So I compare each real-world split with Louvain and k-means forced to the same number of parts. With 16 parts that is 0.91 and 0.85, against 0.75 for the colour lines.
 
-Throw away any matching with a loop and try again; about one in seven succeeds. Every simple graph comes from the same number of matchings, the product of the degree factorials, so the graphs you keep are exactly uniform. They agree with the swap chain on every measure.
+**Q23. Why stops as vertices, rather than routes?**
 
-### Slide 5: real against random
+Stops are where people get on and off, so the stop graph, L-space, is the physical network. The route graph, P-space, answers a different question: how many changes a journey needs. That is 1.67 on average, so route to route it is a small world.
 
-**Q23. Is your network a small world?**
+**Q24. Why one weekday?**
 
-Stop to stop, no: paths are 3.4 to 4.5 times longer than random. The small-world coefficient, sigma, comes out at 26, but only because random clustering is almost zero. Route to route, in P-space, yes: 1.67 changes on average, paths 1.36 times random and clustering 16 times random.
+A weekday carries the main service, and the stop-to-stop links barely change from one weekday to the next. Wednesday the twenty-fifth of November is a normal term-time day. Time of day and weekends come with the waiting times, which are next.
 
-**Q24. Why is the clustering about a hundred times higher than random?**
+**Q25. Why 2011 census data, not 2021?**
 
-In a random graph two neighbours of a stop are linked only by chance, about the mean degree over n, which is tiny. In the real network routes overlap: one route stops at A, B and C, another goes straight from A to C, and that makes a triangle. Geography makes neighbours of neighbours likely to be neighbours.
+Census 2021 was taken during a lockdown, so the ONS advises care with its travel-to-work data. 2011 is the latest normal picture of commuting.
 
-**Q25. Why is the real network so much more fragile than the theory says?**
+### Have you looked at...?
 
-The theory, and the rewired copies, have exactly the same degrees and halve at 29%. The real network halves at 11%. Same degrees, so the cause is the wiring: links follow roads in corridors joined at a few points, so there are few ways round a failure. The chains of two-neighbour stops are not the reason; they are no longer than in the rewired copies.
+**Q26. Have you included walking between stops?**
 
-**Q26. What does the percolation theory say?**
+Yes, it is built: 10,088 walking links between stops up to ten minutes apart, measured along OpenStreetMap paths. In first results the mean journey drops from 39 to 34 minutes, and neighbouring communities merge, from 34 to 22. Adding it fully is the first next step.
 
-Using generating functions, keep each stop with probability phi. The chance u that a link does not lead to the giant piece satisfies u equals one minus phi plus phi times G one of u, and the giant piece is phi times one minus G zero of u. It collapses when phi drops to one over nu, so after removing about 49%, and it halves at about 29% for these degrees.
+**Q27. Have you looked at waiting and transfer times?**
 
-**Q27. Is ten samples from each random model enough?**
+Not yet; it is next. If buses come every H minutes, the expected wait is the mean of H squared over twice the mean of H: half the gap if the buses are regular, the whole gap if they are random. That will penalise thinly served links like the ring road.
 
-Yes, because the spread across samples is tiny compared with the gap to the real network. For example, Louvain gives Q of 0.767 plus or minus 0.002 on the configuration graphs, against 0.927 on the real one.
+**Q28. Have you looked at the tram?**
 
-**Q28. What does the algebraic connectivity tell you?**
+Not in the talk. Walking comes first, because it touches every stop, while the tram adds one corridor. An early test did add the NET tram: it raised the point where random failures halve the network from 10.8% to between 12.6 and 14.7%. It could come back as a further layer.
 
-It is the second-smallest eigenvalue of the graph Laplacian, and it is small when a few links can cut the network in two. The real network has 0.0008, against 0.04 to 0.06 for random graphs: fifty to seventy-five times smaller, which fits the river crossing and the long chains.
+**Q29. Have you looked at other operators, like trentbarton?**
 
-### Slide 6: communities, colour lines and commuting zones
+Not yet. The open timetable has NCT plus some county and Centrebus routes, so trentbarton is missing, which matters for places like Stapleford. The national Bus Open Data Service has every operator, and adding it would mainly change the outer parts of the network.
 
-**Q29. What is modularity?**
+**Q30. Have you looked at the directed version?**
 
-Q is the share of links inside the parts, minus the share you would expect inside by chance if the links were rewired keeping every degree. For each part, that is the links inside over m, minus its total degree over two m, squared, summed over the parts.
+As a check, yes. Directed Louvain gives 30 communities with Q 0.916, and an NMI of 0.85 with the undirected ones, and directed betweenness picks out the same corridors. A directed configuration model, pairing out-stubs with in-stubs, is next.
 
-**Q30. Why is Q so high, even for random graphs?**
+**Q31. Have you looked at what happens if a stop or a road closes?**
 
-Sparse graphs always have high modularity: with a mean degree of 2.55 you can cut a network into chunks with few links between them, even at random. That is why the benchmark is the best Q in random graphs, 0.71 to 0.77, not zero. The real network's 0.93 is far above it.
+For random failures, yes: half the network is cut off after 11% of stops fail, against 29% for random graphs. Removing the highest-degree stops halves it after only 3%, and the highest-betweenness stops after 5%. Closing real corridors, like Trent Bridge or the ring road, is next.
 
-**Q31. Why Louvain, and do the communities depend on the method?**
+**Q32. Have you looked at passenger numbers?**
 
-Louvain is fast and standard. Leiden, which guarantees well-connected communities, finds 37 communities with Q of 0.929, and the two agree at an NMI of 0.89. On random graphs they disagree, at about 0.55, because there is no real structure to find.
+There are no public passenger counts by stop, so I use buses a day for the supply, and the 2011 census commuting flows for the demand. Comparing the two is part of the next step on communities.
 
-**Q32. How did you give a stop a colour, and isn't "no colour" unfair?**
+**Q33. Have you looked at where people commute or work?**
 
-Each stop takes the colour of the route that calls there most often, from the colour codes in the timetable file. 393 stops have no colour: county, Centrebus and some NCT routes. Giving each uncoloured route its own class instead gives 36 parts and Q of 0.78, still below plain distance at 0.87.
+Yes, as first results. Bus commuting between census areas gives five zones, but they are weak, Q 0.11, because the flows converge on the city centre. The catchments of the 36 main workplace zones score Q 0.83 on the bus graph, against 0.93 for the communities.
 
-**Q33. Why compare splits at the same number of parts?**
+**Q34. Have you tried other community methods?**
 
-Because Q depends on the number and size of the parts: a few big parts always score lower, since the chance term grows. So each real-world split is compared with Louvain and k-means forced to the same number of parts. With 16 parts: Louvain 0.91, k-means 0.85, colour lines 0.75.
+Leiden agrees with Louvain, at an NMI of 0.89. Weighting the links by buses a day gives Q 0.90, with 34 communities. And k-means on the stops' coordinates gives the plain-distance baseline. Other families, such as spectral methods, would be a further comparison.
 
-**Q34. What is NMI?**
+**Q35. Have you compared Nottingham with other cities?**
 
-Normalised mutual information: how much knowing a stop's group in one split tells you about its group in the other. It is twice the mutual information over the sum of the two entropies. One means identical, zero means unrelated. Colour lines against communities: 0.58.
+Not yet. Von Ferber and colleagues compared several cities' public transport networks with these same stop-to-stop and route-to-route measures, so the same comparison would place Nottingham among them.
 
-**Q35. What are the commuting zones, and why use 2011 data?**
+**Q36. Have you proved the results you use?**
 
-Louvain on the 2011 census flows of bus commuters between census areas gives five zones, and each stop takes the zone of its nearest area centre. On the bus graph they score 0.70, between five k-means regions at 0.60 and five Louvain communities at 0.77. 2011, because the 2021 census was taken in lockdown, and the ONS advises care with its travel-to-work data.
+Not yet: the proofs are the last next step. They are the Poisson limit for the loop counts, the swap chain reaching every graph with the right degrees, and the quotient graph keeping Q exactly, which is a short calculation.
 
-**Q36. Why not use travel times as weights for modularity?**
+### What it means
 
-Modularity reads a weight as the strength of a tie, so minutes would make slow links count as strong ones. So the communities are found unweighted. Weighted by buses a day as a check, the colour lines score 0.80 against 0.90 for communities found on that weighted graph: the busiest links run inside lines.
+**Q37. What does this mean for NCT?**
 
-**Q37. What is the quotient graph, and why does it keep Q?**
+Two things. Stops with high betweenness but few buses, like the ring road, are where a closure hurts the most journeys. And the 72 links between communities, 4% of all links, are where journeys between areas must go, so they are natural places for interchanges. Five areas hang on a single link in this timetable.
 
-Each community becomes one vertex, links between communities become weighted edges, and a self-loop holds the links inside. The self-loop counts twice, so each vertex's strength is its community's total degree, and the total weight is still m. So every term in Q is unchanged: 0.9274.
+**Q38. Could the communities make the buses more efficient?**
 
-**Q38. What is the resolution limit?**
+They show the network's natural areas and the few links between them, not its efficiency: that needs passenger demand and costs. They could define the areas for a design with trunk routes between areas and local routes inside them. A measurable next step is the share of bus commuters whose journeys stay inside one community.
 
-Merging two communities raises Q when the links between them exceed the product of their total degrees over two m. Because m is the whole network's size, in a big network modularity merges small communities even when they are clearly separate. Here, two groups of about 24 stops joined by one link would be merged.
+**Q39. What is the most surprising result?**
 
-**Q39. Do walking links change the communities?**
+That the central stops are not the busy ones. A quarter of all quickest journeys run along the ring road, at 65 buses a day, while the busiest stops, at 1,140 buses a day, carry almost none.
 
-They merge neighbouring ones: with ten-minute walks there are 22 communities instead of 34, Q of 0.85, and an NMI of 0.79 with the bus-only communities. The city centre becomes one community.
+**Q40. What is the main limitation?**
 
-### General questions
+There is no waiting or transfer time, so changing buses is free and thinly served links look too good. And it is one weekday of one operator's timetable. So the results are about the network's structure, not yet about passengers' journeys.
 
-**Q40. What is the biggest limitation?**
+**Q41. What did you do beyond what your supervisor asked?**
 
-There is no waiting or transfer time, so changing buses is free in the model. That flatters thinly served links like the ring road. Adding waiting time, the expected value of the headway squared over twice the mean headway, is the plan for January.
+I checked the stub-matching theory against twenty thousand simulations, and fixed the rounded timetable times. I tested the communities against NCT's colour lines and the census commuting zones, and scored every split against plain distance with the same number of parts. And I checked that direction does not change the findings.
 
-**Q41. What will the tram add, and how will you measure it?**
+**Q42. Why does this matter outside the dissertation?**
 
-The NET tram becomes a second layer, with walking links between tram and bus stops. I'll measure how many journeys get faster, and the robustness: an earlier test raised the halving point under random failures from 10.8% to between 12.6 and 14.7%.
-
-**Q42. What did you do beyond what your supervisor asked?**
-
-Checking the stub-matching theory against twenty thousand simulations, fixing the rounded timetable times, using NCT's colour lines and the census commuting zones as real-world splits, scoring every split against plain distance with the same number of parts, and building commuter destinations from official census workplace data.
-
-**Q43. Why does this matter outside the dissertation?**
-
-It shows where the network is vulnerable: a quarter of shortest paths go through the Trent Bridge corridor and the ring road, which matters for diversions and roadworks. It shows the branding doesn't match the network's structure. And the same methods work for any network, from IT systems to supply chains.
+It shows where the network is vulnerable, and that the branding does not follow the network's structure. The same methods work for any network: finding the bottlenecks and the natural groups in IT systems, supply chains or customer data.
 
 ## 7. Self-test and exercises
 
@@ -515,14 +635,34 @@ It shows where the network is vulnerable: a quarter of shortest paths go through
 - Modularity is high for any sparse spatial graph, so every Q is compared with random graphs or with geographic splits of the same size.
 - The timetable marks every time as approximate, so times between timing points are estimates.
 - The colour names describe the timetable's colour codes; they are not NCT's official line names.
+- The timetable is NCT's open feed, with some county and Centrebus routes; trentbarton and the tram are not in it.
+- One weekday's timetable, Wednesday 25 November 2026: no evenings-only or weekend view yet.
 
 ## 9. References to check
 
-None of these has been checked against the original by Claude. Check authors, year, title, journal and pages before Monday.
+Claude checked each reference's details online on 6 December: authors, year, title, journal, volume and pages, against a publisher or index record. That confirms each one exists and is cited correctly. It is not a reading of the papers, so **you still need to check every reference yourself** (NTU's rules). The table of what was checked, with links, is at the end of `Flight notes - answers.md`.
 
-On the slides (slide 16): Blondel et al. (2008); Danon et al. (2005); Erdős and Rényi (1959); Fortunato and Barthélemy (2007); Fosdick et al. (2018); Freeman (1977); Molloy and Reed (1995); Newman and Girvan (2004); Traag et al. (2019); van der Hofstad (2017); von Ferber et al. (2009); Watts and Strogatz (1998). Full details are in `presentation/outline - 7 slides.md`.
+On the slides (slide 20):
 
-Mentioned in this pack but not on the slides. Only cite them after checking them yourself:
+- Blondel et al. (2008)
+- Cohen et al. (2000), added on 6 December
+- Danon et al. (2005): check the author order against the published PDF
+- Erdős and Rényi (1959)
+- Fortunato and Barthélemy (2007)
+- Fosdick et al. (2018)
+- Freeman (1977)
+- Girvan and Newman (2002), added on 6 December
+- Leicht and Newman (2008), added on 6 December
+- Molloy and Reed (1995)
+- Newman and Girvan (2004)
+- Traag et al. (2019)
+- van der Hofstad (2017)
+- von Ferber et al. (2009)
+- Watts and Strogatz (1998)
+
+Full details are in `presentation/outline - 9 slides.md`.
+
+In this pack, but not on the slides. Their details were also checked online; cite them only after checking them yourself:
 
 - Brandes, U. (2001) 'A faster algorithm for betweenness centrality', *Journal of Mathematical Sociology*, 25(2), pp. 163–177. (Section 5.2)
-- Callaway, D. S., Newman, M. E. J., Strogatz, S. H. and Watts, D. J. (2000) 'Network robustness and fragility: percolation on random graphs', *Physical Review Letters*, 85, 5468. (The generating-function method in section 5.6)
+- Callaway, D. S., Newman, M. E. J., Strogatz, S. H. and Watts, D. J. (2000) 'Network robustness and fragility: percolation on random graphs', *Physical Review Letters*, 85, pp. 5468–5471. (The generating-function method in section 5.6)

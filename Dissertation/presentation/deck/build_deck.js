@@ -696,7 +696,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
   s.addText("Theory: Molloy and Reed (1995); Cohen et al. (2000). code/null_models.py (30 random orders per curve).", { placeholder: "source" });
   s.addNotes(notes(
     "If asked about robustness (next on the list).",
-    "The theory is right for random graphs with these degrees: from κ = ⟨k²⟩/⟨k⟩ = 2.95 it predicts total collapse at f_c = 1 − 1/(κ − 1) = 0.49 and half the network gone at 29%, which the rewired copies match. The real network halves after only 11% because of its chains along roads. Targeted removal is worse: 3% by highest degree, 5% by highest betweenness. Next: closures of real corridors (Trent Bridge, the ring road), and whether walking links make the network more robust.",
+    "The theory is right for random graphs with these degrees: from κ = ⟨k²⟩/⟨k⟩ = 2.95 it predicts total collapse at f_c = 1 − 1/(κ − 1) = 0.49 and half the network gone at 29%, which the rewired copies match. The real network halves after only 11%. The degrees are the same, so the cause is the wiring: real links follow roads, in corridors joined at a few points, so there are few ways round a failure. It is not the chains of two-neighbour stops: they are no longer than in the rewired copies (1.96 against 1.97 stops on average). Targeted removal is worse: 3% by highest degree, 5% by highest betweenness. Next: closures of real corridors (Trent Bridge, the ring road), and whether walking links make the network more robust.",
   ));
 }
 

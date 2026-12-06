@@ -128,7 +128,8 @@ SAY = [
     (r"\bONS\b", "O N S"), (r"\bQMC\b", "Q M C"), (r"\bNCT's\b", "N C T's"), (r"\bNCT\b", "N C T"),
     (r"\bNMI\b", "N M I"), (r"\bGTFS\b", "G T F S"), (r"\bIT\b", "I T"),
     (r"\bk-means\b", "k means"), (r"\bL-space\b", "L space"), (r"\bP-space\b", "P space"),
-    (r"\bQ_c\b", "Q c"), (r"\bd_c\b", "d c"),
+    (r"\bQ_c\b", "Q c"), (r"\bd_c\b", "d c"), (r"\bQ_d\b", "Q d"),
+    (r"\bA6514\b", "A sixty-five fourteen"), (r"\btrentbarton\b", "Trent Barton"), (r"\bARI\b", "A R I"),
 ]
 
 QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})
