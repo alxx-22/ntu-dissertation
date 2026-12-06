@@ -1,0 +1,74 @@
+/* The look of the explainer video: the deck's colours (navy, paper, orange) on a 1920 x 1080 page. */
+:root {
+  --navy: #14213D; --paper: #F2EFE8; --card: #FCFCFA; --rust: #B4491A; --orange: #EB6834;
+  --peach: #F4A06B; --blue: #2A78D6; --green: #1BAF7A; --grey: #5F6673; --slate: #4A5568; --line: #DDD8CC;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { background: var(--paper); color: var(--navy); font-family: Inter, "Liberation Sans", sans-serif;
+       font-size: 29px; line-height: 1.36; }
+b, strong { font-weight: 700; }
+.eyebrow { position: absolute; left: 96px; top: 52px; font-size: 22px; font-weight: 700; letter-spacing: 0.14em;
+           color: var(--rust); text-transform: uppercase; }
+.title { position: absolute; left: 96px; top: 88px; width: 1728px; font-size: 50px; font-weight: 800; line-height: 1.1; }
+.body { position: absolute; left: 96px; top: 205px; width: 1728px; height: 800px; }
+.foot { position: absolute; left: 96px; bottom: 28px; font-size: 19px; color: var(--grey); }
+.count { position: absolute; right: 96px; bottom: 28px; font-size: 19px; color: var(--grey); }
+
+/* layout */
+.cols { display: grid; gap: 34px; height: 100%; align-items: start; }
+.c50 { grid-template-columns: 1fr 1fr; }
+.c55 { grid-template-columns: 55fr 45fr; }
+.c45 { grid-template-columns: 45fr 55fr; }
+.c40 { grid-template-columns: 40fr 60fr; }
+.c60 { grid-template-columns: 60fr 40fr; }
+.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.stack { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.cols > *, .swap > * { min-width: 0; }
+.swap { display: grid; }
+.swap > * { grid-area: 1 / 1; }
+
+/* cards */
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 22px 28px; }
+.card h3 { font-size: 30px; font-weight: 800; margin-bottom: 8px; color: var(--navy); }
+.card p + p { margin-top: 8px; }
+.card ul, .card ol { margin-left: 30px; }
+.card li + li { margin-top: 6px; }
+.card.navy { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+.card.navy h3 { color: var(--peach); }
+.small { font-size: 24px; color: var(--slate); }
+.muted { color: var(--grey); }
+.hl { color: var(--rust); font-weight: 700; }
+.blue { color: var(--blue); font-weight: 700; }
+.green { color: var(--green); font-weight: 700; }
+.big { font-size: 64px; font-weight: 800; line-height: 1.05; color: var(--rust); }
+.figure { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 14px; text-align: center; }
+.figure img { display: block; margin: 0 auto; max-width: 100%; }
+.figure .cap { font-size: 22px; color: var(--slate); margin-top: 8px; text-align: left; }
+.katex { font-size: 1.08em; }
+.katex-display { margin: 10px 0; }
+.eq-big .katex { font-size: 1.3em; }
+
+/* tables */
+table { border-collapse: collapse; width: 100%; font-size: 25px; }
+th, td { padding: 7px 12px; text-align: left; border-bottom: 1.5px solid var(--line); vertical-align: top; }
+th { font-weight: 700; color: var(--slate); font-size: 22px; text-transform: uppercase; letter-spacing: 0.06em; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.strong td { font-weight: 700; color: var(--rust); }
+
+/* the note being answered (step 0) */
+.qcard { position: absolute; inset: 0; background: var(--navy); color: var(--paper); border-radius: 26px;
+         padding: 70px 110px; display: flex; flex-direction: column; justify-content: center; }
+.qcard .who { color: var(--peach); font-size: 26px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+              margin-bottom: 26px; }
+.qcard .q { font-size: 54px; font-weight: 700; line-height: 1.2; }
+.qcard .where { margin-top: 34px; font-size: 26px; color: #C9CED9; }
+
+/* contents (introduction) */
+.toc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 18px; }
+.toc div { background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 9px 16px; font-size: 22px; line-height: 1.3; }
+.toc span { color: var(--rust); font-weight: 800; margin-right: 8px; }
+
+/* reveal: set by show(step) */
+.hidden { visibility: hidden; }
+.card.active, .figure.active { border-color: var(--orange); box-shadow: 0 0 0 3px var(--orange); }
