@@ -48,7 +48,7 @@ def main():
     ap.add_argument("--gtfs", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--date", default="20261125")
-    ap.add_argument("--merge-radius", type=float, default=200.0)
+    ap.add_argument("--merge-radius", type=float, default=nn.MERGE_RADIUS_M)
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)

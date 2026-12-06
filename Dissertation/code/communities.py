@@ -415,7 +415,7 @@ def figures(out, U, nodes, P, R, n_comm):
 def write_summary(out, R, n_comm):
     A, B, C, Dr, E = R["A_methods"], R["B_walking"], R["C_directed"], R["D_regions"], R["E_commuting"]
     L = ["# Communities of the bus network", "",
-         "Written by `code/communities.py`. Bus network: 1,496 stops, 1,911 links (L-space). Each method was run "
+         f"Written by `code/communities.py`. Bus network: {R['stops']:,} stops, {R['links']:,} links (L-space). Each method was run "
          f"{RUNS} times; the table gives the best run's modularity Q, the mean ± sd over runs, and how alike the runs are.", "",
          "## A. Louvain against Leiden", "",
          "| Weights | Method | Best Q | Q over runs | Communities | Disconnected communities | Runs agree (mean NMI) |",

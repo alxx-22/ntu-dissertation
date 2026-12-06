@@ -1,103 +1,113 @@
 {
   "bus": {
-    "links_m": 1911,
+    "links_m": 2474,
     "communities": 34,
-    "Q_of_partition": 0.9273731551148015,
-    "Q_of_quotient_graph_singletons": 0.9273731551148015,
+    "Q_of_partition": 0.9207039385845617,
+    "Q_of_quotient_graph_singletons": 0.9207039385845617,
     "difference": 0.0,
-    "share_of_links_inside_communities": 0.9623233908948194,
-    "quotient_edges": 54,
-    "quotient_density": 0.0962566844919786,
-    "quotient_cycle_rank_E_minus_V_plus_1": 21,
-    "quotient_diameter": 7,
-    "quotient_mean_path": 3.3262032085561497,
-    "quotient_mean_degree": 3.176470588235294,
-    "pairs_joined_by_one_link": 39,
-    "pairs_joined_by_two_links": 12,
+    "share_of_links_inside_communities": 0.9563459983831851,
+    "quotient_edges": 61,
+    "quotient_density": 0.10873440285204991,
+    "quotient_cycle_rank_E_minus_V_plus_1": 28,
+    "quotient_diameter": 6,
+    "quotient_mean_path": 2.9554367201426026,
+    "quotient_mean_degree": 3.588235294117647,
+    "pairs_joined_by_one_link": 29,
+    "pairs_joined_by_two_links": 20,
     "hub": {
-      "community": 25,
+      "community": 27,
       "name": "City centre",
-      "neighbours": 7,
-      "betweenness": 0.3907102682670865,
-      "stops": 80
+      "neighbours": 9,
+      "betweenness": 0.40094922438672437,
+      "stops": 107
     },
-    "max_merge_gain": -2.8751991075381305e-06,
+    "max_merge_gain": -8.038327792551025e-05,
     "pair_closest_to_merging": {
-      "a": "Stapleford / Bramcote",
-      "b": "Chilwell / Bramcote",
-      "links": 1,
-      "links_expected_by_chance": 1.0054945054945055
+      "a": "Arnold",
+      "b": "Woodthorpe / Arnold",
+      "links": 2,
+      "links_expected_by_chance": 2.198868229587712
     },
-    "typical_merge_threshold_links": 3.306228373702422,
+    "typical_merge_threshold_links": 4.280276816608996,
     "louvain_levels_one_run": [
       {
         "level": 1,
-        "communities": 576,
-        "Q": 0.5489298645835988
+        "communities": 775,
+        "Q": 0.512631039447277
       },
       {
         "level": 2,
-        "communities": 217,
-        "Q": 0.8106500660885051
+        "communities": 291,
+        "Q": 0.7707312068144115
       },
       {
         "level": 3,
-        "communities": 74,
-        "Q": 0.9092362622302073
+        "communities": 86,
+        "Q": 0.8974231767863552
       },
       {
         "level": 4,
-        "communities": 37,
-        "Q": 0.9254433488566702
+        "communities": 36,
+        "Q": 0.9200326891996897
+      },
+      {
+        "level": 5,
+        "communities": 34,
+        "Q": 0.9201507317165623
       }
     ],
     "label": "Bus links only"
   },
   "bus_plus_walk": {
-    "links_m": 10212,
-    "communities": 22,
-    "Q_of_partition": 0.8530581749173687,
-    "Q_of_quotient_graph_singletons": 0.8530581749173687,
+    "links_m": 16494,
+    "communities": 25,
+    "Q_of_partition": 0.870114203078414,
+    "Q_of_quotient_graph_singletons": 0.870114203078414,
     "difference": 0.0,
-    "share_of_links_inside_communities": 0.9464355660007834,
-    "quotient_edges": 37,
-    "quotient_density": 0.16017316017316016,
-    "quotient_cycle_rank_E_minus_V_plus_1": 16,
-    "quotient_diameter": 6,
-    "quotient_mean_path": 2.787878787878788,
-    "quotient_mean_degree": 3.3636363636363638,
-    "pairs_joined_by_one_link": 11,
+    "share_of_links_inside_communities": 0.9436158603128411,
+    "quotient_edges": 41,
+    "quotient_density": 0.13666666666666666,
+    "quotient_cycle_rank_E_minus_V_plus_1": 17,
+    "quotient_diameter": 7,
+    "quotient_mean_path": 3.1133333333333333,
+    "quotient_mean_degree": 3.28,
+    "pairs_joined_by_one_link": 9,
     "pairs_joined_by_two_links": 3,
     "hub": {
-      "community": 21,
-      "name": "Wollaton Park",
-      "neighbours": 6,
-      "betweenness": 0.26319727891156464,
-      "stops": 87
+      "community": 22,
+      "name": "The Meadows / Wilford",
+      "neighbours": 5,
+      "betweenness": 0.30929951690821267,
+      "stops": 67
     },
-    "max_merge_gain": -0.0001232248827788602,
+    "max_merge_gain": -3.5428883906606735e-05,
     "pair_closest_to_merging": {
-      "a": "Newark on Trent / Balderton",
-      "b": "Bingham",
-      "links": 1,
-      "links_expected_by_chance": 2.2583725029377204
+      "a": "Bingham",
+      "b": "Harlequin / Radcliffe-on-Trent",
+      "links": 3,
+      "links_expected_by_chance": 3.584364011155572
     },
-    "typical_merge_threshold_links": 42.19834710743802,
+    "typical_merge_threshold_links": 52.7808,
     "louvain_levels_one_run": [
       {
         "level": 1,
-        "communities": 144,
-        "Q": 0.7552381578686947
+        "communities": 145,
+        "Q": 0.765434484746881
       },
       {
         "level": 2,
-        "communities": 43,
-        "Q": 0.8467022478335896
+        "communities": 45,
+        "Q": 0.8647869869277509
       },
       {
         "level": 3,
-        "communities": 23,
-        "Q": 0.8508063014350374
+        "communities": 25,
+        "Q": 0.8692535276596864
+      },
+      {
+        "level": 4,
+        "communities": 24,
+        "Q": 0.8692898920263916
       }
     ],
     "label": "Bus links plus walks of up to 10 min"

@@ -1,325 +1,325 @@
 {
-  "stops": 1496,
-  "links": 1911,
+  "stops": 1964,
+  "links": 2474,
   "runs_per_method": 20,
   "seed": 2026,
   "A_methods": {
     "unweighted": {
       "louvain": {
-        "Q_best": 0.9273731551148015,
-        "Q_mean": 0.9260583060257875,
-        "Q_sd": 0.0007726371059296334,
+        "Q_best": 0.9207039385845617,
+        "Q_mean": 0.919805888271165,
+        "Q_sd": 0.0005451593750783634,
         "communities": 34,
-        "largest_community": 82,
-        "smallest_community": 21,
+        "largest_community": 124,
+        "smallest_community": 18,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.8961310028805097
+        "stability_mean_nmi_between_runs": 0.8615788832262968
       },
       "leiden": {
-        "Q_best": 0.929224646425813,
-        "Q_mean": 0.9288261096009472,
-        "Q_sd": 0.00022878242297130904,
-        "communities": 37,
-        "largest_community": 86,
-        "smallest_community": 17,
+        "Q_best": 0.9245053160794656,
+        "Q_mean": 0.9240697024315615,
+        "Q_sd": 0.0003740962314921781,
+        "communities": 35,
+        "largest_community": 96,
+        "smallest_community": 18,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9389140469850173
+        "stability_mean_nmi_between_runs": 0.9072500390554707
       },
-      "nmi_louvain_vs_leiden": 0.8926956959523279,
-      "ari_louvain_vs_leiden": 0.7238793846798472
+      "nmi_louvain_vs_leiden": 0.9121498466115844,
+      "ari_louvain_vs_leiden": 0.8046720783479246
     },
     "buses_per_day": {
       "louvain": {
-        "Q_best": 0.903964469088456,
-        "Q_mean": 0.9031517339354483,
-        "Q_sd": 0.0004501665816797486,
-        "communities": 34,
-        "largest_community": 123,
-        "smallest_community": 12,
-        "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9507071158928307
-      },
-      "leiden": {
-        "Q_best": 0.9046578700479372,
-        "Q_mean": 0.9043092886538087,
-        "Q_sd": 0.00024343123555104816,
+        "Q_best": 0.9036642758829426,
+        "Q_mean": 0.9020893070709632,
+        "Q_sd": 0.0006235538666564416,
         "communities": 32,
-        "largest_community": 116,
+        "largest_community": 145,
         "smallest_community": 19,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9573922882149573
+        "stability_mean_nmi_between_runs": 0.9219691377540442
       },
-      "nmi_louvain_vs_leiden": 0.9210359181614425,
-      "ari_louvain_vs_leiden": 0.8316783076333668
+      "leiden": {
+        "Q_best": 0.9057294230741101,
+        "Q_mean": 0.9054412761816503,
+        "Q_sd": 0.0002727827269169504,
+        "communities": 30,
+        "largest_community": 141,
+        "smallest_community": 26,
+        "disconnected_communities": 0,
+        "stability_mean_nmi_between_runs": 0.9680111383065548
+      },
+      "nmi_louvain_vs_leiden": 0.9229138363242404,
+      "ari_louvain_vs_leiden": 0.8394344736706244
     },
     "per_minute": {
       "louvain": {
-        "Q_best": 0.9395892633780271,
-        "Q_mean": 0.9390322847243026,
-        "Q_sd": 0.00030639520384535845,
-        "communities": 44,
-        "largest_community": 75,
+        "Q_best": 0.9385940118754602,
+        "Q_mean": 0.9380666318081532,
+        "Q_sd": 0.00034106663001696753,
+        "communities": 43,
+        "largest_community": 105,
         "smallest_community": 8,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9460712722829754
+        "stability_mean_nmi_between_runs": 0.941124512279096
       },
       "leiden": {
-        "Q_best": 0.9414605757310478,
-        "Q_mean": 0.941115798473105,
-        "Q_sd": 0.00033647214199263606,
-        "communities": 43,
-        "largest_community": 79,
-        "smallest_community": 8,
+        "Q_best": 0.941093502053902,
+        "Q_mean": 0.940801618770208,
+        "Q_sd": 0.00023770368502732084,
+        "communities": 44,
+        "largest_community": 97,
+        "smallest_community": 7,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.963605535661411
+        "stability_mean_nmi_between_runs": 0.9627214241608367
       },
-      "nmi_louvain_vs_leiden": 0.9327973089555768,
-      "ari_louvain_vs_leiden": 0.8173277727777696
+      "nmi_louvain_vs_leiden": 0.924788060638775,
+      "ari_louvain_vs_leiden": 0.8055159934783814
     },
-    "nmi_unweighted_vs_buses_per_day_louvain": 0.8054014904945148,
-    "nmi_unweighted_vs_per_minute_louvain": 0.8627305606072514
+    "nmi_unweighted_vs_buses_per_day_louvain": 0.7812757443742672,
+    "nmi_unweighted_vs_per_minute_louvain": 0.8042631701164021
   },
   "B_walking": {
     "walk_800m": {
       "walk_limit_m": 800,
       "walk_limit_min": 10.0,
-      "links": 10212,
-      "walking_links_added": 8301,
+      "links": 16494,
+      "walking_links_added": 14020,
       "louvain": {
-        "Q_best": 0.8530581749173687,
-        "Q_mean": 0.8514053625037186,
-        "Q_sd": 0.0011275071801882968,
-        "communities": 22,
-        "largest_community": 120,
-        "smallest_community": 24,
+        "Q_best": 0.870114203078414,
+        "Q_mean": 0.8690160297127865,
+        "Q_sd": 0.0008511810218405365,
+        "communities": 25,
+        "largest_community": 160,
+        "smallest_community": 10,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9545662930563268
+        "stability_mean_nmi_between_runs": 0.9500182389166378
       },
       "leiden": {
-        "Q_best": 0.8538199099958285,
-        "Q_mean": 0.8535033928291703,
-        "Q_sd": 0.0004436752686841511,
-        "communities": 22,
-        "largest_community": 120,
-        "smallest_community": 25,
+        "Q_best": 0.8712192637293844,
+        "Q_mean": 0.8704974710242566,
+        "Q_sd": 0.0003692775825213487,
+        "communities": 24,
+        "largest_community": 158,
+        "smallest_community": 10,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9841556884931866
+        "stability_mean_nmi_between_runs": 0.9784204545326212
       },
-      "nmi_louvain_vs_leiden": 0.9820281494838428,
-      "nmi_with_bus_only_louvain": 0.7893508353392239,
-      "ari_with_bus_only_louvain": 0.5339835952839123,
-      "Q_of_bus_only_communities_on_this_graph": 0.6686895090052501,
-      "Q_of_these_communities_on_bus_only_graph": 0.895746512588854
+      "nmi_louvain_vs_leiden": 0.9593806007944482,
+      "nmi_with_bus_only_louvain": 0.7856112087470947,
+      "ari_with_bus_only_louvain": 0.539471219876171,
+      "Q_of_bus_only_communities_on_this_graph": 0.6861933354543981,
+      "Q_of_these_communities_on_bus_only_graph": 0.8920682127268297
     },
     "walk_400m": {
       "walk_limit_m": 400,
       "walk_limit_min": 5.0,
-      "links": 3834,
-      "walking_links_added": 1923,
+      "links": 5868,
+      "walking_links_added": 3394,
       "louvain": {
-        "Q_best": 0.8865153478105054,
-        "Q_mean": 0.8853337389918448,
-        "Q_sd": 0.0020851822996205745,
-        "communities": 35,
-        "largest_community": 83,
-        "smallest_community": 9,
+        "Q_best": 0.9135910068078039,
+        "Q_mean": 0.9122787280753725,
+        "Q_sd": 0.0008768114290875125,
+        "communities": 34,
+        "largest_community": 102,
+        "smallest_community": 19,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9596301306026731
+        "stability_mean_nmi_between_runs": 0.9473546591060142
       },
       "leiden": {
-        "Q_best": 0.887371189986963,
-        "Q_mean": 0.8872910855266649,
-        "Q_sd": 9.919398472961954e-05,
-        "communities": 34,
-        "largest_community": 82,
-        "smallest_community": 10,
+        "Q_best": 0.9139599796987949,
+        "Q_mean": 0.9138338253843126,
+        "Q_sd": 0.00010774608431532929,
+        "communities": 35,
+        "largest_community": 100,
+        "smallest_community": 8,
         "disconnected_communities": 0,
-        "stability_mean_nmi_between_runs": 0.9788464263473294
+        "stability_mean_nmi_between_runs": 0.9782590235446869
       },
-      "nmi_louvain_vs_leiden": 0.9441807490936052,
-      "nmi_with_bus_only_louvain": 0.8411025531944757,
-      "ari_with_bus_only_louvain": 0.6405053437255829,
-      "Q_of_bus_only_communities_on_this_graph": 0.7571841625692639,
-      "Q_of_these_communities_on_bus_only_graph": 0.9075468773831635
+      "nmi_louvain_vs_leiden": 0.9633383605379675,
+      "nmi_with_bus_only_louvain": 0.7986776362533848,
+      "ari_with_bus_only_louvain": 0.5444372877956662,
+      "Q_of_bus_only_communities_on_this_graph": 0.7828317625339843,
+      "Q_of_these_communities_on_bus_only_graph": 0.9016504059355535
     }
   },
   "C_directed": {
     "bus": {
-      "arcs": 2670,
-      "Q_directed_best": 0.9157492740815554,
-      "communities": 30,
-      "nmi_with_undirected_louvain": 0.8468506518812208,
-      "ari_with_undirected_louvain": 0.6544575404476345,
-      "Q_directed_of_undirected_communities": 0.9128603290830283
+      "arcs": 2687,
+      "Q_directed_best": 0.9146140378165059,
+      "communities": 31,
+      "nmi_with_undirected_louvain": 0.842021680191779,
+      "ari_with_undirected_louvain": 0.6333742326935787,
+      "Q_directed_of_undirected_communities": 0.9125820346320046
     },
     "bus_plus_walk_10min": {
-      "arcs": 20348,
-      "Q_directed_best": 0.8524792238985045,
-      "communities": 23,
-      "nmi_with_undirected_louvain": 0.9849074519404282,
-      "ari_with_undirected_louvain": 0.9768350216791097,
-      "Q_directed_of_undirected_communities": 0.8524159306656665
+      "arcs": 32849,
+      "Q_directed_best": 0.8706982423254288,
+      "communities": 27,
+      "nmi_with_undirected_louvain": 0.9397962374285523,
+      "ari_with_undirected_louvain": 0.9017127960163192,
+      "Q_directed_of_undirected_communities": 0.8701085829123095
     }
   },
   "D_regions": {
     "stop_to_lsoa_centre_m": {
-      "median": 260.91538707896325,
-      "p95": 1057.4917469602424,
+      "median": 257.41570214226255,
+      "p95": 990.5241938509902,
       "max": 3259.7200015701756
     },
     "districts": {
-      "Nottingham": 722,
-      "Gedling": 274,
-      "Rushcliffe": 274,
-      "Broxtowe": 131,
-      "Newark and Sherwood": 75,
-      "Charnwood": 13,
+      "Nottingham": 962,
+      "Gedling": 372,
+      "Rushcliffe": 350,
+      "Broxtowe": 164,
+      "Newark and Sherwood": 95,
+      "Charnwood": 14,
       "North West Leicestershire": 7
     },
     "partitions": {
       "louvain": {
         "label": "Louvain communities (bus links)",
         "parts": 34,
-        "Q_bus": 0.9273731551148015,
-        "share_of_links_inside": 0.9623233908948194,
-        "share_expected_by_chance": 0.03495023578001824,
-        "Q_if_no_link_crossed": 0.9650497642199818,
-        "Q_bus_plus_walk_10min": 0.6686895090052501,
+        "Q_bus": 0.9207039385845617,
+        "share_of_links_inside": 0.9563459983831851,
+        "share_expected_by_chance": 0.03564205979862355,
+        "Q_if_no_link_crossed": 0.9643579402013764,
+        "Q_bus_plus_walk_10min": 0.6861933354543981,
         "nmi_with_louvain": 1.0,
-        "ari_with_louvain": 1.0
+        "ari_with_louvain": 1.0000000000000033
       },
       "leiden": {
         "label": "Leiden communities (bus links)",
-        "parts": 37,
-        "Q_bus": 0.929224646425813,
-        "share_of_links_inside": 0.9607535321821036,
-        "share_expected_by_chance": 0.031528885756291,
-        "Q_if_no_link_crossed": 0.968471114243709,
-        "Q_bus_plus_walk_10min": 0.6616903634718354,
-        "nmi_with_louvain": 0.8926956959523281,
-        "ari_with_louvain": 0.7238793846798472
+        "parts": 35,
+        "Q_bus": 0.9245053160794656,
+        "share_of_links_inside": 0.9567502021018593,
+        "share_expected_by_chance": 0.03224488602239361,
+        "Q_if_no_link_crossed": 0.9677551139776064,
+        "Q_bus_plus_walk_10min": 0.6905617626033868,
+        "nmi_with_louvain": 0.9121498466115842,
+        "ari_with_louvain": 0.8046720783479229
       },
       "district": {
         "label": "Local authority districts",
         "parts": 7,
-        "Q_bus": 0.6370126845569769,
-        "share_of_links_inside": 0.968079539508111,
-        "share_expected_by_chance": 0.331066854951134,
-        "Q_if_no_link_crossed": 0.668933145048866,
-        "Q_bus_plus_walk_10min": 0.5010912840879507,
-        "nmi_with_louvain": 0.4866646315437551,
-        "ari_with_louvain": 0.11462063601014284
+        "Q_bus": 0.636859229274675,
+        "share_of_links_inside": 0.9680679062247373,
+        "share_expected_by_chance": 0.33120867695006245,
+        "Q_if_no_link_crossed": 0.6687913230499376,
+        "Q_bus_plus_walk_10min": 0.5179041850655365,
+        "nmi_with_louvain": 0.445254032710453,
+        "ari_with_louvain": 0.09965543640604277
       },
       "msoa": {
         "label": "Census areas (MSOAs, 2021)",
         "parts": 83,
-        "Q_bus": 0.758132911418402,
-        "share_of_links_inside": 0.7739403453689168,
-        "share_expected_by_chance": 0.01580743395051536,
-        "Q_if_no_link_crossed": 0.9841925660494847,
-        "Q_bus_plus_walk_10min": 0.5945313783742353,
-        "nmi_with_louvain": 0.7503672673381695,
-        "ari_with_louvain": 0.361960510448095
+        "Q_bus": 0.7592227557871062,
+        "share_of_links_inside": 0.7744543249797898,
+        "share_expected_by_chance": 0.015231569192683947,
+        "Q_if_no_link_crossed": 0.984768430807316,
+        "Q_bus_plus_walk_10min": 0.6130377388537538,
+        "nmi_with_louvain": 0.730526372384344,
+        "ari_with_louvain": 0.32715343643084593
       },
       "kmeans_7": {
         "label": "k-means clusters of stop positions, k = 7",
         "parts": 7,
-        "Q_bus": 0.7717365737101103,
-        "share_of_links_inside": 0.9738356881214024,
-        "share_expected_by_chance": 0.202099114411292,
-        "Q_if_no_link_crossed": 0.797900885588708,
-        "Q_bus_plus_walk_10min": 0.6998069730947929,
-        "nmi_with_louvain": 0.5599149782122723,
-        "ari_with_louvain": 0.19570552937644103
+        "Q_bus": 0.7710189201323514,
+        "share_of_links_inside": 0.9765561843168957,
+        "share_expected_by_chance": 0.20553726418454432,
+        "Q_if_no_link_crossed": 0.7944627358154557,
+        "Q_bus_plus_walk_10min": 0.7121306418011883,
+        "nmi_with_louvain": 0.5787897192209762,
+        "ari_with_louvain": 0.20247993458832989
       },
       "kmeans_34": {
         "label": "k-means clusters of stop positions, k = 34",
         "parts": 34,
-        "Q_bus": 0.8716148295650428,
-        "share_of_links_inside": 0.9152276295133438,
-        "share_expected_by_chance": 0.04361279994830118,
-        "Q_if_no_link_crossed": 0.9563872000516989,
-        "Q_bus_plus_walk_10min": 0.7976155023873817,
-        "nmi_with_louvain": 0.7472585723842591,
-        "ari_with_louvain": 0.4508756002662296
+        "Q_bus": 0.8711471576015462,
+        "share_of_links_inside": 0.9147130153597413,
+        "share_expected_by_chance": 0.04356585775819534,
+        "Q_if_no_link_crossed": 0.9564341422418047,
+        "Q_bus_plus_walk_10min": 0.8300519059522861,
+        "nmi_with_louvain": 0.7523158044858455,
+        "ari_with_louvain": 0.4749851979121135
       },
       "kmeans_83": {
         "label": "k-means clusters of stop positions, k = 83",
         "parts": 83,
-        "Q_bus": 0.8371521454051175,
-        "share_of_links_inside": 0.8566195709052852,
-        "share_expected_by_chance": 0.01946742550016827,
-        "Q_if_no_link_crossed": 0.9805325744998318,
-        "Q_bus_plus_walk_10min": 0.7573342130768179,
-        "nmi_with_louvain": 0.7677232420796788,
-        "ari_with_louvain": 0.3944223381557606
+        "Q_bus": 0.8333815578540676,
+        "share_of_links_inside": 0.8500404203718674,
+        "share_expected_by_chance": 0.016658862517800323,
+        "Q_if_no_link_crossed": 0.9833411374821996,
+        "Q_bus_plus_walk_10min": 0.7572428368078813,
+        "nmi_with_louvain": 0.7471693564796447,
+        "ari_with_louvain": 0.34382058920025016
       },
       "colour_corridor": {
         "label": "NCT colour corridors (route branding)",
         "parts": 16,
-        "Q_bus": 0.7464704192670105,
-        "share_of_links_inside": 0.8534798534798534,
-        "share_expected_by_chance": 0.10700943421284305,
-        "Q_if_no_link_crossed": 0.892990565787157,
-        "Q_bus_plus_walk_10min": 0.43537385895321556,
-        "nmi_with_louvain": 0.5797718877998692,
-        "ari_with_louvain": 0.19674270095407723
+        "Q_bus": 0.7682709393537579,
+        "share_of_links_inside": 0.8734842360549717,
+        "share_expected_by_chance": 0.10521329670121407,
+        "Q_if_no_link_crossed": 0.894786703298786,
+        "Q_bus_plus_walk_10min": 0.4895773542382163,
+        "nmi_with_louvain": 0.5697374961843418,
+        "ari_with_louvain": 0.18662493970763858
       }
     },
     "district_contributions": [
       {
         "district": "Nottingham",
-        "stops": 722,
-        "links_inside": 951.0,
-        "link_ends": 1954.0,
-        "links_leaving": 52.0,
+        "stops": 962,
+        "links_inside": 1226.0,
+        "link_ends": 2519.0,
+        "links_leaving": 67.0,
         "share_of_links_kept_inside": 0.9734,
-        "Q_c": 0.2363
+        "Q_c": 0.2364
       },
       {
         "district": "Gedling",
-        "stops": 274,
-        "links_inside": 327.0,
-        "link_ends": 678.0,
-        "links_leaving": 24.0,
-        "share_of_links_kept_inside": 0.9646,
-        "Q_c": 0.1396
+        "stops": 372,
+        "links_inside": 438.0,
+        "link_ends": 910.0,
+        "links_leaving": 34.0,
+        "share_of_links_kept_inside": 0.9626,
+        "Q_c": 0.1432
       },
       {
         "district": "Rushcliffe",
-        "stops": 274,
-        "links_inside": 317.0,
-        "link_ends": 649.0,
-        "links_leaving": 15.0,
-        "share_of_links_kept_inside": 0.9769,
-        "Q_c": 0.137
+        "stops": 350,
+        "links_inside": 417.0,
+        "link_ends": 855.0,
+        "links_leaving": 21.0,
+        "share_of_links_kept_inside": 0.9754,
+        "Q_c": 0.1387
       },
       {
         "district": "Broxtowe",
-        "stops": 131,
-        "links_inside": 154.0,
-        "link_ends": 331.0,
-        "links_leaving": 23.0,
-        "share_of_links_kept_inside": 0.9305,
-        "Q_c": 0.0731
+        "stops": 164,
+        "links_inside": 183.0,
+        "link_ends": 392.0,
+        "links_leaving": 26.0,
+        "share_of_links_kept_inside": 0.9337,
+        "Q_c": 0.0677
       },
       {
         "district": "Newark and Sherwood",
-        "stops": 75,
-        "links_inside": 78.0,
-        "link_ends": 162.0,
-        "links_leaving": 6.0,
-        "share_of_links_kept_inside": 0.963,
-        "Q_c": 0.039
+        "stops": 95,
+        "links_inside": 107.0,
+        "link_ends": 222.0,
+        "links_leaving": 8.0,
+        "share_of_links_kept_inside": 0.964,
+        "Q_c": 0.0412
       },
       {
         "district": "Charnwood",
-        "stops": 13,
-        "links_inside": 16.0,
-        "link_ends": 33.0,
+        "stops": 14,
+        "links_inside": 17.0,
+        "link_ends": 35.0,
         "links_leaving": 1.0,
-        "share_of_links_kept_inside": 0.9697,
-        "Q_c": 0.0083
+        "share_of_links_kept_inside": 0.9714,
+        "Q_c": 0.0068
       },
       {
         "district": "North West Leicestershire",
@@ -328,13 +328,13 @@
         "link_ends": 15.0,
         "links_leaving": 1.0,
         "share_of_links_kept_inside": 0.9333,
-        "Q_c": 0.0036
+        "Q_c": 0.0028
       }
     ]
   },
   "E_commuting": {
     "msoas_with_a_stop": 84,
-    "stop_to_msoa_centre_m_median": 559.1069202694657,
+    "stop_to_msoa_centre_m_median": 551.6305178228159,
     "commuters_between_these_msoas": {
       "all": 161497,
       "bus": 32899
@@ -367,26 +367,26 @@
           "stability_mean_nmi_between_runs": 0.8303926129510714
         },
         "nmi_louvain_vs_leiden": 0.9682446866491176,
-        "resolution_for_same_number_of_bus_communities": 0.03,
-        "bus_communities_at_that_resolution": 5,
+        "resolution_for_same_number_of_bus_communities": 0.07,
+        "bus_communities_at_that_resolution": 8,
         "stop_level": {
-          "nmi_with_bus_louvain": 0.4766164851308954,
-          "ari_with_bus_louvain": 0.14576179465207098,
-          "nmi_with_bus_louvain_same_size": 0.5191288156041889,
-          "ari_with_bus_louvain_same_size": 0.43470270198152583,
-          "nmi_with_districts": 0.5594984916429929,
-          "nmi_with_kmeans_same_size": 0.408247498651158,
-          "nmi_bus_same_size_with_kmeans_same_size": 0.36798419252494113
+          "nmi_with_bus_louvain": 0.4712731615384658,
+          "ari_with_bus_louvain": 0.14531559818085138,
+          "nmi_with_bus_louvain_same_size": 0.5280319835042848,
+          "ari_with_bus_louvain_same_size": 0.3998901037219498,
+          "nmi_with_districts": 0.5620617129105457,
+          "nmi_with_kmeans_same_size": 0.41749942758986647,
+          "nmi_bus_same_size_with_kmeans_same_size": 0.4824331265900486
         },
         "Q_on_bus_graph": {
-          "commuting_communities": 0.6964492112507363,
-          "bus_communities_same_size": 0.770640301364679,
-          "kmeans_same_size": 0.602454708083773
+          "commuting_communities": 0.696847047613695,
+          "bus_communities_same_size": 0.8258056789805572,
+          "kmeans_same_size": 0.6059168137637084
         },
         "Q_on_commuting_graph": {
           "commuting_communities": 0.1070337309452633,
-          "bus_communities_by_majority_of_stops": -0.029117323741267034,
-          "bus_communities_same_size_by_majority": 0.0542041639302875
+          "bus_communities_by_majority_of_stops": -0.026172580288070464,
+          "bus_communities_same_size_by_majority": 0.058390922168390695
         }
       },
       "all": {
@@ -412,26 +412,26 @@
           "stability_mean_nmi_between_runs": 0.9175535793558202
         },
         "nmi_louvain_vs_leiden": 0.9595580437664426,
-        "resolution_for_same_number_of_bus_communities": 0.02,
-        "bus_communities_at_that_resolution": 4,
+        "resolution_for_same_number_of_bus_communities": 0.03,
+        "bus_communities_at_that_resolution": 5,
         "stop_level": {
-          "nmi_with_bus_louvain": 0.4507578042813877,
-          "ari_with_bus_louvain": 0.1062012509115054,
-          "nmi_with_bus_louvain_same_size": 0.4877914807236357,
-          "ari_with_bus_louvain_same_size": 0.34539988091467855,
-          "nmi_with_districts": 0.549303872144,
-          "nmi_with_kmeans_same_size": 0.5483860350233675,
-          "nmi_bus_same_size_with_kmeans_same_size": 0.4029163764076343
+          "nmi_with_bus_louvain": 0.43706442233895987,
+          "ari_with_bus_louvain": 0.10242224415786126,
+          "nmi_with_bus_louvain_same_size": 0.5104997822638926,
+          "ari_with_bus_louvain_same_size": 0.3471953353873501,
+          "nmi_with_districts": 0.5455026062210572,
+          "nmi_with_kmeans_same_size": 0.5436393467688154,
+          "nmi_bus_same_size_with_kmeans_same_size": 0.44713018926325776
         },
         "Q_on_bus_graph": {
-          "commuting_communities": 0.6283432746765332,
-          "bus_communities_same_size": 0.7134213746682909,
-          "kmeans_same_size": 0.5873778485350586
+          "commuting_communities": 0.626677919236372,
+          "bus_communities_same_size": 0.715867985823788,
+          "kmeans_same_size": 0.591069842612156
         },
         "Q_on_commuting_graph": {
           "commuting_communities": 0.22326143683244123,
-          "bus_communities_by_majority_of_stops": 0.07294110687444881,
-          "bus_communities_same_size_by_majority": 0.1658282686731356
+          "bus_communities_by_majority_of_stops": 0.08084081036021325,
+          "bus_communities_same_size_by_majority": 0.1651878230027624
         }
       }
     }

@@ -10,14 +10,14 @@
     },
     "median_dft_over_timetable_buses": 1.277740768937952,
     "traffic_aadf_vs_bus_peak_slowdown": {
-      "rho": -0.082,
-      "p": 0.53,
-      "n": 60
+      "rho": -0.167,
+      "p": 0.22,
+      "n": 57
     },
     "traffic_peak_ratio_vs_bus_peak_ratio": {
-      "rho": 0.003,
-      "p": 0.98,
-      "n": 57
+      "rho": -0.034,
+      "p": 0.81,
+      "n": 54
     }
   },
   "B_demand": {
@@ -26,19 +26,19 @@
     "bus_commuters": 31905,
     "share_bus_of_all_commuting_in_area": 0.22200033399203986,
     "commuter_load_vs_buses_per_day": {
-      "rho": 0.242,
-      "p": 6.2e-27,
-      "n": 1911
+      "rho": 0.196,
+      "p": 7.1e-23,
+      "n": 2474
     },
     "edge_betweenness_vs_buses_per_day": {
-      "rho": 0.195,
-      "p": 6.6e-18,
-      "n": 1911
+      "rho": 0.148,
+      "p": 1.2e-13,
+      "n": 2474
     },
-    "gravity_beta_per_minute": 0.025730345143246378,
-    "gravity_deviance_explained_network_time": 0.14327179691512404,
-    "gravity_beta_per_km": 0.07653830987308619,
-    "gravity_deviance_explained_straight_km": 0.09917407600867967
+    "gravity_beta_per_minute": 0.026521648671988033,
+    "gravity_deviance_explained_network_time": 0.1477793227958566,
+    "gravity_beta_per_km": 0.076538309873112,
+    "gravity_deviance_explained_straight_km": 0.09917407600867834
   },
   "C_deprivation": {
     "lsoas": 179,
@@ -66,21 +66,21 @@
     "tram_route_directions": 4,
     "tram_stops": 48,
     "tram_links": 48,
-    "f50_bus_only": 0.1084070796460177,
+    "f50_bus_only": 0.13978712080894096,
     "walk_150m": {
-      "transfer_links": 66,
-      "f50_tram_intact": 0.13353196527229677,
-      "f50_tram_stops_fail_too": 0.12571879382889203
+      "transfer_links": 72,
+      "f50_tram_intact": 0.16717051630434782,
+      "f50_tram_stops_fail_too": 0.16272376543209877
     },
     "walk_250m": {
-      "transfer_links": 154,
-      "f50_tram_intact": 0.13417639951671365,
-      "f50_tram_stops_fail_too": 0.12664779161947906
+      "transfer_links": 170,
+      "f50_tram_intact": 0.16894520547945208,
+      "f50_tram_stops_fail_too": 0.16559361801970907
     },
     "walk_400m": {
-      "transfer_links": 350,
-      "f50_tram_intact": 0.14680020811654526,
-      "f50_tram_stops_fail_too": 0.13494544174586415
+      "transfer_links": 397,
+      "f50_tram_intact": 0.17414511494252874,
+      "f50_tram_stops_fail_too": 0.17217498243148277
     }
   }
 }

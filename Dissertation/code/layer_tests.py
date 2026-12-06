@@ -93,7 +93,7 @@ def main():
 
     g = nn.load_gtfs(a.gtfs)
     trips = nn.active_trip_ids(g, a.date)
-    s2n, nodes = nn.merge_stops(g["stops"], 200.0)
+    s2n, nodes = nn.merge_stops(g["stops"], nn.MERGE_RADIUS_M)
     L = nn.build_lspace(g, trips, s2n, nodes)
     pairs = nn._consecutive_pairs(g, trips, s2n)
     node_ids = np.array(list(L.nodes))

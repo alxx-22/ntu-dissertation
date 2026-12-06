@@ -1,66 +1,69 @@
 {
- "stops": 1496,
- "links": 1911,
+ "stops": 1964,
+ "links": 2474,
  "degree": {
-  "mean": 2.554812834224599,
-  "max": 9,
+  "mean": 2.519348268839104,
+  "max": 10,
   "share": {
    "0": 0.0,
-   "1": 0.011363636363636364,
-   "2": 0.6303475935828877,
-   "3": 0.23596256684491979,
-   "4": 0.07820855614973261,
-   "5": 0.022727272727272728,
-   "6": 0.0106951871657754,
-   "7": 0.004010695187165776,
-   "8": 0.004010695187165776,
-   "9": 0.00267379679144385
+   "1": 0.006109979633401222,
+   "2": 0.6736252545824847,
+   "3": 0.18686354378818737,
+   "4": 0.09623217922606925,
+   "5": 0.018329938900203666,
+   "6": 0.010183299389002037,
+   "7": 0.0050916496945010185,
+   "8": 0.0010183299389002036,
+   "9": 0.0015274949083503055,
+   "10": 0.0010183299389002036
   },
   "poisson_share": {
-   "0": 0.07770677475506416,
-   "1": 0.19852626545043797,
-   "2": 0.25359872545172923,
-   "3": 0.21596575950902608,
-   "4": 0.13793802353668078,
-   "5": 0.07048116657181734,
-   "6": 0.030011031488133458,
-   "7": 0.010953224059171703,
-   "8": 0.0034979296753136903,
-   "9": 0.0009929506253007223
+   "0": 0.0805120618739074,
+   "1": 0.20283792370269543,
+   "2": 0.25550968596765194,
+   "3": 0.21457262833807567,
+   "4": 0.13514579493594683,
+   "5": 0.06809586490255244,
+   "6": 0.02859286655955783,
+   "7": 0.010290769838281361,
+   "8": 0.0032407541471369764,
+   "9": 0.0009071764833691873,
+   "10": 0.00022854935029077082
   },
   "count": {
    "0": 0,
-   "1": 17,
-   "2": 943,
-   "3": 353,
-   "4": 117,
-   "5": 34,
-   "6": 16,
-   "7": 6,
-   "8": 6,
-   "9": 4
+   "1": 12,
+   "2": 1323,
+   "3": 367,
+   "4": 189,
+   "5": 36,
+   "6": 20,
+   "7": 10,
+   "8": 2,
+   "9": 3,
+   "10": 2
   },
-  "second_moment": 7.530748663101604
+  "second_moment": 7.287169042769857
  },
  "direction": {
-  "directed_links": 2670,
-  "two_way_links": 759,
-  "one_way_links": 1152,
-  "share_of_links_one_way": 0.6028257456828885,
-  "reciprocity": 0.5685393258426966
+  "directed_links": 2687,
+  "two_way_links": 213,
+  "one_way_links": 2261,
+  "share_of_links_one_way": 0.9139046079223929,
+  "reciprocity": 0.1585411239300335
  },
  "components": {
   "connected": 1,
-  "strongly_connected": 3
+  "strongly_connected": 8
  },
  "clustering": {
-  "mean_local": 0.10702879636703153,
-  "transitivity": 0.11526061257388501
+  "mean_local": 0.028484951346458495,
+  "transitivity": 0.03460059803502776
  },
  "paths": {
-  "mean_stops": 33.50941552054084,
-  "mean_minutes": 29.90277168363469,
-  "mean_km": 13.167268422459331
+  "mean_stops": 34.21335957577713,
+  "mean_minutes": 32.28179659880843,
+  "mean_km": 13.72608402288673
  },
  "diameter": {
   "stops": {
@@ -69,12 +72,12 @@
    "to": "Miners Welfare"
   },
   "minutes": {
-   "length": 96.98614158692158,
+   "length": 101.60293492610077,
    "from": "Loughborough Endowed Schs",
-   "to": "Fernwood, Suthers School"
+   "to": "Fernwood, Great North Rd"
   },
   "km": {
-   "length": 61.59871234706121,
+   "length": 63.74478004238981,
    "from": "Loughborough Endowed Schs",
    "to": "Fernwood, Suthers School"
   }
@@ -83,130 +86,120 @@
   "top_by_minutes": [
    {
     "stop": "Western Blvd, Bluecoat Sch",
-    "betweenness": 0.2537310893518332,
+    "betweenness": 0.2551369551794851,
     "buses_per_day": 65.0,
-    "degree": 4,
-    "km_from_centre": 3.1681824078521807,
-    "first_look": 0.16493421401695516
-   },
-   {
-    "stop": "Western Blvd, The Crown",
-    "betweenness": 0.25352245100804555,
-    "buses_per_day": 249.0,
-    "degree": 8,
-    "km_from_centre": 2.774375629898073,
-    "first_look": 0.2086245606879199
-   },
-   {
-    "stop": "Trent Bridge, Victoria Embknt",
-    "betweenness": 0.2505397285910644,
-    "buses_per_day": 804.0,
     "degree": 6,
-    "km_from_centre": 1.7443684896767264,
-    "first_look": 0.26798500535905406
+    "km_from_centre": 3.1681824078521803,
+    "first_look": 0.24806038268023195
    },
    {
-    "stop": "Valley Rd, Hucknall Rd",
-    "betweenness": 0.2359672804932103,
-    "buses_per_day": 69.0,
-    "degree": 4,
-    "km_from_centre": 3.8102490895547283,
-    "first_look": 0.17800261545623164
+    "stop": "Valley Rd, Edwards La",
+    "betweenness": 0.22413269335925634,
+    "buses_per_day": 68.5,
+    "degree": 6,
+    "km_from_centre": 3.875784263130486,
+    "first_look": 0.20678331915555911
    },
    {
     "stop": "Western Blvd, Chalfont Drive",
-    "betweenness": 0.225729674551047,
+    "betweenness": 0.22271243281025163,
     "buses_per_day": 58.0,
-    "degree": 3,
+    "degree": 4,
     "km_from_centre": 2.9727595525200132,
-    "first_look": 0.1543640552697411
+    "first_look": 0.16565949381580783
    },
    {
-    "stop": "Western Blvd, Beechdale Rd",
-    "betweenness": 0.22544671439380712,
+    "stop": "Aspley Gardens (2)",
+    "betweenness": 0.22172266439840413,
     "buses_per_day": 29.0,
     "degree": 2,
-    "km_from_centre": 2.9079221859312643,
-    "first_look": 0.15459090096541866
-   },
-   {
-    "stop": "Cricket Ground",
-    "betweenness": 0.22508674609250828,
-    "buses_per_day": 424.0,
-    "degree": 3,
-    "km_from_centre": 2.143782962209591,
-    "first_look": 0.2404841961678001
-   },
-   {
-    "stop": "Aspley Gardens",
-    "betweenness": 0.22468916916271553,
-    "buses_per_day": 58.0,
-    "degree": 2,
-    "km_from_centre": 3.1301073796541727,
-    "first_look": 0.15289642331494313
+    "km_from_centre": 3.110101318983873,
+    "first_look": 0.0823337647726966
    },
    {
     "stop": "Newlyn Drive",
-    "betweenness": 0.21268574856840966,
+    "betweenness": 0.2159673636069529,
     "buses_per_day": 33.0,
     "degree": 2,
     "km_from_centre": 3.166132067093791,
-    "first_look": 0.1601758270689402
+    "first_look": 0.20690573356890454
+   },
+   {
+    "stop": "Radford Road",
+    "betweenness": 0.215825597197491,
+    "buses_per_day": 65.0,
+    "degree": 4,
+    "km_from_centre": 3.375078834604052,
+    "first_look": 0.2067805325384237
    },
    {
     "stop": "Western Blvd, Nuthall Rd",
-    "betweenness": 0.2125970996583883,
-    "buses_per_day": 65.0,
-    "degree": 3,
-    "km_from_centre": 3.2243215007512513,
-    "first_look": 0.15990988033887615
+    "betweenness": 0.21563345957294558,
+    "buses_per_day": 33.0,
+    "degree": 2,
+    "km_from_centre": 3.2101146723563945,
+    "first_look": 0.2065136343372646
+   },
+   {
+    "stop": "Newport Drive",
+    "betweenness": 0.21533798306384733,
+    "buses_per_day": 33.0,
+    "degree": 2,
+    "km_from_centre": 3.257708457728832,
+    "first_look": 0.2062052447950212
+   },
+   {
+    "stop": "Trent Bridge, Victoria Embknt",
+    "betweenness": 0.18837588143135262,
+    "buses_per_day": 401.0,
+    "degree": 5,
+    "km_from_centre": 1.7493287745170718,
+    "first_look": 0.1876523444958724
+   },
+   {
+    "stop": "Western Blvd, The Crown",
+    "betweenness": 0.18593054069085418,
+    "buses_per_day": 125.0,
+    "degree": 4,
+    "km_from_centre": 2.7922935596802527,
+    "first_look": 0.07135361910180385
    }
   ],
   "top_by_stops": [
    {
-    "stop": "Trent Bridge, Victoria Embknt",
-    "betweenness": 0.2539939578711952
+    "stop": "Trent Bridge, Victoria Embknt (2)",
+    "betweenness": 0.2385878045183202
    },
    {
     "stop": "Western Blvd, Bluecoat Sch",
-    "betweenness": 0.20299552331487639
+    "betweenness": 0.22121501839585997
    },
    {
-    "stop": "Clifton Lane, Nottm Trent Uni",
-    "betweenness": 0.19958365717228077
+    "stop": "Valley Rd, Hucknall Rd (2)",
+    "betweenness": 0.20614286514344685
    },
    {
-    "stop": "Western Blvd, The Crown",
-    "betweenness": 0.19680943750827062
+    "stop": "Pryzm",
+    "betweenness": 0.19647117209161988
    },
    {
-    "stop": "Priory Road",
-    "betweenness": 0.19272852628972637
+    "stop": "Cut Through La, George Green Liby",
+    "betweenness": 0.19422614930540233
    }
   ],
-  "gini_minutes": 0.6757787964654173,
+  "gini_minutes": 0.6961690109180989,
   "busiest_stops": [
    {
-    "stop": "Forest Recreation Ground",
-    "buses_per_day": 1140.0,
-    "betweenness": 0.04313441055190662
-   },
-   {
-    "stop": "Huntingdon Street",
-    "buses_per_day": 1140.0,
-    "betweenness": 0.024820799362444204
-   },
-   {
-    "stop": "Woodborough Road",
-    "buses_per_day": 1140.0,
-    "betweenness": 0.024380390383533387
+    "stop": "Woodborough Road (2)",
+    "buses_per_day": 999.0,
+    "betweenness": 0.019552772848841868
    }
   ],
-  "spearman_with_buses_per_day": 0.3256941826017691,
-  "spearman_with_first_look": 0.9087769775115639,
-  "spearman_with_stops_betweenness": 0.7976435721791486,
-  "spearman_with_km_from_centre": -0.0916044082587772,
-  "share_of_stops_over_0.1": 0.04478609625668449
+  "spearman_with_buses_per_day": 0.247415205158154,
+  "spearman_with_first_look": 0.9113958707967573,
+  "spearman_with_stops_betweenness": 0.6032852668704354,
+  "spearman_with_km_from_centre": -0.12279638990067872,
+  "share_of_stops_over_0.1": 0.029531568228105907
  },
  "map_labels": [
   "City centre",

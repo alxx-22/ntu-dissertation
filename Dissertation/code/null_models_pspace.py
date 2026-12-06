@@ -2,9 +2,9 @@
 null_models_pspace.py - the random-graph comparison redone in P-space, for the supervisor's note
 "possibility of loops, on one space two space" (two readings: see `Supervisor meeting notes - presentation.md`).
 
-L-space (used by every other script): stops are joined when they are consecutive on a trip. 1,496 stops, 1,911 links.
+L-space (used by every other script): stops are joined when they are consecutive on a trip. 1,964 stops, 2,474 links.
 P-space: stops are joined when at least one route serves both, so a link means "no change of bus needed" and a
-shortest path of k links means k - 1 changes. 1,496 stops, 60,116 links: each of the 95 routes is a clique.
+shortest path of k links means k - 1 changes. 1,964 stops, 101,762 links: each of the 95 routes is a clique.
 
 The real P-space is compared with 10 graphs of each kind:
   * ER G(n, m): the same n and m, every such graph equally likely;
@@ -192,7 +192,7 @@ def main():
 
     g = nn.load_gtfs(a.gtfs)
     trips = nn.active_trip_ids(g, a.date)
-    s2n, nodes_df = nn.merge_stops(g["stops"], 200.0)
+    s2n, nodes_df = nn.merge_stops(g["stops"], nn.MERGE_RADIUS_M)
     rsets = nn.route_node_sets(g, trips, s2n)
     P = nn.build_pspace(rsets, nodes_df)
     h, nodes = nb.to_ig(P, False)

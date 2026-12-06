@@ -30,72 +30,72 @@
     "catchment_time": {
       "label": "Catchments by travel time",
       "parts": 34,
-      "Q_bus": 0.830599840467524,
-      "Q_bus_plus_walk": 0.6594357091470461,
+      "Q_bus": 0.8358904310569619,
+      "Q_bus_plus_walk": 0.6909106517401695,
       "nmi_with_catchments": 1.0,
       "ari_with_catchments": 1.0,
-      "nmi_with_louvain_bus": 0.7283652948053898,
-      "nmi_with_louvain_bus_walk": 0.7243085606166669
+      "nmi_with_louvain_bus": 0.6898616854353173,
+      "nmi_with_louvain_bus_walk": 0.7190447062888471
     },
     "catchment_straight_line": {
       "label": "Catchments by straight-line distance",
       "parts": 35,
-      "Q_bus": 0.8068211223627236,
-      "Q_bus_plus_walk": 0.6604180417453165,
-      "nmi_with_catchments": 0.8120960218845024,
-      "ari_with_catchments": 0.6035521053501074,
-      "nmi_with_louvain_bus": 0.70768609198958,
-      "nmi_with_louvain_bus_walk": 0.723710241087742
+      "Q_bus": 0.8109160654803491,
+      "Q_bus_plus_walk": 0.7024964481427368,
+      "nmi_with_catchments": 0.8004350613409125,
+      "ari_with_catchments": 0.6007182895462324,
+      "nmi_with_louvain_bus": 0.682385562265626,
+      "nmi_with_louvain_bus_walk": 0.718957718263412
     },
     "louvain": {
       "label": "Louvain communities, bus",
       "parts": 34,
-      "Q_bus": 0.9273731551148015,
-      "Q_bus_plus_walk": 0.6686895090052501,
-      "nmi_with_catchments": 0.7283652948053901,
-      "ari_with_catchments": 0.38781645963127304,
+      "Q_bus": 0.9207039385845617,
+      "Q_bus_plus_walk": 0.6861933354543981,
+      "nmi_with_catchments": 0.6898616854353175,
+      "ari_with_catchments": 0.32081764285850467,
       "nmi_with_louvain_bus": 1.0,
-      "nmi_with_louvain_bus_walk": 0.7893508353392245
+      "nmi_with_louvain_bus_walk": 0.7856112087470948
     },
     "louvain_walk800": {
       "label": "Louvain communities, bus + walking",
-      "parts": 22,
-      "Q_bus": 0.895746512588854,
-      "Q_bus_plus_walk": 0.8530581749173687,
-      "nmi_with_catchments": 0.7243085606166666,
-      "ari_with_catchments": 0.4081925492661099,
-      "nmi_with_louvain_bus": 0.7893508353392239,
+      "parts": 25,
+      "Q_bus": 0.8920682127268297,
+      "Q_bus_plus_walk": 0.870114203078414,
+      "nmi_with_catchments": 0.7190447062888468,
+      "ari_with_catchments": 0.38431471290631736,
+      "nmi_with_louvain_bus": 0.7856112087470947,
       "nmi_with_louvain_bus_walk": 1.0
     },
     "kmeans_36": {
       "label": "k-means, 36 regions",
       "parts": 36,
-      "Q_bus": 0.8735944726077043,
-      "Q_bus_plus_walk": 0.7989398450460885,
-      "nmi_with_catchments": 0.6952530957127084,
-      "ari_with_catchments": 0.32650236821436107,
-      "nmi_with_louvain_bus": 0.7436472265758223,
-      "nmi_with_louvain_bus_walk": 0.8007620429801985
+      "Q_bus": 0.8716521671789197,
+      "Q_bus_plus_walk": 0.8262589165111044,
+      "nmi_with_catchments": 0.7242142311619417,
+      "ari_with_catchments": 0.38379707993612117,
+      "nmi_with_louvain_bus": 0.7594223952983349,
+      "nmi_with_louvain_bus_walk": 0.8154006540174831
     },
     "louvain_36_matched": {
       "label": "Louvain with resolution 1.08",
       "parts": 36,
-      "Q_bus": 0.9266416223132978,
-      "Q_bus_plus_walk": 0.6642466481067487,
-      "nmi_with_catchments": 0.7271867397707401,
-      "ari_with_catchments": 0.36705837508394046,
-      "nmi_with_louvain_bus": 0.9087961446998183,
-      "nmi_with_louvain_bus_walk": 0.7797640445227995
+      "Q_bus": 0.9203400898854964,
+      "Q_bus_plus_walk": 0.6705312453533705,
+      "nmi_with_catchments": 0.6964753322732175,
+      "ari_with_catchments": 0.3231815927435939,
+      "nmi_with_louvain_bus": 0.8739131011672431,
+      "nmi_with_louvain_bus_walk": 0.7721949148281535
     },
     "osm_catchments": {
       "label": "Catchments of the OpenStreetMap destinations (earlier version)",
       "parts": 40,
-      "Q_bus": 0.8622734445788943,
-      "Q_bus_plus_walk": 0.7236683801642546,
-      "nmi_with_catchments": 0.7095810959061879,
-      "ari_with_catchments": 0.34028091719463016,
-      "nmi_with_louvain_bus": 0.7410654699571338,
-      "nmi_with_louvain_bus_walk": 0.7471647949566727
+      "Q_bus": 0.8572821041335958,
+      "Q_bus_plus_walk": 0.7316112256553741,
+      "nmi_with_catchments": 0.704146808948968,
+      "ari_with_catchments": 0.34662726671296656,
+      "nmi_with_louvain_bus": 0.7327425871493888,
+      "nmi_with_louvain_bus_walk": 0.7526297628428357
     }
   },
   "matched_louvain_resolution": 1.082745587098406,
@@ -104,12 +104,12 @@
     "straight_line": 35
   },
   "minutes_to_nearest_destination": {
-    "median": 3.9152572975394677,
-    "p90": 17.038781879923448,
-    "share_within_15": 0.8796791443850267,
-    "share_within_30": 0.9612299465240641
+    "median": 4.169217318926396,
+    "p90": 16.870796282755563,
+    "share_within_15": 0.8818737270875764,
+    "share_within_30": 0.9577393075356415
   },
-  "nmi_with_openstreetmap_catchments": 0.7095810959061878,
+  "nmi_with_openstreetmap_catchments": 0.7041468089489679,
   "sensitivity": [
     {
       "min_commuters": 500,
@@ -117,11 +117,11 @@
       "zones": 43,
       "zones_used_by_catchments": 39,
       "share_of_commuters": 0.5390126965340553,
-      "Q_catchments": 0.8001983065898742,
-      "Q_kmeans": 0.8748220457123799,
-      "nmi_catchments_louvain": 0.6957120172458835,
-      "nmi_kmeans_louvain": 0.7607270909464212,
-      "nmi_with_main_catchments": 0.675228138390361
+      "Q_catchments": 0.8072487418056435,
+      "Q_kmeans": 0.8647199263610754,
+      "nmi_catchments_louvain": 0.6794236426211319,
+      "nmi_kmeans_louvain": 0.7564089899924866,
+      "nmi_with_main_catchments": 0.6664368851611985
     },
     {
       "min_commuters": 625,
@@ -129,11 +129,11 @@
       "zones": 50,
       "zones_used_by_catchments": 44,
       "share_of_commuters": 0.3789258087263424,
-      "Q_catchments": 0.8287784702900203,
-      "Q_kmeans": 0.8626851457082453,
-      "nmi_catchments_louvain": 0.7500910533385979,
-      "nmi_kmeans_louvain": 0.7641143322882942,
-      "nmi_with_main_catchments": 0.8589252542686565
+      "Q_catchments": 0.8342741880145267,
+      "Q_kmeans": 0.8605892551737752,
+      "nmi_catchments_louvain": 0.7113873627223706,
+      "nmi_kmeans_louvain": 0.7536070041837251,
+      "nmi_with_main_catchments": 0.8520007556179064
     },
     {
       "min_commuters": 750,
@@ -141,10 +141,10 @@
       "zones": 36,
       "zones_used_by_catchments": 34,
       "share_of_commuters": 0.2833315024999734,
-      "Q_catchments": 0.830599840467524,
-      "Q_kmeans": 0.8735944726077043,
-      "nmi_catchments_louvain": 0.7283652948053898,
-      "nmi_kmeans_louvain": 0.7436472265758223,
+      "Q_catchments": 0.8358904310569619,
+      "Q_kmeans": 0.8716521671789197,
+      "nmi_catchments_louvain": 0.6898616854353173,
+      "nmi_kmeans_louvain": 0.7594223952983349,
       "nmi_with_main_catchments": 1.0
     },
     {
@@ -153,11 +153,11 @@
       "zones": 21,
       "zones_used_by_catchments": 21,
       "share_of_commuters": 0.20432100296595004,
-      "Q_catchments": 0.816339263636864,
-      "Q_kmeans": 0.8766638161121229,
-      "nmi_catchments_louvain": 0.6862101959146735,
-      "nmi_kmeans_louvain": 0.7400648356447743,
-      "nmi_with_main_catchments": 0.7811901012437616
+      "Q_catchments": 0.8171504258679924,
+      "Q_kmeans": 0.8674999297463221,
+      "nmi_catchments_louvain": 0.6536130322767654,
+      "nmi_kmeans_louvain": 0.724325999688315,
+      "nmi_with_main_catchments": 0.7666740828593883
     },
     {
       "min_commuters": 1500,
@@ -165,11 +165,11 @@
       "zones": 13,
       "zones_used_by_catchments": 13,
       "share_of_commuters": 0.14367671498885554,
-      "Q_catchments": 0.8029987505206165,
-      "Q_kmeans": 0.8413166659410212,
-      "nmi_catchments_louvain": 0.6470703955868206,
-      "nmi_kmeans_louvain": 0.6659857298807943,
-      "nmi_with_main_catchments": 0.6920013689550677
+      "Q_catchments": 0.7946159868615822,
+      "Q_kmeans": 0.8442519257676768,
+      "nmi_catchments_louvain": 0.6214721569795091,
+      "nmi_kmeans_louvain": 0.6674832236441112,
+      "nmi_with_main_catchments": 0.6767826195911829
     }
   ]
 }

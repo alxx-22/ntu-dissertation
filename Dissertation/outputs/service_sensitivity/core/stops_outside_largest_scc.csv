@@ -1,11 +1,14 @@
 node,name,in_degree,out_degree
-517,Turning Circle,1,1
-587,The Maltings,2,1
-589,Stackyard Close,1,1
-591,Church Street (2),1,1
-592,Etheldene,2,2
-594,Main Street (2),2,2
-595,The Green (2),2,2
-608,Tithby Road,2,2
-1185,"City, Parliament St P3",0,1
-1187,"City, Parliament St P5",0,1
+614,"Fernwood, Great North Rd",1,0
+620,"Fernwood, Great North Rd (2)",0,1
+677,Turning Circle,1,1
+766,The Maltings,2,1
+768,Stackyard Close,1,1
+770,Church Street (2),1,1
+771,Etheldene,2,2
+773,Main Street (3),2,2
+774,The Green (2),2,2
+788,Tithby Road,2,2
+1472,Pork Farms,0,1
+1557,"City, Parliament St P3",0,1
+1559,"City, Parliament St P5",0,1

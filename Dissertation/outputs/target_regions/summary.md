@@ -8,49 +8,49 @@ Rules (OpenStreetMap areas, minimum size): university campus 3 ha; hospital 5 ha
 
 | Zone | Destinations in it | Kind | Area (ha) | Stops within 500 m | Stops in its catchment | Median minutes to it |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 | University Park | university | 117.6 | 44 | 74 | 3.3 |
-| 1 | City Hospital | hospital | 40.7 | 30 | 167 | 6.1 |
+| 0 | University Park | university | 117.6 | 56 | 93 | 3.6 |
+| 1 | City Hospital | hospital | 40.7 | 40 | 236 | 6.6 |
 | 2 | Sutton Bonington Campus | university | 39.9 | 1 | 8 | 14.0 |
-| 3 | Victoria Business Park; Victoria RP | commercial area, retail area | 35.2 | 6 | 7 | 3.0 |
-| 4 | King's Meadow Campus; Lenton Lane Industrial Estate; Riverside RP | commercial area, retail area, university | 34.9 | 13 | 18 | 2.0 |
-| 5 | Nottingham Trent University - Brackenhurst Campus | university | 32.3 | 2 | 9 | 5.0 |
-| 6 | NTU Clifton Campus | university | 31.1 | 18 | 68 | 9.5 |
-| 7 | Jubilee Campus | university | 27.9 | 31 | 73 | 4.4 |
-| 8 | City centre (Old Market Square); Lace Market; NTU City Campus; Castle Meadow Campus; Victoria Centre; Capital One; Agora House; Unity Square; Parexel; City Gate West; City Gate East; The Pod; York Place; College City Hub; Castle Marina | college, office, quarter, retail area, shopping centre, town centre, university | 27.5 | 110 | 172 | 2.5 |
-| 9 | Vision Express; Ruddington Fields Business Park; College Emtec | college, commercial area, office | 24.8 | 4 | 35 | 6.0 |
-| 10 | EON; Phoenix Business Park | commercial area, office | 17.5 | 11 | 23 | 4.1 |
-| 11 | QMC | hospital | 17.3 | 19 | 6 | 0.1 |
-| 12 | ng2 Business Park | commercial area | 14.7 | 12 | 12 | 1.9 |
-| 13 | Nottingham Business Park | commercial area | 13.2 | 6 | 22 | 5.6 |
-| 14 | Boots D90 offices; Power Park Nottingham | commercial area, office | 11.9 | 10 | 6 | 1.1 |
-| 15 | Chinook Sciences; Science Park | commercial area, office | 11.2 | 12 | 5 | 0.9 |
-| 16 | Lowdham Leisureworld | retail area | 6.7 | 4 | 72 | 15.4 |
-| 17 | College Basford | college | 6.1 | 17 | 24 | 2.7 |
-| 18 | Bilborough College | college | 6.0 | 7 | 25 | 5.5 |
-| 19 | Highbury Hospital | hospital | 5.6 | 10 | 13 | 1.8 |
-| 20 | Teal Park | commercial area | 5.4 | 3 | 14 | 6.1 |
-| 21 | Gamston District Centre | retail area | 4.5 | 8 | 34 | 3.7 |
-| 22 | Castle RP | retail area | 3.1 | 6 | 11 | 4.5 |
-| 23 | Lady Bay RP | retail area | 3.1 | 9 | 20 | 4.1 |
-| 24 | Clifton Shopping | retail area | 2.9 | 12 | 39 | 3.2 |
-| 25 | Springfield RP | retail area | 2.6 | 19 | 50 | 5.1 |
-| 26 | College Beeston Centre | college | 1.3 | 7 | 28 | 6.4 |
+| 3 | Victoria Business Park; Victoria RP | commercial area, retail area | 35.2 | 7 | 8 | 3.4 |
+| 4 | King's Meadow Campus; Lenton Lane Industrial Estate; Riverside RP | commercial area, retail area, university | 34.9 | 19 | 28 | 2.3 |
+| 5 | Nottingham Trent University - Brackenhurst Campus | university | 32.3 | 3 | 11 | 5.0 |
+| 6 | NTU Clifton Campus | university | 31.1 | 24 | 81 | 10.0 |
+| 7 | Jubilee Campus | university | 27.9 | 41 | 93 | 4.3 |
+| 8 | City centre (Old Market Square); Lace Market; NTU City Campus; Castle Meadow Campus; Victoria Centre; Capital One; Agora House; Unity Square; Parexel; City Gate West; City Gate East; The Pod; York Place; College City Hub; Castle Marina | college, office, quarter, retail area, shopping centre, town centre, university | 27.5 | 126 | 212 | 3.8 |
+| 9 | Vision Express; Ruddington Fields Business Park; College Emtec | college, commercial area, office | 24.8 | 5 | 45 | 6.0 |
+| 10 | EON; Phoenix Business Park | commercial area, office | 17.5 | 18 | 33 | 4.1 |
+| 11 | QMC | hospital | 17.3 | 24 | 7 | 0.2 |
+| 12 | ng2 Business Park | commercial area | 14.7 | 13 | 13 | 2.0 |
+| 13 | Nottingham Business Park | commercial area | 13.2 | 6 | 24 | 5.8 |
+| 14 | Boots D90 offices; Power Park Nottingham | commercial area, office | 11.9 | 13 | 6 | 1.1 |
+| 15 | Chinook Sciences; Science Park | commercial area, office | 11.2 | 13 | 5 | 0.9 |
+| 16 | Lowdham Leisureworld | retail area | 6.7 | 5 | 83 | 16.0 |
+| 17 | College Basford | college | 6.1 | 28 | 38 | 3.5 |
+| 18 | Bilborough College | college | 6.0 | 11 | 37 | 5.6 |
+| 19 | Highbury Hospital | hospital | 5.6 | 16 | 20 | 2.3 |
+| 20 | Teal Park | commercial area | 5.4 | 4 | 17 | 7.1 |
+| 21 | Gamston District Centre | retail area | 4.5 | 8 | 41 | 3.9 |
+| 22 | Castle RP | retail area | 3.1 | 8 | 16 | 4.6 |
+| 23 | Lady Bay RP | retail area | 3.1 | 11 | 33 | 5.4 |
+| 24 | Clifton Shopping | retail area | 2.9 | 15 | 50 | 3.7 |
+| 25 | Springfield RP | retail area | 2.6 | 26 | 66 | 4.9 |
+| 26 | College Beeston Centre | college | 1.3 | 8 | 32 | 6.1 |
 | 27 | Waterfront House | office | 0.5 | 4 | 11 | 5.1 |
-| 28 | G&M Gunn and Moore | office | 0.3 | 4 | 0 | nan |
-| 29 | County Hall | office | 0.2 | 8 | 39 | 5.7 |
-| 30 | Southwell town centre | town centre | 0.0 | 5 | 17 | 3.5 |
-| 31 | Netherfield town centre | town centre | 0.0 | 5 | 41 | 8.2 |
-| 32 | Carlton town centre | town centre | 0.0 | 9 | 44 | 7.0 |
-| 33 | Beeston town centre | town centre | 0.0 | 14 | 16 | 3.6 |
-| 34 | West Bridgford town centre | town centre | 0.0 | 10 | 42 | 5.1 |
-| 35 | Bulwell town centre | town centre | 0.0 | 17 | 20 | 2.9 |
-| 36 | Arnold town centre | town centre | 0.0 | 20 | 81 | 6.5 |
-| 37 | Cotgrave town centre | town centre | 0.0 | 6 | 39 | 10.1 |
-| 38 | Stapleford town centre | town centre | 0.0 | 6 | 26 | 5.3 |
-| 39 | Bingham town centre | town centre | 0.0 | 5 | 53 | 8.6 |
-| 40 | Newark on Trent town centre | town centre | 0.0 | 4 | 32 | 9.7 |
+| 28 | G&M Gunn and Moore | office | 0.3 | 5 | 0 | nan |
+| 29 | County Hall | office | 0.2 | 12 | 55 | 5.7 |
+| 30 | Southwell town centre | town centre | 0.0 | 5 | 18 | 3.7 |
+| 31 | Netherfield town centre | town centre | 0.0 | 7 | 59 | 8.7 |
+| 32 | Carlton town centre | town centre | 0.0 | 14 | 63 | 6.7 |
+| 33 | Beeston town centre | town centre | 0.0 | 16 | 23 | 4.5 |
+| 34 | West Bridgford town centre | town centre | 0.0 | 16 | 63 | 5.5 |
+| 35 | Bulwell town centre | town centre | 0.0 | 21 | 23 | 3.7 |
+| 36 | Arnold town centre | town centre | 0.0 | 26 | 119 | 7.2 |
+| 37 | Cotgrave town centre | town centre | 0.0 | 6 | 44 | 10.0 |
+| 38 | Stapleford town centre | town centre | 0.0 | 7 | 36 | 5.9 |
+| 39 | Bingham town centre | town centre | 0.0 | 6 | 68 | 8.9 |
+| 40 | Newark on Trent town centre | town centre | 0.0 | 5 | 46 | 10.2 |
 
-Left out because no NCT stop is within 500 m: Portland College (college, nearest stop 8.5 km); Air and Space Institute (college, nearest stop 0.7 km); Sherwood Business Park (commercial area, nearest stop 7.0 km); British Geological Survey (commercial area, nearest stop 2.6 km); John Deere (commercial area, nearest stop 1.1 km); Nottinghamshire Police Headquarters (commercial area, nearest stop 2.9 km); Newstead Court (office, nearest stop 7.5 km); Midland Aerospace (office, nearest stop 12.5 km); Loxley House (office, nearest stop 7.3 km); Oakstead Court (office, nearest stop 7.4 km); Bombardier (office, nearest stop 12.5 km); Pure Offices (office, nearest stop 7.1 km); Nationwide: Crash Repair Centre Ltd (office, nearest stop 1.7 km); Giltbrook Retail Park (retail area, nearest stop 3.7 km); East Midlands Designer Outlet (retail area, nearest stop 12.6 km); Criftin Enterprise Centre (retail area, nearest stop 0.6 km); Chilwell Retail Park (retail area, nearest stop 1.4 km); Northgate Retail Park (retail area, nearest stop 1.0 km); Hucknall town centre (town centre, nearest stop 3.0 km); Eastwood town centre (town centre, nearest stop 6.0 km); Kirkby-in-Ashfield town centre (town centre, nearest stop 10.4 km); Kimberley town centre (town centre, nearest stop 2.5 km).
+Left out because no NCT stop is within 500 m: Portland College (college, nearest stop 8.5 km); Air and Space Institute (college, nearest stop 0.7 km); Sherwood Business Park (commercial area, nearest stop 7.0 km); British Geological Survey (commercial area, nearest stop 2.6 km); John Deere (commercial area, nearest stop 1.0 km); Nottinghamshire Police Headquarters (commercial area, nearest stop 2.9 km); Newstead Court (office, nearest stop 7.5 km); Midland Aerospace (office, nearest stop 12.5 km); Loxley House (office, nearest stop 7.3 km); Oakstead Court (office, nearest stop 7.4 km); Bombardier (office, nearest stop 12.5 km); Pure Offices (office, nearest stop 7.1 km); Nationwide: Crash Repair Centre Ltd (office, nearest stop 1.7 km); Giltbrook Retail Park (retail area, nearest stop 3.7 km); East Midlands Designer Outlet (retail area, nearest stop 12.6 km); Criftin Enterprise Centre (retail area, nearest stop 0.6 km); Chilwell Retail Park (retail area, nearest stop 1.4 km); Northgate Retail Park (retail area, nearest stop 1.0 km); Hucknall town centre (town centre, nearest stop 3.0 km); Eastwood town centre (town centre, nearest stop 6.0 km); Kirkby-in-Ashfield town centre (town centre, nearest stop 10.4 km); Kimberley town centre (town centre, nearest stop 2.5 km).
 
 ## 2. Check against the 2011 census
 
@@ -81,17 +81,17 @@ Workers by workplace MSOA (people working at home left out), for the 83 MSOAs wh
 
 ## 3. Catchments
 
-Each stop joins the zone it reaches soonest (bus in the direction of travel, walks of up to 10 minutes between stops, then the walk to the destination; no waiting time). Median time to the nearest destination 5.2 min; 90% of stops within 11.8 min; 93% within 15 min. Catchments use 40 of the 41 zones.
+Each stop joins the zone it reaches soonest (bus in the direction of travel, walks of up to 10 minutes between stops, then the walk to the destination; no waiting time). Median time to the nearest destination 5.6 min; 90% of stops within 12.1 min; 94% within 15 min. Catchments use 40 of the 41 zones.
 
 ## 4. Against the communities
 
 | Partition | Parts | Q, bus | Q, bus + walking | NMI with catchments | NMI with bus communities | NMI with bus + walking communities |
 | --- | --- | --- | --- | --- | --- | --- |
-| Catchments by travel time | 40 | 0.862 | 0.724 | 1.00 | 0.74 | 0.75 |
-| Catchments by straight-line distance | 41 | 0.832 | 0.726 | 0.79 | 0.72 | 0.74 |
-| Louvain communities, bus | 34 | 0.927 | 0.669 | 0.74 | 1.00 | 0.79 |
-| Louvain communities, bus + walking | 22 | 0.896 | 0.853 | 0.75 | 0.79 | 1.00 |
-| k-means, 41 regions | 41 | 0.880 | 0.816 | 0.75 | 0.75 | 0.83 |
-| Louvain with resolution 1.40 | 40 | 0.926 | 0.650 | 0.76 | 0.91 | 0.77 |
+| Catchments by travel time | 40 | 0.857 | 0.732 | 1.00 | 0.73 | 0.75 |
+| Catchments by straight-line distance | 41 | 0.824 | 0.743 | 0.79 | 0.71 | 0.73 |
+| Louvain communities, bus | 34 | 0.921 | 0.686 | 0.73 | 1.00 | 0.79 |
+| Louvain communities, bus + walking | 25 | 0.892 | 0.870 | 0.75 | 0.79 | 1.00 |
+| k-means, 41 regions | 41 | 0.867 | 0.829 | 0.76 | 0.75 | 0.81 |
+| Louvain with resolution 1.40 | 41 | 0.919 | 0.668 | 0.74 | 0.89 | 0.78 |
 
 Files: `commuter_targets.csv` (every destination, with its OpenStreetMap id), `zones.csv`, `stop_regions.csv` (each stop's zone, minutes to it and minutes to the city-centre zone), `census_workplaces_check.csv`.

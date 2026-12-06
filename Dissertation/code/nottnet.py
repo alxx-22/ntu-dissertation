@@ -84,8 +84,16 @@ def haversine_m(lat1, lon1, lat2, lon2):
 # Stop merging: GTFS lists each side of the road as a separate stop. For an undirected
 # network we merge stops with the same name that lie within `radius_m` of each other.
 # radius_m = 0 keeps every stop point separate (use this for a sensitivity check).
+#
+# MERGE_RADIUS_M = 35 m is about the median distance from a stop point to the nearest point with
+# the same name: 36.7 m over the 1,848 points served on Wednesday 25 November 2026 that share a
+# name, 35.8 m leaving out partners more than 500 m away (other places). It merges the two sides
+# of a road where the stops face each other, and keeps staggered or distant same-name points apart.
 # --------------------------------------------------------------------------------------
-def merge_stops(stops: pd.DataFrame, radius_m: float = 200.0, any_name_radius_m: float = 0.0) -> tuple[dict[str, int], pd.DataFrame]:
+MERGE_RADIUS_M = 35.0
+
+
+def merge_stops(stops: pd.DataFrame, radius_m: float = MERGE_RADIUS_M, any_name_radius_m: float = 0.0) -> tuple[dict[str, int], pd.DataFrame]:
     """Union of two rules: same-name stops within `radius_m`, and (optionally) ANY stops within
     `any_name_radius_m` (e.g. stops on different streets at the same junction)."""
     parent = {sid: sid for sid in stops["stop_id"]}

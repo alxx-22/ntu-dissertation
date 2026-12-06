@@ -44,7 +44,7 @@
       "name": "John Deere",
       "category": "commercial_area",
       "area_ha": 7.25844342956543,
-      "nearest_stop_m": 1091.142717784214
+      "nearest_stop_m": 1045.8094077303788
     },
     {
       "name": "Nottinghamshire Police Headquarters",
@@ -170,72 +170,72 @@
     "workers_in_msoas_with_destination_within_1km_share": 0.7399804354387662
   },
   "minutes_to_nearest_destination": {
-    "median": 5.218879059593007,
-    "p90": 11.765626362628431,
-    "max": 41.92097875526827,
-    "share_within_15": 0.9331550802139037,
-    "share_within_30": 0.9893048128342246
+    "median": 5.62748184438353,
+    "p90": 12.079655814230629,
+    "max": 42.309174798663435,
+    "share_within_15": 0.9368635437881874,
+    "share_within_30": 0.9913441955193483
   },
   "partitions": {
     "catchment_time": {
       "label": "Catchments by travel time",
       "parts": 40,
-      "Q_bus": 0.8622734445788943,
-      "Q_bus_plus_walk": 0.7236683801642546,
+      "Q_bus": 0.8572821041335958,
+      "Q_bus_plus_walk": 0.7316112256553741,
       "nmi_with_catchments": 1.0,
       "ari_with_catchments": 1.0,
-      "nmi_with_louvain_bus": 0.7410654699571338,
-      "nmi_with_louvain_bus_walk": 0.7471647949566727
+      "nmi_with_louvain_bus": 0.7327425871493888,
+      "nmi_with_louvain_bus_walk": 0.7526297628428357
     },
     "catchment_straight_line": {
       "label": "Catchments by straight-line distance",
       "parts": 41,
-      "Q_bus": 0.8316907731574702,
-      "Q_bus_plus_walk": 0.7258239310173094,
-      "nmi_with_catchments": 0.7923746267387143,
-      "ari_with_catchments": 0.6393852014076876,
-      "nmi_with_louvain_bus": 0.7156355259032905,
-      "nmi_with_louvain_bus_walk": 0.7384055111658628
+      "Q_bus": 0.8243957040039371,
+      "Q_bus_plus_walk": 0.7432676813343164,
+      "nmi_with_catchments": 0.7915582760757439,
+      "ari_with_catchments": 0.6370543782334706,
+      "nmi_with_louvain_bus": 0.7077589318967732,
+      "nmi_with_louvain_bus_walk": 0.7349452707152077
     },
     "louvain": {
       "label": "Louvain communities, bus",
       "parts": 34,
-      "Q_bus": 0.9273731551148015,
-      "Q_bus_plus_walk": 0.6686895090052501,
-      "nmi_with_catchments": 0.7410654699571342,
-      "ari_with_catchments": 0.38946679504922,
+      "Q_bus": 0.9207039385845617,
+      "Q_bus_plus_walk": 0.6861933354543981,
+      "nmi_with_catchments": 0.732742587149389,
+      "ari_with_catchments": 0.3977442488731049,
       "nmi_with_louvain_bus": 1.0,
-      "nmi_with_louvain_bus_walk": 0.7893508353392245
+      "nmi_with_louvain_bus_walk": 0.7856112087470948
     },
     "louvain_walk800": {
       "label": "Louvain communities, bus + walking",
-      "parts": 22,
-      "Q_bus": 0.895746512588854,
-      "Q_bus_plus_walk": 0.8530581749173687,
-      "nmi_with_catchments": 0.7471647949566731,
-      "ari_with_catchments": 0.44341865511063605,
-      "nmi_with_louvain_bus": 0.7893508353392239,
+      "parts": 25,
+      "Q_bus": 0.8920682127268297,
+      "Q_bus_plus_walk": 0.870114203078414,
+      "nmi_with_catchments": 0.7526297628428352,
+      "ari_with_catchments": 0.4500022377359808,
+      "nmi_with_louvain_bus": 0.7856112087470947,
       "nmi_with_louvain_bus_walk": 1.0
     },
     "kmeans_41": {
       "label": "k-means, 41 regions",
       "parts": 41,
-      "Q_bus": 0.8803179203493181,
-      "Q_bus_plus_walk": 0.8159759619758724,
-      "nmi_with_catchments": 0.7504433649169909,
-      "ari_with_catchments": 0.46157802861659153,
-      "nmi_with_louvain_bus": 0.753958865567491,
-      "nmi_with_louvain_bus_walk": 0.8295537846843909
+      "Q_bus": 0.8670128103497063,
+      "Q_bus_plus_walk": 0.8288275354057633,
+      "nmi_with_catchments": 0.7586091975825818,
+      "ari_with_catchments": 0.4538509245167932,
+      "nmi_with_louvain_bus": 0.7514975782349214,
+      "nmi_with_louvain_bus_walk": 0.8084974141966603
     },
     "louvain_41_matched": {
       "label": "Louvain with resolution 1.40",
-      "parts": 40,
-      "Q_bus": 0.9262070565053298,
-      "Q_bus_plus_walk": 0.6503796943113856,
-      "nmi_with_catchments": 0.7593792272823899,
-      "ari_with_catchments": 0.4001513365994181,
-      "nmi_with_louvain_bus": 0.907455925043509,
-      "nmi_with_louvain_bus_walk": 0.7665949716124882
+      "parts": 41,
+      "Q_bus": 0.9194331639184954,
+      "Q_bus_plus_walk": 0.6677014742135583,
+      "nmi_with_catchments": 0.7436254411349879,
+      "ari_with_catchments": 0.3710707090798856,
+      "nmi_with_louvain_bus": 0.8869875131687394,
+      "nmi_with_louvain_bus_walk": 0.7769283450665961
     }
   },
   "catchment_zones_used": {
@@ -246,6 +246,6 @@
   "city_centre_zone": {
     "zone": 8,
     "members": "City centre (Old Market Square); Lace Market; NTU City Campus; Castle Meadow Campus; Victoria Centre; Capital One; Agora House; Unity Square; Parexel; City Gate West; City Gate East; The Pod; York Place; College City Hub; Castle Marina",
-    "median_minutes_from_all_stops": 19.177312372082422
+    "median_minutes_from_all_stops": 19.27419131053356
   }
 }

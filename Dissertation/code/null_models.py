@@ -1,7 +1,7 @@
 """
 null_models.py - the real bus network against random graphs (latest supervisor meeting, December 2026).
 
-Compares the real L-space bus network (1,496 stops, 1,911 links; built by network_metrics.py) with
+Compares the real L-space bus network (1,964 stops, 2,474 links; built by network_metrics.py) with
   * 10 Erdos-Renyi graphs G(n, m): the same number of stops n and links m, every such graph equally likely;
   * 10 configuration-model graphs from the Markov-chain method: start from the real network and swap the ends of
     two links, 10m times (a-b, c-d -> a-d, c-b, rejecting any swap that makes a self-loop or a double link);
@@ -254,7 +254,7 @@ def main():
     n, m = U.number_of_nodes(), U.number_of_edges()
     real_times = np.array([d["t_s"] for *_, d in U.edges(data=True)])
     tick(f"network: {n} stops, {m} links; smoothed times ready")
-    R = {"date": a.date, "samples_per_family": a.samples, "random_failure_runs": a.runs, "seed": a.seed,
+    R = {"date": a.date, "n": n, "m": m, "samples_per_family": a.samples, "random_failure_runs": a.runs, "seed": a.seed,
          "time_weights": tinfo}
 
     # real network only: mean journey times by bus, by bus in the direction of travel, and by bus plus walking
@@ -348,7 +348,7 @@ def write_summary(out, summ, R):
     s = summ.set_index("measure")
     fmt = lambda v, d: f"{v:,.{d}f}"
     lines = ["# Real network against random graphs", "",
-             "Written by `code/null_models.py`. Real: Nottingham's bus network (L-space, 1,496 stops, 1,911 links). "
+             f"Written by `code/null_models.py`. Real: Nottingham's bus network (L-space, {R['n']:,} stops, {R['m']:,} links). "
              "Each random family: mean ± standard deviation over 10 graphs. Times are smoothed scheduled minutes "
              "(see `code/network_build.py`); random graphs get the real link times in a random order.", "",
              "| Measure | Real | ER G(n, m) | Configuration, edge swaps | Configuration, stub matching (simple only) |",

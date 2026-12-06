@@ -7,7 +7,7 @@ Run from the Dissertation folder:
 
 Steps
   1. Read the GTFS timetable and pick one service day (default Wed 25 Nov 2026).
-  2. Merge stop points with the same name within 200 m (both sides of a road -> one node).
+  2. Merge stop points with the same name within 35 m (both sides of a road -> one node; nn.MERGE_RADIUS_M).
   3. Build L-space (consecutive stops), P-space (stops sharing a route) and C-space (routes).
   4. Summary statistics + Erdos-Renyi and degree-preserving null models.
   5. Centralities on the L-space giant component; Spearman correlations between them.
@@ -95,7 +95,7 @@ def main():
     ap.add_argument("--gtfs", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--date", default="20261125", help="service day YYYYMMDD (default Wed 25 Nov 2026)")
-    ap.add_argument("--merge-radius", type=float, default=200.0)
+    ap.add_argument("--merge-radius", type=float, default=nn.MERGE_RADIUS_M)
     ap.add_argument("--random-runs", type=int, default=100)
     ap.add_argument("--null-samples", type=int, default=20)
     ap.add_argument("--seed", type=int, default=1)

@@ -3,7 +3,7 @@ colour_lines.py - NCT's colour lines against the network's communities and the c
 
 Most NCT routes are branded as colour lines: for example routes 68-71 are yellow and 87-89 purple. Give each stop the
 colour of the route that calls there most often (as network_metrics.py does) and the branding becomes a partition of
-the 1,496 stops. It can then be scored like any other partition of the bus graph:
+the bus graph's stops. It can then be scored like any other partition of the bus graph:
 
   * modularity Q, split into its two terms: the share of links inside the parts, minus the share expected by chance;
   * agreement (NMI, ARI) with the Louvain communities, against Louvain and k-means forced to the same number of parts;
@@ -341,10 +341,10 @@ def write_summary(out, T, L, Cm, R, sc, K):
     sub, wh = R["coloured_stops_only"], R["links_between_parts"]
     L_ = ["# NCT's colour lines against the communities and the commuting zones", "",
           "Written by `code/colour_lines.py`. Each stop takes the colour of the route that calls there most often, so "
-          f"NCT's branding becomes a partition of the 1,496 stops: {R['colours']} colours plus one class for the "
+          f"NCT's branding becomes a partition of the bus graph's stops: {R['colours']} colours plus one class for the "
           f"{R['stops_with_no_colour']} stops whose main route has no colour (county and Centrebus routes, and some NCT "
           "routes). The colour words describe the colour codes in the timetable; they are not NCT's official names. "
-          "Communities are the unweighted Louvain communities of `communities.py` (34, Q = 0.927).", "",
+          "Communities are the unweighted Louvain communities of `communities.py`.", "",
           "## 1. Every partition, scored on the same bus graph", "",
           "Q = (share of links inside the parts) − (share expected by chance, Σ(d_c/2m)²). \"Q if no link crossed\" is "
           "the most a partition with these part sizes could score.", "",

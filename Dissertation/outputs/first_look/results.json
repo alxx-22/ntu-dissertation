@@ -1,6 +1,6 @@
 {
  "date": "20261125",
- "merge_radius_m": 200.0,
+ "merge_radius_m": 35.0,
  "trips_per_day_this_week": {
   "Mon 23 Nov": 4966,
   "Tue 24 Nov": 4966,
@@ -31,20 +31,20 @@
    "imputed": true
   }
  ],
- "small_world_sigma_L": 26.14954886367242,
- "betweenness_gini": 0.6594509047837251,
- "spearman_betweenness_vs_km_from_centre": -0.08624209526025366,
+ "small_world_sigma_L": 8.962556731292684,
+ "betweenness_gini": 0.6860682063948013,
+ "spearman_betweenness_vs_km_from_centre": -0.13152296990442647,
  "top10_betweenness_merge_any_100m": [
-  "County Hall",
   "City, Elite E1",
-  "Arkwright Street",
-  "Nottingham Station S2",
   "Canal Street",
   "Popham Street",
-  "Priory Road",
-  "Woodborough Road",
+  "Arkwright Street",
+  "Nottingham Station S2",
   "Lwr Parliament St, Boston St",
-  "Woodland Road"
+  "City, Maid Marian Way M5",
+  "Priory Road",
+  "Trent Bridge, Victoria Embknt",
+  "Lammas Gardens"
  ],
  "top10_betweenness_no_merging": [
   "Canal Street",
@@ -59,17 +59,17 @@
   "City, Maid Marian Way M2"
  ],
  "degree_moments": {
-  "mean_k": 2.554812834224599,
-  "mean_k2": 7.530748663101604,
-  "kappa": 2.9476713762428046
+  "mean_k": 2.519348268839104,
+  "mean_k2": 7.287169042769857,
+  "kappa": 2.8924818108326598
  },
- "theory_f_c": 0.4865663621708757,
+ "theory_f_c": 0.4715933361811191,
  "f50": {
-  "Random failure (mean)": 0.11190824026562027,
-  "Degree attack": 0.03289315726290516,
-  "Betweenness attack": 0.05721518987341771,
-  "Betweenness attack (recalculated)": 0.047837837837837835,
-  "Random failure on degree-preserving null": 0.28749797132810384,
-  "Configuration-model theory": 0.29054252147226606
+  "Random failure (mean)": 0.1419818942859924,
+  "Degree attack": 0.02592823712948518,
+  "Betweenness attack": 0.08858603066439523,
+  "Betweenness attack (recalculated)": 0.04702412868632708,
+  "Random failure on degree-preserving null": 0.2821777386713594,
+  "Configuration-model theory": 0.28186259333781816
  }
 }

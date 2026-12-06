@@ -1,17 +1,17 @@
 colour,line,routes,stops,links_inside,Q_c,main_community,share_in_main_community,communities_with_a_stop,communities_with_5_or_more,effective_communities
-FFFFFF,no colour,21 routes,393,428,0.1640,Bingham,0.1781,22,16,11.3791
-007A4D,green,5–11,144,161,0.0752,Lady Bay,0.3264,5,5,4.0532
-002663,navy,"1, 4, 48, 49",123,149,0.0699,East Leake / Stanford on Soar,0.2927,5,5,4.4069
-E37222,orange,34–36,108,120,0.0558,Chilwell / Bramcote,0.1852,9,7,6.8774
-C1AFE5,lilac,25–27,96,100,0.0488,Carlton / Bakersfield,0.3021,8,5,4.4738
-3FCFD5,turquoise,77–79,93,99,0.0477,Bilborough,0.3333,7,5,4.4150
-92D400,lime,"56, 58, 59",82,97,0.0467,Woodthorpe / Arnold,0.4268,4,4,3.0072
-FED100,yellow,68–71,82,87,0.0428,Bulwell,0.6341,3,3,2.1198
-00A1DE,blue,39–42,64,72,0.0361,St Ann's / Mapperley,0.5000,3,2,2.2456
-CD202C,red,"43, 44",60,66,0.0329,Bakersfield / Sneinton,0.3500,4,4,3.6961
-DA487E,pink,"28, 30",59,68,0.0337,Wollaton Park / Beechdale,0.3729,4,4,3.5776
-B5B6B3,grey,"53, A2",53,47,0.0235,Bilborough,0.2453,7,5,5.1541
-522398,purple,87–89,52,56,0.0280,Bestwood Park Estate / Top Valley,0.7308,4,3,1.7789
-935E3A,brown,15–17,47,46,0.0232,Highbury Vale,0.5106,5,3,2.8876
-005581,sea blue,"901, 903",20,16,0.0082,Dunkirk,0.5500,2,2,1.9802
-6AADE4,sky blue,45,20,19,0.0098,Netherfield,0.5000,4,2,2.5974
+FFFFFF,no colour,21 routes,505,552,0.1649,Newark on Trent / Balderton,0.1109,21,16,13.7369
+007A4D,green,5–11,191,219,0.0790,West Bridgford / Abbey Park,0.3508,5,5,3.9206
+002663,navy,"1, 4, 48, 49",152,193,0.0702,East Leake / Stanford on Soar,0.2895,5,5,4.3298
+E37222,orange,34–36,135,142,0.0518,Lenton Abbey / Beeston,0.2296,10,8,7.0015
+C1AFE5,lilac,25–27,127,140,0.0526,Bakersfield,0.3228,8,6,4.8920
+3FCFD5,turquoise,77–79,118,130,0.0486,Bell's Lane Estate,0.3729,7,7,4.3731
+92D400,lime,"56, 58, 59",118,132,0.0494,Arnold,0.3136,5,5,4.1025
+FED100,yellow,68–71,109,115,0.0438,Old Basford,0.5321,3,2,2.1258
+00A1DE,blue,39–42,90,101,0.0391,City centre / Sneinton,0.4667,3,3,2.4486
+CD202C,red,"43, 44",79,85,0.0328,Bakersfield,0.3544,4,4,3.5200
+522398,purple,87–89,77,82,0.0316,Bestwood Park Estate / Top Valley,0.6883,4,3,1.9206
+DA487E,pink,"28, 30",75,83,0.0320,Bilborough,0.4133,5,5,3.8032
+935E3A,brown,15–17,75,84,0.0323,Bestwood Park Estate / Top Valley,0.7200,4,3,1.7908
+B5B6B3,grey,"53, A2",68,65,0.0252,Bilborough,0.4265,5,4,3.4201
+6AADE4,sky blue,45,24,22,0.0087,Netherfield / Gedling,0.5000,4,2,2.5043
+005581,sea blue,"901, 903",21,16,0.0064,Clifton,0.4762,3,2,2.5491

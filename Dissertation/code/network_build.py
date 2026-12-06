@@ -6,7 +6,7 @@ graphs and the 10-minute walking links), so the new analyses use exactly the sam
 bus link a realistic scheduled time.
 
 Why the times need work: the GTFS timetable gives times to the whole minute, so consecutive stops often show the
-same minute. Taking each link's median over trips, 26% of the 1,911 links get 0 s and 70% are exact minutes.
+same minute. Taking each link's median over trips, about a fifth of the links get 0 s and most are exact minutes.
 Zero-time links act as free shortcuts in shortest paths.
 
 The fix, trip by trip:
@@ -58,7 +58,7 @@ def _trip_times(x: np.ndarray, T: np.ndarray) -> np.ndarray | None:
     return Tt
 
 
-def smoothed_link_times(gtfs, date, D: nx.DiGraph, merge_radius_m: float = 200.0) -> tuple[dict, dict]:
+def smoothed_link_times(gtfs, date, D: nx.DiGraph, merge_radius_m: float = nn.MERGE_RADIUS_M) -> tuple[dict, dict]:
     """Median smoothed scheduled time (s) of every directed bus link, plus diagnostics."""
     g = nn.load_gtfs(gtfs)
     trips = nn.active_trip_ids(g, date)

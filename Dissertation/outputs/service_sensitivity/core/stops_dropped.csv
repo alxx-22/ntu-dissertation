@@ -1,101 +1,125 @@
 node,name
-577,"Adbolton Lane, opposite terminus"
-736,"Adbolton Lane, outside terminus"
-544,Ashworth Avenue
-834,Beechdale Rd Top
-842,"Beechdale Rd, Trinity Sch"
-1498,Birdsall Avenue
-1358,"Blenheim Ind Est, Widdowson Close"
-91,Boundary Road
-875,Boundary Road (2)
-1488,Brendon Road (2)
-1487,Bridge Road
-1043,Brinkhill Crescent
-112,"Brook Rd, Boundary Rd"
-703,Brownhill Close
-676,Caravan Park
-188,"Carlton-le-Willows School, Turnround"
-120,Church Street
-1268,"City Hospital, Purple Car Park"
-1265,"City Hospl, Main Entrance"
-1269,"City Hospl, Radiotherapy"
-1357,Coop Distribution Centre
-34,Cow Lane
-590,"Cropwell Bishop, Church St"
-28,Cyprus Avenue
-1356,Dabell Avenue
-1361,Dabell Avenue (2)
-288,Davidson Drive
-1266,Day Surgery Unit
-1486,Dean Close
-837,Denewood Crescent
-105,"Dennis Av, Brook Road"
-94,"Dennis Av, Central Av"
-22,"Derby Rd, Coniston Rd"
-735,East Leake Academy
-1482,"Elvaston Rd, Lambourne Dr"
-49,Ewe Lamb Close
-47,"Ewe Lamb La, Derby Rd"
-1497,Far Rye
-25,Farfield Avenue
-26,Fellows Road
-484,"Fernwood, Suthers School"
-835,Fircroft Avenue
-545,Flawforth Lane
-674,Greenacres Park
-1042,Greencroft
-1484,Hallowell Drive
-1029,Harden Court
-836,Highwood Avenue
-702,Hoe Nook
-705,Hoe View Road
-706,Hoe View Road End
-1500,Humberston Road (2)
-838,Kingsbury Drive
-542,"Kirk Lane, Sycamore Close"
-27,Leisure Centre
+755,"Adbolton Lane, opposite terminus"
+955,"Adbolton Lane, outside terminus"
+705,Ashworth Avenue
+1079,Beechdale Rd Top
+1088,"Beechdale Rd, Trinity Sch"
+1965,Birdsall Avenue
+1790,"Blenheim Ind Est, Widdowson Close"
+113,Boundary Road
+114,Boundary Road (2)
+1131,Boundary Road (3)
+1955,Brendon Road (2)
+1954,Bridge Road
+1365,Brinkhill Crescent
+142,"Brook Rd, Boundary Rd"
+920,Brownhill Close
+43,Burnside Drive
+44,Burnside Drive (2)
+877,Caravan Park
+878,Caravan Park (2)
+236,"Carlton-le-Willows School, Turnround"
+150,Church Street
+1664,"City Hospital, Purple Car Park"
+1661,"City Hospl, Main Entrance"
+1665,"City Hospl, Radiotherapy"
+1789,Coop Distribution Centre
+41,Cow Lane
+52,Cow Lane (2)
+769,"Cropwell Bishop, Church St"
+33,Cyprus Avenue
+34,Cyprus Avenue (2)
+1788,Dabell Avenue
+1795,Dabell Avenue (2)
+377,Davidson Drive
+1662,Day Surgery Unit
+1953,Dean Close
+1082,Denewood Crescent
+134,"Dennis Av, Brook Road"
+118,"Dennis Av, Central Av"
+133,"Dennis Av, Central Av (2)"
+24,"Derby Rd, Coniston Rd"
+954,East Leake Academy
+1949,"Elvaston Rd, Lambourne Dr"
+62,Ewe Lamb Close
+59,"Ewe Lamb La, Derby Rd"
+1964,Far Rye
+27,Farfield Avenue
+28,Farfield Avenue (2)
+29,Fellows Road
+30,Fellows Road (2)
+633,"Fernwood, Suthers School"
+1080,Fircroft Avenue
+706,Flawforth Lane
+707,Flawforth Lane (2)
+873,Greenacres Park
+1364,Greencroft
+1951,Hallowell Drive
+1340,Harden Court
+1081,Highwood Avenue
+919,Hoe Nook
+922,Hoe View Road
+923,Hoe View Road End
+1967,Humberston Road (2)
+1968,Humberston Road (3)
+1083,Kingsbury Drive
+703,"Kirk Lane, Sycamore Close"
+32,Leisure Centre
 0,Loughborough Endowed Schs
-738,"Mere Way, The Avenue"
-76,Middleton Crescent
-675,National Water Sports Centre
-287,"Newcombe Dr, Darlton Dr"
-286,Newcombe Drive
-801,Nottingham Girls Academy
-23,Nurseryman
-704,Parkin Close
-395,Pond Hills Lane
-227,"Private Rd no. 1, Private Rd no. 2"
-383,Private Road No. 2
-183,Private Road No. 8
-1303,Quinton Close
-1047,Rivergreen Roundabout
-548,Rushcliffe Country Park
-742,Rushcliffe Country Park (out)
-549,Scout Hut
-1301,"Silverdale, Monksway"
-659,Skylarks
-475,"Southwell, Minster School"
-46,Stanley Drive
-1045,Sunninghill Drive
-1046,Sunninghill Drive Shops
-1490,Sydney Road
-355,The Good Shepherd School
-93,The Green
-1302,The Hollows
-78,The Nurseryman
-29,The Poplars
-42,Thoresby Road
-1485,"Torvill Dr, Courtney Close"
-129,Trenton Close
-1216,"Triumph Road, Jubilee Campus"
-1410,West Entrance
-1300,Westerfield Way
-99,Wilkinson Avenue
-21,Windermere Road
-24,Wollaton Road
-1044,Woodbridge Avenue
-1481,"Woodhall Rd, Hollinwell Ave"
-1489,Woodhall Road
-1048,Woodsford Grove
-1483,Woodyard Lane
-1270,Yellow Car Park
+957,"Mere Way, The Avenue"
+95,Middleton Crescent
+875,National Water Sports Centre
+876,National Water Sports Centre (2)
+376,"Newcombe Dr, Darlton Dr"
+375,Newcombe Drive
+1037,Nottingham Girls Academy
+25,Nurseryman
+921,Parkin Close
+518,Pond Hills Lane
+292,"Private Rd no. 1, Private Rd no. 2"
+505,Private Road No. 2
+230,Private Road No. 8
+1717,Quinton Close
+1370,Rivergreen Roundabout
+711,Rushcliffe Country Park
+962,Rushcliffe Country Park (out)
+712,Scout Hut
+945,Scout Hut (2)
+1714,"Silverdale, Monksway"
+851,Skylarks
+621,"Southwell, Minster School"
+58,Stanley Drive
+61,Stanley Drive (2)
+1367,Sunninghill Drive
+1369,Sunninghill Drive (2)
+1368,Sunninghill Drive Shops
+1957,Sydney Road
+468,The Good Shepherd School
+469,The Good Shepherd School (2)
+117,The Green
+1715,The Hollows
+97,The Nurseryman
+35,The Poplars
+42,"Thoresby Rd, Sandringham Dr"
+51,Thoresby Road
+1952,"Torvill Dr, Courtney Close"
+161,Trenton Close
+162,Trenton Close (2)
+1595,"Triumph Road, Jubilee Campus"
+1597,"Triumph Road, Triumph Road (2)"
+1862,West Entrance
+1865,West Entrance (2)
+1713,Westerfield Way
+1716,Westerfield Way (2)
+125,Wilkinson Avenue
+126,Wilkinson Avenue (2)
+23,Windermere Road
+46,Windermere Road (2)
+26,Wollaton Road
+116,Wollaton Road (2)
+1366,Woodbridge Avenue
+1948,"Woodhall Rd, Hollinwell Ave"
+1956,Woodhall Road
+1371,Woodsford Grove
+1950,Woodyard Lane
+1666,Yellow Car Park
