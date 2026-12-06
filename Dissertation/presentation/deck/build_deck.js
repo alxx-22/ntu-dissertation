@@ -2,8 +2,9 @@
 //
 // Same look as the 23 November deck (navy and paper, orange labels, cards). Slides 1-9 are the talk (10 minutes,
 // about a minute a slide): a high-level first look (the graph, its shape, which stops matter, central against busy),
-// then the maths (random graphs), the two results and what comes next. Slides 10-20 are backups for questions
-// (drag one into the talk in PowerPoint to swap it in); the ones marked WHAT'S NEXT are work that has started.
+// then the maths (random graphs), the two results and what comes next. Slides 10 and 11 are what's next (communities
+// with walking and commuting; the quotient graph), and slide 12 has the references. Other backups are switched off
+// (ALL_BACKUPS, below).
 // Speaker notes carry what to say and the timings.
 //
 // Formulas are LaTeX, typeset by make_equations.js from equations.js into assets/eq_*.png.
@@ -164,7 +165,7 @@ pres.addSection({ title: TALK });
   caption(s, "map caption", "The whole network: 95 routes in NCT's own colours; thicker = more buses.", 0.78, 6.3, 3.6, 0.45);
   const steps = [
     ["1,964", "stops (vertices). Points with the same name within 35 m, about the median gap between such points, are one stop", C.text1],
-    ["2,474", "links (edges): consecutive stops on any trip. Undirected, though 91% are served one way only (backup)", C.text1],
+    ["2,474", "links (edges): consecutive stops on any trip. Undirected, though 91% are served one way only", C.text1],
     ["minutes", "each link's weight: its scheduled time, with the timetable's whole minutes spread along the road", C.text1],
     ["16,334", "walking links between stops up to 10 minutes apart on foot: built, and the next layer to add", C.accent1],
   ];
@@ -182,7 +183,7 @@ pres.addSection({ title: TALK });
     "About 1 minute 10.",
     "The data is NCT's open timetable for one weekday: 4,966 trips on 95 routes, in NCT's own colours.",
     "A vertex is a stop. The two sides of a road usually share a name, so points with the same name within 35 metres are one stop. 35 metres is about the median distance from a point to its nearest same-name point, so facing stops merge and staggered ones stay apart. That gives 1,964 stops: Woodborough Road's two poles, 18 metres apart, become one stop with 999 buses a day.",
-    "An edge joins consecutive stops on any trip: 2,474 links. 91% are served one way only, mostly because the two sides of a road are separate stops. I treat links as undirected: the questions are about which stops are joined, and a directed check gives almost the same communities (backup slide 10).",
+    "An edge joins consecutive stops on any trip: 2,474 links. 91% are served one way only, mostly because the two sides of a road are separate stops. I treat links as undirected: the questions are about which stops are joined, and a directed check gives almost the same communities.",
     "Each link is weighted by its scheduled minutes, spread along the road, so shortest paths follow travel time.",
     "The 16,334 walking links, between stops up to ten minutes apart on foot, are built; adding them is the next step.",
     "If asked why so many links are one way: for half of them the buses back run between the same-name stops on the other side of the road, more than 35 metres away; for 80%, between stops within 150 metres of each end.",
@@ -219,7 +220,7 @@ pres.addSection({ title: TALK });
   texts(s, "poisson heading", 0.8, 5.23, 5.95, 0.3, [b("Why Poisson, not binomial?")], { fontSize: 12.5 });
   eq(s, "poisson", 0.8, 5.53, 12);
   texts(s, "poisson text", 0.8, 6.12, 5.95, 0.7, [
-    t("Each stop links to each of the other n − 1 stops with chance p = 0.0013, so its degree is binomial. With n large and p small that tends to the Poisson with the same mean; here they differ by at most 0.0002 (backup)."),
+    t("Each stop links to each of the other n − 1 stops with chance p = 0.0013, so its degree is binomial. With n large and p small that tends to the Poisson with the same mean; here they differ by at most 0.0002."),
   ], { fontSize: 11 });
   card(s, "diameter card", 7.15, 1.55, 5.58, 5.3);
   picture(s, "the diameter", "diameter.png", 1660, 1484, 7.25, 1.62, 5.38, 3.75);
@@ -233,7 +234,7 @@ pres.addSection({ title: TALK });
     "The orange line is a random graph with the same number of stops and links, the Erdős–Rényi graph. Its degrees are Poisson with mean 2.52: only a quarter of stops would have two neighbours, and 8% would have none, which a bus network cannot have.",
     "Why Poisson and not binomial? In a random graph each stop links to each of the other 1,963 stops with a small chance p, so its degree is binomial. With n large and p small that tends to the Poisson with the same mean; here they differ by at most 0.0002.",
     "Right: the diameter, the longest shortest path, is 102 stops, from Loughborough to Miners Welfare. An average shortest path is 34.2 stops, about 32 minutes without waiting: Clifton Library to Arnold High Street, for example, is 35 stops.",
-    "If asked: strictly, in G(n, m) a degree is hypergeometric, because m is fixed; binomial is the G(n, p) version. All three agree to 4 decimal places here (backup slide 11).",
+    "If asked: strictly, in G(n, m) a degree is hypergeometric, because m is fixed; binomial is the G(n, p) version. All three agree to 4 decimal places here.",
   ));
 }
 
@@ -345,8 +346,8 @@ pres.addSection({ title: TALK });
     "The configuration model keeps every stop's own degree. Stub matching: cut each link into two stubs, 4,948 of them, and pair them at random. A stub can pair with one of its own stop, a self-loop, which counts 2 towards the degree, so degrees are kept but the graph may not be simple. The numbers of self-loops and double links are about Poisson, with means ν over 2 and ν squared over 4 (van der Hofstad, chapter 7), where ν is 1.89. So about 16% of tries are simple: 0.159 in theory, 0.161 in 20,000 runs. I keep only those.",
     "Edge swaps: rewire two links a–b and c–d to a–d and c–b, skipping any swap that makes a loop or a double link. Each swap is as likely as the swap back, and swaps can turn any simple graph with these degrees into any other, so in the long run all are equally likely. 10 swaps per link, 10 samples of each model.",
     "If asked whether networkx's swaps are exactly uniform: it counts only the swaps that go ahead, which can favour one graph over another by at most 0.22% here. The proofs are in the answers sheet, note 5.",
-    "If asked about ν: arrive at a stop along a random link; ν = ⟨k²⟩/⟨k⟩ − 1 is the mean number of onward links (backup slide 12).",
-    "If asked about direction: the models are undirected, like the graph; why the graph is undirected is on backup slide 10.",
+    "If asked about ν: arrive at a stop along a random link; ν = ⟨k²⟩/⟨k⟩ − 1 is the mean number of onward links.",
+    "If asked about direction: the models are undirected, like the graph.",
   ));
 }
 
@@ -366,8 +367,8 @@ pres.addSection({ title: TALK });
   eq(s, "mean_path", 0.8, 4.78, 14);
   eq(s, "path_random", 2.95, 4.81, 14);
   texts(s, "paths text", 0.8, 5.55, 5.6, 1.25, [
-    t("Estimates: in a random graph the stops within d links grow like 2.52"), sup("d"), t(", so about ln n / ln⟨k⟩ ≈ 8 links reach everyone. Along roads they grow like d (a line) or d"), sup("2"),
-    t(" (a map), so paths grow more like √n ≈ 44. Clifton Library to Arnold High Street: 35 stops."),
+    t("Estimates. Random links are shortcuts: the stops within d links grow like 2.52"), sup("d"), t(", so ln n / ln⟨k⟩ ≈ 8 links reach everyone. Bus links only join neighbouring stops, so the number within d links grows like d along a road or d"), sup("2"),
+    t(" across a map, and paths grow like √n ≈ 44, not ln n."),
   ], { fontSize: 12 });
   // triangles
   card(s, "triangles card", 6.73, 1.55, 6.0, 5.3);
@@ -385,7 +386,7 @@ pres.addSection({ title: TALK });
     "Why, as a rough estimate: in a random graph the number of stops within d links grows like 2.52 to the power d, so about 8 links reach everyone. Along roads it grows like d, or d squared on a map, so paths grow more like the square root of n.",
     "Clustering: of the pairs of a stop's neighbours, the share that are linked themselves. Real 0.028, random 0.0004 to 0.001: 30 to 80 times more. Nottingham has 54 triangles, against about 3, or 1 with the same degrees, expected by chance: mostly loops in estates and town centres, such as Clifton's Lark Hill or Arnold High Street.",
     "Same degrees, different behaviour: the difference is geography.",
-    "If asked about robustness: the real network also falls apart faster under random failures (half the network after 14% of stops, against 28% for random graphs with the same degrees). That is next, with targeted closures (backup slide 16).",
+    "If asked about robustness: the real network also falls apart faster under random failures (half the network after 14% of stops, against 28% for random graphs with the same degrees). That is next, with targeted closures.",
   ));
 }
 
@@ -428,7 +429,7 @@ pres.addSection({ title: TALK });
     "Louvain finds them: every stop starts alone; move a stop into a neighbour's community whenever Q rises. When no move helps, squash each community into one vertex and repeat: 1,964 stops, then 775 groups, 291, 86, 36 and 34.",
     "It builds on Girvan and Newman, 2002, who cut the links with the highest betweenness, and Newman and Girvan, 2004, who introduced Q. Leiden, 2019, also guarantees connected communities.",
     "Do the communities follow NCT's colour lines? Give each stop its busiest route's colour and score the colours as a split: Q = 0.77, worse than plain distance clusters with the same 16 parts (0.86) and Louvain forced to 16 (0.90). A colour line is long and crosses many areas, so it gets cut up. The colours group routes by corridor; the communities are areas.",
-    "If asked whether this depends on direction: a directed check finds 31 communities that agree closely with these 34 (NMI 0.84; backup slide 10).",
+    "If asked whether this depends on direction: a directed check finds 31 communities that agree closely with these 34 (NMI 0.84).",
   ));
 }
 
@@ -474,7 +475,10 @@ pres.addSection({ title: TALK });
 }
 
 // ================================================================== backups
-const BACKUP = "Backup slides";
+// Only the two what's-next slides (walking and commuting; the quotient graph) and the references are in the deck.
+// The other backups stay here, switched off: set ALL_BACKUPS to true to put them back.
+const ALL_BACKUPS = false;
+const BACKUP = "What's next";
 pres.addSection({ title: BACKUP });
 function backup(title, eyebrow, file, px, py, text, source, noteText) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
@@ -498,7 +502,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 10. two modelling choices: merging stops, and direction ---------------------------
-{
+if (ALL_BACKUPS) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("BACKUP · MODELLING CHOICES", { placeholder: "eyebrow" });
   s.addText("Two modelling choices: merging stops, and direction", { placeholder: "title" });
@@ -541,7 +545,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 11. why Poisson, not binomial ---------------------------------------------------------
-{
+if (ALL_BACKUPS) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("BACKUP · POISSON AGAINST BINOMIAL", { placeholder: "eyebrow" });
   s.addText("Why Poisson, not binomial?", { placeholder: "title" });
@@ -570,7 +574,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 12. stub matching and nu ----------------------------------------------------------------
-{
+if (ALL_BACKUPS) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("BACKUP · STUB MATCHING AND ν", { placeholder: "eyebrow" });
   s.addText("Stub matching: theory against 20,000 runs", { placeholder: "title" });
@@ -642,7 +646,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 15. what's next: comparing splits -------------------------------------------------------------
-{
+if (ALL_BACKUPS) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("WHAT'S NEXT · COMPARING SPLITS", { placeholder: "eyebrow" });
   s.addText("Every split of the stops, scored on the same graph", { placeholder: "title" });
@@ -685,7 +689,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 16. what's next: random failures --------------------------------------------------------------
-{
+if (ALL_BACKUPS) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("WHAT'S NEXT · RANDOM FAILURES", { placeholder: "eyebrow" });
   s.addText("Random failures: real against theory", { placeholder: "title" });
@@ -708,7 +712,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 17. do the communities follow where people work? ---------------------------
-{
+if (ALL_BACKUPS) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
   s.addText("BACKUP · REGIONS AROUND WORKPLACES", { placeholder: "eyebrow" });
   s.addText("Do the communities follow where people work?", { placeholder: "title" });
@@ -734,6 +738,7 @@ function table(slide, name, rows, x, y, colW, opts = {}) {
 }
 
 // 18-19. links, P-space -------------------------------------------------------------------------
+if (ALL_BACKUPS) {
 backup("Which links matter?", "BACKUP · CENTRALITY", "edge_betweenness.png", 2400, 1800, [
   b("Edge betweenness: "), t("the share of all shortest paths that use a link.", { breakLine: true }),
   b("By travel time: "), t("the busiest link carries 22% of shortest paths, against 2% in G(n, m) and 4–5% in the configuration models.", { breakLine: true }),
@@ -747,9 +752,11 @@ backup("P-space is a small world", "BACKUP · ONE SPACE, TWO SPACES", "small_wor
 ], "L-space and P-space: von Ferber et al. (2009). Small worlds: Watts and Strogatz (1998).",
 "If the supervisor's 'one space, two space' meant L-space and P-space: this is the same comparison in P-space. Route to route it is a small world: 1.68 changes on average. Only swaps work there, because stub matching essentially never gives a simple graph (ν = 143.5, so P ≈ 10^-2,268).");
 
+}
 // 20. references
+pres.addSection({ title: "References" });
 {
-  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: BACKUP });
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "References" });
   s.addText("REFERENCES", { placeholder: "eyebrow" });
   s.addText("References", { placeholder: "title" });
   const refs = [

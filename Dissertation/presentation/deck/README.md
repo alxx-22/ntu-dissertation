@@ -14,26 +14,17 @@ The deck is `../Nottingham buses against random graphs - 9 slides.pptx`. It was 
 8. real communities, but not NCT's colour lines;
 9. the take-home and next steps.
 
-**Slides 10 to 20 are backups:**
+**After the talk:** slides 10 and 11 are what's next, work that has started: first looks at walking links and commuting zones (10), and the quotient graph (11). Slide 12 has the references. The other backups (the modelling choices, Poisson against binomial, stub matching and ν, comparing splits, random failures, workplaces, edge betweenness and P-space) are switched off in `build_deck.js`; set `ALL_BACKUPS` to `true` there and rebuild to put them back as slides 10 to 20.
 
-- 10: the two modelling choices (merging stops, and direction);
-- 11: Poisson against binomial;
-- 12: stub matching and ν;
-- 13–16: four "what's next" slides (walking and commuting, the quotient graph, comparing splits, random failures);
-- 17: workplaces;
-- 18: edge betweenness;
-- 19: P-space;
-- 20: the references.
-
-`../outline - 9 slides.md` says when to use each backup. Every talk slide's speaker notes give the script and how long to take; the timings add up to 9:30. `previews/` has a picture of each slide, so you can check it on GitHub or a phone.
+`../outline - 9 slides.md` has each slide's message, a short script and the likely questions; its notes on backups describe the slides that are now switched off. Every talk slide's speaker notes give the script and how long to take; the timings add up to 9:30. `previews/` has a picture of each slide, so you can check it on GitHub or a phone.
 
 **Every formula is LaTeX.** `equations.js` holds the LaTeX source of each one. `make_equations.js` typesets them with KaTeX (the same fonts and layout as LaTeX) into transparent pictures in `assets/eq_*.png`. The deck places those pictures at a chosen font size, with alternative text for screen readers. To get an editable formula in PowerPoint, use Insert › Equation, switch the input to LaTeX and paste the source from `equations.js`. The same source goes straight into the written report inside `\[ … \]`.
 
 **Before the talk:**
 
 - **Slide 1:** put your name and your supervisor's name in the `[Your name]` and `[supervisor's name]` placeholders. Also set the author under File › Info.
-- **Slide 20:** check every reference against the original. `../outline - 9 slides.md` says which details Claude checked online on 6 December. You must still check them yourself.
-- **Every slide:** open the deck in PowerPoint and look at each one. The previews come from LibreOffice, which can wrap text slightly differently. The charts on slides 3, 7, 8 and 15 and the tables on slides 10 and 11 are native PowerPoint objects: click one to change its colours or numbers.
+- **Slide 12:** check every reference against the original. `../outline - 9 slides.md` says which details Claude checked online on 6 December. You must still check them yourself.
+- **Every slide:** open the deck in PowerPoint and look at each one. The previews come from LibreOffice, which can wrap text slightly differently. The charts on slides 3, 7 and 8 are native PowerPoint objects: click one to change its colours or numbers.
 
 | File | What |
 | --- | --- |
@@ -42,7 +33,7 @@ The deck is `../Nottingham buses against random graphs - 9 slides.pptx`. It was 
 | `make_equations.js` | Typesets `equations.js` with KaTeX in a headless browser and writes `assets/eq_*.png` and `assets/equations.json` (each picture's size) |
 | `make_assets.py` | Crops the analysis figures from `../../outputs/` into `assets/` (the slide title and text replace the figures' own titles) and tints white backgrounds to the card colour |
 | `assets/` | The cropped figures and formula pictures the deck uses |
-| `previews/` | One picture per slide (`slide-01.jpg` to `slide-20.jpg`), rendered by LibreOffice |
+| `previews/` | One picture per slide (`slide-01.jpg` to `slide-12.jpg`), rendered by LibreOffice |
 
 ## Rebuilding it
 

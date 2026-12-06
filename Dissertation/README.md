@@ -31,7 +31,7 @@
 | `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 and 4 December |
 | `Meeting follow-up - graph computations (2026-11-29).md` | Results of the follow-up, what to focus on in the presentation, suggested next steps, and the step-1 result (section 7) |
 | `docs/` | The research guide exported to Word and PDF (online version: see `LINKS.md` or `HANDOVER.md`) |
-| `presentation/` | The 9-slide PowerPoint for 7 December (9 talk slides and 11 backups), its outline, build scripts and slide previews, and the revision podcast, video and pack (`revision/`); also the earlier 10-slide deck of 23 November (Claude Slides source and PNG previews) |
+| `presentation/` | The 9-slide PowerPoint for 7 December (9 talk slides, two what's-next slides and the references), its outline, build scripts and slide previews, and the revision podcast, video and pack (`revision/`); also the earlier 10-slide deck of 23 November (Claude Slides source and PNG previews) |
 | `data/raw/osm_geofabrik/` | OpenStreetMap extract for Nottinghamshire (Geofabrik, 29 Nov 2026; ODbL) used for walking distances |
 | `data/raw/census_workplace_2011/` | ONS 2011 Census workplace zones and travel to work (WP703EW) around the network, for the commuter destinations (OGL v3.0) |
 | `requirements.txt` | Exact Python package versions, to rebuild `.venv` |

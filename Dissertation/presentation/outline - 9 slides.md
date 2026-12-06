@@ -8,7 +8,7 @@
 **The slides are built.**
 
 - The deck is `Nottingham buses against random graphs - 9 slides.pptx` in this folder, and `deck/previews/` has a picture of every slide.
-- Slides 1–9 are the talk and slides 10–20 are backups.
+- Slides 1–9 are the talk. After them come two what's-next slides, first looks at walking links and commuting zones (slide 10) and the quotient graph (slide 11), and the references (slide 12). The student chose on 6 December to keep only these, so the talk stays on what it covers; the other backups described below are switched off in `deck/build_deck.js` (`ALL_BACKUPS`), and their slide numbers below are those of the full version.
 - Each talk slide's speaker notes hold the script and its timing.
 - Every formula is typeset in LaTeX; the LaTeX source is in `deck/equations.js`, ready to paste into the report.
 - All the maths is about the undirected graph. Every step is proved in `revision/Flight notes - answers.md` or cited, and estimates are labelled as estimates.
