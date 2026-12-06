@@ -348,7 +348,7 @@ The convergence theorem (Norris 1997, Theorem 1.8.3) says: if a finite chain is 
 **Why both models?** They check each other, so the comparison doesn't depend on how the random graphs were made.
 
 - In P-space (stops joined when one route serves both) only swaps work.
-- There $\nu = 143$, so stub matching essentially never gives a simple graph: $P \approx 10^{-2{,}268}$ (backup 19).
+- There $\nu = 143.5$, so stub matching essentially never gives a simple graph: $P \approx 10^{-2{,}268}$ (backup 19).
 
 **In the deck.**
 

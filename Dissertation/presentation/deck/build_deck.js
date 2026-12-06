@@ -745,7 +745,7 @@ backup("P-space is a small world", "BACKUP · ONE SPACE, TWO SPACES", "small_wor
   b("P-space: "), t("stops joined when one route serves both (101,762 links; each route is a clique). Paths 1.37 × random, clustering 16 × random: a small world. A path of k links means k − 1 changes.", { breakLine: true }),
   t("Against random route assignments that keep every route's length: paths 1.38 ×, clustering 1.23 ×."),
 ], "L-space and P-space: von Ferber et al. (2009). Small worlds: Watts and Strogatz (1998).",
-"If the supervisor's 'one space, two space' meant L-space and P-space: this is the same comparison in P-space. Route to route it is a small world: 1.68 changes on average. Only swaps work there, because stub matching essentially never gives a simple graph (ν = 143, so P ≈ 10^-2,268).");
+"If the supervisor's 'one space, two space' meant L-space and P-space: this is the same comparison in P-space. Route to route it is a small world: 1.68 changes on average. Only swaps work there, because stub matching essentially never gives a simple graph (ν = 143.5, so P ≈ 10^-2,268).");
 
 // 20. references
 {
