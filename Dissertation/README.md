@@ -4,6 +4,7 @@
 |---|---|
 | `Dissertation plan - transport networks.md` | The plan: datasets, research questions, lit review, maths menu, analyses, timeline, references |
 | `code/nottnet.py` | Reusable functions: read GTFS, merge stops, build L-/P-/C-space networks, statistics, null models, percolation theory, robustness simulations |
+| `code/merge_radius.py` | Why same-name stop points are merged within 35 m: the distance from each point to the nearest point with the same name (its median, 36.7 m, sets the radius), and the bus graph built at other radii from no merging to 200 m (writes to `outputs/merge_radius/`, with `summary.md`) |
 | `code/first_look.py` | First-look analysis for the December presentation (writes to `outputs/first_look/`) |
 | `data/raw/nct_gtfs_2026-11-23/` | Nottingham City Transport GTFS timetable as downloaded on 23 Nov 2026 (`nct_gtfs.zip`, unpacked in `gtfs/`) |
 | `outputs/first_look/` | Figures (PNG, 16:9 for slides), `summary.md`, CSV tables, `results.json` |
@@ -26,11 +27,11 @@
 | `code/basics_figures.py` | The first-run basics redone with the smoothed link times for the talk: degrees against the Poisson degrees of G(n, m), one-way links, the diameter in stops, minutes and km, and stop betweenness by travel time, with a new betweenness map and a busy-against-central scatter (writes to `outputs/basics/`, with `summary.md`; about 10 s) |
 | `code/colour_lines.py` | NCT's colour lines as a partition (each stop takes the colour of its busiest route), scored on the bus graph against the communities, k-means, the workplace catchments, the 2011 bus-commuting zones, districts and MSOAs: modularity, Q weighted by buses a day, NMI and ARI, each line across the communities, and two figures (writes to `outputs/colour_lines/`, with `summary.md`; needs `communities.py` and `workplace_regions.py` run first; about 10 s) |
 | `presentation/deck/` | Builds the PowerPoint for 7 Dec 2026: `make_assets.py` crops the figures, `make_equations.js` typesets the LaTeX formulas in `equations.js`, and `build_deck.js` writes `presentation/Nottingham buses against random graphs - 9 slides.pptx` (see `presentation/deck/README.md`) |
-| `presentation/revision/` | Revision for the 7 Dec talk (5 Dec 2026): an eight-episode podcast (`podcast/`, MP3) and a phone-sized revision pack (`Revision pack.pdf`, with the Markdown it is printed from). `make_podcast.py` renders the episode scripts in `scripts/` with an offline voice model; `make_pdf.py` prints the pack (see `presentation/revision/README.md`) |
+| `presentation/revision/` | Revision for the 7 Dec talk (5–6 Dec 2026): an eight-episode podcast (`podcast/`, MP3), a video answering the student's 24 flight notes (`video/Flight notes explained.mp4`, with chapters and subtitles), the same answers in writing (`Flight notes - answers.md`) and a phone-sized revision pack (`Revision pack.pdf`, with the Markdown it is printed from). `make_podcast.py` renders the episode scripts in `scripts/` with an offline voice model, `make_video.py` renders the video from `video/Flight notes explained - script.md`, and `make_pdf.py` prints the pack (see `presentation/revision/README.md`) |
 | `Supervisor meeting notes - presentation.md` | The latest meeting's notes word for word, the task list with status, and the results of 3 and 4 December |
 | `Meeting follow-up - graph computations (2026-11-29).md` | Results of the follow-up, what to focus on in the presentation, suggested next steps, and the step-1 result (section 7) |
 | `docs/` | The research guide exported to Word and PDF (online version: see `LINKS.md` or `HANDOVER.md`) |
-| `presentation/` | The 7-slide PowerPoint for 7 December, its outline, build scripts and slide previews, and the revision podcast and pack (`revision/`); also the earlier 10-slide deck of 23 November (Claude Slides source and PNG previews) |
+| `presentation/` | The 9-slide PowerPoint for 7 December (9 talk slides and 11 backups), its outline, build scripts and slide previews, and the revision podcast, video and pack (`revision/`); also the earlier 10-slide deck of 23 November (Claude Slides source and PNG previews) |
 | `data/raw/osm_geofabrik/` | OpenStreetMap extract for Nottinghamshire (Geofabrik, 29 Nov 2026; ODbL) used for walking distances |
 | `data/raw/census_workplace_2011/` | ONS 2011 Census workplace zones and travel to work (WP703EW) around the network, for the commuter destinations (OGL v3.0) |
 | `requirements.txt` | Exact Python package versions, to rebuild `.venv` |
@@ -47,6 +48,7 @@ py -3.12 -m venv .venv
 
 ```
 .venv\Scripts\python.exe -I code\first_look.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --out outputs\first_look
+.venv\Scripts\python.exe -I code\merge_radius.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --out outputs\merge_radius
 .venv\Scripts\python.exe -I code\talk_figures.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --first-look outputs\first_look --out outputs\talk_figures
 .venv\Scripts\python.exe -I code\data_audit.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --out outputs\data_audit
 .venv\Scripts\python.exe -I code\layer_tests.py --gtfs data\raw\nct_gtfs_2026-11-23\gtfs --raw data\raw --out outputs\layer_tests

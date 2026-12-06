@@ -7,7 +7,7 @@ questions from the "Question bank" section of `Revision pack.md`, so the drill a
 written pack always match.
 
 The written scripts keep the right spelling. The voice reads a copy made by `say` below:
-numbers become words ("1,496" is read "one thousand four hundred and ninety-six", "0.93" is
+numbers become words ("1,964" is read "one thousand nine hundred and sixty-four", "0.93" is
 "nought point nine three", "2011" is "twenty eleven", but "0.001" is "zero point zero zero one",
 because the voice tends to add an extra "nought" to "nought nought"), and a few names are
 respelled (SAY), for example Laplacian as "Laplace-ian".
@@ -70,7 +70,7 @@ DIGITS = ["nought"] + SMALL[1:10]
 
 
 def words(n: int) -> str:
-    """British English words for a whole number: 1496 -> one thousand four hundred and ninety-six."""
+    """British English words for a whole number: 1964 -> one thousand nine hundred and sixty-four."""
     if n < 20:
         return SMALL[n]
     if n < 100:
@@ -130,6 +130,9 @@ SAY = [
     (r"\bk-means\b", "k means"), (r"\bL-space\b", "L space"), (r"\bP-space\b", "P space"),
     (r"\bQ_c\b", "Q c"), (r"\bd_c\b", "d c"), (r"\bQ_d\b", "Q d"),
     (r"\bA6514\b", "A sixty-five fourteen"), (r"\btrentbarton\b", "Trent Barton"), (r"\bARI\b", "A R I"),
+    (r"Havel–Hakimi", "Hah-vel Ha-kee-mee"), (r"Cauchy–Schwarz", "Koh-shee Shvarts"),
+    (r"\b[Nn]etworkx\b", "network X"), (r"\bPryzm\b", "Prism"),
+    (r"\s*−\s*", " minus "), (r"(?<=\w)/(?=\w)", " over "),
 ]
 
 QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})

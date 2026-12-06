@@ -1,6 +1,6 @@
 # The first-run basics, with the smoothed link times
 
-Written by `code/basics_figures.py`. Bus network in L-space: stops are vertices, consecutive stops on a trip are joined. Bus links are weighted by the smoothed scheduled times of `network_build.py`; the first look of 23 November used the timetable's whole minutes, so a quarter of links took 0 s. Measures in stops do not depend on the weights and match the first look.
+Written by `code/basics_figures.py`. Bus network in L-space: stops are vertices, consecutive stops on a trip are joined. Bus links are weighted by the smoothed scheduled times of `network_build.py`; the first look of 23 November used the timetable's whole minutes, so a fifth of links took 0 s. Measures in stops do not depend on the weights and match the first look.
 
 ## The graph
 

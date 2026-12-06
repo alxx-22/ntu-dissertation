@@ -1,6 +1,6 @@
 # Episode 8: Question drill
 
-*Emma asks each question, you get six seconds to answer in your head, then George gives a model answer. The questions come from the question bank in `Revision pack.md` and are put in by `make_podcast.py` where the script says `*[questions]*`. About 25 minutes. Rewritten on 6 December: the questions now come in four groups, as in section 6 of the pack.*
+*Emma asks each question, you get six seconds to answer in your head, then George gives a model answer. The questions come from the question bank in `Revision pack.md` and are put in by `make_podcast.py` where the script says `*[questions]*`, in the same four groups as section 6 of the pack. About 25 minutes.*
 
 **Emma:** Episode eight: the question drill. Here's how it works. I'll read a question, and then there's a six-second pause. Answer it in your head, or under your breath. Then George gives a model answer. If you want longer, just pause the player.
 
