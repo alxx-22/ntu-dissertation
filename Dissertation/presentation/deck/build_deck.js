@@ -180,11 +180,12 @@ pres.addSection({ title: TALK });
   s.addText("NCT GTFS timetable, Wed 25 Nov 2026. Walking distances along OpenStreetMap paths: © OpenStreetMap contributors (ODbL).", { placeholder: "source" });
   s.addNotes(notes(
     "About 1 minute 10.",
-    "The data is NCT's open timetable for one weekday: 4,966 trips on 95 routes, shown on the left in NCT's own colours.",
-    "A vertex is a stop. Where a road has a stop on each side, the two usually share a name, so points with the same name within 35 metres are merged. 35 metres is about the median distance from a stop point to the nearest point with the same name, so the rule joins stops that face each other and keeps staggered or distant ones apart. That gives 1,964 stops. Woodborough Road by Victoria Centre, for example, has two poles 18 metres apart, one on each side: they become one stop with 999 buses a day.",
-    "An edge joins two stops that are consecutive on any trip: 2,474 links. 91% are served one way only: where the stops on the two sides of a road are more than 35 metres apart, each side carries one direction, and one-way streets and loops add more. I treat the links as undirected: the questions are about which stops are joined, and a directed check gives almost the same communities. Direction matters mainly for journey times (backup slide 10).",
-    "Each link is weighted by its scheduled minutes, so shortest paths follow travel time. The timetable rounds to whole minutes, so I spread each trip's minutes along the road.",
-    "I have also built 16,334 walking links between stops up to ten minutes apart on foot. Adding them is the next step.",
+    "The data is NCT's open timetable for one weekday: 4,966 trips on 95 routes, in NCT's own colours.",
+    "A vertex is a stop. The two sides of a road usually share a name, so points with the same name within 35 metres are one stop. 35 metres is about the median distance from a point to its nearest same-name point, so facing stops merge and staggered ones stay apart. That gives 1,964 stops: Woodborough Road's two poles, 18 metres apart, become one stop with 999 buses a day.",
+    "An edge joins consecutive stops on any trip: 2,474 links. 91% are served one way only, mostly because the two sides of a road are separate stops. I treat links as undirected: the questions are about which stops are joined, and a directed check gives almost the same communities (backup slide 10).",
+    "Each link is weighted by its scheduled minutes, spread along the road, so shortest paths follow travel time.",
+    "The 16,334 walking links, between stops up to ten minutes apart on foot, are built; adding them is the next step.",
+    "If asked why so many links are one way: for half of them the buses back run between the same-name stops on the other side of the road, more than 35 metres away; for 80%, between stops within 150 metres of each end.",
   ));
 }
 
@@ -302,10 +303,11 @@ pres.addSection({ title: TALK });
   s.addText("Buses a day: departures in the timetable for Wed 25 Nov 2026. Betweenness by scheduled time (code/basics_figures.py).", { placeholder: "source" });
   s.addNotes(notes(
     "About 55 seconds.",
-    "Are these the busy stops? No. The busiest stop, Woodborough Road by Victoria Centre, has 999 buses a day but betweenness of only 0.02. The top ring-road stop has 65 buses a day and 0.26.",
-    "Across all stops I use Spearman's rank correlation: rank the stops both ways and take the ordinary correlation of the two rankings. Many stops tie (155 lie on no shortest path at all), so tied stops share the average of their ranks; the shortcut formula with squared rank gaps only holds without ties. It is 0.25, a weak relation. Ranks, because both measures are very skewed.",
+    "Are these the busy stops? No. The busiest, Woodborough Road by Victoria Centre, has 999 buses a day but betweenness of only 0.02. The top ring-road stop has 65 buses a day and 0.26.",
+    "Across all stops I use Spearman's rank correlation: the ordinary correlation of the two rankings, with tied stops sharing the average of their ranks. It is 0.25, a weak relation.",
     "It is robust: with the first look's whole-minute times the ranking hardly changes (0.91).",
-    "Why: betweenness counts where shortest paths could go; buses a day count where NCT runs buses. With no waiting time, a link with 65 buses a day counts as fast as one with 1,000. Adding waiting times is next. For an operator, high betweenness with few buses marks a weak point.",
+    "Why: betweenness counts where shortest paths could go; buses a day count where NCT runs buses. With no waiting time, a link with 65 buses a day counts as fast as one with 1,000. Waiting times are next. For an operator, high betweenness with few buses marks a weak point.",
+    "If asked about the formula: 155 stops lie on no shortest path, so there are many ties. With ties, rho is the ordinary correlation of the average ranks; the shortcut 1 − 6Σd²/(n(n² − 1)) only holds without ties. Ranks, because both measures are very skewed.",
   ));
 }
 
@@ -340,8 +342,9 @@ pres.addSection({ title: TALK });
     "About 1 minute 30. This is the maths slide.",
     "To know which features are special I need random graphs to compare with. Three of them.",
     "Erdős–Rényi G(n, m): every graph with 1,964 stops and 2,474 links is equally likely. m is fixed, so the degrees add up to 2m and the mean degree is exactly 2.52.",
-    "The configuration model keeps every stop's own degree. Stub matching: cut each link into two half-links, or stubs, 4,948 of them, and pair them at random. A stop can be paired with itself, a self-loop, which still counts 2 towards its degree, so degrees are kept, but the graph may not be simple. The numbers of self-loops and double links are about Poisson, a theorem in van der Hofstad's book (chapter 7), with means ν over 2 and ν squared over 4, where ν is 1.89. So the chance of a simple graph is about 0.159; in 20,000 runs I got 0.161. I keep only the simple ones.",
-    "Edge swaps: rewire two links a–b and c–d to a–d and c–b, skipping any swap that makes a loop or a double link. Degrees never change. Each swap is as likely as the swap back, and swaps can turn any simple graph with these degrees into any other, so in the long run every simple graph with these degrees is equally likely (the proof is in the answers sheet). 10 swaps per link, 10 samples of each model.",
+    "The configuration model keeps every stop's own degree. Stub matching: cut each link into two stubs, 4,948 of them, and pair them at random. A stub can pair with one of its own stop, a self-loop, which counts 2 towards the degree, so degrees are kept but the graph may not be simple. The numbers of self-loops and double links are about Poisson, with means ν over 2 and ν squared over 4 (van der Hofstad, chapter 7), where ν is 1.89. So about 16% of tries are simple: 0.159 in theory, 0.161 in 20,000 runs. I keep only those.",
+    "Edge swaps: rewire two links a–b and c–d to a–d and c–b, skipping any swap that makes a loop or a double link. Each swap is as likely as the swap back, and swaps can turn any simple graph with these degrees into any other, so in the long run all are equally likely. 10 swaps per link, 10 samples of each model.",
+    "If asked whether networkx's swaps are exactly uniform: it counts only the swaps that go ahead, which can favour one graph over another by at most 0.22% here. The proofs are in the answers sheet, note 5.",
     "If asked about ν: arrive at a stop along a random link; ν = ⟨k²⟩/⟨k⟩ − 1 is the mean number of onward links (backup slide 12).",
     "If asked about direction: the models are undirected, like the graph; why the graph is undirected is on backup slide 10.",
   ));
@@ -378,8 +381,8 @@ pres.addSection({ title: TALK });
   s.addText("Grey bars: means of 10 random graphs of each kind. Same degrees, different behaviour: the difference is geography. Small worlds: Watts and Strogatz (1998).", { placeholder: "source" });
   s.addNotes(notes(
     "About 1 minute.",
-    "Now the real network against them. Mean shortest path: 34.2 stops, against 7.9 in G(n, m) and 10.8 with the same degrees, up to 4.3 times longer.",
-    "Why, as a rough estimate: in a random graph the number of stops within d links grows like 2.52 to the power d, so about 8 links reach everyone. Along roads it grows like d, or d squared on a map, so paths grow more like the square root of n. These are estimates, not exact results for this graph.",
+    "Now the real network against them. Mean shortest path: 34.2 stops, against 7.9 in G(n, m) and 10.8 with the same degrees: up to 4.3 times longer.",
+    "Why, as a rough estimate: in a random graph the number of stops within d links grows like 2.52 to the power d, so about 8 links reach everyone. Along roads it grows like d, or d squared on a map, so paths grow more like the square root of n.",
     "Clustering: of the pairs of a stop's neighbours, the share that are linked themselves. Real 0.028, random 0.0004 to 0.001: 30 to 80 times more. Nottingham has 54 triangles, against about 3, or 1 with the same degrees, expected by chance: mostly loops in estates and town centres, such as Clifton's Lark Hill or Arnold High Street.",
     "Same degrees, different behaviour: the difference is geography.",
     "If asked about robustness: the real network also falls apart faster under random failures (half the network after 14% of stops, against 28% for random graphs with the same degrees). That is next, with targeted closures (backup slide 16).",
@@ -751,8 +754,8 @@ backup("P-space is a small world", "BACKUP · ONE SPACE, TWO SPACES", "small_wor
   s.addText("References", { placeholder: "title" });
   const refs = [
     "Blondel, V. D., Guillaume, J.-L., Lambiotte, R. and Lefebvre, E. (2008) 'Fast unfolding of communities in large networks', Journal of Statistical Mechanics, P10008.",
+    "Callaway, D. S., Newman, M. E. J., Strogatz, S. H. and Watts, D. J. (2000) 'Network robustness and fragility: percolation on random graphs', Physical Review Letters, 85(25), pp. 5468–5471.",
     "Cohen, R., Erez, K., ben-Avraham, D. and Havlin, S. (2000) 'Resilience of the Internet to random breakdowns', Physical Review Letters, 85(21), pp. 4626–4628.",
-    "Callaway, D. S., Newman, M. E. J., Strogatz, S. H. and Watts, D. J. (2000) 'Network robustness and fragility: percolation on random graphs', Physical Review Letters, 85, pp. 5468–5471.",
     "Danon, L., Díaz-Guilera, A., Duch, J. and Arenas, A. (2005) 'Comparing community structure identification', Journal of Statistical Mechanics, P09008.",
     "Erdős, P. and Rényi, A. (1959) 'On random graphs I', Publicationes Mathematicae Debrecen, 6, pp. 290–297.",
     "Fortunato, S. and Barthélemy, M. (2007) 'Resolution limit in community detection', PNAS, 104(1), pp. 36–41.",

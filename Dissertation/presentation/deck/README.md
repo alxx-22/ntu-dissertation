@@ -80,7 +80,7 @@ The charts read their numbers from:
 - `outputs/null_models/results.json`;
 - `outputs/colour_lines/results.json`.
 
-So re-running those analyses and rebuilding updates the charts. Formulas that quote a number, such as ν = 1.95, are typed into `equations.js`, so change them there if a result changes.
+So re-running those analyses and rebuilding updates the charts. Formulas that quote a number, such as ν = 1.89, are typed into `equations.js`, so change them there if a result changes.
 
 `apply_theme.js` comes with the PowerPoint skill that Claude Code used. It writes the theme colours (navy, paper and orange) into the file. Without it the deck still builds, but the colours fall back to Office's standard palette.
 
