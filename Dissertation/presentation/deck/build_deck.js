@@ -45,6 +45,7 @@ pres.layout = "LAYOUT_WIDE"; // 13.333 x 7.5 in
 pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
 pres.author = "[Your name]";
 pres.title = "Nottingham's bus network against random graphs";
+pres.subject = "MATH30324 Project and Professional Skills: presentation";
 const C = pres.SchemeColor;
 
 // ------------------------------------------------------------------ layouts
@@ -116,7 +117,9 @@ function caption(slide, name, text, x, y, w, h) {
   slide.addText(text, { objectName: name, isTextBox: true, x, y, w, h, fontSize: 11, color: C.accent6, margin: 0, valign: "top" });
 }
 const sup = (s, extra = {}) => ({ text: s, options: { superscript: true, ...extra } });
-const sub = (s, extra = {}) => ({ text: s, options: { subscript: true, ...extra } });
+// Subscripts sit 25% below the line, PowerPoint's own setting (pptxgenjs's "subscript" uses 40%, which pushes the next line down).
+// pptxgenjs writes baseline × 50 into the file, so -500 is -25%.
+const sub = (s, extra = {}) => ({ text: s, options: { baseline: -500, ...extra } });
 const b = (s, extra = {}) => ({ text: s, options: { bold: true, color: C.text1, ...extra } });
 const t = (s, extra = {}) => ({ text: s, options: extra });
 // chart text in the theme's body font, quiet axes
@@ -164,7 +167,7 @@ pres.addSection({ title: TALK });
   picture(s, "the network in NCT route colours", "map_routes.png", 1840, 2160, 0.7, 1.63, 3.75, 4.6);
   caption(s, "map caption", "The whole network: 95 routes in NCT's own colours; thicker = more buses.", 0.78, 6.3, 3.6, 0.45);
   const steps = [
-    ["1,964", "stops (vertices). Points with the same name within 35 m, about the median gap between such points, are one stop", C.text1],
+    ["1,964", "stops (vertices). Points with the same name within 35 m, about the median gap between such points, are\u00A0one\u00A0stop", C.text1],
     ["2,474", "links (edges): consecutive stops on any trip. Undirected, though 91% are served one way only", C.text1],
     ["minutes", "each link's weight: its scheduled time, with the timetable's whole minutes spread along the road", C.text1],
     ["16,334", "walking links between stops up to 10 minutes apart on foot: built, and the next layer to add", C.accent1],
@@ -245,7 +248,7 @@ pres.addSection({ title: TALK });
   s.addText("Two corridors carry the shortest paths", { placeholder: "title" });
   card(s, "map card", 0.6, 1.55, 4.6, 5.3);
   const m = picture(s, "betweenness map", "betweenness_map.png", 1840, 2160, 0.7, 1.62, 4.4, 5.16);
-  s.addText("Outer ring road (A6514)", { objectName: "ring road label", isTextBox: true, x: m.x + 0.4 * m.w, y: m.y + 0.305 * m.h, w: 1.45, h: 0.24,
+  s.addText("Outer ring road (A6514)", { objectName: "ring road map label", isTextBox: true, x: m.x + 0.4 * m.w + 0.125, y: m.y + 0.305 * m.h - 0.07, w: 1.2, h: 0.38,
     fontSize: 10.5, bold: true, color: C.accent1, fill: { color: C.background1, transparency: 10 }, margin: 0.02, align: "center", valign: "middle" });
   // the definition, with a toy example
   texts(s, "betweenness heading", 5.45, 1.55, 3.6, 0.3, [b("Betweenness of a stop v")], { fontSize: 13 });
@@ -334,8 +337,8 @@ pres.addSection({ title: TALK });
     s.addText(c.head, { objectName: "model " + (i + 1) + " title", isTextBox: true, x: ix, y: 1.66, w: iw, h: 0.3, fontSize: 14, bold: true, color: C.text1, margin: 0, valign: "top" });
     s.addText(c.keeps, { objectName: "model " + (i + 1) + " keeps", isTextBox: true, x: ix, y: 1.98, w: iw, h: 0.25, fontSize: 10.5, bold: true, color: C.accent1, charSpacing: 1, margin: 0, valign: "top" });
     picture(s, c.head, c.pic, 1200, 960, ix, 2.28, iw, 2.05);
-    let y = 4.43;
-    c.eqs.forEach(([key, pt]) => { y += eq(s, key, ix, y, pt, { w: iw }).h + 0.06; });
+    let y = 4.38;
+    c.eqs.forEach(([key, pt]) => { y += eq(s, key, ix, y, pt, { w: iw }).h + 0.03; });
     texts(s, "model " + (i + 1) + " text", ix, y + 0.04, iw, 6.8 - y, c.text, { fontSize: 11 });
   });
   s.addText("Erdős and Rényi (1959); Molloy and Reed (1995); van der Hofstad (2017), ch. 7; Fosdick et al. (2018). Simulations: code/null_models.py.", { placeholder: "source" });
@@ -441,16 +444,16 @@ pres.addSection({ title: TALK });
   const points = [
     "Stop to stop, Nottingham's buses are long chains along roads: paths 4.3 × longer and 30 to 80 × more clustering than random graphs with the same size or degrees. The difference is geography.",
     "Shortest paths squeeze through two corridors, the ring road (a quarter of all paths) and Trent Bridge (a fifth), and those are not the busy stops.",
-    "The network has real, geographic communities (Q 0.92); NCT's colour lines group routes by corridor, not by area (0.77).",
+    "The network has real, geographic communities (Q 0.92); NCT's colour lines group routes by corridor, not\u00A0by\u00A0area\u00A0(0.77).",
   ];
   points.forEach((p, i) => {
     const y = 1.7 + i * 1.42;
     s.addText(String(i + 1), { objectName: `point ${i + 1} number`, isTextBox: true, x: 0.6, y, w: 0.55, h: 0.7, fontSize: 36, bold: true, color: C.accent5, margin: 0, valign: "top" });
-    s.addText(p, { objectName: `point ${i + 1}`, isTextBox: true, x: 1.25, y: y + 0.05, w: 5.65, h: 1.3, fontSize: 15, color: C.background2, margin: 0, valign: "top" });
+    s.addText(p, { objectName: `point ${i + 1}`, isTextBox: true, x: 1.25, y: y + 0.05, w: 5.65, h: 1.1, fontSize: 15, color: C.background2, margin: 0, valign: "top" });
   });
   s.addText([b("For an operator: ", { color: C.accent5 }), t("stops with high betweenness but few buses, and the 108 links between communities, are where a closure hurts most and where interchanges could go.")], {
-    objectName: "so what", isTextBox: true, x: 0.6, y: 5.95, w: 6.3, h: 0.62, fontSize: 12.5, color: SOFT_ON_NAVY, margin: 0, valign: "top" });
-  s.addText("Thank you. Questions?", { objectName: "closing", isTextBox: true, x: 0.6, y: 6.65, w: 5, h: 0.35, fontSize: 16, color: SOFT_ON_NAVY, margin: 0 });
+    objectName: "so what", isTextBox: true, x: 0.6, y: 5.75, w: 6.3, h: 0.62, fontSize: 12.5, color: SOFT_ON_NAVY, margin: 0, valign: "top" });
+  s.addText("Thank you. Questions?", { objectName: "closing", isTextBox: true, x: 0.6, y: 6.45, w: 5, h: 0.35, fontSize: 16, color: SOFT_ON_NAVY, margin: 0 });
   s.addText("NEXT", { objectName: "next heading", isTextBox: true, x: 7.45, y: 1.65, w: 4, h: 0.35, fontSize: 12, bold: true, color: C.accent5, charSpacing: 2, margin: 0 });
   const next = [
     ["The walking layer", "16,334 walking links: journeys, betweenness, communities"],
@@ -630,12 +633,12 @@ if (ALL_BACKUPS) {
   picture(s, "Louvain communities", "louvain_map.png", 1200, 1370, 0.72, 1.65, 4.31, 5.05);
   card(s, "quotient card", 5.35, 1.55, 4.75, 5.25);
   picture(s, "quotient graph", "quotient_bus.png", 1800, 1660, 5.47, 1.65, 4.51, 4.6);
-  caption(s, "quotient caption", "Each community becomes one vertex; darker = bigger share of Q.", 5.55, 6.3, 4.4, 0.4);
+  caption(s, "quotient caption", "Each community becomes one vertex; darker = bigger share\u00A0of\u00A0Q.", 5.55, 6.3, 4.4, 0.4);
   eq(s, "modularity", 10.35, 1.55, 12.5);
   stat(s, "real Q", 10.35, 2.45, 2.38, "0.92", "Louvain, 34 communities (Leiden 0.92, 35)", { size: 30, labelH: 0.55, labelSize: 12 });
   stat(s, "random Q", 10.35, 3.75, 2.38, "0.72–0.78", "the best split in random graphs", { size: 26, labelH: 0.5, labelSize: 12 });
   texts(s, "quotient facts", 10.35, 5.0, 2.38, 1.8, [
-    b("Quotient graph: "), t("34 vertices, 61 edges. Self-loops keep Q exactly (0.9207); the city centre is the hub; every merge lowers Q."),
+    b("Quotient graph: "), t("34 vertices, 61 edges. Self-loops keep Q exactly (0.9207); the city centre is the hub; every merge lowers\u00A0Q."),
   ], { fontSize: 12 });
   s.addText("Louvain: Blondel et al. (2008). Leiden: Traag et al. (2019). Modularity: Newman and Girvan (2004). code/quotient_graph.py.", { placeholder: "source" });
   s.addNotes(notes(
@@ -760,26 +763,32 @@ pres.addSection({ title: "References" });
   s.addText("REFERENCES", { placeholder: "eyebrow" });
   s.addText("References", { placeholder: "title" });
   const refs = [
-    "Blondel, V. D., Guillaume, J.-L., Lambiotte, R. and Lefebvre, E. (2008) 'Fast unfolding of communities in large networks', Journal of Statistical Mechanics, P10008.",
-    "Callaway, D. S., Newman, M. E. J., Strogatz, S. H. and Watts, D. J. (2000) 'Network robustness and fragility: percolation on random graphs', Physical Review Letters, 85(25), pp. 5468–5471.",
-    "Cohen, R., Erez, K., ben-Avraham, D. and Havlin, S. (2000) 'Resilience of the Internet to random breakdowns', Physical Review Letters, 85(21), pp. 4626–4628.",
-    "Danon, L., Díaz-Guilera, A., Duch, J. and Arenas, A. (2005) 'Comparing community structure identification', Journal of Statistical Mechanics, P09008.",
-    "Erdős, P. and Rényi, A. (1959) 'On random graphs I', Publicationes Mathematicae Debrecen, 6, pp. 290–297.",
-    "Fortunato, S. and Barthélemy, M. (2007) 'Resolution limit in community detection', PNAS, 104(1), pp. 36–41.",
-    "Fosdick, B. K., Larremore, D. B., Nishimura, J. and Ugander, J. (2018) 'Configuring random graph models with fixed degree sequences', SIAM Review, 60(2), pp. 315–355.",
-    "Freeman, L. C. (1977) 'A set of measures of centrality based on betweenness', Sociometry, 40(1), pp. 35–41.",
-    "Girvan, M. and Newman, M. E. J. (2002) 'Community structure in social and biological networks', PNAS, 99(12), pp. 7821–7826.",
-    "Hubert, L. and Arabie, P. (1985) 'Comparing partitions', Journal of Classification, 2(1), pp. 193–218.",
-    "Leicht, E. A. and Newman, M. E. J. (2008) 'Community structure in directed networks', Physical Review Letters, 100, 118703.",
-    "Molloy, M. and Reed, B. (1995) 'A critical point for random graphs with a given degree sequence', Random Structures & Algorithms, 6(2–3), pp. 161–180.",
-    "Newman, M. E. J. and Girvan, M. (2004) 'Finding and evaluating community structure in networks', Physical Review E, 69, 026113.",
-    "Traag, V. A., Waltman, L. and van Eck, N. J. (2019) 'From Louvain to Leiden: guaranteeing well-connected communities', Scientific Reports, 9, 5233.",
-    "van der Hofstad, R. (2017) Random Graphs and Complex Networks, Volume 1. Cambridge University Press.",
-    "von Ferber, C., Holovatch, T., Holovatch, Yu. and Palchykov, V. (2009) 'Public transport networks: empirical analysis and modeling', European Physical Journal B, 68, pp. 261–275.",
-    "Watts, D. J. and Strogatz, S. H. (1998) 'Collective dynamics of \"small-world\" networks', Nature, 393, pp. 440–442.",
+    "Blondel, V. D., Guillaume, J.-L., Lambiotte, R. and Lefebvre, E. (2008) 'Fast unfolding of communities in large networks', *Journal of Statistical Mechanics*, P10008.",
+    "Callaway, D. S., Newman, M. E. J., Strogatz, S. H. and Watts, D. J. (2000) 'Network robustness and fragility: percolation on random graphs', *Physical Review Letters*, 85(25), pp. 5468–5471.",
+    "Cohen, R., Erez, K., ben-Avraham, D. and Havlin, S. (2000) 'Resilience of the Internet to random breakdowns', *Physical Review Letters*, 85(21), pp. 4626–4628.",
+    "Danon, L., Díaz-Guilera, A., Duch, J. and Arenas, A. (2005) 'Comparing community structure identification', *Journal of Statistical Mechanics*, P09008.",
+    "Erdős, P. and Rényi, A. (1959) 'On random graphs I', *Publicationes Mathematicae Debrecen*, 6, pp. 290–297.",
+    "Fortunato, S. and Barthélemy, M. (2007) 'Resolution limit in community detection', *PNAS*, 104(1), pp. 36–41.",
+    "Fosdick, B. K., Larremore, D. B., Nishimura, J. and Ugander, J. (2018) 'Configuring random graph models with fixed degree sequences', *SIAM Review*, 60(2), pp. 315–355.",
+    "Freeman, L. C. (1977) 'A set of measures of centrality based on betweenness', *Sociometry*, 40(1), pp. 35–41.",
+    "Girvan, M. and Newman, M. E. J. (2002) 'Community structure in social and biological networks', *PNAS*, 99(12), pp. 7821–7826.",
+    "Hubert, L. and Arabie, P. (1985) 'Comparing partitions', *Journal of Classification*, 2(1), pp. 193–218.",
+    "Leicht, E. A. and Newman, M. E. J. (2008) 'Community structure in directed networks', *Physical Review Letters*, 100, 118703.",
+    "Molloy, M. and Reed, B. (1995) 'A critical point for random graphs with a given degree sequence', *Random Structures & Algorithms*, 6(2–3), pp. 161–180.",
+    "Newman, M. E. J. and Girvan, M. (2004) 'Finding and evaluating community structure in networks', *Physical Review E*, 69, 026113.",
+    "Traag, V. A., Waltman, L. and van Eck, N. J. (2019) 'From Louvain to Leiden: guaranteeing well-connected communities', *Scientific Reports*, 9, 5233.",
+    "van der Hofstad, R. (2017) *Random Graphs and Complex Networks, Volume 1*. Cambridge University Press.",
+    "von Ferber, C., Holovatch, T., Holovatch, Yu. and Palchykov, V. (2009) 'Public transport networks: empirical analysis and modeling', *European Physical Journal B*, 68, pp. 261–275.",
+    "Watts, D. J. and Strogatz, S. H. (1998) 'Collective dynamics of \"small-world\" networks', *Nature*, 393, pp. 440–442.",
     "Data: Nottingham City Transport GTFS timetable (downloaded 23 Nov 2026; service day Wednesday 25 Nov 2026); Office for National Statistics, 2011 Census (WP703EW; WU03EW; workplace zones; Classification of Workplace Zones), Open Government Licence v3.0, contains OS data © Crown copyright and database right; © OpenStreetMap contributors (ODbL).",
   ];
-  s.addText(refs.map((r, i) => ({ text: r, options: { breakLine: i < refs.length - 1 } })), {
+  // *...* marks a journal or book title, set in italics
+  const refRuns = [];
+  refs.forEach((r, i) => {
+    r.split("*").forEach((part, j) => { if (part) refRuns.push({ text: part, options: j % 2 ? { italic: true } : {} }); });
+    refRuns[refRuns.length - 1].options.breakLine = i < refs.length - 1;
+  });
+  s.addText(refRuns, {
     objectName: "reference list", isTextBox: true, x: 0.6, y: 1.55, w: 12.13, h: 5.35, fontSize: 10, color: C.text2, margin: 0, valign: "top", paraSpaceAfter: 4 });
   s.addNotes("CHECK EVERY REFERENCE before the talk. See presentation/revision/Flight notes - answers.md for which ones Claude has checked online and which still need checking against the original (authors, year, title, journal, pages).");
 }
