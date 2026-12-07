@@ -24,7 +24,7 @@ The deck is `../Nottingham buses against random graphs - 9 slides.pptx`. It was 
 
 - **Slide 1:** put your name and your supervisor's name in the `[Your name]` and `[supervisor's name]` placeholders. Also set the author under File › Info.
 - **Slide 12:** check every reference against the original. `../outline - 9 slides.md` says which details Claude checked online on 6 December. You must still check them yourself.
-- **Every slide:** open the deck in PowerPoint and look at each one. The previews come from LibreOffice, which can wrap text slightly differently. The charts on slides 3, 7 and 8 are native PowerPoint objects: click one to change its colours or numbers.
+- **Every slide:** open the deck in PowerPoint and look at each one. The previews come from LibreOffice, which can wrap text slightly differently. The charts on slides 3 and 7, and the table on slide 8, are native PowerPoint objects: click one to change its colours or numbers.
 
 | File | What |
 | --- | --- |

@@ -423,8 +423,15 @@ pres.addSection({ title: TALK });
   texts(s, "louvain", 8.15, 3.4, 4.58, 1.45, [
     b("How Louvain works. "), t("Each stop starts alone; move a stop into a neighbour's community whenever Q rises, so stops along a road join up. Then squash each community into one vertex and repeat. One run: 1,964 → 775 → 291 → 86 → 36 → 34 groups."),
   ], { fontSize: 12 });
-  bars(s, "Q with 16 parts chart", ["Louvain, forced to 16", "Plain distance: k-means", "NCT colour lines"], [S.louvain_K.Q, S.kmeans_K.Q, S.colour_lines.Q],
-    [HEX.dk1, GREY_BAR, HEX.accent3], 8.1, 4.85, 4.63, 2.0, { barDir: "bar", max: 1.1, format: "0.00", title: "Modularity Q of a split into 16 parts", gap: 40 });
+  // The three splits with as many parts as the colour lines (15 colours and "no colour"); Louvain's resolution is lowered until it gives 16.
+  texts(s, "Q with 16 parts heading", 8.15, 5.0, 4.58, 0.3, [b("Each split into 16 parts")], { fontSize: 12 });
+  const q16 = [["Louvain", S.louvain_K.Q], ["Geographical k-means", S.kmeans_K.Q], ["NCT colour lines", S.colour_lines.Q]];
+  s.addTable([
+    ["Method", "Score (Q)"].map((h, j) => ({ text: h, options: { bold: true, color: C.text1, fill: { color: HEX.lt2 }, align: j ? "center" : "left", valign: "middle" } })),
+    ...q16.map(([who, q], i) => [who, q.toFixed(2)].map((cell, j) => ({ text: cell, options: {
+      bold: i === 2, color: i === 2 ? C.accent3 : C.text2, fill: { color: HEX.lt1 }, align: j ? "center" : "left", valign: "middle" } }))),
+  ], { objectName: "Q with 16 parts table", x: 8.15, y: 5.35, w: 4.58, colW: [3.2, 1.38], fontSize: 12, margin: 0.05,
+    border: { type: "solid", pt: 0.5, color: HAIRLINE }, rowH: 0.34 });
   s.addText("Colour lines: each stop takes its busiest route's GTFS colour. Girvan and Newman (2002); Newman and Girvan (2004); Blondel et al. (2008); Traag et al. (2019).", { placeholder: "source" });
   s.addNotes(notes(
     "About 1 minute 30.",
